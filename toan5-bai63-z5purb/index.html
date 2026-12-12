@@ -1181,10 +1181,13 @@ renderIntro();
     const k=new URLSearchParams(location.search).get('k')||'';
     const p=k.split('.');
     if(p.length!==2) return chan('Link chưa đúng','Phiếu này chỉ mở được bằng link thầy cô gửi từ cổng của trung tâm.');
-    let tt; try{ tt=JSON.parse(new TextDecoder().decode(b64(p[0]))); }catch(e){ return chan('Link chưa đúng','Link bị thiếu hoặc sai ký tự. Em kiểm tra lại link nhé.'); }
+    /* dạng gọn (13/12): k=<phút hết hạn, cơ số 36>.<chữ ký> – ký trên "LESSON_ID|<phút>"; dạng cũ: k=<JSON base64>.<chữ ký> */
+    let tt, tin;
+    if(/^[0-9a-z]{1,8}$/.test(p[0])){ tt={l:LESSON_ID,e:parseInt(p[0],36)*60}; tin=LESSON_ID+'|'+p[0]; }
+    else { try{ tt=JSON.parse(new TextDecoder().decode(b64(p[0]))); }catch(e){ return chan('Link chưa đúng','Link bị thiếu hoặc sai ký tự. Em kiểm tra lại link nhé.'); } tin=p[0]; }
     let dung=false;
     try{ const key=await crypto.subtle.importKey('jwk',PUB,{name:'ECDSA',namedCurve:'P-256'},false,['verify']);
-      dung=await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},key,b64(p[1]),new TextEncoder().encode(p[0])); }catch(e){ dung=false; }
+      dung=await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},key,b64(p[1]),new TextEncoder().encode(tin)); }catch(e){ dung=false; }
     if(!dung||tt.l!==LESSON_ID) return chan('Link chưa đúng','Link không phải của phiếu này hoặc đã bị sửa.');
     await gioMayChu();
     const con=tt.e*1000-bay(), dl=hanLuot();

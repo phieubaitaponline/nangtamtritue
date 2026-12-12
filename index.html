@@ -269,10 +269,10 @@ function locDs(){ const m=MON_CHON; if(!m) return; const q=khongDau($('#tim').va
 
 /* ---------- tạo link có hạn ---------- */
 async function taoLink(x,phut){
-  const e=Math.floor((bay()+phut*60000)/1000);
-  const p=b64u(new TextEncoder().encode(JSON.stringify({l:x.lid,e,i:Math.floor(bay()/1000)})));
-  const sig=await crypto.subtle.sign({name:'ECDSA',hash:'SHA-256'},KY,new TextEncoder().encode(p));
-  return {url:new URL(x.s+'/',location.href.split('#')[0].split('?')[0]).href+'?k='+p+'.'+b64u(sig), het:e*1000};
+  /* link gọn: k=<phút hết hạn (cơ số 36)>.<chữ ký ECDSA trên "mã bài|phút">; mã bài trang tự biết nên không ghi vào link */
+  const m=Math.ceil((bay()+phut*60000)/60000), p=m.toString(36);
+  const sig=await crypto.subtle.sign({name:'ECDSA',hash:'SHA-256'},KY,new TextEncoder().encode(x.lid+'|'+p));
+  return {url:new URL(x.s+'/',location.href.split('#')[0].split('?')[0]).href+'?k='+p+'.'+b64u(sig), het:m*60000};
 }
 async function chep(t){ try{ await navigator.clipboard.writeText(t); return true; }catch(e){
   const a=document.createElement('textarea'); a.value=t; a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
