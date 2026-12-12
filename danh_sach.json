@@ -1,0 +1,572 @@
+[
+{
+"lid": "Toan5_Bai01",
+"s": "toan5-bai01-kdt4o0",
+"t": "Ôn tập số tự nhiên",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai02",
+"s": "toan5-bai02-qj7gkz",
+"t": "Ôn tập các phép tính với số tự nhiên",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai03",
+"s": "toan5-bai03-3t62zi",
+"t": "Ôn tập phân số",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai04",
+"s": "toan5-bai04-rj2jss",
+"t": "Phân số thập phân",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai05",
+"s": "toan5-bai05-4gf6mx",
+"t": "Ôn tập các phép tính với phân số",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai06",
+"s": "toan5-bai06-6o3cm1",
+"t": "Cộng, trừ hai phân số",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai07",
+"s": "toan5-bai07-97qjvu",
+"t": "Hỗn số",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai08",
+"s": "toan5-bai08-4o2sah",
+"t": "Ôn tập hình học và đo lường",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai09",
+"s": "toan5-bai09-20hvd5",
+"t": "Luyện tập chung",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai10",
+"s": "toan5-bai10-8x3u1i",
+"t": "Khái niệm số thập phân",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai11",
+"s": "toan5-bai11-l9gyxm",
+"t": "So sánh các số thập phân",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai12",
+"s": "toan5-bai12-2z43ut",
+"t": "Viết số đo đại lượng dưới dạng số thập phân",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai13",
+"s": "toan5-bai13-9ja226",
+"t": "Làm tròn số thập phân",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai14",
+"s": "toan5-bai14-6ha8gl",
+"t": "Luyện tập chung",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai15",
+"s": "toan5-bai15-ru1k14",
+"t": "Ki-lô-mét vuông. Héc-ta",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai16",
+"s": "toan5-bai16-0r8zqx",
+"t": "Các đơn vị đo diện tích",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai17",
+"s": "toan5-bai17-h9nzwy",
+"t": "Thực hành và trải nghiệm với một số đơn vị đo đại lượng",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai18",
+"s": "toan5-bai18-vvns2m",
+"t": "Luyện tập chung",
+"k": "bai"
+},
+{
+"lid": "Toan5_GK1De1",
+"s": "toan5-gk1de1-mef1sx",
+"t": "Giữa học kì 1 – Đề 1",
+"k": "de"
+},
+{
+"lid": "Toan5_GK1De2",
+"s": "toan5-gk1de2-9jby8i",
+"t": "Giữa học kì 1 – Đề 2",
+"k": "de"
+},
+{
+"lid": "Toan5_GK1De3",
+"s": "toan5-gk1de3-zyyac3",
+"t": "Giữa học kì 1 – Đề 3",
+"k": "de"
+},
+{
+"lid": "Toan5_GK1De4",
+"s": "toan5-gk1de4-g088td",
+"t": "Giữa học kì 1 – Đề 4",
+"k": "de"
+},
+{
+"lid": "Toan5_GK1De5",
+"s": "toan5-gk1de5-kqz4e1",
+"t": "Giữa học kì 1 – Đề 5",
+"k": "de"
+},
+{
+"lid": "Toan5_Bai19",
+"s": "toan5-bai19-eu5r20",
+"t": "Phép cộng số thập phân",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai20",
+"s": "toan5-bai20-p6e6r2",
+"t": "Phép trừ số thập phân",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai21",
+"s": "toan5-bai21-mmpm65",
+"t": "Phép nhân số thập phân",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai22",
+"s": "toan5-bai22-94ziyg",
+"t": "Phép chia số thập phân",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai23",
+"s": "toan5-bai23-l142hu",
+"t": "Nhân, chia số thập phân với 10, 100, 1 000 hoặc với 0,1; 0,01; 0,001",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai24",
+"s": "toan5-bai24-km9kom",
+"t": "Luyện tập chung",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai25",
+"s": "toan5-bai25-19yk51",
+"t": "Hình tam giác. Diện tích hình tam giác",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai26",
+"s": "toan5-bai26-ui05i5",
+"t": "Hình thang. Diện tích hình thang",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai27",
+"s": "toan5-bai27-nhkl13",
+"t": "Đường tròn. Chu vi và diện tích hình tròn",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai28",
+"s": "toan5-bai28-3klzw9",
+"t": "Thực hành và trải nghiệm đo, vẽ, lắp ghép, tạo hình",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai29",
+"s": "toan5-bai29-q0p6e2",
+"t": "Luyện tập chung",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai30",
+"s": "toan5-bai30-jphef3",
+"t": "Ôn tập số thập phân",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai31",
+"s": "toan5-bai31-f2nyla",
+"t": "Ôn tập các phép tính với số thập phân",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai32",
+"s": "toan5-bai32-r4hhj0",
+"t": "Ôn tập một số hình phẳng",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai33",
+"s": "toan5-bai33-qe5sgd",
+"t": "Ôn tập diện tích, chu vi một số hình phẳng",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai34",
+"s": "toan5-bai34-6qevja",
+"t": "Ôn tập đo lường",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai35",
+"s": "toan5-bai35-3jnv7w",
+"t": "Ôn tập chung",
+"k": "bai"
+},
+{
+"lid": "Toan5_CK1De1",
+"s": "toan5-ck1de1-a1qx4a",
+"t": "Cuối học kì 1 – Đề 1",
+"k": "de"
+},
+{
+"lid": "Toan5_CK1De2",
+"s": "toan5-ck1de2-76f9vf",
+"t": "Cuối học kì 1 – Đề 2",
+"k": "de"
+},
+{
+"lid": "Toan5_CK1De3",
+"s": "toan5-ck1de3-h0wyji",
+"t": "Cuối học kì 1 – Đề 3",
+"k": "de"
+},
+{
+"lid": "Toan5_CK1De4",
+"s": "toan5-ck1de4-g00wgf",
+"t": "Cuối học kì 1 – Đề 4",
+"k": "de"
+},
+{
+"lid": "Toan5_CK1De5",
+"s": "toan5-ck1de5-ir8beo",
+"t": "Cuối học kì 1 – Đề 5",
+"k": "de"
+},
+{
+"lid": "Toan5_Bai36",
+"s": "toan5-bai36-2geh0q",
+"t": "Tỉ số. Tỉ số phần trăm",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai37",
+"s": "toan5-bai37-1iwv7g",
+"t": "Tỉ lệ bản đồ và ứng dụng",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai38",
+"s": "toan5-bai38-3nxctt",
+"t": "Tìm hai số khi biết tổng và tỉ số của hai số đó",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai39",
+"s": "toan5-bai39-ia7eaj",
+"t": "Tìm hai số khi biết hiệu và tỉ số của hai số đó",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai40",
+"s": "toan5-bai40-0f0sf8",
+"t": "Tìm tỉ số phần trăm của hai số",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai41",
+"s": "toan5-bai41-l4ivni",
+"t": "Tìm giá trị phần trăm của một số",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai42",
+"s": "toan5-bai42-kj6466",
+"t": "Máy tính cầm tay",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai43",
+"s": "toan5-bai43-lvb7sf",
+"t": "Thực hành và trải nghiệm sử dụng máy tính cầm tay",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai44",
+"s": "toan5-bai44-k04uu7",
+"t": "Luyện tập chung",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai45",
+"s": "toan5-bai45-6kjbnw",
+"t": "Thể tích của một hình",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai46",
+"s": "toan5-bai46-6xbd7h",
+"t": "Xăng-ti-mét khối. Đề-xi-mét khối",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai47",
+"s": "toan5-bai47-162ct9",
+"t": "Mét khối",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai48",
+"s": "toan5-bai48-1op2e0",
+"t": "Luyện tập chung",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai49",
+"s": "toan5-bai49-5hy2mj",
+"t": "Hình khai triển của hình lập phương, hình hộp chữ nhật và hình trụ",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai50",
+"s": "toan5-bai50-dr6aql",
+"t": "Diện tích xung quanh và diện tích toàn phần của hình hộp chữ nhật",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai51",
+"s": "toan5-bai51-xfcn02",
+"t": "Diện tích xung quanh và diện tích toàn phần của hình lập phương",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai52",
+"s": "toan5-bai52-zb9n0k",
+"t": "Thể tích của hình hộp chữ nhật",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai53",
+"s": "toan5-bai53-cr8t26",
+"t": "Thể tích của hình lập phương",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai54",
+"s": "toan5-bai54-nbzw9g",
+"t": "Thực hành tính toán và ước lượng thể tích một số hình khối",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai55",
+"s": "toan5-bai55-k7wirt",
+"t": "Luyện tập chung",
+"k": "bai"
+},
+{
+"lid": "Toan5_GK2De1",
+"s": "toan5-gk2de1-5rql2u",
+"t": "Giữa học kì 2 – Đề 1",
+"k": "de"
+},
+{
+"lid": "Toan5_GK2De2",
+"s": "toan5-gk2de2-o9zp0p",
+"t": "Giữa học kì 2 – Đề 2",
+"k": "de"
+},
+{
+"lid": "Toan5_GK2De3",
+"s": "toan5-gk2de3-84o018",
+"t": "Giữa học kì 2 – Đề 3",
+"k": "de"
+},
+{
+"lid": "Toan5_GK2De4",
+"s": "toan5-gk2de4-rp832o",
+"t": "Giữa học kì 2 – Đề 4",
+"k": "de"
+},
+{
+"lid": "Toan5_GK2De5",
+"s": "toan5-gk2de5-s971ww",
+"t": "Giữa học kì 2 – Đề 5",
+"k": "de"
+},
+{
+"lid": "Toan5_Bai56",
+"s": "toan5-bai56-7fmcks",
+"t": "Các đơn vị đo thời gian",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai57",
+"s": "toan5-bai57-tl5d8p",
+"t": "Cộng, trừ số đo thời gian",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai58",
+"s": "toan5-bai58-byu508",
+"t": "Nhân, chia số đo thời gian với một số",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai59",
+"s": "toan5-bai59-uc36ev",
+"t": "Vận tốc của một chuyển động đều",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai60",
+"s": "toan5-bai60-hpq1f1",
+"t": "Quãng đường, thời gian của một chuyển động đều",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai61",
+"s": "toan5-bai61-ondl6l",
+"t": "Thực hành tính toán và ước lượng về vận tốc, quãng đường, thời gian trong chuyển động đều",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai62",
+"s": "toan5-bai62-ou3ye2",
+"t": "Luyện tập chung",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai63",
+"s": "toan5-bai63-z5purb",
+"t": "Thu thập, phân loại, sắp xếp các số liệu",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai64",
+"s": "toan5-bai64-40i9ji",
+"t": "Biểu đồ hình quạt tròn",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai65",
+"s": "toan5-bai65-6vbptn",
+"t": "Tỉ số của số lần lặp lại một sự kiện so với tổng số lần thực hiện",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai66",
+"s": "toan5-bai66-vogh4k",
+"t": "Thực hành và trải nghiệm thu thập, phân tích, biểu diễn các số liệu thống kê",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai67",
+"s": "toan5-bai67-zbhtl6",
+"t": "Luyện tập chung",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai68",
+"s": "toan5-bai68-jbgn3g",
+"t": "Ôn tập số tự nhiên, phân số, số thập phân",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai69",
+"s": "toan5-bai69-yev62q",
+"t": "Ôn tập các phép tính với số tự nhiên, phân số, số thập phân",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai70",
+"s": "toan5-bai70-fa8ucp",
+"t": "Ôn tập tỉ số, tỉ số phần trăm",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai71",
+"s": "toan5-bai71-7kns3s",
+"t": "Ôn tập hình học",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai72",
+"s": "toan5-bai72-oalc6r",
+"t": "Ôn tập đo lường",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai73",
+"s": "toan5-bai73-69c0dp",
+"t": "Ôn tập toán chuyển động đều",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai74",
+"s": "toan5-bai74-0s21q2",
+"t": "Ôn tập một số yếu tố thống kê và xác suất",
+"k": "bai"
+},
+{
+"lid": "Toan5_Bai75",
+"s": "toan5-bai75-m1hrri",
+"t": "Ôn tập chung",
+"k": "bai"
+},
+{
+"lid": "Toan5_CNDe1",
+"s": "toan5-cnde1-alex4v",
+"t": "Cuối năm – Đề 1",
+"k": "de"
+},
+{
+"lid": "Toan5_CNDe2",
+"s": "toan5-cnde2-fhbo8m",
+"t": "Cuối năm – Đề 2",
+"k": "de"
+},
+{
+"lid": "Toan5_CNDe3",
+"s": "toan5-cnde3-0wwxmr",
+"t": "Cuối năm – Đề 3",
+"k": "de"
+},
+{
+"lid": "Toan5_CNDe4",
+"s": "toan5-cnde4-9i6e83",
+"t": "Cuối năm – Đề 4",
+"k": "de"
+},
+{
+"lid": "Toan5_CNDe5",
+"s": "toan5-cnde5-hdl8tl",
+"t": "Cuối năm – Đề 5",
+"k": "de"
+}
+]
