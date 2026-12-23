@@ -219,7 +219,7 @@ table.bang{border-collapse:separate;border-spacing:0;font-size:13.5px;min-width:
     <a href="#" data-v="phieu"><img class="ic" src="icon/sach.png" alt=""> Phiếu bài tập</a>
     <a href="#link" data-v="link"><img class="ic" src="icon/chep.png" alt=""> Link đã tạo</a>
     <a href="#ketqua" data-v="ketqua"><img class="ic" src="icon/kq.png" alt=""> Kết quả</a>
-    <a href="#baocao" data-v="baocao"><img class="ic" src="icon/bc.png" alt=""> Báo cáo</a>
+    <a href="#baocao" data-v="baocao" id="tabBc" target="_blank" rel="noopener"><img class="ic" src="icon/bc.png" alt=""> Báo cáo</a>
   </nav>
   <button class="dx" id="dangXuat">Đăng xuất</button>
 </div></header>
@@ -256,7 +256,7 @@ async function moHop(mk) {
 }
 async function vao(bm) {
   KY = await crypto.subtle.importKey('jwk', bm.k, { name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign']);
-  MA_QL = bm.ql || ''; KQ.k = MA_QL;
+  MA_QL = bm.ql || ''; KQ.k = MA_QL; $('#tabBc').href = linkBc();
   $('#cua').classList.add('an'); $('#chinh').classList.remove('an');
   gioMayChu(); window.addEventListener('hashchange', dieuHuong); dieuHuong();
 }
@@ -384,7 +384,7 @@ async function veKetQua(tab, moi) {
     </div>
     <div class="tabs" id="tabs"></div>
     <div class="thanh-cong-cu"><input class="tim-kiem" id="tkKq" placeholder="Lọc theo tên, lớp, bài…" value="${esc(KQ.loc)}"><button class="nut" id="lamMoi"><img class="ic" src="icon/moi.png" alt=""> Làm mới</button><span class="ghi" id="ghiKq"></span>
-      <a class="nut" href="#baocao" style="margin-left:auto"><img class="ic" src="icon/bc.png" alt=""> Báo cáo chi tiết</a></div>
+      ${linkFile() ? `<a class="nut" id="moSheet" href="${linkFile()}" target="_blank" rel="noopener" style="margin-left:auto"><img class="ic" src="icon/kq.png" alt=""> Mở file Google Sheet</a>` : ''}</div>
     <div class="khung-bang" id="bang"><div class="cho"><div class="vong"></div>Đang đọc file báo cáo…</div></div>
 `;
   const sg = $('#seg'); if (sg) sg.onclick = e => { const b = e.target.closest('button'); if (b) { KQ.bo = b.dataset.b; KQ.tab = 'Tổng hợp'; veKetQua(); } };
@@ -412,21 +412,20 @@ function veTabs() {
   veBang();
 }
 const ngayGio = s => { const m = String(s).match(/^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)/); return m ? `${m[3]}/${m[2]}/${m[1]} ${m[4]}:${m[5]}` : s; };
-const phut = g => { g = +g || 0; return g ? Math.floor(g / 60) + ' phút ' + String(g % 60).padStart(2, '0') + ' giây' : ''; };
-const diem = x => String(Math.round((+x || 0) * 100) / 100).replace('.', ',');
+const diem1 = x => (Math.round((+x || 0) * 10) / 10).toFixed(1).replace('.', ',');
 function veBang() {
   const d = KQ.data[KQ.bo]; if (!d) return;
   const ten = {}; d.bai.forEach(b => ten[b[0]] = b[1] || b[0]);
   let luot = d.luot.slice().sort((a, b) => String(b[0]).localeCompare(String(a[0])));
   let head, rows;
   if (KQ.tab === 'Tổng hợp') {
-    head = ['Thời gian', 'Lớp', 'Họ và tên', 'Bài', 'Điểm', 'Đúng / Tổng', 'Thời gian làm', 'Trạng thái', 'Lần'];
-    rows = luot.map(r => [ngayGio(r[0]), r[1], r[2], ten[r[3]] || r[3], diem(r[4]), r[5] + ' / ' + r[7], phut(r[8]), r[9] ? 'Đã nộp' : 'Đang làm', r[12]]);
+    head = ['Thời gian', 'Lớp', 'Họ và tên', 'Bài', 'Điểm', 'Số câu đúng', 'Đúng ngay lần 1', 'Tổng số câu', 'Thời gian làm (phút)', 'Trạng thái', 'Số câu đã làm', 'Lần làm'];
+    rows = luot.map(r => [ngayGio(r[0]), r[1], r[2], ten[r[3]] || r[3], diem1(r[4]), r[5], r[6], r[7], diem1(r[8] / 60), r[9] ? 'Đã nộp' : 'Đang làm', r[10], r[12]]);
   } else {
     luot = luot.filter(r => r[3] === KQ.tab);
     const L = baiCua(d).find(b => b.tab === KQ.tab) || {}; const n = L.n || Math.max(0, ...luot.map(r => String(r[16] || '').length));
     head = ['Thời gian', 'Lớp', 'Họ và tên', 'Điểm', 'Đúng / Tổng', 'Trạng thái'].concat(Array.from({ length: n }, (_, i) => 'C' + (i + 1)));
-    rows = luot.map(r => [ngayGio(r[0]), r[1], r[2], diem(r[4]), r[5] + ' / ' + r[7], r[9] ? 'Đã nộp' : 'Đang làm']
+    rows = luot.map(r => [ngayGio(r[0]), r[1], r[2], diem1(r[4]), r[5] + ' / ' + r[7], r[9] ? 'Đã nộp' : 'Đang làm']
       .concat(Array.from({ length: n }, (_, i) => ({ '1': 'Đ', '2': 'Đ2', '0': 'S' }[String(r[16] || '')[i]] || '–'))));
   }
   const k = khongDau(KQ.loc).trim();
@@ -441,14 +440,9 @@ function veBang() {
 }
 
 
-// ---------- báo cáo chi tiết ----------
-function veBaoCao() {
-  $('#noiDung').innerHTML = `<section class="bc"><div><h1><img class="ic" src="icon/bc.png" alt=""> Báo cáo chi tiết</h1>
-    <p class="ghi" style="font-size:15px">Trang quản lý kết quả của trung tâm (mở thẳng, không cần nhập mã).</p>
-    <ul><li>Tổng quan, kết quả từng lượt, báo cáo theo lớp, theo học sinh</li><li>Câu hỏi học sinh hay sai, nhận xét tự động</li><li>Danh sách lớp, giao bài, xuất PDF · Word · Excel</li></ul>
-    <a class="nut chinh" style="padding:12px 20px;font-size:16px" href="${QL}#k=${encodeURIComponent(MA_QL)}" target="_blank" rel="noopener"><img class="ic" src="icon/bc.png" alt=""> Mở báo cáo chi tiết</a></div>
-    <div class="anh"><div><span><img class="ic" src="icon/kq.png" alt=""> Tổng quan</span><span>✔</span></div><div><span>🏫 Theo lớp</span><span>✔</span></div><div><span>👦 Theo học sinh</span><span>✔</span></div><div><span>❓ Câu hay sai</span><span>✔</span></div><div><span>⬇ PDF · Word · Excel</span><span>✔</span></div></div></section>`;
-}
+// ---------- báo cáo chi tiết: mở thẳng trang quản lý, không hỏi mã ----------
+const linkBc = () => QL + '#k=' + encodeURIComponent(MA_QL);
+function linkFile() { const b = (KQ.dsBo || []).find(x => x.ma === KQ.bo); return b && /^[\w-]{20,}$/.test(b.file || '') ? 'https://docs.google.com/spreadsheets/d/' + b.file + '/edit' : ''; }
 function dieuHuong() {
   const h = decodeURIComponent(location.hash.replace(/^#/, '')).split('/');
   const v = ['link', 'ketqua', 'baocao'].includes(h[0]) ? h[0] : 'phieu';
@@ -457,7 +451,7 @@ function dieuHuong() {
   if (h[0] === 'mon') veMon(h[1]);
   else if (v === 'link') veLink();
   else if (v === 'ketqua') { const t = h.slice(1).join('/') || null; KQ.dsBo ? veKetQua(t) : vaoKetQua(t); }
-  else if (v === 'baocao') veBaoCao();
+  else if (v === 'baocao') { location.replace(linkBc()); return; }
   else veTrangChu();
   window.scrollTo(0, 0);
 }
