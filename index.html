@@ -1,318 +1,471 @@
-<!DOCTYPE html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>Trung tâm Nâng Tầm Trí Tuệ – Phiếu bài tập Online</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Phiếu bài tập Online – Trung tâm Nâng Tầm Trí Tuệ</title>
+<link rel="icon" href="icon/logo.svg">
 <style>
-:root{--tim:#5B3CC4;--tim2:#7C5CE0;--nen:#F7F4FF;--chu:#2B2540;--mo:#6E6787;--vien:#E6E0F7;--xanh:#1E8E5A;--do:#C2334A;--cam:#F29A2E}
-*{box-sizing:border-box}html,body{margin:0}
-body{font-family:"Be Vietnam Pro","Segoe UI",Roboto,Arial,sans-serif;color:var(--chu);background:linear-gradient(170deg,#FFF8EC 0%,#F3EEFF 45%,#EAF6FF 100%);min-height:100vh}
-button,input,select{font-family:inherit;font-size:1rem}
-a{color:var(--tim)}
-.an{display:none!important}
-/* ---------- thẻ trung tâm ---------- */
-.the{display:flex;gap:14px;align-items:center;background:#fff;border-radius:20px;padding:14px 16px;box-shadow:0 8px 26px rgba(91,60,196,.10);border:1px solid var(--vien)}
-.the img{width:74px;height:74px;border-radius:50%;object-fit:cover;border:3px solid #FFD36B;flex:none}
-.the b{display:block;font-size:1.08rem;color:var(--tim);letter-spacing:.2px}
-.the .dd{font-size:.9rem;color:var(--mo);line-height:1.5}
-.the .dd a{color:inherit;text-decoration:none;font-weight:700}
-/* ---------- đăng nhập ---------- */
-#dangNhap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:18px}
-.hop-dn{max-width:440px;width:100%}
-.hop-dn .the{margin-bottom:16px}
-.khung{background:#fff;border-radius:22px;padding:24px 22px;box-shadow:0 14px 40px rgba(91,60,196,.14);border:1px solid var(--vien)}
-.khung h1{margin:0 0 4px;font-size:1.35rem;color:var(--tim)}
-.khung .phu{color:var(--mo);margin:0 0 16px;font-size:.95rem}
-.o{display:block;margin:0 0 12px}
-.o span{display:block;font-weight:700;margin-bottom:6px;font-size:.95rem}
-.o input{width:100%;padding:12px 14px;border:2px solid var(--vien);border-radius:14px;outline:none;background:#FCFBFF}
-.o input:focus{border-color:var(--tim2)}
-.nho{display:flex;gap:8px;align-items:center;color:var(--mo);font-size:.92rem;margin:4px 0 14px}
-.nut{border:0;border-radius:999px;padding:11px 22px;font-weight:800;cursor:pointer;background:var(--tim);color:#fff;box-shadow:0 6px 16px rgba(91,60,196,.25)}
-.nut:hover{background:var(--tim2)}.nut:disabled{opacity:.6;cursor:wait}
-.nut.rong{width:100%}
-.nut.phu2{background:#fff;color:var(--tim);border:2px solid var(--vien);box-shadow:none}
-.nut.nho2{padding:7px 14px;font-size:.92rem}
-.loi{color:var(--do);font-weight:700;min-height:1.4em;margin-top:10px;font-size:.95rem}
-/* ---------- khung chính ---------- */
-header.dau{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--vien)}
-.dau-trong{max-width:1100px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.dau-trong img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid #FFD36B}
-.dau-trong .ten{font-weight:800;color:var(--tim);line-height:1.2}
-.dau-trong .ten small{display:block;font-weight:600;color:var(--mo);font-size:.8rem}
-.tab{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
-.tab button{border:0;background:transparent;padding:9px 14px;border-radius:999px;font-weight:700;color:var(--mo);cursor:pointer}
-.tab button.chon{background:var(--tim);color:#fff}
-.tab button.thoat{color:var(--do)}
-main{max-width:1100px;margin:0 auto;padding:18px 16px 40px}
-.tieude{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:6px 0 14px}
-.tieude h2{margin:0;font-size:1.35rem}
-.tieude p{margin:4px 0 0;color:var(--mo)}
-/* thời hạn link */
-.han{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid var(--vien);border-radius:16px;padding:10px 14px;box-shadow:0 4px 14px rgba(91,60,196,.06)}
-.han b{font-size:.95rem}
-.han select,.han input{padding:7px 10px;border:2px solid var(--vien);border-radius:12px;background:#FCFBFF}
-.han input{width:82px}
-.han .gc{color:var(--mo);font-size:.88rem}
-/* thẻ môn */
-.luoi{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}
-.lop-tt{grid-column:1/-1;margin:10px 0 -4px;font-weight:800;color:var(--mo);letter-spacing:.3px}
-.mon{position:relative;background:#fff;border-radius:20px;overflow:hidden;border:1px solid var(--vien);box-shadow:0 6px 18px rgba(91,60,196,.08);cursor:pointer;transition:transform .15s,box-shadow .15s;text-align:left;padding:0;color:inherit}
-.mon:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(91,60,196,.16)}
-.mon svg{display:block;width:100%;height:auto}
-.mon .mt{padding:10px 14px 14px}
-.mon .mt b{display:block;font-size:1.05rem}
-.mon .mt span{color:var(--mo);font-size:.88rem}
-.mon.khoa{cursor:default}
-.mon.khoa:hover{transform:none;box-shadow:0 6px 18px rgba(91,60,196,.08)}
-.mon.khoa svg,.mon.khoa .mt{filter:blur(3.5px) grayscale(.55);opacity:.7}
-.mon .kh{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px}
-.mon .kh i{font-style:normal;background:rgba(43,37,64,.78);color:#fff;font-weight:800;padding:7px 16px;border-radius:999px;font-size:.92rem}
-.mon .moi{position:absolute;top:10px;right:10px;background:var(--xanh);color:#fff;font-weight:800;font-size:.78rem;padding:4px 10px;border-radius:999px}
-/* danh sách phiếu */
-.vechon{margin-bottom:10px}
-.tim{width:100%;max-width:360px;padding:10px 14px;border:2px solid var(--vien);border-radius:14px;background:#fff}
-.ds{background:#fff;border-radius:20px;border:1px solid var(--vien);box-shadow:0 6px 18px rgba(91,60,196,.06);overflow:hidden;margin-top:12px}
-.ds .khoi{background:linear-gradient(90deg,#5B3CC4,#8B6CF0);color:#fff;font-weight:800;padding:10px 16px;letter-spacing:.3px}
-.ds .on{background:#FFF4E0;color:#8A5200;font-weight:800;padding:8px 16px;border-top:1px solid #F6E2BC}
-.dong{display:flex;align-items:center;gap:12px;padding:10px 16px;border-top:1px solid #F1EEFA}
-.dong .so{flex:none;width:38px;height:38px;border-radius:12px;background:#F1ECFF;color:var(--tim);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.92rem}
-.dong.de .so{background:#FFF1DC;color:#A05A00}
-.dong .tt{flex:1;min-width:0}
-.dong .tt b{display:block;font-weight:700;line-height:1.35}
-.dong .tt small{color:var(--mo)}
-.dong .nuts{display:flex;gap:6px;flex:none}
-/* hộp link */
-.mo-nen{position:fixed;inset:0;background:rgba(30,20,60,.45);z-index:50;display:flex;align-items:center;justify-content:center;padding:16px}
-.hop{background:#fff;border-radius:22px;max-width:560px;width:100%;padding:22px;box-shadow:0 24px 60px rgba(0,0,0,.25)}
-.hop h3{margin:0 0 4px;color:var(--tim)}
-.hop .lk{margin:12px 0;padding:12px;border-radius:14px;background:#F7F4FF;border:1px dashed #C9BDF2;word-break:break-all;font-size:.88rem;max-height:120px;overflow:auto}
-.hop .hh{font-weight:700;color:var(--xanh)}
-.hop .hang{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;margin-top:12px}
-.ok-chep{color:var(--xanh);font-weight:800;margin-right:auto;align-self:center}
-/* link đã tạo */
-table.ls{width:100%;border-collapse:collapse;background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--vien)}
-table.ls th,table.ls td{padding:10px 12px;text-align:left;border-bottom:1px solid #F1EEFA;font-size:.93rem;vertical-align:middle}
-table.ls th{background:#F7F4FF;color:var(--mo)}
-.con{font-weight:800;color:var(--xanh)}.het{font-weight:800;color:var(--do)}
-.trong{padding:30px;text-align:center;color:var(--mo);background:#fff;border-radius:18px;border:1px dashed var(--vien)}
+:root{--nen:#FFF9F3;--chu:#2E2A47;--phu:#6B6785;--tim:#7C6CF0;--tim2:#EEEAFF;--hong:#FF8FAB;--hong2:#FFE4EC;--xanh:#3CC6A5;--xanh2:#DDF7EF;
+  --vang:#FFC94D;--vang2:#FFF3D1;--lam:#5BA8F5;--lam2:#E1EFFF;--cam:#FF8A5B;--vien:#EFE8F7;--bong:0 6px 22px rgba(124,108,240,.12)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--nen);color:var(--chu);font:16px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;min-height:100vh;
+  background-image:radial-gradient(circle at 8% 4%,#FFE4EC 0,transparent 260px),radial-gradient(circle at 96% 10%,#E1EFFF 0,transparent 300px),radial-gradient(circle at 50% 100%,#DDF7EF 0,transparent 380px);background-attachment:fixed}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+.dau{position:sticky;top:0;z-index:40;background:rgba(255,249,243,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--vien)}
+.dau-in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.logo i{font-style:normal;font-size:26px;width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,#FFE4EC,#EEEAFF);display:grid;place-items:center}
+.logo b{display:block;font-size:17px;line-height:1.15}
+.logo small{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.04em;color:#C2185B;background:var(--hong2);border-radius:999px;padding:1px 9px;margin-top:2px}
+.dh{display:flex;gap:6px;flex-wrap:wrap}
+.dh a{text-decoration:none;padding:11px 22px;border-radius:999px;font-weight:700;font-size:18px;color:var(--phu);border:1px solid transparent;display:inline-flex;align-items:center;gap:8px}
+.dh a .ic{width:30px;height:30px;vertical-align:middle}
+.dh a.on{background:#fff;color:var(--tim);border-color:var(--vien);box-shadow:var(--bong)}
+.dh a:hover{color:var(--tim)}
+.mua{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:700;color:#fff;background:linear-gradient(135deg,#FF9A7B,#FF7AA2);
+  padding:9px 16px;border-radius:999px;box-shadow:0 6px 16px rgba(255,122,162,.35);white-space:nowrap;border:0}
+.mua:hover{filter:brightness(1.05)}
+.mua.lon{padding:12px 22px;font-size:17px}
+main{max-width:1180px;margin:0 auto;padding:18px 16px 90px;position:relative}
+.anh-hung{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;align-items:stretch;margin:6px 0 18px}
+.the-hung{background:#fff;border-radius:24px;padding:22px 24px;box-shadow:var(--bong);border:1px solid var(--vien);position:relative;overflow:hidden}
+.the-hung h1{margin:0 0 6px;font-size:28px;line-height:1.25}
+.the-hung p{margin:0;color:var(--phu)}
+.tem{display:inline-block;border:3px double #E05A7A;color:#E05A7A;border-radius:10px;padding:2px 12px;font-weight:800;letter-spacing:.08em;transform:rotate(-3deg);margin-bottom:10px;font-size:13px;background:#fff}
+.buoc{display:grid;gap:8px;background:linear-gradient(135deg,#EEEAFF,#E1EFFF);border-radius:24px;padding:16px 18px}
+.buoc div{display:flex;gap:10px;align-items:center;background:rgba(255,255,255,.75);border-radius:14px;padding:8px 12px;font-size:14.5px}
+.buoc b{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--tim);color:#fff;font-size:14px}
+.loc{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:4px 0 14px}
+.chip{border:1px solid var(--vien);background:#fff;border-radius:999px;padding:6px 14px;font-weight:600;color:var(--phu);font-size:14.5px}
+.chip.on{background:var(--tim);border-color:var(--tim);color:#fff}
+.ic{width:1.35em;height:1.35em;vertical-align:-.3em;object-fit:contain;flex:none}
+.logo i{background:none!important}
+.logo i img{width:42px;height:42px;filter:drop-shadow(0 3px 6px rgba(255,170,0,.35))}
+.the-gv{display:flex;align-items:center;gap:16px;background:#fff;border-radius:24px;border:1px solid var(--vien);box-shadow:var(--bong);padding:14px 18px;margin:6px 0 16px;flex-wrap:wrap}
+.anh-gv{width:74px;height:74px;border-radius:50%;object-fit:cover;border:4px solid var(--tim2)}
+.tt-gv{display:flex;flex-direction:column;line-height:1.35;flex:1 1 180px;min-width:0}
+.tt-gv b{font-size:19px;color:#3B2A8F;letter-spacing:.02em}
+.tt-gv span{color:var(--phu);font-size:14px}
+.nhan-mau{display:inline-block;width:max-content;font-size:11.5px!important;font-weight:800;letter-spacing:.06em;color:#C2185B!important;background:var(--hong2);border-radius:999px;padding:1px 10px;margin-bottom:3px}
+.ghi-gv{margin:0 0 0 auto;max-width:360px;color:var(--phu);font-size:13.5px;background:var(--vang2);border-radius:14px;padding:8px 12px}
+.tim-kiem{background-image:url("icon/tim.png")!important;background-repeat:no-repeat!important;background-position:12px center!important;background-size:20px!important;padding-left:40px!important;margin-left:auto;border:1px solid var(--vien);border-radius:999px;padding:8px 14px;min-width:220px;background:#fff;font:inherit}
+.cap{margin:22px 0 10px;font-size:19px;display:flex;align-items:center;gap:8px}
+.cap span{font-size:13px;font-weight:600;color:var(--phu);background:#fff;border:1px solid var(--vien);border-radius:999px;padding:1px 10px}
+.luoi{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:16px}
+.mon{background:#fff;border-radius:22px;border:1px solid var(--vien);box-shadow:var(--bong);padding:10px 10px 12px;text-decoration:none;display:flex;flex-direction:column;gap:8px;transition:transform .15s,box-shadow .15s}
+.mon:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(124,108,240,.2)}
+.mon .hinh svg{width:100%;height:auto;display:block;border-radius:16px}
+.mon b{font-size:16.5px;padding:0 4px}
+.mon small{color:var(--phu);font-size:13px;padding:0 4px;display:flex;gap:6px;flex-wrap:wrap}
+.nhan{display:inline-block;border-radius:999px;padding:0 8px;font-weight:700;font-size:12px}
+.n-mo{background:var(--xanh2);color:#16856B}.n-khoa{background:#F3F0F7;color:#8A84A3}
+/* trang môn */
+.dau-mon{display:grid;grid-template-columns:200px 1fr auto;gap:18px;align-items:center;background:#fff;border-radius:24px;border:1px solid var(--vien);box-shadow:var(--bong);padding:14px}
+.dau-mon .hinh svg{width:100%;display:block;border-radius:16px}
+.dau-mon h1{margin:0 0 4px;font-size:26px}
+.dau-mon p{margin:0;color:var(--phu)}
+.lui{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:var(--tim);font-weight:700;margin:0 0 10px}
+.ds{background:#fff;border-radius:22px;border:1px solid var(--vien);box-shadow:var(--bong);overflow:hidden}
+.ds .khoi{padding:10px 16px;background:linear-gradient(90deg,#EEEAFF,#FFF);font-weight:800;color:#5847D8;border-top:1px solid var(--vien)}
+.ds .on{padding:7px 16px;background:var(--vang2);font-weight:700;color:#9A6A00;font-size:14px;border-top:1px solid var(--vien)}
+.ds .khoi:first-child,.ds .on:first-child{border-top:0}
+.dong{display:flex;align-items:center;gap:12px;padding:10px 14px 10px 16px;border-top:1px solid #F6F2FA}
+.dong .so{flex:none;width:34px;height:34px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:13.5px}
+.dong .ten{flex:1;min-width:0}
+.dong .ten b{font-weight:600;display:block}
+.dong .ten small{color:var(--phu);font-size:12.5px}
+.dong.mo{background:linear-gradient(90deg,#F0FBF6,#fff 60%)}
+.dong.mo .so{background:var(--xanh);color:#fff}
+.dong.mo .ten b{color:#1F2F3A}
+.dong.khoa{cursor:pointer;color:#9A95B0}
+.dong.khoa .so{background:#F3F0F7;color:#A9A3BF}
+.dong.khoa:hover{background:#FBF9FD}
+.dong.de .so{border-radius:50%}
+.nut{display:inline-flex;align-items:center;gap:5px;border-radius:12px;padding:7px 12px;font-weight:700;font-size:14px;text-decoration:none;border:1px solid var(--vien);background:#fff;color:var(--chu);white-space:nowrap}
+.nut.chinh{background:var(--tim);border-color:var(--tim);color:#fff}
+.nut.chinh:hover{filter:brightness(1.07)}
+.nut:hover{border-color:#D9CFF5}
+.nut-nhom{display:flex;gap:6px;flex:none}
+.khoa-tag{flex:none;font-size:13px;font-weight:700;color:#A9A3BF;display:flex;align-items:center;gap:4px}
+.mo-nhanh{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin:14px 0 6px}
+.the-mo{background:#fff;border:2px solid #BFEBDD;border-radius:20px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;box-shadow:var(--bong)}
+.the-mo .loai{font-size:12.5px;font-weight:800;letter-spacing:.04em;color:#16856B;text-transform:uppercase}
+.the-mo b{font-size:16px;line-height:1.35}
+.the-mo .nut-nhom{flex-wrap:wrap}
+.goi-y{margin:16px 0;background:linear-gradient(135deg,#FFE4EC,#FFF3D1);border-radius:20px;padding:14px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.goi-y p{margin:0;flex:1;min-width:220px}
+/* kết quả */
+.menu-excel{position:absolute;right:0;top:calc(100% + 6px);z-index:30;background:#fff;border:1px solid var(--vien);border-radius:14px;box-shadow:var(--bong);padding:6px;min-width:250px}
+.menu-excel a{display:block;white-space:nowrap;padding:9px 12px;border-radius:10px;text-decoration:none;font-weight:700}
+.menu-excel a small{color:var(--phu);font-weight:500;margin-left:4px}
+.menu-excel a:hover{background:#F4F0FF}
+.seg{display:inline-flex;background:#fff;border:1px solid var(--vien);border-radius:999px;padding:4px;gap:4px;box-shadow:var(--bong)}
+.seg button{border:0;background:transparent;border-radius:999px;padding:8px 16px;font-weight:700;color:var(--phu)}
+.seg button.on{background:var(--tim);color:#fff}
+.seg small{display:block;font-weight:500;font-size:11.5px;opacity:.85}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:10px 2px 8px;margin:10px 0 0;scrollbar-width:thin}
+.tabs button{flex:none;border:1px solid var(--vien);background:#fff;border-radius:12px 12px 4px 4px;padding:7px 12px;font-weight:600;font-size:14px;color:var(--phu)}
+.tabs button.on{background:var(--tim2);border-color:#CFC6FA;color:#4B3BC8}
+.tabs button.chinh{font-weight:800}
+.khung-bang{background:#fff;border-radius:18px;border:1px solid var(--vien);box-shadow:var(--bong);overflow:auto;max-height:70vh;position:relative}
+table.bang{border-collapse:separate;border-spacing:0;font-size:13.5px;min-width:100%}
+.bang th,.bang td{border-bottom:1px solid #F1ECF7;border-right:1px solid #F6F2FA;padding:6px 10px;white-space:nowrap;text-align:left;vertical-align:top}
+.bang thead th{position:sticky;top:0;background:#F4F1FF;color:#4B3BC8;z-index:1}
+.bang td.so-dong{color:#B4AFC8;font-size:12px;text-align:right;background:#FCFBFE}
+.bang .d1{background:#DDF7EF;color:#11795F;font-weight:700;text-align:center}
+.bang .d2{background:#FFF3D1;color:#8A6200;font-weight:700;text-align:center}
+.bang .d0{background:#FFE4EC;color:#B3264E;font-weight:700;text-align:center}
+.bang td.dai{white-space:normal;min-width:260px}
+.bang tr.tieu td{font-weight:800;color:#5847D8;background:#FAF8FF}
+.thanh-cong-cu{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:10px 0}
+.thanh-cong-cu .tim-kiem{margin-left:0}
+.ghi{color:var(--phu);font-size:13.5px}
+.cho{padding:40px;text-align:center;color:var(--phu)}
+.vong{width:34px;height:34px;border-radius:50%;border:4px solid var(--tim2);border-top-color:var(--tim);animation:quay 1s linear infinite;margin:0 auto 10px}
+@keyframes quay{to{transform:rotate(360deg)}}
 /* báo cáo */
-.bc{background:#fff;border-radius:20px;border:1px solid var(--vien);overflow:hidden;box-shadow:0 6px 18px rgba(91,60,196,.06)}
-.bc iframe{display:block;width:100%;height:calc(100vh - 150px);min-height:620px;border:0}
-.chan{margin-top:26px;text-align:center;color:var(--mo);font-size:.85rem}
-@media (max-width:640px){
-  .dau-trong{padding:8px 12px}.tab{margin-left:0;width:100%;overflow-x:auto;flex-wrap:nowrap}.tab button{white-space:nowrap;padding:8px 12px}
-  .luoi{grid-template-columns:repeat(2,1fr);gap:12px}
-  .dong{flex-wrap:wrap}.dong .nuts{width:100%;justify-content:flex-end}
-  table.ls th:nth-child(2),table.ls td:nth-child(2){display:none}
-  .bc iframe{height:calc(100vh - 170px)}
+.bc{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;align-items:center;background:#fff;border-radius:24px;border:1px solid var(--vien);box-shadow:var(--bong);padding:22px}
+.bc h1{margin:0 0 8px}
+.bc ul{margin:10px 0 16px;padding-left:20px;color:var(--phu)}
+.bc .anh{background:linear-gradient(135deg,#EEEAFF,#DDF7EF);border-radius:20px;padding:18px;display:grid;gap:10px}
+.bc .anh div{background:#fff;border-radius:14px;padding:10px 14px;display:flex;justify-content:space-between;font-weight:700}
+/* hộp thoại */
+.mo-hop{position:fixed;inset:0;background:rgba(46,42,71,.35);display:grid;place-items:center;z-index:60;padding:16px}
+.hop{background:#fff;border-radius:24px;max-width:420px;width:100%;padding:22px;box-shadow:0 20px 60px rgba(46,42,71,.25);text-align:center}
+.hop .bieu{font-size:44px}
+.hop h3{margin:6px 0}
+.hop p{color:var(--phu);margin:0 0 16px}
+.hop .nut-nhom{justify-content:center;flex-wrap:wrap}
+.bao{position:fixed;left:50%;bottom:84px;transform:translateX(-50%);background:#2E2A47;color:#fff;padding:10px 18px;border-radius:999px;z-index:70;font-weight:600;font-size:14.5px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.mua-noi{position:fixed;right:16px;bottom:16px;z-index:45}
+.chan{max-width:1180px;margin:0 auto;padding:0 16px 30px;color:var(--phu);font-size:13px;text-align:center}
+.an{display:none!important}
+@media (max-width:760px){
+  .anh-hung,.bc{grid-template-columns:1fr}
+  .the-hung h1{font-size:22px}
+  .dau-in{gap:8px}
+  .logo b{font-size:15px}
+  .dh{order:3;width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+  .dh a{padding:8px 2px;font-size:14px;justify-content:center;white-space:nowrap;flex-direction:column;gap:2px}
+  .dh a .ic{width:28px;height:28px}
+  .ghi-gv{margin:0;max-width:none}
+  .anh-gv{width:56px;height:56px}
+  .the-gv{gap:10px 12px;padding:12px 14px}
+  .tt-gv b{font-size:17px}
+  .tt-gv span{font-size:13px}
+  .ghi-gv{font-size:12.5px;padding:6px 10px}
+  .mua-noi{padding:10px 16px;font-size:15px}
+  .buoc{padding:10px}.buoc div{padding:6px 10px;font-size:13.5px}
+  .dau .mua{padding:8px 12px;font-size:14px}
+  .tim-kiem{margin-left:0;min-width:0;width:100%}
+  .luoi{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .mon{padding:7px 7px 10px;border-radius:18px}
+  .mon b{font-size:15px}
+  .dau-mon{grid-template-columns:110px 1fr}
+  .dau-mon .mua{grid-column:1/-1;justify-content:center}
+  .dau-mon h1{font-size:20px}
+  .dong{flex-wrap:wrap;padding:10px 12px}
+  .dong.mo .nut-nhom{width:100%;padding-left:46px}
+  .mo-nhanh{grid-template-columns:1fr}
+  .mua-noi{right:10px;bottom:10px}
 }
-</style></head><body>
+.dang-nhap{max-width:440px;margin:20px auto;background:#fff;border-radius:24px;border:1px solid var(--vien);box-shadow:var(--bong);padding:24px;text-align:center}
+.dang-nhap h2{margin:6px 0}.dang-nhap p{color:var(--phu);margin:0 0 14px}
+.dang-nhap input{width:100%;border:1px solid var(--vien);border-radius:14px;padding:11px 14px;font:inherit;font-size:17px;text-align:center;letter-spacing:.12em}
+.dang-nhap .nut{margin-top:12px;justify-content:center;width:100%;padding:11px}
+.dang-nhap .loi{color:#B3264E;font-weight:600;min-height:1.4em;margin-top:8px}
+.thoat{border:0;background:none;color:var(--phu);text-decoration:underline;font-size:13px}
 
-<!-- ============ ĐĂNG NHẬP ============ -->
-<section id="dangNhap">
- <div class="hop-dn">
-  <div class="the"><img src="avatar.jpg" alt="Trung tâm Nâng Tầm Trí Tuệ"><div><b>TRUNG TÂM NÂNG TẦM TRÍ TUỆ</b>
-   <div class="dd">☎ <a href="tel:0969572466">0969 572 466</a> · <a href="tel:0865039698">0865 039 698</a><br>📍 Số 8 Đường Cảnh Sát, Lương Châu &amp; Sân bóng Dược Hạ – Sóc Sơn, Hà Nội</div></div></div>
-  <form class="khung" id="fDn" autocomplete="off">
-   <h1>Phiếu bài tập Online</h1>
-   <p class="phu">Trang quản lý của trung tâm – thầy cô đăng nhập để lấy link phiếu cho học sinh và xem báo cáo kết quả.</p>
-   <label class="o"><span>Mật khẩu</span><input id="mk" type="password" autocomplete="current-password" placeholder="Nhập mật khẩu trung tâm"></label>
-   <label class="nho"><input type="checkbox" id="nhoMk"> Ghi nhớ trên máy này</label>
-   <button class="nut rong" id="nutDn" type="submit">Đăng nhập</button>
-   <div class="loi" id="loiDn" role="alert"></div>
-  </form>
- </div>
-</section>
+/* ---- riêng trung tâm ---- */
+.dh a{padding:10px 16px;font-size:16.5px}
+.cua{min-height:100vh;display:grid;place-items:center;padding:16px}
+.cua>div{width:100%;max-width:520px}
+.dang-nhap{margin:0 auto;max-width:none}
+.dang-nhap .nho{display:flex;gap:8px;align-items:center;justify-content:center;color:var(--phu);margin-top:12px;font-size:14.5px}
+.dang-nhap .nho input{width:auto}
+.nut:disabled{opacity:.6;cursor:wait}
+.han{display:flex;align-items:center;gap:8px 10px;flex-wrap:wrap;background:var(--vang2);border-radius:18px;padding:10px 14px;margin:14px 0}
+.han select,.han input{border:1px solid var(--vien);border-radius:12px;padding:7px 10px;font:inherit;font-weight:700;background:#fff}
+.han input{width:90px}
+.han .ghi{flex:1 1 220px}
+.mon.sap{cursor:default;opacity:.62;filter:grayscale(.45)}
+.mon.sap:hover{transform:none;box-shadow:var(--bong)}
+.lk{margin:12px 0;padding:12px;border-radius:14px;background:#F7F4FF;border:1px dashed #CFC6FA;word-break:break-all;font-size:13.5px;text-align:left}
+.hop{max-width:520px}
+.het{color:#B3264E;font-weight:700}.con{color:#16856B;font-weight:700}
+.dx{border:1px solid var(--vien);background:#fff;border-radius:999px;padding:8px 14px;font-weight:700;color:#B3264E}
+@media (max-width:760px){.dh{grid-template-columns:repeat(4,1fr)}.dh a{font-size:12.5px;padding:8px 1px}.dau-in{flex-wrap:wrap;padding:8px 12px}.logo{flex:1 1 0;min-width:0;gap:7px}.logo i{width:36px;height:36px}.logo i img{width:36px;height:36px}.logo small{font-size:9.5px;letter-spacing:0;padding:1px 6px;white-space:nowrap}.dx{padding:6px 9px;font-size:12px;white-space:nowrap}}
+</style>
+</head>
+<body>
+<section class="cua" id="cua"><div>
+  <section class="the-gv"><img class="anh-gv" src="avatar.jpg" alt="Trung tâm Nâng Tầm Trí Tuệ">
+    <div class="tt-gv"><b>TRUNG TÂM NÂNG TẦM TRÍ TUỆ</b><span>0969 572 466 · 0865 039 698</span><span>Số 8 Đường Cảnh Sát, Lương Châu &amp; Sân bóng Dược Hạ – Sóc Sơn, Hà Nội</span></div></section>
+  <form class="dang-nhap" id="fDn"><img src="icon/khoa.png" alt="" style="width:60px;height:60px"><h2>Phiếu bài tập Online</h2>
+    <p>Thầy cô nhập mật khẩu của trung tâm để lấy link phiếu và xem kết quả.</p>
+    <input id="mk" type="password" autocomplete="current-password" placeholder="Mật khẩu" aria-label="Mật khẩu">
+    <label class="nho"><input type="checkbox" id="nhoMk"> Ghi nhớ trên máy này</label>
+    <button class="nut chinh" id="nutDn" type="submit">Đăng nhập</button><div class="loi" id="loiDn" role="alert"></div></form>
+</div></section>
 
-<!-- ============ TRANG CHÍNH ============ -->
 <div id="chinh" class="an">
- <header class="dau"><div class="dau-trong">
-  <img src="avatar.jpg" alt=""><div class="ten">Trung tâm Nâng Tầm Trí Tuệ<small>Phiếu bài tập Online</small></div>
-  <nav class="tab" id="tab">
-   <button data-t="phieu" class="chon">📚 Phiếu bài tập</button>
-   <button data-t="dalay">🔗 Link đã tạo</button>
-   <button data-t="baocao">📊 Báo cáo kết quả</button>
-   <button class="thoat" id="thoat">Đăng xuất</button>
-  </nav></div></header>
- <main>
-  <!-- phiếu -->
-  <section id="t-phieu">
-   <div class="tieude"><div><h2 id="tdPhieu">Chọn môn</h2><p id="pPhieu">Bấm vào môn để xem danh sách phiếu. Môn mờ là môn sắp mở.</p></div>
-    <div class="han"><b>⏳ Thời hạn link:</b>
-     <select id="hanChon"><option value="30">30 phút</option><option value="45">45 phút</option><option value="60" selected>60 phút</option><option value="90">90 phút</option><option value="120">2 giờ</option><option value="180">3 giờ</option><option value="0">Tự nhập…</option></select>
-     <input id="hanNhap" class="an" type="number" min="5" max="1440" value="60" aria-label="Số phút"><span class="gc">Mỗi phiếu làm trong 40 phút</span></div></div>
-   <div id="vMon" class="luoi"></div>
-   <div id="vDs" class="an">
-    <div class="vechon"><button class="nut phu2 nho2" id="veMon">← Chọn môn</button></div>
-    <input class="tim" id="tim" type="search" placeholder="🔎 Tìm bài, đề (vd: 36, phân số, cuối năm)…">
-    <div class="ds" id="ds"></div>
-   </div>
-  </section>
-  <!-- link đã tạo -->
-  <section id="t-dalay" class="an">
-   <div class="tieude"><div><h2>Link đã tạo trên máy này</h2><p>Link hết hạn thì học sinh không mở được nữa. Em nào đã bắt đầu trước lúc hết hạn vẫn làm tiếp được đến hết 40 phút.</p></div>
-    <button class="nut phu2 nho2" id="xoaLs">Xoá danh sách</button></div>
-   <div id="ls"></div>
-  </section>
-  <!-- báo cáo -->
-  <section id="t-baocao" class="an">
-   <div class="tieude"><div><h2>Báo cáo kết quả</h2><p>Điểm từng em, từng phiếu, theo lớp, biểu đồ, xuất danh sách.</p></div>
-    <a class="nut phu2 nho2" id="moBc" target="_blank" rel="noopener">Mở trang báo cáo riêng ↗</a></div>
-   <div class="bc" id="bc"></div>
-  </section>
-  <div class="chan">Phiếu bài tập Online · Trung tâm Nâng Tầm Trí Tuệ · ☎ 0969 572 466 – 0865 039 698</div>
- </main>
+<header class="dau"><div class="dau-in">
+  <a class="logo" href="#"><i><img src="icon/logo.svg" alt=""></i><span><b>Phiếu bài tập Online</b><small>TRUNG TÂM NÂNG TẦM TRÍ TUỆ</small></span></a>
+  <nav class="dh">
+    <a href="#" data-v="phieu"><img class="ic" src="icon/sach.png" alt=""> Phiếu bài tập</a>
+    <a href="#link" data-v="link"><img class="ic" src="icon/chep.png" alt=""> Link đã tạo</a>
+    <a href="#ketqua" data-v="ketqua"><img class="ic" src="icon/kq.png" alt=""> Kết quả</a>
+    <a href="#baocao" data-v="baocao"><img class="ic" src="icon/bc.png" alt=""> Báo cáo</a>
+  </nav>
+  <button class="dx" id="dangXuat">Đăng xuất</button>
+</div></header>
+<main id="noiDung"></main>
+<div class="chan">Phiếu bài tập Online · Trung tâm Nâng Tầm Trí Tuệ · 0969 572 466 – 0865 039 698</div>
 </div>
-
 <script>
-/* ===== DỮ LIỆU (dựng bằng lam_trung_tam.py) ===== */
-const KHOA={"chung": {"key_ops": ["verify"], "ext": true, "kty": "EC", "x": "OQZ1eNua5wK_cI_kEjOlDUp8DWM-D6r8wjZcGEX3BAU", "y": "ondrHdP-zbg0EpuLNyoKrHS3teGwKWtaFXjWcSw98ZU", "crv": "P-256"}, "hop": {"s": "bwsYPI3ndlLUgVI/VEsIzQ==", "iv": "f48JaDE8iOc1yO5e", "n": 250000, "c": "WqVax5ZEf3jd2SAJf7BZfcW7lVa11YHKdiA0jejsgRion1Ft+kUO5nlK10uzjIVGq7fcq58xd0Sb0rWpRsM9uxGjFYACf5hcykkZBsnu9Tjj743g7LEmsYMzkVSlIzKES/G7e1uJNqxQE/E4mxVod2hzL/OaH9OD/4JJqhvUG7SgXRCWUZuN6GG1kKD9pVN90XT0f6fGEvY5rv7D09A06kgTdu6kopPtct5uOQUANQIJD0EDpmdqXLFruQTXR1muR0KPacCiiamFglyBwn9Ps3qs5cSfZ6y5Np3UAC/LvX2Jz8DI/B6MrI46dUQ3Pc7Ybw4="}};          /* khoá công khai + hộp mã hoá (khoá ký link + mã trang báo cáo) – mở bằng mật khẩu */
-const MON=[{"ma":"toan5","ten":"Toán 5","lop":5,"mo":true,"ds":[{"k":"khoi","t":"Học kì 1"},{"k":"bai","s":"toan5-bai01-kdt4o0","lid":"Toan5_Bai01","t":"Ôn tập số tự nhiên","so":1},{"k":"bai","s":"toan5-bai02-qj7gkz","lid":"Toan5_Bai02","t":"Ôn tập các phép tính với số tự nhiên","so":2},{"k":"bai","s":"toan5-bai03-3t62zi","lid":"Toan5_Bai03","t":"Ôn tập phân số","so":3},{"k":"bai","s":"toan5-bai04-rj2jss","lid":"Toan5_Bai04","t":"Phân số thập phân","so":4},{"k":"bai","s":"toan5-bai05-4gf6mx","lid":"Toan5_Bai05","t":"Ôn tập các phép tính với phân số","so":5},{"k":"bai","s":"toan5-bai06-6o3cm1","lid":"Toan5_Bai06","t":"Cộng, trừ hai phân số","so":6},{"k":"bai","s":"toan5-bai07-97qjvu","lid":"Toan5_Bai07","t":"Hỗn số","so":7},{"k":"bai","s":"toan5-bai08-4o2sah","lid":"Toan5_Bai08","t":"Ôn tập hình học và đo lường","so":8},{"k":"bai","s":"toan5-bai09-20hvd5","lid":"Toan5_Bai09","t":"Luyện tập chung","so":9},{"k":"bai","s":"toan5-bai10-8x3u1i","lid":"Toan5_Bai10","t":"Khái niệm số thập phân","so":10},{"k":"bai","s":"toan5-bai11-l9gyxm","lid":"Toan5_Bai11","t":"So sánh các số thập phân","so":11},{"k":"bai","s":"toan5-bai12-2z43ut","lid":"Toan5_Bai12","t":"Viết số đo đại lượng dưới dạng số thập phân","so":12},{"k":"bai","s":"toan5-bai13-9ja226","lid":"Toan5_Bai13","t":"Làm tròn số thập phân","so":13},{"k":"bai","s":"toan5-bai14-6ha8gl","lid":"Toan5_Bai14","t":"Luyện tập chung","so":14},{"k":"bai","s":"toan5-bai15-ru1k14","lid":"Toan5_Bai15","t":"Ki-lô-mét vuông. Héc-ta","so":15},{"k":"bai","s":"toan5-bai16-0r8zqx","lid":"Toan5_Bai16","t":"Các đơn vị đo diện tích","so":16},{"k":"bai","s":"toan5-bai17-h9nzwy","lid":"Toan5_Bai17","t":"Thực hành và trải nghiệm với một số đơn vị đo đại lượng","so":17},{"k":"bai","s":"toan5-bai18-vvns2m","lid":"Toan5_Bai18","t":"Luyện tập chung","so":18},{"k":"on","t":"Ôn tập giữa học kì 1"},{"k":"de","s":"toan5-gk1de1-mef1sx","lid":"Toan5_GK1De1","t":"Giữa học kì 1 – Đề 1","so":"1"},{"k":"de","s":"toan5-gk1de2-9jby8i","lid":"Toan5_GK1De2","t":"Giữa học kì 1 – Đề 2","so":"2"},{"k":"de","s":"toan5-gk1de3-zyyac3","lid":"Toan5_GK1De3","t":"Giữa học kì 1 – Đề 3","so":"3"},{"k":"de","s":"toan5-gk1de4-g088td","lid":"Toan5_GK1De4","t":"Giữa học kì 1 – Đề 4","so":"4"},{"k":"de","s":"toan5-gk1de5-kqz4e1","lid":"Toan5_GK1De5","t":"Giữa học kì 1 – Đề 5","so":"5"},{"k":"bai","s":"toan5-bai19-eu5r20","lid":"Toan5_Bai19","t":"Phép cộng số thập phân","so":19},{"k":"bai","s":"toan5-bai20-p6e6r2","lid":"Toan5_Bai20","t":"Phép trừ số thập phân","so":20},{"k":"bai","s":"toan5-bai21-mmpm65","lid":"Toan5_Bai21","t":"Phép nhân số thập phân","so":21},{"k":"bai","s":"toan5-bai22-94ziyg","lid":"Toan5_Bai22","t":"Phép chia số thập phân","so":22},{"k":"bai","s":"toan5-bai23-l142hu","lid":"Toan5_Bai23","t":"Nhân, chia số thập phân với 10, 100, 1 000 hoặc với 0,1; 0,01; 0,001","so":23},{"k":"bai","s":"toan5-bai24-km9kom","lid":"Toan5_Bai24","t":"Luyện tập chung","so":24},{"k":"bai","s":"toan5-bai25-19yk51","lid":"Toan5_Bai25","t":"Hình tam giác. Diện tích hình tam giác","so":25},{"k":"bai","s":"toan5-bai26-ui05i5","lid":"Toan5_Bai26","t":"Hình thang. Diện tích hình thang","so":26},{"k":"bai","s":"toan5-bai27-nhkl13","lid":"Toan5_Bai27","t":"Đường tròn. Chu vi và diện tích hình tròn","so":27},{"k":"bai","s":"toan5-bai28-3klzw9","lid":"Toan5_Bai28","t":"Thực hành và trải nghiệm đo, vẽ, lắp ghép, tạo hình","so":28},{"k":"bai","s":"toan5-bai29-q0p6e2","lid":"Toan5_Bai29","t":"Luyện tập chung","so":29},{"k":"bai","s":"toan5-bai30-jphef3","lid":"Toan5_Bai30","t":"Ôn tập số thập phân","so":30},{"k":"bai","s":"toan5-bai31-f2nyla","lid":"Toan5_Bai31","t":"Ôn tập các phép tính với số thập phân","so":31},{"k":"bai","s":"toan5-bai32-r4hhj0","lid":"Toan5_Bai32","t":"Ôn tập một số hình phẳng","so":32},{"k":"bai","s":"toan5-bai33-qe5sgd","lid":"Toan5_Bai33","t":"Ôn tập diện tích, chu vi một số hình phẳng","so":33},{"k":"bai","s":"toan5-bai34-6qevja","lid":"Toan5_Bai34","t":"Ôn tập đo lường","so":34},{"k":"bai","s":"toan5-bai35-3jnv7w","lid":"Toan5_Bai35","t":"Ôn tập chung","so":35},{"k":"on","t":"Ôn tập cuối học kì 1"},{"k":"de","s":"toan5-ck1de1-a1qx4a","lid":"Toan5_CK1De1","t":"Cuối học kì 1 – Đề 1","so":"1"},{"k":"de","s":"toan5-ck1de2-76f9vf","lid":"Toan5_CK1De2","t":"Cuối học kì 1 – Đề 2","so":"2"},{"k":"de","s":"toan5-ck1de3-h0wyji","lid":"Toan5_CK1De3","t":"Cuối học kì 1 – Đề 3","so":"3"},{"k":"de","s":"toan5-ck1de4-g00wgf","lid":"Toan5_CK1De4","t":"Cuối học kì 1 – Đề 4","so":"4"},{"k":"de","s":"toan5-ck1de5-ir8beo","lid":"Toan5_CK1De5","t":"Cuối học kì 1 – Đề 5","so":"5"},{"k":"khoi","t":"Học kì 2"},{"k":"bai","s":"toan5-bai36-2geh0q","lid":"Toan5_Bai36","t":"Tỉ số. Tỉ số phần trăm","so":36},{"k":"bai","s":"toan5-bai37-1iwv7g","lid":"Toan5_Bai37","t":"Tỉ lệ bản đồ và ứng dụng","so":37},{"k":"bai","s":"toan5-bai38-3nxctt","lid":"Toan5_Bai38","t":"Tìm hai số khi biết tổng và tỉ số của hai số đó","so":38},{"k":"bai","s":"toan5-bai39-ia7eaj","lid":"Toan5_Bai39","t":"Tìm hai số khi biết hiệu và tỉ số của hai số đó","so":39},{"k":"bai","s":"toan5-bai40-0f0sf8","lid":"Toan5_Bai40","t":"Tìm tỉ số phần trăm của hai số","so":40},{"k":"bai","s":"toan5-bai41-l4ivni","lid":"Toan5_Bai41","t":"Tìm giá trị phần trăm của một số","so":41},{"k":"bai","s":"toan5-bai42-kj6466","lid":"Toan5_Bai42","t":"Máy tính cầm tay","so":42},{"k":"bai","s":"toan5-bai43-lvb7sf","lid":"Toan5_Bai43","t":"Thực hành và trải nghiệm sử dụng máy tính cầm tay","so":43},{"k":"bai","s":"toan5-bai44-k04uu7","lid":"Toan5_Bai44","t":"Luyện tập chung","so":44},{"k":"bai","s":"toan5-bai45-6kjbnw","lid":"Toan5_Bai45","t":"Thể tích của một hình","so":45},{"k":"bai","s":"toan5-bai46-6xbd7h","lid":"Toan5_Bai46","t":"Xăng-ti-mét khối. Đề-xi-mét khối","so":46},{"k":"bai","s":"toan5-bai47-162ct9","lid":"Toan5_Bai47","t":"Mét khối","so":47},{"k":"bai","s":"toan5-bai48-1op2e0","lid":"Toan5_Bai48","t":"Luyện tập chung","so":48},{"k":"bai","s":"toan5-bai49-5hy2mj","lid":"Toan5_Bai49","t":"Hình khai triển của hình lập phương, hình hộp chữ nhật và hình trụ","so":49},{"k":"bai","s":"toan5-bai50-dr6aql","lid":"Toan5_Bai50","t":"Diện tích xung quanh và diện tích toàn phần của hình hộp chữ nhật","so":50},{"k":"bai","s":"toan5-bai51-xfcn02","lid":"Toan5_Bai51","t":"Diện tích xung quanh và diện tích toàn phần của hình lập phương","so":51},{"k":"bai","s":"toan5-bai52-zb9n0k","lid":"Toan5_Bai52","t":"Thể tích của hình hộp chữ nhật","so":52},{"k":"bai","s":"toan5-bai53-cr8t26","lid":"Toan5_Bai53","t":"Thể tích của hình lập phương","so":53},{"k":"bai","s":"toan5-bai54-nbzw9g","lid":"Toan5_Bai54","t":"Thực hành tính toán và ước lượng thể tích một số hình khối","so":54},{"k":"bai","s":"toan5-bai55-k7wirt","lid":"Toan5_Bai55","t":"Luyện tập chung","so":55},{"k":"on","t":"Ôn tập giữa học kì 2"},{"k":"de","s":"toan5-gk2de1-5rql2u","lid":"Toan5_GK2De1","t":"Giữa học kì 2 – Đề 1","so":"1"},{"k":"de","s":"toan5-gk2de2-o9zp0p","lid":"Toan5_GK2De2","t":"Giữa học kì 2 – Đề 2","so":"2"},{"k":"de","s":"toan5-gk2de3-84o018","lid":"Toan5_GK2De3","t":"Giữa học kì 2 – Đề 3","so":"3"},{"k":"de","s":"toan5-gk2de4-rp832o","lid":"Toan5_GK2De4","t":"Giữa học kì 2 – Đề 4","so":"4"},{"k":"de","s":"toan5-gk2de5-s971ww","lid":"Toan5_GK2De5","t":"Giữa học kì 2 – Đề 5","so":"5"},{"k":"bai","s":"toan5-bai56-7fmcks","lid":"Toan5_Bai56","t":"Các đơn vị đo thời gian","so":56},{"k":"bai","s":"toan5-bai57-tl5d8p","lid":"Toan5_Bai57","t":"Cộng, trừ số đo thời gian","so":57},{"k":"bai","s":"toan5-bai58-byu508","lid":"Toan5_Bai58","t":"Nhân, chia số đo thời gian với một số","so":58},{"k":"bai","s":"toan5-bai59-uc36ev","lid":"Toan5_Bai59","t":"Vận tốc của một chuyển động đều","so":59},{"k":"bai","s":"toan5-bai60-hpq1f1","lid":"Toan5_Bai60","t":"Quãng đường, thời gian của một chuyển động đều","so":60},{"k":"bai","s":"toan5-bai61-ondl6l","lid":"Toan5_Bai61","t":"Thực hành tính toán và ước lượng về vận tốc, quãng đường, thời gian trong chuyển động đều","so":61},{"k":"bai","s":"toan5-bai62-ou3ye2","lid":"Toan5_Bai62","t":"Luyện tập chung","so":62},{"k":"bai","s":"toan5-bai63-z5purb","lid":"Toan5_Bai63","t":"Thu thập, phân loại, sắp xếp các số liệu","so":63},{"k":"bai","s":"toan5-bai64-40i9ji","lid":"Toan5_Bai64","t":"Biểu đồ hình quạt tròn","so":64},{"k":"bai","s":"toan5-bai65-6vbptn","lid":"Toan5_Bai65","t":"Tỉ số của số lần lặp lại một sự kiện so với tổng số lần thực hiện","so":65},{"k":"bai","s":"toan5-bai66-vogh4k","lid":"Toan5_Bai66","t":"Thực hành và trải nghiệm thu thập, phân tích, biểu diễn các số liệu thống kê","so":66},{"k":"bai","s":"toan5-bai67-zbhtl6","lid":"Toan5_Bai67","t":"Luyện tập chung","so":67},{"k":"bai","s":"toan5-bai68-jbgn3g","lid":"Toan5_Bai68","t":"Ôn tập số tự nhiên, phân số, số thập phân","so":68},{"k":"bai","s":"toan5-bai69-yev62q","lid":"Toan5_Bai69","t":"Ôn tập các phép tính với số tự nhiên, phân số, số thập phân","so":69},{"k":"bai","s":"toan5-bai70-fa8ucp","lid":"Toan5_Bai70","t":"Ôn tập tỉ số, tỉ số phần trăm","so":70},{"k":"bai","s":"toan5-bai71-7kns3s","lid":"Toan5_Bai71","t":"Ôn tập hình học","so":71},{"k":"bai","s":"toan5-bai72-oalc6r","lid":"Toan5_Bai72","t":"Ôn tập đo lường","so":72},{"k":"bai","s":"toan5-bai73-69c0dp","lid":"Toan5_Bai73","t":"Ôn tập toán chuyển động đều","so":73},{"k":"bai","s":"toan5-bai74-0s21q2","lid":"Toan5_Bai74","t":"Ôn tập một số yếu tố thống kê và xác suất","so":74},{"k":"bai","s":"toan5-bai75-m1hrri","lid":"Toan5_Bai75","t":"Ôn tập chung","so":75},{"k":"on","t":"Ôn tập cuối năm"},{"k":"de","s":"toan5-cnde1-alex4v","lid":"Toan5_CNDe1","t":"Cuối năm – Đề 1","so":"1"},{"k":"de","s":"toan5-cnde2-fhbo8m","lid":"Toan5_CNDe2","t":"Cuối năm – Đề 2","so":"2"},{"k":"de","s":"toan5-cnde3-0wwxmr","lid":"Toan5_CNDe3","t":"Cuối năm – Đề 3","so":"3"},{"k":"de","s":"toan5-cnde4-9i6e83","lid":"Toan5_CNDe4","t":"Cuối năm – Đề 4","so":"4"},{"k":"de","s":"toan5-cnde5-hdl8tl","lid":"Toan5_CNDe5","t":"Cuối năm – Đề 5","so":"5"}]},{"ma":"tiengviet5","ten":"Tiếng Việt 5","lop":5,"mo":false,"ds":[]},{"ma":"toan4","ten":"Toán 4","lop":4,"mo":false,"ds":[]},{"ma":"tiengviet4","ten":"Tiếng Việt 4","lop":4,"mo":false,"ds":[]},{"ma":"toan3","ten":"Toán 3","lop":3,"mo":false,"ds":[]},{"ma":"tiengviet3","ten":"Tiếng Việt 3","lop":3,"mo":false,"ds":[]},{"ma":"toan2","ten":"Toán 2","lop":2,"mo":false,"ds":[]},{"ma":"tiengviet2","ten":"Tiếng Việt 2","lop":2,"mo":false,"ds":[]},{"ma":"toan1","ten":"Toán 1","lop":1,"mo":false,"ds":[]},{"ma":"tiengviet1","ten":"Tiếng Việt 1","lop":1,"mo":false,"ds":[]}];            /* các môn: {ma, ten, lop, mo, ds:[…]} */
-const QUAN_LY='../quanly/nangtamtritue/';  /* trang báo cáo (trang quản lý web) */
-const GV_QL='nangtamtritue';
-</script>
-<script>
-(function(){
-const $=s=>document.querySelector(s);
-const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const b64d=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
-const b64u=u=>{let s='';u=new Uint8Array(u);for(let i=0;i<u.length;i++)s+=String.fromCharCode(u[i]);return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');};
-const KN='nttt_dn', KLS='nttt_link_v1';
-let KY=null, BIMAT=null, lech=0;
-const bay=()=>Date.now()+lech;
-const p2=n=>(n<10?'0':'')+n;
-const gio=t=>{const d=new Date(t);return p2(d.getHours())+':'+p2(d.getMinutes())+' '+p2(d.getDate())+'/'+p2(d.getMonth()+1);};
+'use strict';
+const KHOA = {"chung": {"key_ops": ["verify"], "ext": true, "kty": "EC", "x": "OQZ1eNua5wK_cI_kEjOlDUp8DWM-D6r8wjZcGEX3BAU", "y": "ondrHdP-zbg0EpuLNyoKrHS3teGwKWtaFXjWcSw98ZU", "crv": "P-256"}, "hop": {"s": "bwsYPI3ndlLUgVI/VEsIzQ==", "iv": "f48JaDE8iOc1yO5e", "n": 250000, "c": "WqVax5ZEf3jd2SAJf7BZfcW7lVa11YHKdiA0jejsgRion1Ft+kUO5nlK10uzjIVGq7fcq58xd0Sb0rWpRsM9uxGjFYACf5hcykkZBsnu9Tjj743g7LEmsYMzkVSlIzKES/G7e1uJNqxQE/E4mxVod2hzL/OaH9OD/4JJqhvUG7SgXRCWUZuN6GG1kKD9pVN90XT0f6fGEvY5rv7D09A06kgTdu6kopPtct5uOQUANQIJD0EDpmdqXLFruQTXR1muR0KPacCiiamFglyBwn9Ps3qs5cSfZ6y5Np3UAC/LvX2Jz8DI/B6MrI46dUQ3Pc7Ybw4="}}; /* khoá công khai + hộp mã hoá (khoá ký link + mã báo cáo) – chỉ mở được bằng mật khẩu */
+const MON = [{"ma": "toan5", "ten": "Toán 5", "lop": 5, "mo": true, "ds": [{"k": "khoi", "t": "Học kì 1 – Giữa kì (Bài 1–18)"}, {"k": "bai", "s": "toan5-bai01-kdt4o0", "lid": "Toan5_Bai01", "t": "Ôn tập số tự nhiên", "so": 1, "ten": "Bài 1. Ôn tập số tự nhiên"}, {"k": "bai", "s": "toan5-bai02-qj7gkz", "lid": "Toan5_Bai02", "t": "Ôn tập các phép tính với số tự nhiên", "so": 2, "ten": "Bài 2. Ôn tập các phép tính với số tự nhiên"}, {"k": "bai", "s": "toan5-bai03-3t62zi", "lid": "Toan5_Bai03", "t": "Ôn tập phân số", "so": 3, "ten": "Bài 3. Ôn tập phân số"}, {"k": "bai", "s": "toan5-bai04-rj2jss", "lid": "Toan5_Bai04", "t": "Phân số thập phân", "so": 4, "ten": "Bài 4. Phân số thập phân"}, {"k": "bai", "s": "toan5-bai05-4gf6mx", "lid": "Toan5_Bai05", "t": "Ôn tập các phép tính với phân số", "so": 5, "ten": "Bài 5. Ôn tập các phép tính với phân số"}, {"k": "bai", "s": "toan5-bai06-6o3cm1", "lid": "Toan5_Bai06", "t": "Cộng, trừ hai phân số", "so": 6, "ten": "Bài 6. Cộng, trừ hai phân số"}, {"k": "bai", "s": "toan5-bai07-97qjvu", "lid": "Toan5_Bai07", "t": "Hỗn số", "so": 7, "ten": "Bài 7. Hỗn số"}, {"k": "bai", "s": "toan5-bai08-4o2sah", "lid": "Toan5_Bai08", "t": "Ôn tập hình học và đo lường", "so": 8, "ten": "Bài 8. Ôn tập hình học và đo lường"}, {"k": "bai", "s": "toan5-bai09-20hvd5", "lid": "Toan5_Bai09", "t": "Luyện tập chung", "so": 9, "ten": "Bài 9. Luyện tập chung"}, {"k": "bai", "s": "toan5-bai10-8x3u1i", "lid": "Toan5_Bai10", "t": "Khái niệm số thập phân", "so": 10, "ten": "Bài 10. Khái niệm số thập phân"}, {"k": "bai", "s": "toan5-bai11-l9gyxm", "lid": "Toan5_Bai11", "t": "So sánh các số thập phân", "so": 11, "ten": "Bài 11. So sánh các số thập phân"}, {"k": "bai", "s": "toan5-bai12-2z43ut", "lid": "Toan5_Bai12", "t": "Viết số đo đại lượng dưới dạng số thập phân", "so": 12, "ten": "Bài 12. Viết số đo đại lượng dưới dạng số thập phân"}, {"k": "bai", "s": "toan5-bai13-9ja226", "lid": "Toan5_Bai13", "t": "Làm tròn số thập phân", "so": 13, "ten": "Bài 13. Làm tròn số thập phân"}, {"k": "bai", "s": "toan5-bai14-6ha8gl", "lid": "Toan5_Bai14", "t": "Luyện tập chung", "so": 14, "ten": "Bài 14. Luyện tập chung"}, {"k": "bai", "s": "toan5-bai15-ru1k14", "lid": "Toan5_Bai15", "t": "Ki-lô-mét vuông. Héc-ta", "so": 15, "ten": "Bài 15. Ki-lô-mét vuông. Héc-ta"}, {"k": "bai", "s": "toan5-bai16-0r8zqx", "lid": "Toan5_Bai16", "t": "Các đơn vị đo diện tích", "so": 16, "ten": "Bài 16. Các đơn vị đo diện tích"}, {"k": "bai", "s": "toan5-bai17-h9nzwy", "lid": "Toan5_Bai17", "t": "Thực hành và trải nghiệm với một số đơn vị đo đại lượng", "so": 17, "ten": "Bài 17. Thực hành và trải nghiệm với một số đơn vị đo đại lượng"}, {"k": "bai", "s": "toan5-bai18-vvns2m", "lid": "Toan5_Bai18", "t": "Luyện tập chung", "so": 18, "ten": "Bài 18. Luyện tập chung"}, {"k": "on", "t": "Ôn tập giữa học kì 1"}, {"k": "de", "s": "toan5-gk1de1-mef1sx", "lid": "Toan5_GK1De1", "t": "Giữa học kì 1 – Đề 1", "so": "1", "ten": "Đề ôn luyện Giữa học kì 1 – Đề 1"}, {"k": "de", "s": "toan5-gk1de2-9jby8i", "lid": "Toan5_GK1De2", "t": "Giữa học kì 1 – Đề 2", "so": "2", "ten": "Đề ôn luyện Giữa học kì 1 – Đề 2"}, {"k": "de", "s": "toan5-gk1de3-zyyac3", "lid": "Toan5_GK1De3", "t": "Giữa học kì 1 – Đề 3", "so": "3", "ten": "Đề ôn luyện Giữa học kì 1 – Đề 3"}, {"k": "de", "s": "toan5-gk1de4-g088td", "lid": "Toan5_GK1De4", "t": "Giữa học kì 1 – Đề 4", "so": "4", "ten": "Đề ôn luyện Giữa học kì 1 – Đề 4"}, {"k": "de", "s": "toan5-gk1de5-kqz4e1", "lid": "Toan5_GK1De5", "t": "Giữa học kì 1 – Đề 5", "so": "5", "ten": "Đề ôn luyện Giữa học kì 1 – Đề 5"}, {"k": "khoi", "t": "Học kì 1 – Cuối kì (Bài 19–35)"}, {"k": "bai", "s": "toan5-bai19-eu5r20", "lid": "Toan5_Bai19", "t": "Phép cộng số thập phân", "so": 19, "ten": "Bài 19. Phép cộng số thập phân"}, {"k": "bai", "s": "toan5-bai20-p6e6r2", "lid": "Toan5_Bai20", "t": "Phép trừ số thập phân", "so": 20, "ten": "Bài 20. Phép trừ số thập phân"}, {"k": "bai", "s": "toan5-bai21-mmpm65", "lid": "Toan5_Bai21", "t": "Phép nhân số thập phân", "so": 21, "ten": "Bài 21. Phép nhân số thập phân"}, {"k": "bai", "s": "toan5-bai22-94ziyg", "lid": "Toan5_Bai22", "t": "Phép chia số thập phân", "so": 22, "ten": "Bài 22. Phép chia số thập phân"}, {"k": "bai", "s": "toan5-bai23-l142hu", "lid": "Toan5_Bai23", "t": "Nhân, chia số thập phân với 10, 100, 1 000 hoặc với 0,1; 0,01; 0,001", "so": 23, "ten": "Bài 23. Nhân, chia số thập phân với 10, 100, 1 000 hoặc với 0,1; 0,01; 0,001"}, {"k": "bai", "s": "toan5-bai24-km9kom", "lid": "Toan5_Bai24", "t": "Luyện tập chung", "so": 24, "ten": "Bài 24. Luyện tập chung"}, {"k": "bai", "s": "toan5-bai25-19yk51", "lid": "Toan5_Bai25", "t": "Hình tam giác. Diện tích hình tam giác", "so": 25, "ten": "Bài 25. Hình tam giác. Diện tích hình tam giác"}, {"k": "bai", "s": "toan5-bai26-ui05i5", "lid": "Toan5_Bai26", "t": "Hình thang. Diện tích hình thang", "so": 26, "ten": "Bài 26. Hình thang. Diện tích hình thang"}, {"k": "bai", "s": "toan5-bai27-nhkl13", "lid": "Toan5_Bai27", "t": "Đường tròn. Chu vi và diện tích hình tròn", "so": 27, "ten": "Bài 27. Đường tròn. Chu vi và diện tích hình tròn"}, {"k": "bai", "s": "toan5-bai28-3klzw9", "lid": "Toan5_Bai28", "t": "Thực hành và trải nghiệm đo, vẽ, lắp ghép, tạo hình", "so": 28, "ten": "Bài 28. Thực hành và trải nghiệm đo, vẽ, lắp ghép, tạo hình"}, {"k": "bai", "s": "toan5-bai29-q0p6e2", "lid": "Toan5_Bai29", "t": "Luyện tập chung", "so": 29, "ten": "Bài 29. Luyện tập chung"}, {"k": "bai", "s": "toan5-bai30-jphef3", "lid": "Toan5_Bai30", "t": "Ôn tập số thập phân", "so": 30, "ten": "Bài 30. Ôn tập số thập phân"}, {"k": "bai", "s": "toan5-bai31-f2nyla", "lid": "Toan5_Bai31", "t": "Ôn tập các phép tính với số thập phân", "so": 31, "ten": "Bài 31. Ôn tập các phép tính với số thập phân"}, {"k": "bai", "s": "toan5-bai32-r4hhj0", "lid": "Toan5_Bai32", "t": "Ôn tập một số hình phẳng", "so": 32, "ten": "Bài 32. Ôn tập một số hình phẳng"}, {"k": "bai", "s": "toan5-bai33-qe5sgd", "lid": "Toan5_Bai33", "t": "Ôn tập diện tích, chu vi một số hình phẳng", "so": 33, "ten": "Bài 33. Ôn tập diện tích, chu vi một số hình phẳng"}, {"k": "bai", "s": "toan5-bai34-6qevja", "lid": "Toan5_Bai34", "t": "Ôn tập đo lường", "so": 34, "ten": "Bài 34. Ôn tập đo lường"}, {"k": "bai", "s": "toan5-bai35-3jnv7w", "lid": "Toan5_Bai35", "t": "Ôn tập chung", "so": 35, "ten": "Bài 35. Ôn tập chung"}, {"k": "on", "t": "Ôn tập cuối học kì 1"}, {"k": "de", "s": "toan5-ck1de1-a1qx4a", "lid": "Toan5_CK1De1", "t": "Cuối học kì 1 – Đề 1", "so": "1", "ten": "Đề ôn luyện Cuối học kì 1 – Đề 1"}, {"k": "de", "s": "toan5-ck1de2-76f9vf", "lid": "Toan5_CK1De2", "t": "Cuối học kì 1 – Đề 2", "so": "2", "ten": "Đề ôn luyện Cuối học kì 1 – Đề 2"}, {"k": "de", "s": "toan5-ck1de3-h0wyji", "lid": "Toan5_CK1De3", "t": "Cuối học kì 1 – Đề 3", "so": "3", "ten": "Đề ôn luyện Cuối học kì 1 – Đề 3"}, {"k": "de", "s": "toan5-ck1de4-g00wgf", "lid": "Toan5_CK1De4", "t": "Cuối học kì 1 – Đề 4", "so": "4", "ten": "Đề ôn luyện Cuối học kì 1 – Đề 4"}, {"k": "de", "s": "toan5-ck1de5-ir8beo", "lid": "Toan5_CK1De5", "t": "Cuối học kì 1 – Đề 5", "so": "5", "ten": "Đề ôn luyện Cuối học kì 1 – Đề 5"}, {"k": "khoi", "t": "Học kì 2 – Giữa kì (Bài 36–55)"}, {"k": "bai", "s": "toan5-bai36-2geh0q", "lid": "Toan5_Bai36", "t": "Tỉ số. Tỉ số phần trăm", "so": 36, "ten": "Bài 36. Tỉ số. Tỉ số phần trăm"}, {"k": "bai", "s": "toan5-bai37-1iwv7g", "lid": "Toan5_Bai37", "t": "Tỉ lệ bản đồ và ứng dụng", "so": 37, "ten": "Bài 37. Tỉ lệ bản đồ và ứng dụng"}, {"k": "bai", "s": "toan5-bai38-3nxctt", "lid": "Toan5_Bai38", "t": "Tìm hai số khi biết tổng và tỉ số của hai số đó", "so": 38, "ten": "Bài 38. Tìm hai số khi biết tổng và tỉ số của hai số đó"}, {"k": "bai", "s": "toan5-bai39-ia7eaj", "lid": "Toan5_Bai39", "t": "Tìm hai số khi biết hiệu và tỉ số của hai số đó", "so": 39, "ten": "Bài 39. Tìm hai số khi biết hiệu và tỉ số của hai số đó"}, {"k": "bai", "s": "toan5-bai40-0f0sf8", "lid": "Toan5_Bai40", "t": "Tìm tỉ số phần trăm của hai số", "so": 40, "ten": "Bài 40. Tìm tỉ số phần trăm của hai số"}, {"k": "bai", "s": "toan5-bai41-l4ivni", "lid": "Toan5_Bai41", "t": "Tìm giá trị phần trăm của một số", "so": 41, "ten": "Bài 41. Tìm giá trị phần trăm của một số"}, {"k": "bai", "s": "toan5-bai42-kj6466", "lid": "Toan5_Bai42", "t": "Máy tính cầm tay", "so": 42, "ten": "Bài 42. Máy tính cầm tay"}, {"k": "bai", "s": "toan5-bai43-lvb7sf", "lid": "Toan5_Bai43", "t": "Thực hành và trải nghiệm sử dụng máy tính cầm tay", "so": 43, "ten": "Bài 43. Thực hành và trải nghiệm sử dụng máy tính cầm tay"}, {"k": "bai", "s": "toan5-bai44-k04uu7", "lid": "Toan5_Bai44", "t": "Luyện tập chung", "so": 44, "ten": "Bài 44. Luyện tập chung"}, {"k": "bai", "s": "toan5-bai45-6kjbnw", "lid": "Toan5_Bai45", "t": "Thể tích của một hình", "so": 45, "ten": "Bài 45. Thể tích của một hình"}, {"k": "bai", "s": "toan5-bai46-6xbd7h", "lid": "Toan5_Bai46", "t": "Xăng-ti-mét khối. Đề-xi-mét khối", "so": 46, "ten": "Bài 46. Xăng-ti-mét khối. Đề-xi-mét khối"}, {"k": "bai", "s": "toan5-bai47-162ct9", "lid": "Toan5_Bai47", "t": "Mét khối", "so": 47, "ten": "Bài 47. Mét khối"}, {"k": "bai", "s": "toan5-bai48-1op2e0", "lid": "Toan5_Bai48", "t": "Luyện tập chung", "so": 48, "ten": "Bài 48. Luyện tập chung"}, {"k": "bai", "s": "toan5-bai49-5hy2mj", "lid": "Toan5_Bai49", "t": "Hình khai triển của hình lập phương, hình hộp chữ nhật và hình trụ", "so": 49, "ten": "Bài 49. Hình khai triển của hình lập phương, hình hộp chữ nhật và hình trụ"}, {"k": "bai", "s": "toan5-bai50-dr6aql", "lid": "Toan5_Bai50", "t": "Diện tích xung quanh và diện tích toàn phần của hình hộp chữ nhật", "so": 50, "ten": "Bài 50. Diện tích xung quanh và diện tích toàn phần của hình hộp chữ nhật"}, {"k": "bai", "s": "toan5-bai51-xfcn02", "lid": "Toan5_Bai51", "t": "Diện tích xung quanh và diện tích toàn phần của hình lập phương", "so": 51, "ten": "Bài 51. Diện tích xung quanh và diện tích toàn phần của hình lập phương"}, {"k": "bai", "s": "toan5-bai52-zb9n0k", "lid": "Toan5_Bai52", "t": "Thể tích của hình hộp chữ nhật", "so": 52, "ten": "Bài 52. Thể tích của hình hộp chữ nhật"}, {"k": "bai", "s": "toan5-bai53-cr8t26", "lid": "Toan5_Bai53", "t": "Thể tích của hình lập phương", "so": 53, "ten": "Bài 53. Thể tích của hình lập phương"}, {"k": "bai", "s": "toan5-bai54-nbzw9g", "lid": "Toan5_Bai54", "t": "Thực hành tính toán và ước lượng thể tích một số hình khối", "so": 54, "ten": "Bài 54. Thực hành tính toán và ước lượng thể tích một số hình khối"}, {"k": "bai", "s": "toan5-bai55-k7wirt", "lid": "Toan5_Bai55", "t": "Luyện tập chung", "so": 55, "ten": "Bài 55. Luyện tập chung"}, {"k": "on", "t": "Ôn tập giữa học kì 2"}, {"k": "de", "s": "toan5-gk2de1-5rql2u", "lid": "Toan5_GK2De1", "t": "Giữa học kì 2 – Đề 1", "so": "1", "ten": "Đề ôn luyện Giữa học kì 2 – Đề 1"}, {"k": "de", "s": "toan5-gk2de2-o9zp0p", "lid": "Toan5_GK2De2", "t": "Giữa học kì 2 – Đề 2", "so": "2", "ten": "Đề ôn luyện Giữa học kì 2 – Đề 2"}, {"k": "de", "s": "toan5-gk2de3-84o018", "lid": "Toan5_GK2De3", "t": "Giữa học kì 2 – Đề 3", "so": "3", "ten": "Đề ôn luyện Giữa học kì 2 – Đề 3"}, {"k": "de", "s": "toan5-gk2de4-rp832o", "lid": "Toan5_GK2De4", "t": "Giữa học kì 2 – Đề 4", "so": "4", "ten": "Đề ôn luyện Giữa học kì 2 – Đề 4"}, {"k": "de", "s": "toan5-gk2de5-s971ww", "lid": "Toan5_GK2De5", "t": "Giữa học kì 2 – Đề 5", "so": "5", "ten": "Đề ôn luyện Giữa học kì 2 – Đề 5"}, {"k": "khoi", "t": "Học kì 2 – Cuối năm (Bài 56–75)"}, {"k": "bai", "s": "toan5-bai56-7fmcks", "lid": "Toan5_Bai56", "t": "Các đơn vị đo thời gian", "so": 56, "ten": "Bài 56. Các đơn vị đo thời gian"}, {"k": "bai", "s": "toan5-bai57-tl5d8p", "lid": "Toan5_Bai57", "t": "Cộng, trừ số đo thời gian", "so": 57, "ten": "Bài 57. Cộng, trừ số đo thời gian"}, {"k": "bai", "s": "toan5-bai58-byu508", "lid": "Toan5_Bai58", "t": "Nhân, chia số đo thời gian với một số", "so": 58, "ten": "Bài 58. Nhân, chia số đo thời gian với một số"}, {"k": "bai", "s": "toan5-bai59-uc36ev", "lid": "Toan5_Bai59", "t": "Vận tốc của một chuyển động đều", "so": 59, "ten": "Bài 59. Vận tốc của một chuyển động đều"}, {"k": "bai", "s": "toan5-bai60-hpq1f1", "lid": "Toan5_Bai60", "t": "Quãng đường, thời gian của một chuyển động đều", "so": 60, "ten": "Bài 60. Quãng đường, thời gian của một chuyển động đều"}, {"k": "bai", "s": "toan5-bai61-ondl6l", "lid": "Toan5_Bai61", "t": "Thực hành tính toán và ước lượng về vận tốc, quãng đường, thời gian trong chuyển động đều", "so": 61, "ten": "Bài 61. Thực hành tính toán và ước lượng về vận tốc, quãng đường, thời gian trong chuyển động đều"}, {"k": "bai", "s": "toan5-bai62-ou3ye2", "lid": "Toan5_Bai62", "t": "Luyện tập chung", "so": 62, "ten": "Bài 62. Luyện tập chung"}, {"k": "bai", "s": "toan5-bai63-z5purb", "lid": "Toan5_Bai63", "t": "Thu thập, phân loại, sắp xếp các số liệu", "so": 63, "ten": "Bài 63. Thu thập, phân loại, sắp xếp các số liệu"}, {"k": "bai", "s": "toan5-bai64-40i9ji", "lid": "Toan5_Bai64", "t": "Biểu đồ hình quạt tròn", "so": 64, "ten": "Bài 64. Biểu đồ hình quạt tròn"}, {"k": "bai", "s": "toan5-bai65-6vbptn", "lid": "Toan5_Bai65", "t": "Tỉ số của số lần lặp lại một sự kiện so với tổng số lần thực hiện", "so": 65, "ten": "Bài 65. Tỉ số của số lần lặp lại một sự kiện so với tổng số lần thực hiện"}, {"k": "bai", "s": "toan5-bai66-vogh4k", "lid": "Toan5_Bai66", "t": "Thực hành và trải nghiệm thu thập, phân tích, biểu diễn các số liệu thống kê", "so": 66, "ten": "Bài 66. Thực hành và trải nghiệm thu thập, phân tích, biểu diễn các số liệu thống kê"}, {"k": "bai", "s": "toan5-bai67-zbhtl6", "lid": "Toan5_Bai67", "t": "Luyện tập chung", "so": 67, "ten": "Bài 67. Luyện tập chung"}, {"k": "bai", "s": "toan5-bai68-jbgn3g", "lid": "Toan5_Bai68", "t": "Ôn tập số tự nhiên, phân số, số thập phân", "so": 68, "ten": "Bài 68. Ôn tập số tự nhiên, phân số, số thập phân"}, {"k": "bai", "s": "toan5-bai69-yev62q", "lid": "Toan5_Bai69", "t": "Ôn tập các phép tính với số tự nhiên, phân số, số thập phân", "so": 69, "ten": "Bài 69. Ôn tập các phép tính với số tự nhiên, phân số, số thập phân"}, {"k": "bai", "s": "toan5-bai70-fa8ucp", "lid": "Toan5_Bai70", "t": "Ôn tập tỉ số, tỉ số phần trăm", "so": 70, "ten": "Bài 70. Ôn tập tỉ số, tỉ số phần trăm"}, {"k": "bai", "s": "toan5-bai71-7kns3s", "lid": "Toan5_Bai71", "t": "Ôn tập hình học", "so": 71, "ten": "Bài 71. Ôn tập hình học"}, {"k": "bai", "s": "toan5-bai72-oalc6r", "lid": "Toan5_Bai72", "t": "Ôn tập đo lường", "so": 72, "ten": "Bài 72. Ôn tập đo lường"}, {"k": "bai", "s": "toan5-bai73-69c0dp", "lid": "Toan5_Bai73", "t": "Ôn tập toán chuyển động đều", "so": 73, "ten": "Bài 73. Ôn tập toán chuyển động đều"}, {"k": "bai", "s": "toan5-bai74-0s21q2", "lid": "Toan5_Bai74", "t": "Ôn tập một số yếu tố thống kê và xác suất", "so": 74, "ten": "Bài 74. Ôn tập một số yếu tố thống kê và xác suất"}, {"k": "bai", "s": "toan5-bai75-m1hrri", "lid": "Toan5_Bai75", "t": "Ôn tập chung", "so": 75, "ten": "Bài 75. Ôn tập chung"}, {"k": "on", "t": "Ôn tập cuối năm"}, {"k": "de", "s": "toan5-cnde1-alex4v", "lid": "Toan5_CNDe1", "t": "Cuối năm – Đề 1", "so": "1", "ten": "Đề ôn luyện Cuối năm – Đề 1"}, {"k": "de", "s": "toan5-cnde2-fhbo8m", "lid": "Toan5_CNDe2", "t": "Cuối năm – Đề 2", "so": "2", "ten": "Đề ôn luyện Cuối năm – Đề 2"}, {"k": "de", "s": "toan5-cnde3-0wwxmr", "lid": "Toan5_CNDe3", "t": "Cuối năm – Đề 3", "so": "3", "ten": "Đề ôn luyện Cuối năm – Đề 3"}, {"k": "de", "s": "toan5-cnde4-9i6e83", "lid": "Toan5_CNDe4", "t": "Cuối năm – Đề 4", "so": "4", "ten": "Đề ôn luyện Cuối năm – Đề 4"}, {"k": "de", "s": "toan5-cnde5-hdl8tl", "lid": "Toan5_CNDe5", "t": "Cuối năm – Đề 5", "so": "5", "ten": "Đề ôn luyện Cuối năm – Đề 5"}], "svg": "<svg viewBox=\"0 0 200 130\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"gT5\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#A8EBC9\"/><stop offset=\"1\" stop-color=\"#2FB98A\"/></linearGradient></defs><rect width=\"200\" height=\"130\" rx=\"18\" fill=\"url(#gT5)\"/><circle cx=\"168\" cy=\"22\" r=\"30\" fill=\"#fff\" opacity=\".18\"/><circle cx=\"18\" cy=\"118\" r=\"34\" fill=\"#fff\" opacity=\".15\"/><rect x=\"22\" y=\"26\" width=\"46\" height=\"46\" rx=\"10\" fill=\"#fff\" transform=\"rotate(-8 45 49)\"/><text x=\"45\" y=\"61\" font-size=\"32\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#FF7A45\" font-family=\"Arial\" transform=\"rotate(-8 45 49)\">+</text><rect x=\"80\" y=\"18\" width=\"46\" height=\"46\" rx=\"10\" fill=\"#fff\" transform=\"rotate(6 103 41)\"/><text x=\"103\" y=\"53\" font-size=\"32\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#6C5CE7\" font-family=\"Arial\" transform=\"rotate(6 103 41)\">×</text><rect x=\"136\" y=\"40\" width=\"46\" height=\"46\" rx=\"10\" fill=\"#fff\" transform=\"rotate(-5 159 63)\"/><text x=\"159\" y=\"75\" font-size=\"32\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#22B573\" font-family=\"Arial\" transform=\"rotate(-5 159 63)\">%</text><polygon points=\"40,118 62,82 84,118\" fill=\"#fff\" opacity=\".85\"/><circle cx=\"118\" cy=\"106\" r=\"18\" fill=\"#fff\" stroke=\"#2FB98A\" stroke-width=\"2\"/><text x=\"118\" y=\"114\" font-size=\"21\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#2FB98A\" font-family=\"Arial\">5</text></svg>", "nbai": 75, "nde": 20}, {"ma": "tiengviet5", "ten": "Tiếng Việt 5", "lop": 5, "mo": false, "ds": [], "svg": "<svg viewBox=\"0 0 200 130\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"gV5\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#A8EBC9\"/><stop offset=\"1\" stop-color=\"#2FB98A\"/></linearGradient></defs><rect width=\"200\" height=\"130\" rx=\"18\" fill=\"url(#gV5)\"/><circle cx=\"168\" cy=\"22\" r=\"30\" fill=\"#fff\" opacity=\".18\"/><circle cx=\"18\" cy=\"118\" r=\"34\" fill=\"#fff\" opacity=\".15\"/><path d=\"M30 30q35-14 68 4v72q-33-18-68-4z\" fill=\"#fff\"/><path d=\"M166 30q-35-14-68 4v72q33-18 68-4z\" fill=\"#fff\" opacity=\".88\"/><text x=\"64\" y=\"80\" font-size=\"34\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#FF7A45\" font-family=\"Georgia,serif\">A</text><text x=\"132\" y=\"80\" font-size=\"34\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#6C5CE7\" font-family=\"Georgia,serif\">ă</text><circle cx=\"118\" cy=\"106\" r=\"18\" fill=\"#fff\" stroke=\"#2FB98A\" stroke-width=\"2\"/><text x=\"118\" y=\"114\" font-size=\"21\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#2FB98A\" font-family=\"Arial\">5</text></svg>"}, {"ma": "toan4", "ten": "Toán 4", "lop": 4, "mo": false, "ds": [], "svg": "<svg viewBox=\"0 0 200 130\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"gT4\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#E3B5F5\"/><stop offset=\"1\" stop-color=\"#A45CD6\"/></linearGradient></defs><rect width=\"200\" height=\"130\" rx=\"18\" fill=\"url(#gT4)\"/><circle cx=\"168\" cy=\"22\" r=\"30\" fill=\"#fff\" opacity=\".18\"/><circle cx=\"18\" cy=\"118\" r=\"34\" fill=\"#fff\" opacity=\".15\"/><rect x=\"22\" y=\"26\" width=\"46\" height=\"46\" rx=\"10\" fill=\"#fff\" transform=\"rotate(-8 45 49)\"/><text x=\"45\" y=\"61\" font-size=\"32\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#FF7A45\" font-family=\"Arial\" transform=\"rotate(-8 45 49)\">+</text><rect x=\"80\" y=\"18\" width=\"46\" height=\"46\" rx=\"10\" fill=\"#fff\" transform=\"rotate(6 103 41)\"/><text x=\"103\" y=\"53\" font-size=\"32\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#6C5CE7\" font-family=\"Arial\" transform=\"rotate(6 103 41)\">×</text><rect x=\"136\" y=\"40\" width=\"46\" height=\"46\" rx=\"10\" fill=\"#fff\" transform=\"rotate(-5 159 63)\"/><text x=\"159\" y=\"75\" font-size=\"32\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#22B573\" font-family=\"Arial\" transform=\"rotate(-5 159 63)\">½</text><polygon points=\"40,118 62,82 84,118\" fill=\"#fff\" opacity=\".85\"/><circle cx=\"118\" cy=\"106\" r=\"18\" fill=\"#fff\" stroke=\"#A45CD6\" stroke-width=\"2\"/><text x=\"118\" y=\"114\" font-size=\"21\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#A45CD6\" font-family=\"Arial\">4</text></svg>"}, {"ma": "tiengviet4", "ten": "Tiếng Việt 4", "lop": 4, "mo": false, "ds": [], "svg": "<svg viewBox=\"0 0 200 130\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"gV4\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#E3B5F5\"/><stop offset=\"1\" stop-color=\"#A45CD6\"/></linearGradient></defs><rect width=\"200\" height=\"130\" rx=\"18\" fill=\"url(#gV4)\"/><circle cx=\"168\" cy=\"22\" r=\"30\" fill=\"#fff\" opacity=\".18\"/><circle cx=\"18\" cy=\"118\" r=\"34\" fill=\"#fff\" opacity=\".15\"/><path d=\"M30 30q35-14 68 4v72q-33-18-68-4z\" fill=\"#fff\"/><path d=\"M166 30q-35-14-68 4v72q33-18 68-4z\" fill=\"#fff\" opacity=\".88\"/><text x=\"64\" y=\"80\" font-size=\"34\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#FF7A45\" font-family=\"Georgia,serif\">A</text><text x=\"132\" y=\"80\" font-size=\"34\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#6C5CE7\" font-family=\"Georgia,serif\">ă</text><circle cx=\"118\" cy=\"106\" r=\"18\" fill=\"#fff\" stroke=\"#A45CD6\" stroke-width=\"2\"/><text x=\"118\" y=\"114\" font-size=\"21\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#A45CD6\" font-family=\"Arial\">4</text></svg>"}, {"ma": "toan3", "ten": "Toán 3", "lop": 3, "mo": false, "ds": [], "svg": "<svg viewBox=\"0 0 200 130\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"gT3\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#9BE7FF\"/><stop offset=\"1\" stop-color=\"#4D9BFF\"/></linearGradient></defs><rect width=\"200\" height=\"130\" rx=\"18\" fill=\"url(#gT3)\"/><circle cx=\"168\" cy=\"22\" r=\"30\" fill=\"#fff\" opacity=\".18\"/><circle cx=\"18\" cy=\"118\" r=\"34\" fill=\"#fff\" opacity=\".15\"/><rect x=\"22\" y=\"26\" width=\"46\" height=\"46\" rx=\"10\" fill=\"#fff\" transform=\"rotate(-8 45 49)\"/><text x=\"45\" y=\"61\" font-size=\"32\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#FF7A45\" font-family=\"Arial\" transform=\"rotate(-8 45 49)\">+</text><rect x=\"80\" y=\"18\" width=\"46\" height=\"46\" rx=\"10\" fill=\"#fff\" transform=\"rotate(6 103 41)\"/><text x=\"103\" y=\"53\" font-size=\"32\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#6C5CE7\" font-family=\"Arial\" transform=\"rotate(6 103 41)\">×</text><rect x=\"136\" y=\"40\" width=\"46\" height=\"46\" rx=\"10\" fill=\"#fff\" transform=\"rotate(-5 159 63)\"/><text x=\"159\" y=\"75\" font-size=\"32\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#22B573\" font-family=\"Arial\" transform=\"rotate(-5 159 63)\">½</text><polygon points=\"40,118 62,82 84,118\" fill=\"#fff\" opacity=\".85\"/><circle cx=\"118\" cy=\"106\" r=\"18\" fill=\"#fff\" stroke=\"#4D9BFF\" stroke-width=\"2\"/><text x=\"118\" y=\"114\" font-size=\"21\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#4D9BFF\" font-family=\"Arial\">3</text></svg>"}, {"ma": "tiengviet3", "ten": "Tiếng Việt 3", "lop": 3, "mo": false, "ds": [], "svg": "<svg viewBox=\"0 0 200 130\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"gV3\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#9BE7FF\"/><stop offset=\"1\" stop-color=\"#4D9BFF\"/></linearGradient></defs><rect width=\"200\" height=\"130\" rx=\"18\" fill=\"url(#gV3)\"/><circle cx=\"168\" cy=\"22\" r=\"30\" fill=\"#fff\" opacity=\".18\"/><circle cx=\"18\" cy=\"118\" r=\"34\" fill=\"#fff\" opacity=\".15\"/><path d=\"M30 30q35-14 68 4v72q-33-18-68-4z\" fill=\"#fff\"/><path d=\"M166 30q-35-14-68 4v72q33-18 68-4z\" fill=\"#fff\" opacity=\".88\"/><text x=\"64\" y=\"80\" font-size=\"34\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#FF7A45\" font-family=\"Georgia,serif\">A</text><text x=\"132\" y=\"80\" font-size=\"34\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#6C5CE7\" font-family=\"Georgia,serif\">ă</text><circle cx=\"118\" cy=\"106\" r=\"18\" fill=\"#fff\" stroke=\"#4D9BFF\" stroke-width=\"2\"/><text x=\"118\" y=\"114\" font-size=\"21\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#4D9BFF\" font-family=\"Arial\">3</text></svg>"}, {"ma": "toan2", "ten": "Toán 2", "lop": 2, "mo": false, "ds": [], "svg": "<svg viewBox=\"0 0 200 130\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"gT2\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FFD66B\"/><stop offset=\"1\" stop-color=\"#FF9A62\"/></linearGradient></defs><rect width=\"200\" height=\"130\" rx=\"18\" fill=\"url(#gT2)\"/><circle cx=\"168\" cy=\"22\" r=\"30\" fill=\"#fff\" opacity=\".18\"/><circle cx=\"18\" cy=\"118\" r=\"34\" fill=\"#fff\" opacity=\".15\"/><rect x=\"22\" y=\"26\" width=\"46\" height=\"46\" rx=\"10\" fill=\"#fff\" transform=\"rotate(-8 45 49)\"/><text x=\"45\" y=\"61\" font-size=\"32\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#FF7A45\" font-family=\"Arial\" transform=\"rotate(-8 45 49)\">+</text><rect x=\"80\" y=\"18\" width=\"46\" height=\"46\" rx=\"10\" fill=\"#fff\" transform=\"rotate(6 103 41)\"/><text x=\"103\" y=\"53\" font-size=\"32\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#6C5CE7\" font-family=\"Arial\" transform=\"rotate(6 103 41)\">×</text><rect x=\"136\" y=\"40\" width=\"46\" height=\"46\" rx=\"10\" fill=\"#fff\" transform=\"rotate(-5 159 63)\"/><text x=\"159\" y=\"75\" font-size=\"32\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#22B573\" font-family=\"Arial\" transform=\"rotate(-5 159 63)\">÷</text><polygon points=\"40,118 62,82 84,118\" fill=\"#fff\" opacity=\".85\"/><circle cx=\"118\" cy=\"106\" r=\"18\" fill=\"#fff\" stroke=\"#FF9A62\" stroke-width=\"2\"/><text x=\"118\" y=\"114\" font-size=\"21\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#FF9A62\" font-family=\"Arial\">2</text></svg>"}, {"ma": "tiengviet2", "ten": "Tiếng Việt 2", "lop": 2, "mo": false, "ds": [], "svg": "<svg viewBox=\"0 0 200 130\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"gV2\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FFD66B\"/><stop offset=\"1\" stop-color=\"#FF9A62\"/></linearGradient></defs><rect width=\"200\" height=\"130\" rx=\"18\" fill=\"url(#gV2)\"/><circle cx=\"168\" cy=\"22\" r=\"30\" fill=\"#fff\" opacity=\".18\"/><circle cx=\"18\" cy=\"118\" r=\"34\" fill=\"#fff\" opacity=\".15\"/><path d=\"M30 30q35-14 68 4v72q-33-18-68-4z\" fill=\"#fff\"/><path d=\"M166 30q-35-14-68 4v72q33-18 68-4z\" fill=\"#fff\" opacity=\".88\"/><text x=\"64\" y=\"80\" font-size=\"34\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#FF7A45\" font-family=\"Georgia,serif\">A</text><text x=\"132\" y=\"80\" font-size=\"34\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#6C5CE7\" font-family=\"Georgia,serif\">ă</text><circle cx=\"118\" cy=\"106\" r=\"18\" fill=\"#fff\" stroke=\"#FF9A62\" stroke-width=\"2\"/><text x=\"118\" y=\"114\" font-size=\"21\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#FF9A62\" font-family=\"Arial\">2</text></svg>"}, {"ma": "toan1", "ten": "Toán 1", "lop": 1, "mo": false, "ds": [], "svg": "<svg viewBox=\"0 0 200 130\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"gT1\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FFB199\"/><stop offset=\"1\" stop-color=\"#FF7A6B\"/></linearGradient></defs><rect width=\"200\" height=\"130\" rx=\"18\" fill=\"url(#gT1)\"/><circle cx=\"168\" cy=\"22\" r=\"30\" fill=\"#fff\" opacity=\".18\"/><circle cx=\"18\" cy=\"118\" r=\"34\" fill=\"#fff\" opacity=\".15\"/><rect x=\"22\" y=\"26\" width=\"46\" height=\"46\" rx=\"10\" fill=\"#fff\" transform=\"rotate(-8 45 49)\"/><text x=\"45\" y=\"61\" font-size=\"32\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#FF7A45\" font-family=\"Arial\" transform=\"rotate(-8 45 49)\">+</text><rect x=\"80\" y=\"18\" width=\"46\" height=\"46\" rx=\"10\" fill=\"#fff\" transform=\"rotate(6 103 41)\"/><text x=\"103\" y=\"53\" font-size=\"32\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#6C5CE7\" font-family=\"Arial\" transform=\"rotate(6 103 41)\">=</text><rect x=\"136\" y=\"40\" width=\"46\" height=\"46\" rx=\"10\" fill=\"#fff\" transform=\"rotate(-5 159 63)\"/><text x=\"159\" y=\"75\" font-size=\"32\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#22B573\" font-family=\"Arial\" transform=\"rotate(-5 159 63)\">−</text><polygon points=\"40,118 62,82 84,118\" fill=\"#fff\" opacity=\".85\"/><circle cx=\"118\" cy=\"106\" r=\"18\" fill=\"#fff\" stroke=\"#FF7A6B\" stroke-width=\"2\"/><text x=\"118\" y=\"114\" font-size=\"21\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#FF7A6B\" font-family=\"Arial\">1</text></svg>"}, {"ma": "tiengviet1", "ten": "Tiếng Việt 1", "lop": 1, "mo": false, "ds": [], "svg": "<svg viewBox=\"0 0 200 130\" xmlns=\"http://www.w3.org/2000/svg\"><defs><linearGradient id=\"gV1\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#FFB199\"/><stop offset=\"1\" stop-color=\"#FF7A6B\"/></linearGradient></defs><rect width=\"200\" height=\"130\" rx=\"18\" fill=\"url(#gV1)\"/><circle cx=\"168\" cy=\"22\" r=\"30\" fill=\"#fff\" opacity=\".18\"/><circle cx=\"18\" cy=\"118\" r=\"34\" fill=\"#fff\" opacity=\".15\"/><path d=\"M30 30q35-14 68 4v72q-33-18-68-4z\" fill=\"#fff\"/><path d=\"M166 30q-35-14-68 4v72q33-18 68-4z\" fill=\"#fff\" opacity=\".88\"/><text x=\"64\" y=\"80\" font-size=\"34\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#FF7A45\" font-family=\"Georgia,serif\">A</text><text x=\"132\" y=\"80\" font-size=\"34\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#6C5CE7\" font-family=\"Georgia,serif\">ă</text><circle cx=\"118\" cy=\"106\" r=\"18\" fill=\"#fff\" stroke=\"#FF7A6B\" stroke-width=\"2\"/><text x=\"118\" y=\"114\" font-size=\"21\" font-weight=\"800\" text-anchor=\"middle\" fill=\"#FF7A6B\" font-family=\"Arial\">1</text></svg>"}];
+const KHO = 'nangtamtritue', API = 'https://script.google.com/macros/s/AKfycbxOG1XHLCiW6Mqfi6bKQ06yfKMbTnIcdVCR0vJscEXaR_Q1fwuoFTy-fpOyTD-TJjjJ/exec';
+const QL = '../quanly/' + KHO + '/';
+const PHUT_LAM = 40;
+const $ = s => document.querySelector(s);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const khongDau = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
+const b64d = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const b64u = u => { let s = ''; u = new Uint8Array(u); for (let i = 0; i < u.length; i++) s += String.fromCharCode(u[i]); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); };
+const KN = 'nttt_dn', KLS = 'nttt_link_v1', KQLY = 'ql_k_' + KHO;
+let KY = null, MA_QL = '', lech = 0, hInst = 0;
+const bay = () => Date.now() + lech;
+const p2 = n => (n < 10 ? '0' : '') + n;
+const gio = t => { const d = new Date(t); return p2(d.getHours()) + ':' + p2(d.getMinutes()) + ' ' + p2(d.getDate()) + '/' + p2(d.getMonth() + 1); };
+const hinh = m => m.svg.replace(/(id="|url\(#)(g[A-Za-z]+\d*)/g, '$1$2_' + (++hInst));
+function bao(t) { const b = document.createElement('div'); b.className = 'bao'; b.textContent = t; document.body.appendChild(b); setTimeout(() => b.remove(), 2400); }
 
-/* ---------- mở hộp bằng mật khẩu ---------- */
-async function moHop(mk){
-  const h=KHOA.hop;
-  const goc=await crypto.subtle.importKey('raw',new TextEncoder().encode(mk),'PBKDF2',false,['deriveKey']);
-  const aes=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64d(h.s),iterations:h.n,hash:'SHA-256'},goc,{name:'AES-GCM',length:256},false,['decrypt']);
-  const rs=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64d(h.iv)},aes,b64d(h.c));
+// ---------- mật khẩu khi bắt đầu (một lần cho cả trang, kể cả kết quả và báo cáo) ----------
+async function moHop(mk) {
+  const h = KHOA.hop;
+  const goc = await crypto.subtle.importKey('raw', new TextEncoder().encode(mk), 'PBKDF2', false, ['deriveKey']);
+  const aes = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: b64d(h.s), iterations: h.n, hash: 'SHA-256' }, goc, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+  const rs = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64d(h.iv) }, aes, b64d(h.c));
   return JSON.parse(new TextDecoder().decode(rs));
 }
-async function vao(bm){
-  BIMAT=bm;
-  KY=await crypto.subtle.importKey('jwk',bm.k,{name:'ECDSA',namedCurve:'P-256'},false,['sign']);
-  $('#dangNhap').classList.add('an'); $('#chinh').classList.remove('an');
-  gioMayChu(); veMon(); veLs();
+async function vao(bm) {
+  KY = await crypto.subtle.importKey('jwk', bm.k, { name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign']);
+  MA_QL = bm.ql || ''; KQ.k = MA_QL;
+  $('#cua').classList.add('an'); $('#chinh').classList.remove('an');
+  gioMayChu(); window.addEventListener('hashchange', dieuHuong); dieuHuong();
 }
-$('#fDn').onsubmit=async e=>{
-  e.preventDefault(); const mk=$('#mk').value.trim(); const nut=$('#nutDn');
-  if(!mk){ $('#loiDn').textContent='Thầy cô nhập mật khẩu nhé.'; return; }
-  nut.disabled=true; nut.textContent='Đang kiểm tra…'; $('#loiDn').textContent='';
-  try{ const bm=await moHop(mk);
-    try{ ($('#nhoMk').checked?localStorage:sessionStorage).setItem(KN,JSON.stringify(bm)); }catch(x){}
-    await vao(bm);
-  }catch(x){ $('#loiDn').textContent='Mật khẩu chưa đúng. Thầy cô thử lại nhé.'; }
-  nut.disabled=false; nut.textContent='Đăng nhập';
+async function gioMayChu() {
+  try { const r = await fetch(location.pathname + '?gio=' + Date.now(), { method: 'HEAD', cache: 'no-store' }); const d = Date.parse(r.headers.get('Date') || ''); if (d) lech = d - Date.now(); } catch (e) { }
+}
+$('#fDn').onsubmit = async e => {
+  e.preventDefault(); const mk = $('#mk').value.trim(), nut = $('#nutDn');
+  if (!mk) { $('#loiDn').textContent = 'Thầy cô nhập mật khẩu nhé.'; return; }
+  nut.disabled = true; nut.textContent = 'Đang kiểm tra…'; $('#loiDn').textContent = '';
+  let bm = null; try { bm = await moHop(mk); } catch (x) { $('#loiDn').textContent = 'Mật khẩu chưa đúng. Thầy cô thử lại nhé.'; }
+  if (bm) { try { ($('#nhoMk').checked ? localStorage : sessionStorage).setItem(KN, JSON.stringify(bm)); } catch (x) { } await vao(bm); }
+  nut.disabled = false; nut.textContent = 'Đăng nhập';
 };
-$('#thoat').onclick=()=>{ if(!confirm('Đăng xuất khỏi máy này?')) return;
-  try{ localStorage.removeItem(KN); sessionStorage.removeItem(KN); if(GV_QL) localStorage.removeItem('ql_k_'+GV_QL); }catch(e){} location.reload(); };
-(async()=>{ let s=null; try{ s=localStorage.getItem(KN)||sessionStorage.getItem(KN); }catch(e){}
-  if(s){ try{ await vao(JSON.parse(s)); return; }catch(e){ try{localStorage.removeItem(KN);sessionStorage.removeItem(KN);}catch(x){} } }
-  $('#mk').focus(); })();
+$('#dangXuat').onclick = () => { if (!confirm('Đăng xuất khỏi máy này?')) return; try { localStorage.removeItem(KN); sessionStorage.removeItem(KN); localStorage.removeItem(KQLY); } catch (e) { } location.reload(); };
 
-async function gioMayChu(){ try{ const r=await fetch(location.pathname+'?gio='+Date.now(),{method:'HEAD',cache:'no-store'});
-  const d=Date.parse(r.headers.get('Date')||''); if(d) lech=d-Date.now(); }catch(e){} }
-
-/* ---------- tab ---------- */
-document.querySelectorAll('#tab button[data-t]').forEach(b=>b.onclick=()=>{
-  document.querySelectorAll('#tab button[data-t]').forEach(x=>x.classList.toggle('chon',x===b));
-  ['phieu','dalay','baocao'].forEach(t=>$('#t-'+t).classList.toggle('an',t!==b.dataset.t));
-  if(b.dataset.t==='dalay') veLs(); if(b.dataset.t==='baocao') veBc(); window.scrollTo(0,0);
-});
-
-/* ---------- thời hạn ---------- */
-$('#hanChon').onchange=()=>$('#hanNhap').classList.toggle('an',$('#hanChon').value!=='0');
-function soPhut(){ const v=+$('#hanChon').value; if(v) return v; const n=Math.round(+$('#hanNhap').value); return Math.min(1440,Math.max(5,n||60)); }
-
-/* ---------- hình thẻ môn ---------- */
-const MAU={1:['#FF8A65','#FFD3C2'],2:['#4FC3F7','#CDEFFF'],3:['#81C784','#D8F2D9'],4:['#BA68C8','#F0D6F5'],5:['#FFB300','#FFE9A8']};
-function hinh(m){ const [a,b]=MAU[m.lop]||['#7C5CE0','#E6DDFF'], toan=m.ma.indexOf('toan')===0;
-  const g=toan
-   ?`<text x="40" y="92" font-size="54" font-weight="800" fill="#fff" font-family="Arial">${m.lop}+${m.lop}</text><circle cx="232" cy="60" r="26" fill="#fff" opacity=".9"/><rect x="200" y="96" width="46" height="46" rx="8" fill="#fff" opacity=".75"/><path d="M262 140 l22 -40 l22 40z" fill="#fff" opacity=".85"/>`
-   :`<rect x="196" y="34" width="96" height="112" rx="10" fill="#fff" opacity=".92"/><path d="M244 40v100" stroke="${a}" stroke-width="4"/><path d="M206 60h28M206 78h28M206 96h28M254 60h28M254 78h28M254 96h28" stroke="${b}" stroke-width="6" stroke-linecap="round"/><text x="36" y="104" font-size="64" font-weight="800" fill="#fff" font-family="Georgia,serif">Aa</text>`;
-  return `<svg viewBox="0 0 320 170" aria-hidden="true"><defs><linearGradient id="g${m.ma}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="320" height="170" fill="url(#g${m.ma})"/><circle cx="300" cy="10" r="56" fill="#fff" opacity=".18"/><circle cx="20" cy="165" r="44" fill="#fff" opacity=".15"/>${g}<text x="36" y="144" font-size="20" font-weight="800" fill="#fff" opacity=".95" font-family="Arial">LỚP ${m.lop}</text></svg>`; }
-
-/* ---------- chọn môn ---------- */
-let MON_CHON=null;
-function veMon(){ MON_CHON=null; $('#vDs').classList.add('an'); $('#vMon').classList.remove('an');
-  $('#tdPhieu').textContent='Chọn môn'; $('#pPhieu').textContent='Bấm vào môn để xem danh sách phiếu. Môn mờ là môn sắp mở.';
-  const lop=[...new Set(MON.map(m=>m.lop))].sort((a,b)=>b-a); let h='';
-  lop.forEach(l=>{ h+=`<div class="lop-tt">LỚP ${l}</div>`;
-    MON.filter(m=>m.lop===l).forEach(m=>{ const so=m.mo?m.ds.filter(x=>x.k==='bai'||x.k==='de').length:0;
-      h+=m.mo?`<button class="mon" data-ma="${m.ma}">${hinh(m)}<span class="moi">ĐÃ MỞ</span><div class="mt"><b>${esc(m.ten)}</b><span>${so} phiếu · 40 phút / phiếu</span></div></button>`
-             :`<div class="mon khoa" aria-label="${esc(m.ten)} – sắp mở">${hinh(m)}<div class="mt"><b>${esc(m.ten)}</b><span>Đang chuẩn bị</span></div><div class="kh"><i>🔒 Sắp mở</i></div></div>`; }); });
-  $('#vMon').innerHTML=h;
-  document.querySelectorAll('.mon[data-ma]').forEach(b=>b.onclick=()=>veDs(MON.find(m=>m.ma===b.dataset.ma)));
+// ---------- link có thời hạn ----------
+let hanChon = '60', hanNhap = 60;
+const soPhut = () => +hanChon || Math.min(1440, Math.max(5, Math.round(+hanNhap) || 60));
+const khungHan = () => `<div class="han"><b>⏳ Thời hạn link:</b><select id="hanChon" aria-label="Thời hạn link">${[[30, '30 phút'], [45, '45 phút'], [60, '60 phút'], [90, '90 phút'], [120, '2 giờ'], [180, '3 giờ'], [0, 'Tự nhập…']].map(x => `<option value="${x[0]}"${String(x[0]) === hanChon ? ' selected' : ''}>${x[1]}</option>`).join('')}</select>
+  <input id="hanNhap" type="number" min="5" max="1440" value="${hanNhap}" aria-label="Số phút"${hanChon === '0' ? '' : ' class="an"'}><span class="ghi">Quá hạn thì không mở được link. Mỗi phiếu làm trong ${PHUT_LAM} phút, hết giờ tự nộp.</span></div>`;
+function ganHan() { $('#hanChon').onchange = e => { hanChon = e.target.value; $('#hanNhap').classList.toggle('an', hanChon !== '0'); }; $('#hanNhap').oninput = e => { hanNhap = e.target.value; }; }
+async function taoLink(x, phut) {   /* k=<phút hết hạn, cơ số 36>.<chữ ký trên "mã bài|phút"> – phiếu tự kiểm */
+  const m = Math.ceil((bay() + phut * 60000) / 60000), p = m.toString(36);
+  const sig = await crypto.subtle.sign({ name: 'ECDSA', hash: 'SHA-256' }, KY, new TextEncoder().encode(x.lid + '|' + p));
+  return { url: new URL(x.s + '/', location.href.split('#')[0].split('?')[0]).href + '?k=' + p + '.' + b64u(sig), het: m * 60000 };
 }
-$('#veMon').onclick=veMon;
-function khongDau(s){ return String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase(); }
-function veDs(m){ MON_CHON=m; $('#vMon').classList.add('an'); $('#vDs').classList.remove('an'); $('#tim').value='';
-  $('#tdPhieu').textContent=m.ten; $('#pPhieu').textContent='Bấm "Lấy link" – link tự chép để gửi học sinh (Zalo, Messenger…). Mỗi phiếu làm trong 40 phút, hết giờ tự nộp.';
-  locDs(); window.scrollTo(0,0); }
-$('#tim').oninput=()=>locDs();
-function locDs(){ const m=MON_CHON; if(!m) return; const q=khongDau($('#tim').value.trim());
-  let h='', khoi='', on='', dem=0;
-  m.ds.forEach(x=>{ if(x.k==='khoi'){ khoi=x.t; on=''; return; } if(x.k==='on'){ on=x.t; return; }
-    const ten=x.k==='bai'?`Bài ${x.so}. ${x.t}`:`Đề ôn luyện ${x.t}`;
-    if(q&&khongDau(ten+' '+khoi+' '+on).indexOf(q)<0) return;
-    if(khoi){ h+=`<div class="khoi">${esc(khoi)}</div>`; khoi=''; }
-    if(on&&x.k==='de'){ h+=`<div class="on">📝 ${esc(on)}</div>`; on=''; }
-    dem++;
-    h+=`<div class="dong ${x.k}"><div class="so">${x.k==='bai'?x.so:'Đ'+x.so}</div><div class="tt"><b>${esc(ten)}</b><small>${x.k==='bai'?'18 câu':'22 câu'} · 40 phút</small></div>
-      <div class="nuts"><button class="nut nho2" data-s="${x.s}">📋 Lấy link</button></div></div>`; });
-  $('#ds').innerHTML=h||'<div class="trong">Không thấy phiếu phù hợp.</div>';
-  document.querySelectorAll('#ds button[data-s]').forEach(b=>b.onclick=()=>layLink(m,m.ds.find(x=>x.s===b.dataset.s)));
+async function chep(t) {
+  try { await navigator.clipboard.writeText(t); return true; }
+  catch (e) { const a = document.createElement('textarea'); a.value = t; a.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(a); a.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (x) { } a.remove(); return ok; }
+}
+const docLs = () => { try { return JSON.parse(localStorage.getItem(KLS) || '[]'); } catch (e) { return []; } };
+const ghiLs = a => { try { localStorage.setItem(KLS, JSON.stringify(a)); } catch (e) { } };
+async function layLink(m, x) {
+  const phut = soPhut(), r = await taoLink(x, phut);
+  const ls = docLs(); ls.unshift({ m: m.ten, t: x.ten, u: r.url, h: r.het, c: bay() }); ghiLs(ls.slice(0, 300));
+  const tin = `${m.ten} – ${x.ten}\nThời gian làm bài: ${PHUT_LAM} phút. Link mở được đến ${gio(r.het)}.\n${r.url}`;
+  const ok = await chep(r.url);
+  const n = document.createElement('div'); n.className = 'mo-hop';
+  n.innerHTML = `<div class="hop" role="dialog" aria-modal="true"><h3>${esc(x.ten)}</h3><p style="margin:0">Link mở được <b>${phut} phút</b>, đến <span class="con">${gio(r.het)}</span>.</p><div class="lk">${esc(r.url)}</div>
+    <p class="con" id="okC" style="color:#16856B">${ok ? '✓ Đã sao chép link' : ''}</p>
+    <div class="nut-nhom"><button class="nut chinh" id="cLk">Sao chép link</button><button class="nut" id="cTin">Sao chép kèm lời nhắn</button><button class="nut" id="dong">Đóng</button></div></div>`;
+  document.body.appendChild(n);
+  const kq = (o, t) => { $('#okC').textContent = o ? t : 'Chưa sao chép được – thầy cô bôi đen link để chép'; };
+  n.onclick = async e => { if (e.target === n || e.target.id === 'dong') n.remove(); else if (e.target.id === 'cLk') kq(await chep(r.url), '✓ Đã sao chép link'); else if (e.target.id === 'cTin') kq(await chep(tin), '✓ Đã sao chép kèm lời nhắn'); };
+}
+async function moThu(x) { const w = window.open('', '_blank'); const r = await taoLink(x, soPhut()); if (w) w.location = r.url; else location.href = r.url; }
+
+// ---------- chọn môn ----------
+function veTrangChu() {
+  const mo = MON.filter(m => m.mo), sap = MON.filter(m => !m.mo);
+  $('#noiDung').innerHTML = `<section class="the-gv"><img class="anh-gv" src="avatar.jpg" alt="Trung tâm Nâng Tầm Trí Tuệ">
+    <div class="tt-gv"><b>TRUNG TÂM NÂNG TẦM TRÍ TUỆ</b><span>0969 572 466 · 0865 039 698</span><span>Số 8 Đường Cảnh Sát, Lương Châu &amp; Sân bóng Dược Hạ – Sóc Sơn, Hà Nội</span></div>
+    <p class="ghi-gv">Chọn môn, đặt thời hạn rồi bấm <b>Lấy link</b> để gửi học sinh. Điểm tự về mục Kết quả.</p></section>
+    <h2 class="cap"><img class="ic" src="icon/sach.png" alt=""> Bộ phiếu của trung tâm <span>${mo.length} bộ</span></h2>
+    <div class="luoi">${mo.map(m => `<a class="mon" href="#mon/${m.ma}"><div class="hinh">${hinh(m)}</div><b>${esc(m.ten)}</b><small><span class="nhan n-mo"><img class="ic" src="icon/bai.png" alt=""> ${m.nbai} bài học</span><span class="nhan n-mo"><img class="ic" src="icon/de.png" alt=""> ${m.nde} đề ôn luyện</span></small></a>`).join('')}</div>
+    ${sap.length ? `<h2 class="cap"><img class="ic" src="icon/khoa.png" alt=""> Sắp mở</h2><div class="luoi">${sap.map(m => `<div class="mon sap"><div class="hinh">${hinh(m)}</div><b>${esc(m.ten)}</b><small><span class="nhan n-khoa">Đang chuẩn bị</span></small></div>`).join('')}</div>` : ''}`;
+}
+let tuKhoa = '';
+function veMon(ma) {
+  const m = MON.find(x => x.ma === ma && x.mo);
+  if (!m) { location.hash = ''; return; }
+  $('#noiDung').innerHTML = `<a class="lui" href="#">← Bộ phiếu của trung tâm</a>
+    <section class="dau-mon"><div class="hinh">${hinh(m)}</div><div><h1>${esc(m.ten)}</h1><p>${m.nbai} bài học + ${m.nde} đề ôn luyện. Bấm <b>Lấy link</b> để gửi học sinh, <b>Mở</b> để xem thử.</p></div></section>
+    ${khungHan()}
+    <div class="thanh-cong-cu"><input class="tim-kiem" id="tk" placeholder="Tìm bài, đề…" value="${esc(tuKhoa)}"></div><div class="ds" id="dsPhieu"></div>`;
+  ganHan();
+  const ve = () => {
+    const k = khongDau(tuKhoa).trim(); let html = '';
+    m.ds.forEach(it => {
+      if (it.k === 'khoi') { if (!k) html += `<div class="khoi">${esc(it.t)}</div>`; return; }
+      if (it.k === 'on') { if (!k) html += `<div class="on"><img class="ic" src="icon/de.png" alt=""> ${esc(it.t)}</div>`; return; }
+      if (k && !khongDau(it.ten).includes(k)) return;
+      const de = it.k === 'de';
+      html += `<div class="dong mo${de ? ' de' : ''}"><span class="so">${de ? 'Đ' : it.so}</span><span class="ten"><b>${esc(it.ten)}</b><small>${de ? '22 câu' : '18 câu'} · ${PHUT_LAM} phút</small></span>
+        <span class="nut-nhom"><button class="nut" data-mo="${it.s}"><img class="ic" src="icon/mo_phieu.png" alt=""> Mở</button><button class="nut chinh" data-lay="${it.s}"><img class="ic" src="icon/chep.png" alt=""> Lấy link</button></span></div>`;
+    });
+    $('#dsPhieu').innerHTML = html || '<p class="cho">Không có phiếu phù hợp.</p>';
+  };
+  $('#tk').oninput = e => { tuKhoa = e.target.value; ve(); };
+  ve();
+  $('#noiDung').onclick = e => { const b = e.target.closest('[data-lay],[data-mo]'); if (!b) return; const x = m.ds.find(i => i.s === (b.dataset.lay || b.dataset.mo)); b.dataset.lay ? layLink(m, x) : moThu(x); };
 }
 
-/* ---------- tạo link có hạn ---------- */
-async function taoLink(x,phut){
-  /* link gọn: k=<phút hết hạn (cơ số 36)>.<chữ ký ECDSA trên "mã bài|phút">; mã bài trang tự biết nên không ghi vào link */
-  const m=Math.ceil((bay()+phut*60000)/60000), p=m.toString(36);
-  const sig=await crypto.subtle.sign({name:'ECDSA',hash:'SHA-256'},KY,new TextEncoder().encode(x.lid+'|'+p));
-  return {url:new URL(x.s+'/',location.href.split('#')[0].split('?')[0]).href+'?k='+p+'.'+b64u(sig), het:m*60000};
+// ---------- link đã tạo ----------
+function veLink() {
+  const a = docLs(), now = bay();
+  $('#noiDung').innerHTML = `<div style="display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap"><div><h1 style="margin:0;font-size:26px"><img class="ic" src="icon/chep.png" alt=""> Link đã tạo trên máy này</h1><div class="ghi">Em nào bắt đầu trước lúc hết hạn vẫn được làm tiếp đến hết ${PHUT_LAM} phút.</div></div>${a.length ? '<button class="nut" id="xoaLs">Xoá danh sách</button>' : ''}</div>
+    <div class="ds" style="margin-top:14px">${a.length ? a.map((x, i) => { const c = x.h - now; return `<div class="dong${c > 0 ? ' mo' : ''}"><span class="ten"><b>${esc(x.m)} – ${esc(x.t)}</b><small>Tạo ${gio(x.c)} · hết hạn ${gio(x.h)} · ${c > 0 ? `<span class="con">còn ${Math.ceil(c / 60000)} phút</span>` : '<span class="het">đã hết hạn</span>'}</small></span>${c > 0 ? `<button class="nut" data-i="${i}">Sao chép</button>` : ''}</div>`; }).join('') : '<p class="cho">Chưa tạo link nào trên máy này.</p>'}</div>`;
+  $('#noiDung').onclick = async e => {
+    if (e.target.id === 'xoaLs') { if (confirm('Xoá danh sách này? Link đã gửi vẫn dùng được đến khi hết hạn.')) { ghiLs([]); veLink(); } return; }
+    const b = e.target.closest('[data-i]'); if (b) bao(await chep(a[+b.dataset.i].u) ? '✅ Đã sao chép link' : 'Chưa sao chép được');
+  };
 }
-async function chep(t){ try{ await navigator.clipboard.writeText(t); return true; }catch(e){
-  const a=document.createElement('textarea'); a.value=t; a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
-  let ok=false; try{ ok=document.execCommand('copy'); }catch(x){} a.remove(); return ok; } }
-async function layLink(m,x){
-  const phut=soPhut(); const r=await taoLink(x,phut);
-  const ten=(x.k==='bai'?`Bài ${x.so}. ${x.t}`:`Đề ôn luyện ${x.t}`);
-  const ls=docLs(); ls.unshift({m:m.ten,t:ten,u:r.url,h:r.het,c:bay()}); ghiLs(ls.slice(0,300));
-  const tin=`${m.ten} – ${ten}\nThời gian làm bài: 40 phút. Link mở được đến ${gio(r.het)}.\n${r.url}`;
-  const ok=await chep(r.url);
-  hop(`<h3>${esc(m.ten)} – ${esc(ten)}</h3><div>Link mở được trong <b>${phut} phút</b>, đến <span class="hh">${gio(r.het)}</span>. Mỗi em làm trong 40 phút, hết giờ bài tự nộp.</div>
-    <div class="lk" id="lkU">${esc(r.url)}</div>
-    <div class="hang"><span class="ok-chep" id="okC">${ok?'✓ Đã chép link':''}</span>
-     <button class="nut phu2 nho2" id="cTin">Chép kèm lời nhắn</button><a class="nut phu2 nho2" href="${esc(r.url)}" target="_blank" rel="noopener">Mở thử</a><button class="nut nho2" id="cLk">Chép link</button><button class="nut phu2 nho2" id="dong">Đóng</button></div>`);
-  $('#cLk').onclick=async()=>{ $('#okC').textContent=(await chep(r.url))?'✓ Đã chép link':'Chưa chép được – thầy cô bôi đen link để chép'; };
-  $('#cTin').onclick=async()=>{ $('#okC').textContent=(await chep(tin))?'✓ Đã chép kèm lời nhắn':'Chưa chép được'; };
-}
-function hop(h){ const n=document.createElement('div'); n.className='mo-nen'; n.innerHTML=`<div class="hop" role="dialog" aria-modal="true">${h}</div>`;
-  document.body.appendChild(n); n.onclick=e=>{ if(e.target===n||e.target.id==='dong') n.remove(); }; }
+setInterval(() => { if (KY && location.hash === '#link') veLink(); }, 30000);
 
-/* ---------- link đã tạo ---------- */
-function docLs(){ try{ return JSON.parse(localStorage.getItem(KLS)||'[]'); }catch(e){ return []; } }
-function ghiLs(a){ try{ localStorage.setItem(KLS,JSON.stringify(a)); }catch(e){} }
-function veLs(){ const a=docLs(); if(!a.length){ $('#ls').innerHTML='<div class="trong">Chưa tạo link nào trên máy này.</div>'; return; }
-  const now=bay();
-  $('#ls').innerHTML=`<table class="ls"><tr><th>Phiếu</th><th>Tạo lúc</th><th>Hết hạn</th><th></th></tr>${a.map((x,i)=>{ const c=x.h-now;
-    return `<tr><td><b>${esc(x.t)}</b><br><small>${esc(x.m)}</small></td><td>${gio(x.c)}</td><td>${c>0?`<span class="con">Còn ${Math.ceil(c/60000)} phút</span>`:'<span class="het">Đã hết hạn</span>'}<br><small>${gio(x.h)}</small></td>
-     <td>${c>0?`<button class="nut phu2 nho2" data-i="${i}">Chép</button>`:''}</td></tr>`; }).join('')}</table>`;
-  document.querySelectorAll('#ls button[data-i]').forEach(b=>b.onclick=async()=>{ const ok=await chep(a[+b.dataset.i].u); b.textContent=ok?'✓ Đã chép':'Lỗi'; setTimeout(()=>b.textContent='Chép',1500); });
+// ---------- kết quả (mã báo cáo lấy từ hộp đã mở lúc đăng nhập, không hỏi lại) ----------
+const KQ = { k: '', bo: null, data: {}, tab: 'Tổng hợp', loc: '', xem: 200, dsBo: null };
+async function api(p) {
+  const u = new URL(API); Object.keys(p).forEach(x => u.searchParams.set(x, p[x]));
+  const r = await fetch(u.toString(), { redirect: 'follow' });
+  if (!r.ok) throw new Error('Mạng lỗi (' + r.status + ')');
+  return r.json();
 }
-setInterval(()=>{ if(!$('#t-dalay').classList.contains('an')) veLs(); },30000);
-$('#xoaLs').onclick=()=>{ if(confirm('Xoá danh sách link đã tạo trên máy này? (Link đã gửi vẫn dùng được đến khi hết hạn.)')){ ghiLs([]); veLs(); } };
+async function vaoKetQua(tab) {
+  $('#noiDung').innerHTML = '<div class="cho"><div class="vong"></div>Đang mở kết quả…</div>';
+  try {
+    const j = await api({ act: 'vao', gv: KHO, k: KQ.k });
+    if (!j.ok) throw new Error(j.loi || 'Không mở được kết quả.');
+    KQ.dsBo = j.bo; KQ.bo = j.bo.length ? j.bo[0].ma : null;
+    if (/^#ketqua/.test(location.hash)) veKetQua(tab);
+  } catch (e) {
+    if (!/^#ketqua/.test(location.hash)) return;
+    $('#noiDung').innerHTML = '<div class="cho">⚠️ ' + esc(e.message) + '<br><br><button class="nut chinh" id="thuLai">Thử lại</button></div>'; $('#thuLai').onclick = () => vaoKetQua(tab);
+  }
+}
+function tenTab(L) { return L.ten ? L.ten.replace(/^Toán \d+ – /, '').replace(/^Đề ôn luyện /, 'Đề ').split('.')[0] : L.tab; }
+async function veKetQua(tab, moi) {
+  if (tab) KQ.tab = tab;
+  if (!KQ.bo) { $('#noiDung').innerHTML = '<div class="cho">Chưa có bộ phiếu nào gắn với mã này.</div>'; return; }
+  $('#noiDung').innerHTML = `
+    <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:space-between">
+      <div><h1 style="margin:0;font-size:26px"><img class="ic" src="icon/kq.png" alt=""> Kết quả học sinh</h1><div class="ghi">Mỗi tab là một trang của file báo cáo (chỉ xem). Học sinh nộp bài → kết quả tự về đây.</div></div>
+      ${KQ.dsBo.length > 1 ? `<div class="seg" id="seg">${KQ.dsBo.map(b => `<button data-b="${esc(b.ma)}" class="${b.ma === KQ.bo ? 'on' : ''}">${esc(b.mon)}</button>`).join('')}</div>` : ''}
+    </div>
+    <div class="tabs" id="tabs"></div>
+    <div class="thanh-cong-cu"><input class="tim-kiem" id="tkKq" placeholder="Lọc theo tên, lớp, bài…" value="${esc(KQ.loc)}"><button class="nut" id="lamMoi"><img class="ic" src="icon/moi.png" alt=""> Làm mới</button><span class="ghi" id="ghiKq"></span>
+      <a class="nut" href="#baocao" style="margin-left:auto"><img class="ic" src="icon/bc.png" alt=""> Báo cáo chi tiết</a></div>
+    <div class="khung-bang" id="bang"><div class="cho"><div class="vong"></div>Đang đọc file báo cáo…</div></div>
+`;
+  const sg = $('#seg'); if (sg) sg.onclick = e => { const b = e.target.closest('button'); if (b) { KQ.bo = b.dataset.b; KQ.tab = 'Tổng hợp'; veKetQua(); } };
+  $('#tkKq').oninput = e => { KQ.loc = e.target.value; KQ.xem = 200; veBang(); };
+  $('#lamMoi').onclick = () => veKetQua(KQ.tab, true);
+  try {
+    if (moi || !KQ.data[KQ.bo]) {
+      const j = await api({ act: 'bo', gv: KHO, k: KQ.k, bo: KQ.bo, moi: moi ? 1 : 0 });
+      if (!j.ok) throw new Error(j.loi || 'Không đọc được file báo cáo.');
+      KQ.data[KQ.bo] = j;
+    }
+    veTabs();
+  } catch (e) { $('#bang').innerHTML = '<div class="cho">⚠️ ' + esc(e.message) + '<br>Thử bấm "Làm mới".</div>'; }
+}
+function baiCua(d) {
+  return d.bai.map((b, i) => ({ tab: b[0], ten: b[1], stt: b[4], n: b[5], i: i })).sort((a, b) => a.stt - b.stt || a.i - b.i);
+}
+function veTabs() {
+  const d = KQ.data[KQ.bo], ds = baiCua(d), coLuot = new Set(d.luot.map(r => r[3]));
+  const tabs = [{ tab: 'Tổng hợp', ten: 'Tổng hợp' }].concat(ds.filter(b => coLuot.has(b.tab)));
+  if (!tabs.some(t => t.tab === KQ.tab)) KQ.tab = 'Tổng hợp';
+  $('#tabs').innerHTML = tabs.map(t => `<button data-t="${esc(t.tab)}" class="${t.tab === KQ.tab ? 'on' : ''}${t.tab === 'Tổng hợp' ? ' chinh' : ''}">${t.tab === 'Tổng hợp' ? '<img class="ic" src="icon/sach.png" alt=""> Tổng hợp' : esc(tenTab(t))}</button>`).join('')
+    + (tabs.length === 1 ? '<span class="ghi" style="align-self:center">Mỗi bài có học sinh làm sẽ có thêm 1 tab.</span>' : '');
+  $('#tabs').onclick = e => { const b = e.target.closest('button'); if (!b) return; KQ.tab = b.dataset.t; KQ.xem = 200; history.replaceState(null, '', '#ketqua/' + encodeURIComponent(KQ.tab)); veTabs(); };
+  veBang();
+}
+const ngayGio = s => { const m = String(s).match(/^(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d)/); return m ? `${m[3]}/${m[2]}/${m[1]} ${m[4]}:${m[5]}` : s; };
+const phut = g => { g = +g || 0; return g ? Math.floor(g / 60) + ' phút ' + String(g % 60).padStart(2, '0') + ' giây' : ''; };
+const diem = x => String(Math.round((+x || 0) * 100) / 100).replace('.', ',');
+function veBang() {
+  const d = KQ.data[KQ.bo]; if (!d) return;
+  const ten = {}; d.bai.forEach(b => ten[b[0]] = b[1] || b[0]);
+  let luot = d.luot.slice().sort((a, b) => String(b[0]).localeCompare(String(a[0])));
+  let head, rows;
+  if (KQ.tab === 'Tổng hợp') {
+    head = ['Thời gian', 'Lớp', 'Họ và tên', 'Bài', 'Điểm', 'Đúng / Tổng', 'Thời gian làm', 'Trạng thái', 'Lần'];
+    rows = luot.map(r => [ngayGio(r[0]), r[1], r[2], ten[r[3]] || r[3], diem(r[4]), r[5] + ' / ' + r[7], phut(r[8]), r[9] ? 'Đã nộp' : 'Đang làm', r[12]]);
+  } else {
+    luot = luot.filter(r => r[3] === KQ.tab);
+    const L = baiCua(d).find(b => b.tab === KQ.tab) || {}; const n = L.n || Math.max(0, ...luot.map(r => String(r[16] || '').length));
+    head = ['Thời gian', 'Lớp', 'Họ và tên', 'Điểm', 'Đúng / Tổng', 'Trạng thái'].concat(Array.from({ length: n }, (_, i) => 'C' + (i + 1)));
+    rows = luot.map(r => [ngayGio(r[0]), r[1], r[2], diem(r[4]), r[5] + ' / ' + r[7], r[9] ? 'Đã nộp' : 'Đang làm']
+      .concat(Array.from({ length: n }, (_, i) => ({ '1': 'Đ', '2': 'Đ2', '0': 'S' }[String(r[16] || '')[i]] || '–'))));
+  }
+  const k = khongDau(KQ.loc).trim();
+  const loc = k ? rows.filter(r => khongDau(r.join(' ')).includes(k)) : rows;
+  const hien = loc.slice(0, KQ.xem);
+  $('#ghiKq').textContent = (k ? loc.length + '/' : '') + rows.length + ' lượt' + (d.luc ? ' · đọc lúc ' + ngayGio(d.luc) : '');
+  if (!rows.length) { $('#bang').innerHTML = '<div class="cho">Chưa có học sinh làm bài. Gửi link phiếu cho học sinh – kết quả sẽ hiện ở đây.</div>'; return; }
+  const o = v => { const t = String(v).trim(); return t === 'Đ' ? '<td class="d1">Đ</td>' : t === 'Đ2' ? '<td class="d2">Đ2</td>' : t === 'S' ? '<td class="d0">S</td>' : `<td${t.length > 60 ? ' class="dai"' : ''}>${esc(t)}</td>`; };
+  $('#bang').innerHTML = `<table class="bang"><thead><tr><th>#</th>${head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${hien.map((r, i) => `<tr><td class="so-dong">${i + 1}</td>${r.map(o).join('')}</tr>`).join('')}</tbody></table>`
+    + (loc.length > hien.length ? `<div class="cho"><button class="nut" id="xemThem">Xem thêm ${Math.min(200, loc.length - hien.length)} dòng (còn ${loc.length - hien.length})</button></div>` : '');
+  const x = $('#xemThem'); if (x) x.onclick = () => { KQ.xem += 200; veBang(); };
+}
 
-/* ---------- báo cáo ---------- */
-let daBc=false;
-function veBc(){ $('#moBc').href=QUAN_LY;
-  if(!GV_QL||!BIMAT||!BIMAT.ql){ $('#bc').innerHTML='<div class="trong">Trang báo cáo đang được cài đặt. Thầy cô quay lại sau nhé.</div>'; return; }
-  if(daBc) return; daBc=true;
-  try{ localStorage.setItem('ql_k_'+GV_QL,BIMAT.ql); }catch(e){}
-  $('#bc').innerHTML=`<iframe src="${esc(QUAN_LY)}" title="Báo cáo kết quả"></iframe>`; }
+
+// ---------- báo cáo chi tiết ----------
+function veBaoCao() {
+  $('#noiDung').innerHTML = `<section class="bc"><div><h1><img class="ic" src="icon/bc.png" alt=""> Báo cáo chi tiết</h1>
+    <p class="ghi" style="font-size:15px">Trang quản lý kết quả của trung tâm (mở thẳng, không cần nhập mã).</p>
+    <ul><li>Tổng quan, kết quả từng lượt, báo cáo theo lớp, theo học sinh</li><li>Câu hỏi học sinh hay sai, nhận xét tự động</li><li>Danh sách lớp, giao bài, xuất PDF · Word · Excel</li></ul>
+    <a class="nut chinh" style="padding:12px 20px;font-size:16px" href="${QL}#k=${encodeURIComponent(MA_QL)}" target="_blank" rel="noopener"><img class="ic" src="icon/bc.png" alt=""> Mở báo cáo chi tiết</a></div>
+    <div class="anh"><div><span><img class="ic" src="icon/kq.png" alt=""> Tổng quan</span><span>✔</span></div><div><span>🏫 Theo lớp</span><span>✔</span></div><div><span>👦 Theo học sinh</span><span>✔</span></div><div><span>❓ Câu hay sai</span><span>✔</span></div><div><span>⬇ PDF · Word · Excel</span><span>✔</span></div></div></section>`;
+}
+function dieuHuong() {
+  const h = decodeURIComponent(location.hash.replace(/^#/, '')).split('/');
+  const v = ['link', 'ketqua', 'baocao'].includes(h[0]) ? h[0] : 'phieu';
+  document.querySelectorAll('.dh a').forEach(a => a.classList.toggle('on', a.dataset.v === v));
+  $('#noiDung').onclick = null;
+  if (h[0] === 'mon') veMon(h[1]);
+  else if (v === 'link') veLink();
+  else if (v === 'ketqua') { const t = h.slice(1).join('/') || null; KQ.dsBo ? veKetQua(t) : vaoKetQua(t); }
+  else if (v === 'baocao') veBaoCao();
+  else veTrangChu();
+  window.scrollTo(0, 0);
+}
+(async () => {
+  let s = null; try { s = localStorage.getItem(KN) || sessionStorage.getItem(KN); } catch (e) { }
+  if (s) { try { await vao(JSON.parse(s)); return; } catch (e) { try { localStorage.removeItem(KN); sessionStorage.removeItem(KN); } catch (x) { } } }
+  $('#mk').focus();
 })();
 </script>
-</body></html>
+</body>
+</html>
