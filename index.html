@@ -209,7 +209,7 @@ a.mon.sap{text-decoration:none;color:inherit}
 </head>
 <body>
 <section class="cua" id="cua"><div>
-  <section class="the-gv"><img class="anh-gv" src="avatar.jpg" alt="Logo Trung tâm Nâng Tầm Trí Tuệ"><div class="tt-gv"><small>TRUNG TÂM HỆ THỐNG ĐÀO TẠO VÀ PHÁT TRIỂN GIÁO DỤC</small><b>NÂNG TẦM TRÍ TUỆ</b><span>096 956 2466 · 092 969 8586</span><span>CS1: Số 8 Đường Cảnh Sát, Lương Châu, Sóc Sơn, Hà Nội</span><span>CS2: Ngõ 79 Dược Hạ, Sóc Sơn, Hà Nội</span></div></section>
+  <section class="the-gv"><img class="anh-gv" src="avatar.jpg" alt="Logo Trung tâm Nâng Tầm Trí Tuệ"><div class="tt-gv"><b>TRUNG TÂM NÂNG TẦM TRÍ TUỆ</b><span>0969 572 466 · 0865 039 698</span><span>Số 8 Đường Cảnh Sát, Lương Châu &amp; Sân bóng Dược Hạ – Sóc Sơn, Hà Nội</span></div></section>
   <form class="dang-nhap" id="fDn"><img src="icon/khoa.png" alt="" style="width:60px;height:60px"><h2>Phiếu bài tập Online</h2>
     <p>Thầy cô nhập mật khẩu của trung tâm để lấy link phiếu và xem kết quả.</p>
     <input id="mk" type="password" autocomplete="current-password" placeholder="Mật khẩu" aria-label="Mật khẩu">
@@ -229,7 +229,7 @@ a.mon.sap{text-decoration:none;color:inherit}
   <button class="dx" id="dangXuat">Đăng xuất</button>
 </div></header>
 <main id="noiDung"></main>
-<div class="chan">Phiếu bài tập Online · Trung tâm Nâng Tầm Trí Tuệ · 096 956 2466 · 092 969 8586</div>
+<div class="chan">Phiếu bài tập Online · Trung tâm Nâng Tầm Trí Tuệ · 0969 572 466 – 0865 039 698</div>
 </div>
 <script>
 'use strict';
@@ -314,7 +314,7 @@ async function moThu(x) { const w = window.open('', '_blank'); const r = await t
 function veTrangChu() {
   const mo = MON.filter(m => m.mo), sap = MON.filter(m => !m.mo);
   $('#noiDung').innerHTML = `<section class="the-gv"><img class="anh-gv" src="avatar.jpg" alt="Trung tâm Nâng Tầm Trí Tuệ">
-    <div class="tt-gv"><small>TRUNG TÂM HỆ THỐNG ĐÀO TẠO VÀ PHÁT TRIỂN GIÁO DỤC</small><b>NÂNG TẦM TRÍ TUỆ</b><span>096 956 2466 · 092 969 8586</span><span>CS1: Số 8 Đường Cảnh Sát, Lương Châu, Sóc Sơn, Hà Nội</span><span>CS2: Ngõ 79 Dược Hạ, Sóc Sơn, Hà Nội</span></div>
+    <div class="tt-gv"><b>TRUNG TÂM NÂNG TẦM TRÍ TUỆ</b><span>0969 572 466 · 0865 039 698</span><span>Số 8 Đường Cảnh Sát, Lương Châu &amp; Sân bóng Dược Hạ – Sóc Sơn, Hà Nội</span></div>
     <p class="ghi-gv">Chọn môn, đặt thời hạn rồi bấm <b>Lấy link</b> để gửi học sinh. Điểm tự về mục Kết quả.</p></section>
     <h2 class="cap"><img class="ic" src="icon/sach.png" alt=""> Bộ phiếu của trung tâm <span>${mo.length} bộ</span></h2>
     <div class="luoi">${mo.map(m => `<a class="mon" href="#mon/${m.ma}"><div class="hinh">${hinh(m)}</div><b>${esc(m.ten)}</b><small><span class="nhan n-mo"><img class="ic" src="icon/bai.png" alt=""> ${m.nbai} bài học</span><span class="nhan n-mo"><img class="ic" src="icon/de.png" alt=""> ${m.nde} đề ôn luyện</span></small></a>`).join('')}</div>
