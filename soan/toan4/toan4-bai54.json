@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Có 5 cái bánh như nhau chia đều cho 8 bạn. Cô chia mỗi cái bánh thành 8 phần bằng nhau. Điền số thích hợp:",
+  "template": "a) Có tất cả ___ phần bánh nhỏ.\nb) Mỗi bạn được ___ phần bánh nhỏ, tức là ⟦f:5|8⟧ cái bánh.",
+  "boxes": 2,
+  "answer": [
+   "40",
+   "5"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính tổng số phần bánh nhỏ rồi chia đều cho 8 bạn.",
+  "feedback_full": "Tổng số phần: 8 × 5 = 40 (phần). Mỗi bạn được: 40 : 8 = 5 (phần), mỗi phần là ⟦f:1|8⟧ cái bánh nên được ⟦f:5|8⟧ cái bánh."
+ },
+ {
+  "type": "mcq",
+  "skill": "so-tu-nhien",
+  "stem": "Có bao nhiêu phân số có tử số là 12, mẫu số là số tự nhiên khác 0 và bằng một số tự nhiên?",
+  "options": [
+   {
+    "id": "A",
+    "text": "4 phân số"
+   },
+   {
+    "id": "B",
+    "text": "5 phân số"
+   },
+   {
+    "id": "C",
+    "text": "12 phân số"
+   },
+   {
+    "id": "D",
+    "text": "6 phân số"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Phân số bằng một số tự nhiên khi tử số chia hết cho mẫu số.",
+  "feedback_full": "12 chia hết cho 1; 2; 3; 4; 6; 12. Các phân số là ⟦f:12|1⟧, ⟦f:12|2⟧, ⟦f:12|3⟧, ⟦f:12|4⟧, ⟦f:12|6⟧, ⟦f:12|12⟧. Có 6 phân số."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Chia đều 9 l nước mắm vào 4 can. Điền số thích hợp:",
+  "template": "a) Mỗi can có ⟦f:9|4⟧ l, tức là 2 l và thêm ⟦f:1|4⟧ l. Đổi ⟦f:1|4⟧ l ra mi-li-lít được ___ ml (1 l = 1 000 ml).\nb) Mỗi can có tất cả ___ ml nước mắm.",
+  "boxes": 2,
+  "answer": [
+   "250",
+   "2250"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Chia 1 000 ml thành 4 phần bằng nhau.",
+  "feedback_full": "⟦f:1|4⟧ l = 1 000 : 4 = 250 (ml). Mỗi can có: 2 000 + 250 = 2 250 (ml)."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "thuong",
+  "stem": "Mỗi phân số dưới đây đều bằng một số tự nhiên. Kéo các phân số vào chỗ trống theo thứ tự từ lớn đến bé.",
+  "sentences": [
+   "Lớn nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Bé nhất: ___"
+  ],
+  "cards": [
+   "⟦f:21|7⟧",
+   "⟦f:13|13⟧",
+   "⟦f:0|9⟧",
+   "⟦f:16|2⟧"
+  ],
+  "thutu": [
+   3,
+   0,
+   1,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Coi mỗi phân số là một phép chia tử số cho mẫu số.",
+  "feedback_full": "⟦f:21|7⟧ = 3; ⟦f:13|13⟧ = 1; ⟦f:0|9⟧ = 0; ⟦f:16|2⟧ = 8. Ta có 8 > 3 > 1 > 0."
+ }
+]

@@ -1,0 +1,77 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "dien-tich",
+  "prompt": "Một sân trường hình chữ nhật có chu vi 180 m, chiều dài hơn chiều rộng 10 m. Người ta dùng ⟦f:1|5⟧ diện tích sân để trồng cây. Điền số thích hợp:",
+  "template": "a) Diện tích sân trường là ___ m².\nb) Diện tích trồng cây là ___ m².",
+  "boxes": 2,
+  "answer": [
+   "2000",
+   "400"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm chiều dài, chiều rộng khi biết tổng (nửa chu vi) và hiệu.",
+  "feedback_full": "Nửa chu vi: 180 : 2 = 90 (m). Chiều dài: (90 + 10) : 2 = 50 (m). Chiều rộng: 40 m. Diện tích: 50 × 40 = 2 000 (m²). Trồng cây: 2 000 × ⟦f:1|5⟧ = 400 (m²)."
+ },
+ {
+  "type": "mcq",
+  "skill": "goc",
+  "stem": "Hình bình hành ABCD có góc đỉnh A bằng 60° và góc đỉnh B bằng 120°. Đường chéo BD chia góc đỉnh B thành hai góc bằng nhau. Số đo góc đỉnh B; cạnh BA, BD là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "30°"
+   },
+   {
+    "id": "B",
+    "text": "60°"
+   },
+   {
+    "id": "C",
+    "text": "90°"
+   },
+   {
+    "id": "D",
+    "text": "120°"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Đường chéo chia góc 120° thành hai phần bằng nhau.",
+  "feedback_full": "Góc đỉnh B; cạnh BA, BD bằng: 120 : 2 = 60 (độ)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "khoi-luong",
+  "prompt": "Một xe tải khi chở đầy hàng cân nặng 8 tấn 4 tạ. Khi bỏ bớt một nửa số hàng thì xe cân nặng 5 tấn 9 tạ. Điền số thích hợp:",
+  "template": "a) Số hàng lúc đầu nặng ___ tạ.\nb) Xe tải không có hàng nặng ___ tạ.",
+  "boxes": 2,
+  "answer": [
+   "50",
+   "34"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Cân nặng giảm đi chính là cân nặng của một nửa số hàng.",
+  "feedback_full": "8 tấn 4 tạ = 84 tạ; 5 tấn 9 tạ = 59 tạ. Một nửa số hàng: 84 − 59 = 25 (tạ). Số hàng: 25 × 2 = 50 (tạ). Xe không có hàng: 84 − 50 = 34 (tạ)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "thoi-gian",
+  "prompt": "Một trận bóng đá có hai hiệp, mỗi hiệp 45 phút, nghỉ giữa hai hiệp 15 phút, thời gian bù giờ cả trận là 6 phút. Trận đấu bắt đầu lúc 17 giờ 30 phút. Điền số thích hợp:",
+  "template": "a) Từ lúc bắt đầu đến lúc kết thúc là ___ phút.\nb) Trận đấu kết thúc lúc ___ giờ ___ phút.",
+  "boxes": 3,
+  "answer": [
+   "111",
+   "19",
+   "21"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Cộng tất cả các khoảng thời gian rồi đổi ra giờ và phút.",
+  "feedback_full": "Tổng thời gian: 45 × 2 + 15 + 6 = 111 (phút) = 1 giờ 51 phút. 17 giờ 30 phút thêm 1 giờ 51 phút là 19 giờ 21 phút."
+ }
+]

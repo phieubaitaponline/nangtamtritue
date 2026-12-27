@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "bieu-thuc",
+  "prompt": "Tính bằng cách thuận tiện rồi điền kết quả:",
+  "template": "a) ⟦f:7|9⟧ × ⟦f:5|4⟧ + ⟦f:7|9⟧ × ⟦f:13|4⟧ − ⟦f:1|2⟧ = ___\nb) (1 − ⟦f:1|2⟧) × (1 − ⟦f:1|3⟧) × (1 − ⟦f:1|4⟧) × 8 = ___",
+  "boxes": 2,
+  "answer": [
+   "3",
+   "2"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Câu a: đặt ⟦f:7|9⟧ làm thừa số chung. Câu b: tính từng ngoặc rồi rút gọn.",
+  "feedback_full": "a) ⟦f:7|9⟧ × (⟦f:5|4⟧ + ⟦f:13|4⟧) = ⟦f:7|9⟧ × ⟦f:18|4⟧ = ⟦f:7|2⟧; ⟦f:7|2⟧ − ⟦f:1|2⟧ = 3. b) ⟦f:1|2⟧ × ⟦f:2|3⟧ × ⟦f:3|4⟧ × 8 = ⟦f:1|4⟧ × 8 = 2."
+ },
+ {
+  "type": "mcq",
+  "skill": "van-dung",
+  "stem": "Một người bán ⟦f:2|3⟧ số trứng thì còn lại 24 quả. Lúc đầu người đó có bao nhiêu quả trứng?",
+  "options": [
+   {
+    "id": "A",
+    "text": "36 quả"
+   },
+   {
+    "id": "B",
+    "text": "48 quả"
+   },
+   {
+    "id": "C",
+    "text": "16 quả"
+   },
+   {
+    "id": "D",
+    "text": "72 quả"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "24 quả ứng với mấy phần của số trứng?",
+  "feedback_full": "Còn lại: 1 − ⟦f:2|3⟧ = ⟦f:1|3⟧ (số trứng), ứng với 24 quả. Lúc đầu có: 24 × 3 = 72 (quả)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một bể nước đang có ⟦f:1|4⟧ bể. Mỗi giờ vòi chảy vào thêm được ⟦f:3|8⟧ bể. Điền số thích hợp:",
+  "template": "a) Cần chảy thêm một phần bể có mẫu số 4 và tử số ___ thì đầy bể.\nb) Vòi chảy thêm ___ giờ thì đầy bể.",
+  "boxes": 2,
+  "answer": [
+   "3",
+   "2"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Bể đầy là 1. Lấy phần còn thiếu chia cho phần vòi chảy trong 1 giờ.",
+  "feedback_full": "Còn thiếu: 1 − ⟦f:1|4⟧ = ⟦f:3|4⟧ (bể). Thời gian: ⟦f:3|4⟧ : ⟦f:3|8⟧ = ⟦f:3|4⟧ × ⟦f:8|3⟧ = 2 (giờ)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "nhan-chia",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Nửa của ⟦f:1|2⟧ là ⟦f:1|4⟧.",
+    "answer": true
+   },
+   {
+    "text": "⟦f:3|5⟧ : 3 = ⟦f:1|5⟧.",
+    "answer": true
+   },
+   {
+    "text": "Trung bình cộng của ⟦f:1|4⟧ và ⟦f:3|4⟧ là ⟦f:1|2⟧.",
+    "answer": true
+   },
+   {
+    "text": "Lấy ⟦f:5|6⟧ nhân với một số rồi chia cho chính số đó (khác 0) thì được 1.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Tính từng kết quả. Với câu d, thử với số 2.",
+  "feedback_full": "a) Đúng: ⟦f:1|2⟧ × ⟦f:1|2⟧ = ⟦f:1|4⟧. b) Đúng: ⟦f:3|5⟧ × ⟦f:1|3⟧ = ⟦f:3|15⟧ = ⟦f:1|5⟧. c) Đúng: tổng bằng 1, chia cho 2 được ⟦f:1|2⟧. d) Sai: được lại ⟦f:5|6⟧."
+ }
+]

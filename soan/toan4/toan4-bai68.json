@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "tinh-chat",
+  "prompt": "Tính bằng cách thuận tiện rồi điền kết quả:",
+  "template": "a) 25 × 16 × 125 : 100 = ___\nb) 2 024 × 99 + 2 024 = ___",
+  "boxes": 2,
+  "answer": [
+   "500",
+   "202400"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Câu a: tách 16 = 4 × 4 để ghép với 25. Câu b: viết 2 024 = 2 024 × 1.",
+  "feedback_full": "a) 25 × 4 = 100; 100 × 4 × 125 : 100 = 4 × 125 = 500. b) 2 024 × (99 + 1) = 2 024 × 100 = 202 400."
+ },
+ {
+  "type": "mcq",
+  "skill": "van-dung",
+  "stem": "Hai người cùng đi một lúc từ hai đầu một đoạn đường dài 5 400 m và đi ngược chiều nhau. Mỗi phút người thứ nhất đi được 80 m, người thứ hai đi được 70 m. Sau bao nhiêu phút hai người gặp nhau?",
+  "options": [
+   {
+    "id": "A",
+    "text": "36 phút"
+   },
+   {
+    "id": "B",
+    "text": "67 phút"
+   },
+   {
+    "id": "C",
+    "text": "540 phút"
+   },
+   {
+    "id": "D",
+    "text": "30 phút"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Mỗi phút hai người đi được tất cả bao nhiêu mét?",
+  "feedback_full": "Mỗi phút hai người đi được: 80 + 70 = 150 (m). Hai người gặp nhau sau: 5 400 : 150 = 36 (phút)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "bieu-thuc",
+  "prompt": "Tìm số thích hợp:",
+  "template": "a) (___ + 350) × 12 = 9 600\nb) 7 200 : (___ − 15) = 48",
+  "boxes": 2,
+  "answer": [
+   "450",
+   "165"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm giá trị của biểu thức trong ngoặc trước.",
+  "feedback_full": "a) Trong ngoặc: 9 600 : 12 = 800; số cần tìm: 800 − 350 = 450. b) Trong ngoặc: 7 200 : 48 = 150; số cần tìm: 150 + 15 = 165."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một xưởng may trong 12 ngày đầu, mỗi ngày may được 250 bộ quần áo. Trong 8 ngày sau, mỗi ngày may được 300 bộ quần áo. Điền số thích hợp:",
+  "template": "a) Cả 20 ngày, xưởng may được ___ bộ quần áo.\nb) Trung bình mỗi ngày, xưởng may được ___ bộ quần áo.",
+  "boxes": 2,
+  "answer": [
+   "5400",
+   "270"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính số bộ quần áo của từng đợt. Khi tính trung bình, chia cho tổng số ngày.",
+  "feedback_full": "12 ngày đầu: 250 × 12 = 3 000 (bộ). 8 ngày sau: 300 × 8 = 2 400 (bộ). Tất cả: 5 400 (bộ). Trung bình: 5 400 : 20 = 270 (bộ)."
+ }
+]

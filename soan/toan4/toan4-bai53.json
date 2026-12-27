@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một hình chữ nhật được chia thành 4 hàng, mỗi hàng có 5 ô vuông bằng nhau. Bạn Lan tô màu 1 hàng và 1 cột (ô chung chỉ tô một lần). Phân số chỉ phần đã tô màu có mẫu số là tổng số ô vuông. Điền số thích hợp:",
+  "template": "a) Mẫu số của phân số đó là ___.\nb) Tử số của phân số đó là ___.",
+  "boxes": 2,
+  "answer": [
+   "20",
+   "8"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đếm tổng số ô. Hàng và cột đã tô có chung một ô.",
+  "feedback_full": "Tổng số ô: 5 × 4 = 20 (ô). Một hàng có 5 ô, một cột có 4 ô, chung 1 ô nên đã tô: 5 + 4 − 1 = 8 (ô). Phân số là ⟦f:8|20⟧."
+ },
+ {
+  "type": "mcq",
+  "skill": "tu-mau",
+  "stem": "Một phân số có tổng của tử số và mẫu số là 19, mẫu số lớn hơn tử số 5 đơn vị. Phân số đó là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "⟦f:7|12⟧"
+   },
+   {
+    "id": "B",
+    "text": "⟦f:12|7⟧"
+   },
+   {
+    "id": "C",
+    "text": "⟦f:5|14⟧"
+   },
+   {
+    "id": "D",
+    "text": "⟦f:6|11⟧"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Giải bài toán tìm hai số khi biết tổng và hiệu.",
+  "feedback_full": "Tử số: (19 − 5) : 2 = 7. Mẫu số: 7 + 5 = 12. Phân số đó là ⟦f:7|12⟧."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Trong một vườn cây có 9 cây cam, 7 cây bưởi, còn lại là cây xoài. Biết phân số chỉ số cây cam so với tổng số cây có mẫu số là 24. Điền số thích hợp:",
+  "template": "a) Vườn có ___ cây xoài.\nb) Phân số chỉ số cây bưởi và cây xoài so với tổng số cây có tử số là ___ (mẫu số 24).",
+  "boxes": 2,
+  "answer": [
+   "8",
+   "15"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Mẫu số cho biết tổng số cây trong vườn.",
+  "feedback_full": "Tổng số cây là 24. Số cây xoài: 24 − 9 − 7 = 8 (cây). Bưởi và xoài: 7 + 8 = 15 (cây), phân số là ⟦f:15|24⟧."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "viet-doc",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Cắt sợi dây thành 6 đoạn bất kì, lấy 1 đoạn thì luôn được ⟦f:1|6⟧ sợi dây.",
+    "answer": false
+   },
+   {
+    "text": "Gấp đôi tờ giấy 3 lần liên tiếp rồi mở ra, mỗi phần là ⟦f:1|8⟧ tờ giấy.",
+    "answer": true
+   },
+   {
+    "text": "Hôm nay là thứ Tư, số ngày đã qua trong tuần (tính từ thứ Hai đến hết thứ Ba) là ⟦f:2|7⟧ số ngày của tuần.",
+    "answer": true
+   },
+   {
+    "text": "Có 2 phân số khác 0 có tử số và mẫu số là các số tự nhiên có tổng bằng 3.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Phân số chỉ dùng khi chia thành các phần bằng nhau. Với câu d, em liệt kê các phân số.",
+  "feedback_full": "a) Sai: 6 đoạn phải dài bằng nhau. b) Đúng: 2 × 2 × 2 = 8 phần bằng nhau. c) Đúng: đã qua 2 ngày trong 7 ngày. d) Đúng: đó là ⟦f:1|2⟧ và ⟦f:2|1⟧."
+ }
+]

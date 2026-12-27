@@ -1,0 +1,77 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một cửa hàng có 240 kg gạo. Buổi sáng bán ⟦f:3|8⟧ số gạo, buổi chiều bán ⟦f:2|5⟧ số gạo còn lại. Điền số thích hợp:",
+  "template": "a) Buổi sáng bán được ___ kg gạo.\nb) Buổi chiều bán được ___ kg gạo.\nc) Cửa hàng còn lại ___ kg gạo.",
+  "boxes": 3,
+  "answer": [
+   "90",
+   "60",
+   "90"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Buổi chiều bán một phần của số gạo còn lại sau buổi sáng, không phải của 240 kg.",
+  "feedback_full": "Buổi sáng: 240 × ⟦f:3|8⟧ = 90 (kg). Còn lại: 240 − 90 = 150 (kg). Buổi chiều: 150 × ⟦f:2|5⟧ = 60 (kg). Còn lại: 150 − 60 = 90 (kg)."
+ },
+ {
+  "type": "mcq",
+  "skill": "tim",
+  "stem": "Biết ⟦f:1|3⟧ của một số là 18. Hỏi ⟦f:5|6⟧ của số đó là bao nhiêu?",
+  "options": [
+   {
+    "id": "A",
+    "text": "15"
+   },
+   {
+    "id": "B",
+    "text": "54"
+   },
+   {
+    "id": "C",
+    "text": "45"
+   },
+   {
+    "id": "D",
+    "text": "30"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tìm số đó trước: số đó gấp mấy lần ⟦f:1|3⟧ của nó?",
+  "feedback_full": "Số đó: 18 × 3 = 54. ⟦f:5|6⟧ của 54: 54 × ⟦f:5|6⟧ = 45."
+ },
+ {
+  "type": "number-fill",
+  "skill": "don-vi",
+  "prompt": "Điền số thích hợp:",
+  "template": "a) ⟦f:2|5⟧ của 3 giờ = ___ phút\nb) ⟦f:3|4⟧ tạ + ⟦f:1|2⟧ yến = ___ kg",
+  "boxes": 2,
+  "answer": [
+   "72",
+   "80"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi ra đơn vị bé trước rồi mới tìm phân số của số đó.",
+  "feedback_full": "a) 3 giờ = 180 phút; 180 × ⟦f:2|5⟧ = 72 (phút). b) 100 × ⟦f:3|4⟧ = 75 (kg); 10 × ⟦f:1|2⟧ = 5 (kg); 75 + 5 = 80 (kg)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Lớp 4B có 36 học sinh, trong đó ⟦f:4|9⟧ số học sinh là nam. ⟦f:3|4⟧ số học sinh nữ biết bơi. Điền số thích hợp:",
+  "template": "a) Lớp 4B có ___ học sinh nữ.\nb) Có ___ học sinh nữ chưa biết bơi.",
+  "boxes": 2,
+  "answer": [
+   "20",
+   "5"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm số học sinh nam trước, rồi tìm số học sinh nữ.",
+  "feedback_full": "Số học sinh nam: 36 × ⟦f:4|9⟧ = 16 (học sinh). Số học sinh nữ: 36 − 16 = 20 (học sinh). Số nữ biết bơi: 20 × ⟦f:3|4⟧ = 15 (học sinh). Chưa biết bơi: 20 − 15 = 5 (học sinh)."
+ }
+]

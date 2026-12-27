@@ -1,0 +1,98 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Tìm các số tự nhiên thích hợp để điền vào tử số. Điền số thích hợp:",
+  "template": "a) Số tự nhiên lớn nhất làm tử số của phân số có mẫu số 9 để phân số bé hơn ⟦f:2|3⟧ là ___.\nb) Số tự nhiên bé nhất làm tử số của phân số có mẫu số 20 để phân số lớn hơn ⟦f:3|4⟧ là ___.",
+  "boxes": 2,
+  "answer": [
+   "5",
+   "16"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Quy đồng phân số đã cho về mẫu số 9 (câu a) và mẫu số 20 (câu b).",
+  "feedback_full": "a) ⟦f:2|3⟧ = ⟦f:6|9⟧ nên tử số lớn nhất là 5. b) ⟦f:3|4⟧ = ⟦f:15|20⟧ nên tử số bé nhất là 16."
+ },
+ {
+  "type": "mcq",
+  "skill": "khac-mau",
+  "stem": "Phân số nào dưới đây lớn hơn ⟦f:1|2⟧ và bé hơn ⟦f:3|4⟧?",
+  "options": [
+   {
+    "id": "A",
+    "text": "⟦f:3|8⟧"
+   },
+   {
+    "id": "B",
+    "text": "⟦f:13|16⟧"
+   },
+   {
+    "id": "C",
+    "text": "⟦f:7|16⟧"
+   },
+   {
+    "id": "D",
+    "text": "⟦f:5|8⟧"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Viết ⟦f:1|2⟧ và ⟦f:3|4⟧ thành các phân số có mẫu số 8 và mẫu số 16.",
+  "feedback_full": "⟦f:1|2⟧ = ⟦f:4|8⟧, ⟦f:3|4⟧ = ⟦f:6|8⟧ nên ⟦f:5|8⟧ thoả mãn. ⟦f:3|8⟧ và ⟦f:7|16⟧ bé hơn ⟦f:1|2⟧; ⟦f:13|16⟧ lớn hơn ⟦f:3|4⟧ = ⟦f:12|16⟧."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "khac-mau",
+  "stem": "So sánh phần còn thiếu để bằng 1 rồi kéo các phân số vào chỗ trống theo thứ tự từ bé đến lớn.",
+  "sentences": [
+   "Bé nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Lớn nhất: ___"
+  ],
+  "cards": [
+   "⟦f:9|10⟧",
+   "⟦f:4|5⟧",
+   "⟦f:99|100⟧",
+   "⟦f:1|2⟧"
+  ],
+  "thutu": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Mỗi phân số đều kém 1 đúng một phần. Phần còn thiếu càng lớn thì phân số càng bé.",
+  "feedback_full": "⟦f:1|2⟧ thiếu ⟦f:1|2⟧; ⟦f:4|5⟧ thiếu ⟦f:1|5⟧; ⟦f:9|10⟧ thiếu ⟦f:1|10⟧; ⟦f:99|100⟧ thiếu ⟦f:1|100⟧. Vì ⟦f:1|2⟧ > ⟦f:1|5⟧ > ⟦f:1|10⟧ > ⟦f:1|100⟧ nên thứ tự từ bé đến lớn là ⟦f:1|2⟧; ⟦f:4|5⟧; ⟦f:9|10⟧; ⟦f:99|100⟧."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "cung-tu",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "⟦f:7|9⟧ > ⟦f:7|11⟧.",
+    "answer": true
+   },
+   {
+    "text": "Trong hai phân số khác 0 có cùng tử số, phân số nào có mẫu số lớn hơn thì lớn hơn.",
+    "answer": false
+   },
+   {
+    "text": "⟦f:8|7⟧ > ⟦f:15|16⟧ vì một phân số lớn hơn 1 và một phân số bé hơn 1.",
+    "answer": true
+   },
+   {
+    "text": "Có 3 phân số có tử số là 5, bé hơn 1 và lớn hơn ⟦f:5|9⟧.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Hai phân số cùng tử số: chia thành càng nhiều phần thì mỗi phần càng bé.",
+  "feedback_full": "a) Đúng: 9 < 11. b) Sai: phân số đó bé hơn. c) Đúng. d) Đúng: đó là ⟦f:5|6⟧, ⟦f:5|7⟧, ⟦f:5|8⟧."
+ }
+]

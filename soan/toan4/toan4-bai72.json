@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "trung-binh",
+  "prompt": "Chiều cao trung bình của 5 bạn trong đội bóng rổ là 142 cm. Sau khi có thêm một bạn nữa thì chiều cao trung bình của 6 bạn là 143 cm. Điền số thích hợp:",
+  "template": "a) Tổng chiều cao của 6 bạn là ___ cm.\nb) Bạn mới cao ___ cm.",
+  "boxes": 2,
+  "answer": [
+   "858",
+   "148"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tổng chiều cao bằng chiều cao trung bình nhân với số bạn.",
+  "feedback_full": "Tổng của 5 bạn: 142 × 5 = 710 (cm). Tổng của 6 bạn: 143 × 6 = 858 (cm). Bạn mới cao: 858 − 710 = 148 (cm)."
+ },
+ {
+  "type": "mcq",
+  "skill": "xac-suat",
+  "stem": "Một hộp có 6 thẻ ghi các số từ 1 đến 6. Lấy ra cùng lúc 2 thẻ rồi cộng hai số ghi trên thẻ. Sự kiện nào chắc chắn xảy ra?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Tổng lớn hơn 2"
+   },
+   {
+    "id": "B",
+    "text": "Tổng là số chẵn"
+   },
+   {
+    "id": "C",
+    "text": "Tổng bằng 7"
+   },
+   {
+    "id": "D",
+    "text": "Tổng lớn hơn 11"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Hai thẻ lấy ra ghi hai số khác nhau. Tổng bé nhất là bao nhiêu?",
+  "feedback_full": "Tổng bé nhất là 1 + 2 = 3 nên tổng luôn lớn hơn 2. Tổng có thể là số lẻ, có thể khác 7. Tổng lớn nhất là 5 + 6 = 11 nên không thể lớn hơn 11."
+ },
+ {
+  "type": "number-fill",
+  "skill": "bieu-do",
+  "prompt": "Biểu đồ cột cho biết số lượng gạo bán trong 4 tháng: tháng Một 35 tạ, tháng Hai 28 tạ, tháng Ba bằng một nửa tổng của hai tháng đầu bớt đi 50 kg, tháng Tư 26 tạ. Điền số thích hợp:",
+  "template": "a) Tháng Ba bán được ___ tạ gạo.\nb) Trung bình mỗi tháng bán được ___ tạ gạo.",
+  "boxes": 2,
+  "answer": [
+   "31",
+   "30"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi tổng của hai tháng đầu ra ki-lô-gam để tính một nửa.",
+  "feedback_full": "Hai tháng đầu: 35 + 28 = 63 (tạ) = 6 300 kg. Một nửa: 3 150 kg. Tháng Ba: 3 150 − 50 = 3 100 (kg) = 31 tạ. Trung bình: (35 + 28 + 31 + 26) : 4 = 120 : 4 = 30 (tạ)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "day-so-lieu",
+  "stem": "Số điểm 10 của một lớp trong 7 tuần là: 15; 18; 12; 20; 18; 25; 18. Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Trung bình mỗi tuần lớp có 18 điểm 10.",
+    "answer": true
+   },
+   {
+    "text": "Có 3 tuần số điểm 10 bằng mức trung bình.",
+    "answer": true
+   },
+   {
+    "text": "Tuần nhiều nhất hơn tuần ít nhất 10 điểm 10.",
+    "answer": false
+   },
+   {
+    "text": "Nếu tuần thứ tám có 26 điểm 10 thì mức trung bình của 8 tuần là 19.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Tính tổng các số liệu trước. Với câu d, cộng thêm số liệu mới rồi chia cho 8.",
+  "feedback_full": "Tổng: 15 + 18 + 12 + 20 + 18 + 25 + 18 = 126. a) Đúng: 126 : 7 = 18. b) Đúng: có ba số 18. c) Sai: 25 − 12 = 13. d) Đúng: (126 + 26) : 8 = 152 : 8 = 19."
+ }
+]

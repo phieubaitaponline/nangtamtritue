@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "giai-toan",
+  "prompt": "Một cửa hàng nhập về 480 kg hoa quả gồm cam, táo và lê. Số cam bằng ⟦f:3|8⟧ tổng số hoa quả. Số táo nhiều hơn số lê 40 kg. Điền số thích hợp:",
+  "template": "a) Cửa hàng nhập về ___ kg cam.\nb) Cửa hàng nhập về ___ kg táo.",
+  "boxes": 2,
+  "answer": [
+   "180",
+   "170"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm số cam trước, rồi tìm số táo và số lê khi biết tổng và hiệu.",
+  "feedback_full": "Số cam: 480 × ⟦f:3|8⟧ = 180 (kg). Táo và lê: 480 − 180 = 300 (kg). Số táo: (300 + 40) : 2 = 170 (kg)."
+ },
+ {
+  "type": "mcq",
+  "skill": "phan-so",
+  "stem": "Giá trị của biểu thức ⟦f:1|2⟧ + ⟦f:1|3⟧ × ⟦f:3|2⟧ − ⟦f:1|4⟧ : ⟦f:1|2⟧ là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "⟦f:3|4⟧"
+   },
+   {
+    "id": "B",
+    "text": "1"
+   },
+   {
+    "id": "C",
+    "text": "⟦f:1|2⟧"
+   },
+   {
+    "id": "D",
+    "text": "⟦f:1|4⟧"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Thực hiện phép nhân và phép chia trước, phép cộng và phép trừ sau.",
+  "feedback_full": "⟦f:1|3⟧ × ⟦f:3|2⟧ = ⟦f:1|2⟧; ⟦f:1|4⟧ : ⟦f:1|2⟧ = ⟦f:1|2⟧. ⟦f:1|2⟧ + ⟦f:1|2⟧ − ⟦f:1|2⟧ = ⟦f:1|2⟧."
+ },
+ {
+  "type": "number-fill",
+  "skill": "hinh-hoc",
+  "prompt": "Một hình vuông có cạnh 24 cm được chia thành 6 hình chữ nhật bằng nhau, xếp thành 2 hàng, mỗi hàng 3 hình. Điền số thích hợp:",
+  "template": "a) Chu vi mỗi hình chữ nhật nhỏ là ___ cm.\nb) Diện tích mỗi hình chữ nhật nhỏ là ___ cm².",
+  "boxes": 2,
+  "answer": [
+   "40",
+   "96"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Mỗi hàng có 3 hình nên một cạnh của hình nhỏ bằng cạnh hình vuông chia cho 3. Cạnh còn lại thì sao?",
+  "feedback_full": "Hai cạnh của hình nhỏ: 24 : 3 = 8 (cm) và 24 : 2 = 12 (cm). Chu vi: (8 + 12) × 2 = 40 (cm). Diện tích: 8 × 12 = 96 (cm²)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "so-tu-nhien",
+  "prompt": "Cho một số có ba chữ số. Khi viết thêm chữ số 4 vào bên trái số đó thì được số mới gấp 11 lần số ban đầu. Điền số thích hợp:",
+  "template": "a) Số mới hơn số ban đầu ___ đơn vị.\nb) Số ban đầu là ___.",
+  "boxes": 2,
+  "answer": [
+   "4000",
+   "400"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Viết thêm chữ số 4 vào bên trái số có ba chữ số thì chữ số 4 ở hàng nào? Số mới hơn số ban đầu mấy lần số ban đầu?",
+  "feedback_full": "Chữ số 4 ở hàng nghìn nên số mới hơn số ban đầu 4 000 đơn vị. Số mới gấp 11 lần nên hơn 10 lần số ban đầu. Số ban đầu: 4 000 : 10 = 400. Thử lại: 4 400 = 400 × 11."
+ }
+]

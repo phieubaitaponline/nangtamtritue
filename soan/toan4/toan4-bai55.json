@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Phân số bằng ⟦f:3|5⟧ và có tổng của tử số và mẫu số là 56. Điền số thích hợp:",
+  "template": "a) Tử số của phân số đó là ___.\nb) Mẫu số của phân số đó là ___.",
+  "boxes": 2,
+  "answer": [
+   "21",
+   "35"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tử số gồm 3 phần thì mẫu số gồm 5 phần như thế. Tổng gồm mấy phần bằng nhau?",
+  "feedback_full": "Tổng số phần: 3 + 5 = 8 (phần). Mỗi phần: 56 : 8 = 7. Tử số: 7 × 3 = 21. Mẫu số: 7 × 5 = 35."
+ },
+ {
+  "type": "mcq",
+  "skill": "tinh-chat",
+  "stem": "Phân số ⟦f:4|9⟧ có tử số tăng thêm 8 đơn vị. Phải tăng mẫu số thêm bao nhiêu đơn vị để được phân số bằng ⟦f:4|9⟧?",
+  "options": [
+   {
+    "id": "A",
+    "text": "8 đơn vị"
+   },
+   {
+    "id": "B",
+    "text": "27 đơn vị"
+   },
+   {
+    "id": "C",
+    "text": "18 đơn vị"
+   },
+   {
+    "id": "D",
+    "text": "9 đơn vị"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tử số mới gấp mấy lần tử số cũ? Mẫu số cũng phải gấp lên bấy nhiêu lần.",
+  "feedback_full": "Tử số mới: 4 + 8 = 12, gấp 3 lần tử số cũ. Mẫu số mới: 9 × 3 = 27. Phải tăng thêm: 27 − 9 = 18 (đơn vị)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "bang-nhau",
+  "prompt": "Tìm các số thích hợp để ba phân số bằng nhau: phân số thứ nhất là ⟦f:6|14⟧, phân số thứ hai có tử số là 9, phân số thứ ba có mẫu số là 35. Điền số thích hợp:",
+  "template": "a) Mẫu số của phân số thứ hai là ___.\nb) Tử số của phân số thứ ba là ___.",
+  "boxes": 2,
+  "answer": [
+   "21",
+   "15"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đưa phân số thứ nhất về phân số có tử số và mẫu số bé hơn trước.",
+  "feedback_full": "⟦f:6|14⟧ = ⟦f:3|7⟧. ⟦f:3|7⟧ = ⟦f:9|21⟧ (nhân với 3). ⟦f:3|7⟧ = ⟦f:15|35⟧ (nhân với 5)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "tinh-chat",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Cùng cộng thêm 2 vào cả tử số và mẫu số của ⟦f:1|2⟧ thì được phân số bằng ⟦f:1|2⟧.",
+    "answer": false
+   },
+   {
+    "text": "Nhân tử số với 4 và nhân mẫu số với 2 rồi lại nhân mẫu số với 2 thì phân số không thay đổi.",
+    "answer": true
+   },
+   {
+    "text": "Có 2 phân số bằng ⟦f:2|3⟧ mà mẫu số lớn hơn 3 và bé hơn 12.",
+    "answer": true
+   },
+   {
+    "text": "Phân số ⟦f:10|15⟧ bằng phân số ⟦f:14|21⟧.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Phân số không đổi khi cùng nhân hoặc cùng chia cả tử số và mẫu số cho cùng một số khác 0.",
+  "feedback_full": "a) Sai: được ⟦f:3|4⟧, khác ⟦f:1|2⟧. b) Đúng: mẫu số được nhân với 2 × 2 = 4. c) Đúng: đó là ⟦f:4|6⟧ và ⟦f:6|9⟧. d) Đúng: cả hai đều bằng ⟦f:2|3⟧."
+ }
+]

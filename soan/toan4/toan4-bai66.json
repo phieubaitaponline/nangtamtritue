@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "bieu-thuc",
+  "prompt": "Tính giá trị của biểu thức rồi điền kết quả:",
+  "template": "a) ⟦f:3|4⟧ × ⟦f:8|9⟧ : ⟦f:1|6⟧ = ___\nb) (2 − ⟦f:1|2⟧) : ⟦f:3|8⟧ + 5 = ___",
+  "boxes": 2,
+  "answer": [
+   "4",
+   "9"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính lần lượt từ trái sang phải, trong ngoặc trước.",
+  "feedback_full": "a) ⟦f:3|4⟧ × ⟦f:8|9⟧ = ⟦f:24|36⟧ = ⟦f:2|3⟧; ⟦f:2|3⟧ : ⟦f:1|6⟧ = ⟦f:2|3⟧ × 6 = 4. b) 2 − ⟦f:1|2⟧ = ⟦f:3|2⟧; ⟦f:3|2⟧ × ⟦f:8|3⟧ = 4; 4 + 5 = 9."
+ },
+ {
+  "type": "mcq",
+  "skill": "phan-so-cua-so",
+  "stem": "Mẹ có 300 000 đồng. Mẹ mua thịt hết ⟦f:2|5⟧ số tiền, mua rau hết ⟦f:1|6⟧ số tiền đó. Mẹ còn lại bao nhiêu tiền?",
+  "options": [
+   {
+    "id": "A",
+    "text": "170 000 đồng"
+   },
+   {
+    "id": "B",
+    "text": "180 000 đồng"
+   },
+   {
+    "id": "C",
+    "text": "150 000 đồng"
+   },
+   {
+    "id": "D",
+    "text": "130 000 đồng"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính riêng tiền mua thịt và tiền mua rau, cả hai đều tính theo 300 000 đồng.",
+  "feedback_full": "Tiền thịt: 300 000 × ⟦f:2|5⟧ = 120 000 (đồng). Tiền rau: 300 000 × ⟦f:1|6⟧ = 50 000 (đồng). Còn lại: 300 000 − 120 000 − 50 000 = 130 000 (đồng)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một mảnh đất hình chữ nhật có chiều dài 40 m, chiều rộng bằng ⟦f:3|5⟧ chiều dài. Người ta dùng ⟦f:1|4⟧ diện tích để làm nhà, còn lại làm vườn. Điền số thích hợp:",
+  "template": "a) Chiều rộng mảnh đất là ___ m.\nb) Diện tích phần làm vườn là ___ m².",
+  "boxes": 2,
+  "answer": [
+   "24",
+   "720"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm chiều rộng, tính diện tích cả mảnh đất, rồi tìm phần làm vườn.",
+  "feedback_full": "Chiều rộng: 40 × ⟦f:3|5⟧ = 24 (m). Diện tích: 40 × 24 = 960 (m²). Phần làm nhà: 960 × ⟦f:1|4⟧ = 240 (m²). Phần làm vườn: 960 − 240 = 720 (m²)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "nhan-chia",
+  "prompt": "Một người đi bộ mỗi giờ được ⟦f:9|2⟧ km. Điền số thích hợp:",
+  "template": "a) Trong ⟦f:2|3⟧ giờ, người đó đi được ___ km.\nb) Để đi hết 9 km, người đó cần ___ giờ.",
+  "boxes": 2,
+  "answer": [
+   "3",
+   "2"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Quãng đường bằng số ki-lô-mét đi trong 1 giờ nhân với số giờ.",
+  "feedback_full": "a) ⟦f:9|2⟧ × ⟦f:2|3⟧ = 3 (km). b) 9 : ⟦f:9|2⟧ = 9 × ⟦f:2|9⟧ = 2 (giờ)."
+ }
+]

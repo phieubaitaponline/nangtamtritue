@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "rut-gon",
+  "prompt": "Mẫu số của một phân số là 45. Nếu bớt tử số đi 7 đơn vị và giữ nguyên mẫu số thì được phân số bằng ⟦f:2|5⟧. Điền số thích hợp:",
+  "template": "a) Tử số ban đầu là ___.\nb) Rút gọn phân số ban đầu đến tối giản thì được phân số có mẫu số là ___.",
+  "boxes": 2,
+  "answer": [
+   "25",
+   "9"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Viết ⟦f:2|5⟧ thành phân số có mẫu số 45 để tìm tử số sau khi bớt.",
+  "feedback_full": "⟦f:2|5⟧ = ⟦f:18|45⟧. Tử số ban đầu: 18 + 7 = 25. ⟦f:25|45⟧ = ⟦f:5|9⟧, mẫu số là 9."
+ },
+ {
+  "type": "mcq",
+  "skill": "so-sanh",
+  "stem": "Bốn bạn cùng đọc một quyển truyện. An đọc được ⟦f:5|8⟧ quyển, Bình đọc được ⟦f:1|2⟧ quyển, Chi đọc được ⟦f:3|4⟧ quyển, Dũng đọc được ⟦f:11|16⟧ quyển. Ai đọc được nhiều nhất?",
+  "options": [
+   {
+    "id": "A",
+    "text": "An"
+   },
+   {
+    "id": "B",
+    "text": "Bình"
+   },
+   {
+    "id": "C",
+    "text": "Chi"
+   },
+   {
+    "id": "D",
+    "text": "Dũng"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Quy đồng mẫu số bốn phân số với mẫu số chung là 16.",
+  "feedback_full": "⟦f:5|8⟧ = ⟦f:10|16⟧; ⟦f:1|2⟧ = ⟦f:8|16⟧; ⟦f:3|4⟧ = ⟦f:12|16⟧; giữ nguyên ⟦f:11|16⟧. Vì 12 > 11 > 10 > 8 nên Chi đọc được nhiều nhất."
+ },
+ {
+  "type": "number-fill",
+  "skill": "quy-dong",
+  "prompt": "Có bao nhiêu phân số có mẫu số 24 lớn hơn ⟦f:1|3⟧ và bé hơn ⟦f:1|2⟧? Điền số thích hợp:",
+  "template": "a) Có ___ phân số như vậy.\nb) Trong đó, phân số bằng ⟦f:3|8⟧ có tử số là ___.",
+  "boxes": 2,
+  "answer": [
+   "3",
+   "9"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Viết ⟦f:1|3⟧, ⟦f:1|2⟧ và ⟦f:3|8⟧ thành các phân số có mẫu số 24.",
+  "feedback_full": "⟦f:1|3⟧ = ⟦f:8|24⟧; ⟦f:1|2⟧ = ⟦f:12|24⟧. Các phân số ở giữa là ⟦f:9|24⟧, ⟦f:10|24⟧, ⟦f:11|24⟧, có 3 phân số. ⟦f:3|8⟧ = ⟦f:9|24⟧."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Tổ Một có 12 bạn, trong đó 9 bạn thích bóng đá. Tổ Hai có 16 bạn, trong đó số bạn thích bóng đá chiếm phần bằng phần của tổ Một. Điền số thích hợp:",
+  "template": "a) Phân số tối giản chỉ phần số bạn thích bóng đá của tổ Một có mẫu số là ___.\nb) Tổ Hai có ___ bạn thích bóng đá.",
+  "boxes": 2,
+  "answer": [
+   "4",
+   "12"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Rút gọn phân số của tổ Một rồi viết thành phân số có mẫu số 16.",
+  "feedback_full": "Tổ Một: ⟦f:9|12⟧ = ⟦f:3|4⟧. Tổ Hai: ⟦f:3|4⟧ = ⟦f:12|16⟧, có 12 bạn thích bóng đá."
+ }
+]

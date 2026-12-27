@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "nhan",
+  "prompt": "Tính bằng cách rút gọn các thừa số chung rồi điền kết quả:",
+  "template": "a) ⟦f:2|3⟧ × ⟦f:3|4⟧ × ⟦f:4|5⟧ × 5 = ___\nb) ⟦f:7|9⟧ × ⟦f:18|7⟧ × 3 = ___",
+  "boxes": 2,
+  "answer": [
+   "2",
+   "6"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Viết tất cả các tử số nhân với nhau, các mẫu số nhân với nhau rồi chia cho thừa số chung.",
+  "feedback_full": "a) Chia cả trên và dưới cho 3, 4, 5 thì còn 2. b) ⟦f:7|9⟧ × ⟦f:18|7⟧ = ⟦f:18|9⟧ = 2; 2 × 3 = 6."
+ },
+ {
+  "type": "mcq",
+  "skill": "van-dung",
+  "stem": "Một hình vuông có chu vi ⟦f:8|3⟧ m. Diện tích của hình vuông đó là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "⟦f:2|3⟧ m²"
+   },
+   {
+    "id": "B",
+    "text": "⟦f:4|9⟧ m²"
+   },
+   {
+    "id": "C",
+    "text": "⟦f:64|9⟧ m²"
+   },
+   {
+    "id": "D",
+    "text": "⟦f:4|3⟧ m²"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Cạnh hình vuông nhân với 4 thì bằng chu vi. Phân số nào nhân với 4 được ⟦f:8|3⟧?",
+  "feedback_full": "⟦f:2|3⟧ × 4 = ⟦f:8|3⟧ nên cạnh dài ⟦f:2|3⟧ m. Diện tích: ⟦f:2|3⟧ × ⟦f:2|3⟧ = ⟦f:4|9⟧ (m²)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "tinh-chat",
+  "prompt": "Tính bằng cách thuận tiện rồi điền kết quả:",
+  "template": "a) ⟦f:5|7⟧ × 9 + ⟦f:5|7⟧ × 5 = ___\nb) ⟦f:3|4⟧ × 11 − ⟦f:3|4⟧ × 3 = ___",
+  "boxes": 2,
+  "answer": [
+   "10",
+   "6"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đặt phân số giống nhau làm thừa số chung.",
+  "feedback_full": "a) ⟦f:5|7⟧ × (9 + 5) = ⟦f:5|7⟧ × 14 = 10. b) ⟦f:3|4⟧ × (11 − 3) = ⟦f:3|4⟧ × 8 = 6."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "so-tu-nhien",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Nhân một số khác 0 với ⟦f:2|3⟧ thì được kết quả bé hơn số đó.",
+    "answer": true
+   },
+   {
+    "text": "Nhân một phân số với 3 tức là nhân cả tử số và mẫu số với 3.",
+    "answer": false
+   },
+   {
+    "text": "Mỗi ngày uống ⟦f:3|2⟧ l nước thì một tuần uống hơn 10 l nước.",
+    "answer": true
+   },
+   {
+    "text": "⟦f:1|2⟧ × ⟦f:2|3⟧ × ⟦f:3|4⟧ × ⟦f:4|5⟧ = ⟦f:1|5⟧.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Thử với số cụ thể. Một tuần có 7 ngày.",
+  "feedback_full": "a) Đúng: ví dụ 9 × ⟦f:2|3⟧ = 6 < 9. b) Sai: chỉ nhân tử số với 3. c) Đúng: ⟦f:3|2⟧ × 7 = ⟦f:21|2⟧ (l), lớn hơn ⟦f:20|2⟧ = 10. d) Đúng: chia cả trên và dưới cho 2, 3, 4."
+ }
+]

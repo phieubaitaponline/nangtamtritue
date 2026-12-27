@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "day-so-lieu",
+  "prompt": "Số cây hoa một nhóm bạn trồng được trong 4 ngày là: 12; 18; 15; 23. Ngày thứ năm nhóm trồng thêm để trung bình 5 ngày là 18 cây. Điền số thích hợp:",
+  "template": "a) Cả 5 ngày nhóm trồng được ___ cây.\nb) Ngày thứ năm nhóm trồng được ___ cây.",
+  "boxes": 2,
+  "answer": [
+   "90",
+   "22"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tổng số cây của 5 ngày bằng số trung bình nhân với 5.",
+  "feedback_full": "Cả 5 ngày: 18 × 5 = 90 (cây). Bốn ngày đầu: 12 + 18 + 15 + 23 = 68 (cây). Ngày thứ năm: 90 − 68 = 22 (cây)."
+ },
+ {
+  "type": "mcq",
+  "skill": "su-kien",
+  "stem": "Trong túi có 5 chiếc tất đen và 5 chiếc tất trắng. Không nhìn vào túi, phải lấy ra ít nhất mấy chiếc tất để chắc chắn có một đôi cùng màu?",
+  "options": [
+   {
+    "id": "A",
+    "text": "2 chiếc"
+   },
+   {
+    "id": "B",
+    "text": "3 chiếc"
+   },
+   {
+    "id": "C",
+    "text": "6 chiếc"
+   },
+   {
+    "id": "D",
+    "text": "5 chiếc"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Có hai màu. Trường hợp không may nhất là lấy được mỗi màu một chiếc.",
+  "feedback_full": "Lấy 2 chiếc có thể được 1 đen và 1 trắng. Lấy thêm 1 chiếc nữa thì chắc chắn trùng màu với một chiếc đã lấy. Cần 3 chiếc."
+ },
+ {
+  "type": "number-fill",
+  "skill": "bieu-do",
+  "prompt": "Biểu đồ cột cho biết số chai nhựa thu gom được: lớp 4A 90 chai, lớp 4B 60 chai, lớp 4C nhiều hơn lớp 4B 25 chai, lớp 4D bằng trung bình cộng của lớp 4A và lớp 4B. Điền số thích hợp:",
+  "template": "a) Lớp 4D thu gom được ___ chai.\nb) Lớp thu gom được nhiều thứ hai có ___ chai.",
+  "boxes": 2,
+  "answer": [
+   "75",
+   "85"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính số chai của lớp 4C và lớp 4D rồi sắp xếp cả bốn lớp.",
+  "feedback_full": "4C: 60 + 25 = 85 (chai). 4D: (90 + 60) : 2 = 75 (chai). Sắp xếp: 90 > 85 > 75 > 60. Nhiều thứ hai là lớp 4C với 85 chai."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "van-dung",
+  "stem": "Bạn Minh tung một đồng xu 50 lần. Mặt ngửa xuất hiện nhiều hơn mặt sấp 6 lần. Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Mặt ngửa xuất hiện 28 lần.",
+    "answer": true
+   },
+   {
+    "text": "Mặt sấp xuất hiện 24 lần.",
+    "answer": false
+   },
+   {
+    "text": "Nếu tung thêm 6 lần đều được mặt sấp thì số lần hai mặt bằng nhau.",
+    "answer": true
+   },
+   {
+    "text": "Lần tung thứ 51 chắc chắn là mặt sấp.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Giải bài toán tìm hai số khi biết tổng là 50 và hiệu là 6.",
+  "feedback_full": "a) Đúng: (50 + 6) : 2 = 28 (lần). b) Sai: 50 − 28 = 22 (lần). c) Đúng: 22 + 6 = 28. d) Sai: có thể là mặt sấp hoặc mặt ngửa."
+ }
+]

@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Xét các số chẵn có bốn chữ số khác nhau và có tổng các chữ số bằng 20. Điền số thích hợp:",
+  "template": "a) Số lớn nhất là ___.\nb) Số bé nhất là ___.",
+  "boxes": 2,
+  "answer": [
+   "9830",
+   "1298"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Muốn số lớn nhất, chọn chữ số hàng nghìn, hàng trăm lớn nhất có thể. Muốn số bé nhất thì ngược lại. Chữ số hàng đơn vị phải là số chẵn.",
+  "feedback_full": "a) Hàng nghìn là 9, hàng trăm là 8, còn lại tổng bằng 3 với chữ số hàng đơn vị chẵn: 3 + 0. Số lớn nhất là 9 830. b) Hàng nghìn là 1, ba chữ số còn lại có tổng bằng 19. Hàng trăm bé nhất là 2 thì hai chữ số sau có tổng 17 gồm 9 và 8, hàng đơn vị chẵn là 8. Số bé nhất là 1 298."
+ },
+ {
+  "type": "mcq",
+  "skill": "day-so",
+  "stem": "Cho dãy số 2; 5; 10; 17; 26; … Số tiếp theo của dãy là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "35"
+   },
+   {
+    "id": "B",
+    "text": "37"
+   },
+   {
+    "id": "C",
+    "text": "36"
+   },
+   {
+    "id": "D",
+    "text": "50"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính hiệu của hai số liền nhau trong dãy rồi tìm quy luật.",
+  "feedback_full": "Các hiệu lần lượt là 3; 5; 7; 9 (các số lẻ liên tiếp). Hiệu tiếp theo là 11. Số tiếp theo: 26 + 11 = 37."
+ },
+ {
+  "type": "number-fill",
+  "skill": "so-sanh",
+  "prompt": "Điền số thích hợp:",
+  "template": "a) Có ___ số tự nhiên lớn hơn 9 995 và bé hơn 10 005.\nb) Số tròn nghìn lớn nhất bé hơn 5 000 100 là ___.",
+  "boxes": 2,
+  "answer": [
+   "9",
+   "5000000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Câu a: liệt kê hoặc lấy số cuối trừ số đầu rồi bớt 1. Câu b: so sánh các số tròn nghìn gần 5 000 100.",
+  "feedback_full": "a) Từ 9 996 đến 10 004 có: 10 004 − 9 996 + 1 = 9 (số). b) 5 000 000 < 5 000 100 < 5 001 000 nên số đó là 5 000 000."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "doc-viet",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Số 60 506 có hai chữ số 6, tổng giá trị của chúng là 60 006.",
+    "answer": true
+   },
+   {
+    "text": "Đổi chỗ chữ số hàng nghìn và hàng chục của số 47 215 thì được số bé hơn số ban đầu.",
+    "answer": true
+   },
+   {
+    "text": "Số liền sau của một số lẻ là số lẻ.",
+    "answer": false
+   },
+   {
+    "text": "Viết thêm chữ số 1 vào bên trái số 9 999 thì số đó tăng thêm 10 000 đơn vị.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Viết số mới ra nháp rồi so sánh với số ban đầu.",
+  "feedback_full": "a) Đúng: 60 000 + 6 = 60 006. b) Đúng: được 41 275 < 47 215. c) Sai: là số chẵn. d) Đúng: 19 999 − 9 999 = 10 000."
+ }
+]

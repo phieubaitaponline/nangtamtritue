@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "su-kien",
+  "prompt": "Trong hộp có 3 viên bi đỏ và 4 viên bi xanh cùng kích thước. Nhắm mắt và lấy bi ra khỏi hộp cùng một lúc. Điền số thích hợp:",
+  "template": "a) Phải lấy ra ít nhất ___ viên bi để chắc chắn có 2 viên cùng màu.\nb) Phải lấy ra ít nhất ___ viên bi để chắc chắn có ít nhất 1 viên bi đỏ.",
+  "boxes": 2,
+  "answer": [
+   "3",
+   "5"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Nghĩ đến trường hợp không may nhất: lấy ra được nhiều viên nhất mà vẫn chưa đạt yêu cầu.",
+  "feedback_full": "a) Lấy 2 viên có thể là 1 đỏ và 1 xanh. Lấy thêm 1 viên nữa thì chắc chắn có 2 viên cùng màu: 3 viên. b) Có thể lấy phải cả 4 viên xanh. Lấy thêm 1 viên nữa thì chắc chắn có bi đỏ: 4 + 1 = 5 (viên)."
+ },
+ {
+  "type": "mcq",
+  "skill": "su-kien",
+  "stem": "Gieo hai xúc xắc rồi tính tổng số chấm ở các mặt trên. Trong các tổng 3, 7, 11, 12, tổng nào có nhiều cách gieo được nhất?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Tổng 3"
+   },
+   {
+    "id": "B",
+    "text": "Tổng 12"
+   },
+   {
+    "id": "C",
+    "text": "Tổng 7"
+   },
+   {
+    "id": "D",
+    "text": "Tổng 11"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Liệt kê các cặp số chấm có tổng bằng từng số đã cho.",
+  "feedback_full": "Tổng 3: 1 + 2. Tổng 11: 5 + 6. Tổng 12: 6 + 6. Tổng 7: 1 + 6; 2 + 5; 3 + 4. Tổng 7 có nhiều cách nhất."
+ },
+ {
+  "type": "number-fill",
+  "skill": "kiem-dem",
+  "prompt": "Bạn Khoa quay vòng quay có ba màu đỏ, vàng, xanh tất cả 40 lần. Màu đỏ xuất hiện gấp 2 lần màu vàng, màu xanh xuất hiện 13 lần. Điền số thích hợp:",
+  "template": "a) Màu vàng xuất hiện ___ lần.\nb) Màu đỏ xuất hiện ___ lần.",
+  "boxes": 2,
+  "answer": [
+   "9",
+   "18"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm tổng số lần xuất hiện của màu đỏ và màu vàng trước.",
+  "feedback_full": "Màu đỏ và màu vàng xuất hiện: 40 − 13 = 27 (lần), gấp 3 lần số lần của màu vàng. Màu vàng: 27 : 3 = 9 (lần). Màu đỏ: 9 × 2 = 18 (lần)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "van-dung",
+  "stem": "Gieo cùng lúc hai xúc xắc. Các sự kiện sau có đúng là \"không thể xảy ra\" hay không? Chọn Đúng nếu sự kiện không thể xảy ra, chọn Sai nếu có thể xảy ra.",
+  "rows": [
+   {
+    "text": "Tổng số chấm bằng 1.",
+    "answer": true
+   },
+   {
+    "text": "Tích số chấm bằng 7.",
+    "answer": true
+   },
+   {
+    "text": "Tích số chấm bằng 36.",
+    "answer": false
+   },
+   {
+    "text": "Hiệu số chấm bằng 6.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Mỗi xúc xắc có từ 1 đến 6 chấm. Tìm xem có cặp số nào thoả mãn không.",
+  "feedback_full": "a) Đúng: tổng bé nhất là 1 + 1 = 2. b) Đúng: 7 = 1 × 7 nhưng không có mặt 7 chấm. c) Sai: 6 × 6 = 36 có thể xảy ra. d) Đúng: hiệu lớn nhất là 6 − 1 = 5."
+ }
+]

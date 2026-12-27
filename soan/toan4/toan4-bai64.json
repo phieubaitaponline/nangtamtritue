@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Có 6 l mật ong rót vào các lọ, mỗi lọ ⟦f:3|4⟧ l. Điền số thích hợp:",
+  "template": "a) Rót được ___ lọ.\nb) Nếu mỗi lọ chỉ đựng ⟦f:1|2⟧ l thì cần thêm ___ lọ nữa.",
+  "boxes": 2,
+  "answer": [
+   "8",
+   "4"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Muốn chia cho phân số, ta nhân với phân số đảo ngược.",
+  "feedback_full": "a) 6 : ⟦f:3|4⟧ = 6 × ⟦f:4|3⟧ = 8 (lọ). b) 6 : ⟦f:1|2⟧ = 6 × 2 = 12 (lọ). Cần thêm: 12 − 8 = 4 (lọ)."
+ },
+ {
+  "type": "mcq",
+  "skill": "chia",
+  "stem": "Tìm phân số, biết phân số đó nhân với ⟦f:3|5⟧ rồi chia cho ⟦f:1|2⟧ thì được ⟦f:9|10⟧.",
+  "options": [
+   {
+    "id": "A",
+    "text": "⟦f:3|4⟧"
+   },
+   {
+    "id": "B",
+    "text": "⟦f:27|25⟧"
+   },
+   {
+    "id": "C",
+    "text": "⟦f:27|100⟧"
+   },
+   {
+    "id": "D",
+    "text": "⟦f:3|2⟧"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính ngược: phép chia đổi thành phép nhân, phép nhân đổi thành phép chia.",
+  "feedback_full": "Trước khi chia cho ⟦f:1|2⟧: ⟦f:9|10⟧ × ⟦f:1|2⟧ = ⟦f:9|20⟧. Phân số cần tìm: ⟦f:9|20⟧ : ⟦f:3|5⟧ = ⟦f:9|20⟧ × ⟦f:5|3⟧ = ⟦f:45|60⟧ = ⟦f:3|4⟧."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một hình chữ nhật có diện tích ⟦f:2|3⟧ m², chiều rộng ⟦f:1|3⟧ m. Điền số thích hợp:",
+  "template": "a) Chiều dài hình chữ nhật là ___ m.\nb) Chu vi hình chữ nhật là phân số có mẫu số 3 và tử số ___ (đơn vị mét).",
+  "boxes": 2,
+  "answer": [
+   "2",
+   "14"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Chiều dài bằng diện tích chia cho chiều rộng.",
+  "feedback_full": "Chiều dài: ⟦f:2|3⟧ : ⟦f:1|3⟧ = 2 (m). Chu vi: (2 + ⟦f:1|3⟧) × 2 = ⟦f:7|3⟧ × 2 = ⟦f:14|3⟧ (m)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "dao-nguoc",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Phân số đảo ngược của một phân số bé hơn 1 (khác 0) là phân số lớn hơn 1.",
+    "answer": true
+   },
+   {
+    "text": "Chia một số khác 0 cho ⟦f:1|3⟧ thì được kết quả gấp 3 lần số đó.",
+    "answer": true
+   },
+   {
+    "text": "Phép chia phân số cũng có tính chất giao hoán.",
+    "answer": false
+   },
+   {
+    "text": "⟦f:4|7⟧ : ⟦f:4|7⟧ : ⟦f:1|2⟧ = 2.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Lấy ví dụ cụ thể cho từng câu rồi tính.",
+  "feedback_full": "a) Đúng: ví dụ ⟦f:2|5⟧ và ⟦f:5|2⟧. b) Đúng: chia cho ⟦f:1|3⟧ là nhân với 3. c) Sai: ví dụ 1 : ⟦f:1|2⟧ = 2 nhưng ⟦f:1|2⟧ : 1 = ⟦f:1|2⟧. d) Đúng: 1 : ⟦f:1|2⟧ = 2."
+ }
+]

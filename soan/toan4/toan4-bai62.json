@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Ba xe chở hết một kho hàng. Xe thứ nhất chở ⟦f:2|5⟧ số hàng, xe thứ hai chở ít hơn xe thứ nhất ⟦f:1|10⟧ số hàng. Điền số thích hợp:",
+  "template": "a) Xe thứ hai chở được phân số chỉ số hàng có mẫu số 10 và tử số ___.\nb) Xe thứ ba chở được phân số chỉ số hàng có mẫu số 10 và tử số ___.",
+  "boxes": 2,
+  "answer": [
+   "3",
+   "3"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Coi cả kho hàng là 1. Quy đồng các phân số về mẫu số 10.",
+  "feedback_full": "Xe thứ hai: ⟦f:4|10⟧ − ⟦f:1|10⟧ = ⟦f:3|10⟧ (số hàng). Xe thứ ba: 1 − ⟦f:4|10⟧ − ⟦f:3|10⟧ = ⟦f:3|10⟧ (số hàng)."
+ },
+ {
+  "type": "mcq",
+  "skill": "cong-tru",
+  "stem": "Tìm phân số thích hợp thay cho dấu ? trong phép tính: ? − ⟦f:1|4⟧ + ⟦f:1|2⟧ = ⟦f:7|8⟧.",
+  "options": [
+   {
+    "id": "A",
+    "text": "⟦f:1|8⟧"
+   },
+   {
+    "id": "B",
+    "text": "⟦f:13|8⟧"
+   },
+   {
+    "id": "C",
+    "text": "⟦f:3|8⟧"
+   },
+   {
+    "id": "D",
+    "text": "⟦f:5|8⟧"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính ngược từ kết quả: bớt đi ⟦f:1|2⟧ rồi thêm ⟦f:1|4⟧.",
+  "feedback_full": "⟦f:7|8⟧ − ⟦f:1|2⟧ = ⟦f:3|8⟧. ⟦f:3|8⟧ + ⟦f:1|4⟧ = ⟦f:3|8⟧ + ⟦f:2|8⟧ = ⟦f:5|8⟧."
+ },
+ {
+  "type": "number-fill",
+  "skill": "thuan-tien",
+  "prompt": "Tính bằng cách thuận tiện rồi điền kết quả:",
+  "template": "a) ⟦f:17|6⟧ − ⟦f:2|5⟧ + ⟦f:1|6⟧ − ⟦f:3|5⟧ = ___\nb) 5 − ⟦f:3|8⟧ − ⟦f:5|8⟧ = ___",
+  "boxes": 2,
+  "answer": [
+   "2",
+   "4"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Câu a: ghép các phân số cùng mẫu số. Câu b: trừ đi tổng của hai phân số.",
+  "feedback_full": "a) (⟦f:17|6⟧ + ⟦f:1|6⟧) − (⟦f:2|5⟧ + ⟦f:3|5⟧) = 3 − 1 = 2. b) 5 − (⟦f:3|8⟧ + ⟦f:5|8⟧) = 5 − 1 = 4."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "so-tu-nhien",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "2 − ⟦f:1|3⟧ lớn hơn 1 + ⟦f:1|3⟧.",
+    "answer": true
+   },
+   {
+    "text": "Lấy 1 trừ đi ⟦f:3|7⟧ rồi trừ tiếp ⟦f:4|7⟧ thì được 0.",
+    "answer": true
+   },
+   {
+    "text": "Số thích hợp để 3 − ? = ⟦f:5|4⟧ là ⟦f:7|4⟧.",
+    "answer": true
+   },
+   {
+    "text": "⟦f:9|4⟧ nằm giữa hai số tự nhiên liên tiếp 3 và 4.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Viết số tự nhiên dưới dạng phân số có cùng mẫu số rồi tính.",
+  "feedback_full": "a) Đúng: ⟦f:5|3⟧ > ⟦f:4|3⟧. b) Đúng: ⟦f:3|7⟧ + ⟦f:4|7⟧ = 1. c) Đúng: ⟦f:12|4⟧ − ⟦f:5|4⟧ = ⟦f:7|4⟧. d) Sai: ⟦f:8|4⟧ = 2 và ⟦f:12|4⟧ = 3 nên ⟦f:9|4⟧ nằm giữa 2 và 3."
+ }
+]

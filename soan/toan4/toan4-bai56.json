@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một phân số sau khi rút gọn được ⟦f:3|7⟧. Biết mẫu số hơn tử số 48 đơn vị. Điền số thích hợp:",
+  "template": "a) Tử số của phân số đó là ___.\nb) Mẫu số của phân số đó là ___.",
+  "boxes": 2,
+  "answer": [
+   "36",
+   "84"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tử số gồm 3 phần, mẫu số gồm 7 phần như thế. Mẫu số hơn tử số mấy phần?",
+  "feedback_full": "Mẫu số hơn tử số: 7 − 3 = 4 (phần). Mỗi phần: 48 : 4 = 12. Tử số: 12 × 3 = 36. Mẫu số: 12 × 7 = 84."
+ },
+ {
+  "type": "mcq",
+  "skill": "toi-gian",
+  "stem": "Có bao nhiêu phân số tối giản bé hơn 1 có mẫu số là 12 (tử số khác 0)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "11 phân số"
+   },
+   {
+    "id": "B",
+    "text": "4 phân số"
+   },
+   {
+    "id": "C",
+    "text": "5 phân số"
+   },
+   {
+    "id": "D",
+    "text": "6 phân số"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Thử lần lượt các tử số từ 1 đến 11, xem tử số và mẫu số có cùng chia hết cho số nào lớn hơn 1 không.",
+  "feedback_full": "Tử số không cùng chia hết với 12 cho 2 hoặc 3: 1; 5; 7; 11. Các phân số là ⟦f:1|12⟧, ⟦f:5|12⟧, ⟦f:7|12⟧, ⟦f:11|12⟧. Có 4 phân số."
+ },
+ {
+  "type": "number-fill",
+  "skill": "rut-gon",
+  "prompt": "Tính bằng cách chia nhẩm cả tích ở tử số và tích ở mẫu số cho các thừa số giống nhau. Tử số là 6 × 7 × 10, mẫu số là 14 × 5 × 9. Phân số nhận được khi rút gọn đến tối giản có:",
+  "template": "a) Tử số là ___.\nb) Mẫu số là ___.",
+  "boxes": 2,
+  "answer": [
+   "2",
+   "3"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Viết 14 = 7 × 2, 10 = 5 × 2, 6 = 3 × 2, 9 = 3 × 3 rồi chia cả trên và dưới cho các thừa số chung.",
+  "feedback_full": "Tử số: 3 × 2 × 7 × 5 × 2. Mẫu số: 7 × 2 × 5 × 3 × 3. Cùng chia cho 7, 5, 3 và 2 thì được ⟦f:2|3⟧."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "rut-gon",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "45 phút bằng ⟦f:3|4⟧ giờ.",
+    "answer": true
+   },
+   {
+    "text": "Phân số có tử số và mẫu số đều là số chẵn thì chưa tối giản.",
+    "answer": true
+   },
+   {
+    "text": "Phân số có tử số và mẫu số là hai số lẻ thì luôn tối giản.",
+    "answer": false
+   },
+   {
+    "text": "⟦f:25|100⟧ và ⟦f:9|36⟧ rút gọn được cùng một phân số tối giản.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Lấy ví dụ cụ thể cho từng câu rồi rút gọn.",
+  "feedback_full": "a) Đúng: ⟦f:45|60⟧ = ⟦f:3|4⟧. b) Đúng: cả tử số và mẫu số đều chia hết cho 2. c) Sai: ví dụ ⟦f:3|9⟧ = ⟦f:1|3⟧. d) Đúng: đều bằng ⟦f:1|4⟧."
+ }
+]

@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một tấm vải, lần đầu cắt đi ⟦f:1|2⟧ tấm, lần sau cắt đi ⟦f:3|8⟧ tấm thì còn lại 2 m. Điền số thích hợp:",
+  "template": "a) Phần còn lại là một phân số của tấm vải có tử số 1 và mẫu số ___.\nb) Lúc đầu tấm vải dài ___ m.",
+  "boxes": 2,
+  "answer": [
+   "8",
+   "16"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Cả tấm vải là 1. Lấy 1 trừ đi hai phần đã cắt.",
+  "feedback_full": "Đã cắt: ⟦f:1|2⟧ + ⟦f:3|8⟧ = ⟦f:7|8⟧ (tấm). Còn lại: 1 − ⟦f:7|8⟧ = ⟦f:1|8⟧ (tấm), ứng với 2 m. Cả tấm vải: 2 × 8 = 16 (m)."
+ },
+ {
+  "type": "mcq",
+  "skill": "khac-mau",
+  "stem": "Hiệu của hai phân số là ⟦f:1|3⟧. Phân số bé là ⟦f:2|9⟧. Tổng của hai phân số đó là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "⟦f:7|9⟧"
+   },
+   {
+    "id": "B",
+    "text": "⟦f:5|9⟧"
+   },
+   {
+    "id": "C",
+    "text": "⟦f:1|9⟧"
+   },
+   {
+    "id": "D",
+    "text": "⟦f:4|9⟧"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tìm phân số lớn trước rồi tính tổng.",
+  "feedback_full": "Phân số lớn: ⟦f:2|9⟧ + ⟦f:1|3⟧ = ⟦f:2|9⟧ + ⟦f:3|9⟧ = ⟦f:5|9⟧. Tổng: ⟦f:5|9⟧ + ⟦f:2|9⟧ = ⟦f:7|9⟧."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một chai đầy nước cân nặng ⟦f:9|8⟧ kg. Khi đổ đi một nửa lượng nước thì chai còn nặng ⟦f:5|8⟧ kg. Điền số thích hợp:",
+  "template": "a) Lượng nước đầy chai cân nặng ___ kg.\nb) Vỏ chai cân nặng bằng một phân số của ki-lô-gam có mẫu số 8 và tử số ___.",
+  "boxes": 2,
+  "answer": [
+   "1",
+   "1"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Cân nặng giảm đi chính là cân nặng của một nửa lượng nước.",
+  "feedback_full": "Một nửa lượng nước: ⟦f:9|8⟧ − ⟦f:5|8⟧ = ⟦f:4|8⟧ (kg). Cả lượng nước: ⟦f:4|8⟧ + ⟦f:4|8⟧ = 1 (kg). Vỏ chai: ⟦f:9|8⟧ − 1 = ⟦f:1|8⟧ (kg)."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "khac-mau",
+  "stem": "Kéo các phép tính vào chỗ trống theo thứ tự kết quả từ bé đến lớn.",
+  "sentences": [
+   "Bé nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Lớn nhất: ___"
+  ],
+  "cards": [
+   "⟦f:11|12⟧ − ⟦f:1|6⟧",
+   "⟦f:7|8⟧ − ⟦f:1|2⟧",
+   "⟦f:13|10⟧ − ⟦f:4|5⟧",
+   "⟦f:5|6⟧ − ⟦f:1|3⟧ + ⟦f:1|6⟧"
+  ],
+  "thutu": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Tính từng kết quả, rút gọn rồi quy đồng để so sánh.",
+  "feedback_full": "⟦f:7|8⟧ − ⟦f:4|8⟧ = ⟦f:3|8⟧; ⟦f:13|10⟧ − ⟦f:8|10⟧ = ⟦f:1|2⟧; ⟦f:5|6⟧ − ⟦f:2|6⟧ + ⟦f:1|6⟧ = ⟦f:4|6⟧ = ⟦f:2|3⟧; ⟦f:11|12⟧ − ⟦f:2|12⟧ = ⟦f:9|12⟧ = ⟦f:3|4⟧. Ta có ⟦f:3|8⟧ < ⟦f:1|2⟧ < ⟦f:2|3⟧ < ⟦f:3|4⟧."
+ }
+]

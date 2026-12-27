@@ -1,0 +1,78 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "quy-dong",
+  "prompt": "Tìm một phân số có mẫu số là 12, lớn hơn ⟦f:1|2⟧ và bé hơn ⟦f:2|3⟧. Điền số thích hợp:",
+  "template": "a) Quy đồng ⟦f:1|2⟧ thành phân số có mẫu số 12 thì tử số là ___.\nb) Quy đồng ⟦f:2|3⟧ thành phân số có mẫu số 12 thì tử số là ___.\nc) Tử số của phân số cần tìm là ___.",
+  "boxes": 3,
+  "answer": [
+   "6",
+   "8",
+   "7"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Viết cả hai phân số với mẫu số 12 rồi tìm tử số nằm giữa.",
+  "feedback_full": "⟦f:1|2⟧ = ⟦f:6|12⟧; ⟦f:2|3⟧ = ⟦f:8|12⟧. Phân số có mẫu số 12 nằm giữa là ⟦f:7|12⟧."
+ },
+ {
+  "type": "mcq",
+  "skill": "msc",
+  "stem": "Mẫu số chung bé nhất (khác 0) để quy đồng ba phân số ⟦f:1|4⟧, ⟦f:5|6⟧ và ⟦f:7|8⟧ là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "24"
+   },
+   {
+    "id": "B",
+    "text": "48"
+   },
+   {
+    "id": "C",
+    "text": "18"
+   },
+   {
+    "id": "D",
+    "text": "16"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tìm số bé nhất chia hết cho cả 4, 6 và 8.",
+  "feedback_full": "Các số chia hết cho 8: 8; 16; 24; … Số đầu tiên chia hết cho cả 4 và 6 là 24."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Rút gọn hai phân số ⟦f:12|16⟧ và ⟦f:15|24⟧ rồi quy đồng mẫu số với mẫu số chung bé nhất. Điền số thích hợp:",
+  "template": "a) Mẫu số chung bé nhất là ___.\nb) Sau khi quy đồng, tử số của phân số thứ nhất là ___, tử số của phân số thứ hai là ___.",
+  "boxes": 3,
+  "answer": [
+   "8",
+   "6",
+   "5"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Rút gọn mỗi phân số đến tối giản trước, rồi so sánh hai mẫu số.",
+  "feedback_full": "⟦f:12|16⟧ = ⟦f:3|4⟧; ⟦f:15|24⟧ = ⟦f:5|8⟧. 8 : 4 = 2 nên mẫu số chung là 8. ⟦f:3|4⟧ = ⟦f:6|8⟧, giữ nguyên ⟦f:5|8⟧."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Bạn An quy đồng mẫu số hai phân số có mẫu số lần lượt là 5 và 20, được hai phân số mới là ⟦f:16|20⟧ và ⟦f:7|20⟧. Điền số thích hợp:",
+  "template": "a) Phân số ban đầu có mẫu số 5 có tử số là ___.\nb) Nếu quy đồng với mẫu số chung là 40 thì phân số thứ hai có tử số là ___.",
+  "boxes": 2,
+  "answer": [
+   "4",
+   "14"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đi ngược lại bước quy đồng: 20 gấp mấy lần 5?",
+  "feedback_full": "20 : 5 = 4 nên tử số ban đầu là 16 : 4 = 4, phân số là ⟦f:4|5⟧. Với mẫu số 40: 40 : 20 = 2, tử số là 7 × 2 = 14."
+ }
+]

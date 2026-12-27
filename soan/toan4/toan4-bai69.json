@@ -1,0 +1,88 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "tinh-chat",
+  "prompt": "Tổng của tử số và mẫu số của một phân số là 100. Rút gọn phân số đó được ⟦f:7|13⟧. Điền số thích hợp:",
+  "template": "a) Tử số của phân số đó là ___.\nb) Mẫu số của phân số đó là ___.",
+  "boxes": 2,
+  "answer": [
+   "35",
+   "65"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tử số gồm 7 phần, mẫu số gồm 13 phần như thế.",
+  "feedback_full": "Tổng số phần: 7 + 13 = 20 (phần). Mỗi phần: 100 : 20 = 5. Tử số: 5 × 7 = 35. Mẫu số: 5 × 13 = 65."
+ },
+ {
+  "type": "mcq",
+  "skill": "so-sanh",
+  "stem": "Có bao nhiêu phân số có mẫu số 18 lớn hơn ⟦f:1|3⟧ và bé hơn ⟦f:5|9⟧?",
+  "options": [
+   {
+    "id": "A",
+    "text": "2 phân số"
+   },
+   {
+    "id": "B",
+    "text": "4 phân số"
+   },
+   {
+    "id": "C",
+    "text": "3 phân số"
+   },
+   {
+    "id": "D",
+    "text": "5 phân số"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Viết ⟦f:1|3⟧ và ⟦f:5|9⟧ thành các phân số có mẫu số 18.",
+  "feedback_full": "⟦f:1|3⟧ = ⟦f:6|18⟧; ⟦f:5|9⟧ = ⟦f:10|18⟧. Các phân số ở giữa: ⟦f:7|18⟧, ⟦f:8|18⟧, ⟦f:9|18⟧. Có 3 phân số."
+ },
+ {
+  "type": "number-fill",
+  "skill": "khai-niem",
+  "prompt": "Trên tia số, đoạn từ 0 đến 1 được chia thành 6 phần bằng nhau. Điền số thích hợp:",
+  "template": "a) Điểm cách số 0 đúng 4 phần ứng với phân số tối giản có mẫu số là ___.\nb) Điểm cách số 0 đúng 15 phần ứng với phân số tối giản có tử số là ___ và mẫu số là ___.",
+  "boxes": 3,
+  "answer": [
+   "3",
+   "5",
+   "2"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Mỗi phần ứng với ⟦f:1|6⟧. Viết phân số rồi rút gọn.",
+  "feedback_full": "a) ⟦f:4|6⟧ = ⟦f:2|3⟧. b) ⟦f:15|6⟧ = ⟦f:5|2⟧."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "van-dung",
+  "stem": "Bốn bạn cùng làm một bài tập. Thời gian làm bài (tính bằng giờ) được ghi trên các thẻ. Kéo các thẻ vào chỗ trống theo thứ tự từ bạn làm lâu nhất đến bạn làm nhanh nhất.",
+  "sentences": [
+   "Lâu nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Nhanh nhất: ___"
+  ],
+  "cards": [
+   "⟦f:5|12⟧",
+   "⟦f:7|6⟧",
+   "⟦f:1|3⟧",
+   "⟦f:3|4⟧"
+  ],
+  "thutu": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Quy đồng mẫu số các phân số với mẫu số chung là 12. Thời gian càng nhiều thì làm càng lâu.",
+  "feedback_full": "⟦f:7|6⟧ = ⟦f:14|12⟧; ⟦f:1|3⟧ = ⟦f:4|12⟧; ⟦f:3|4⟧ = ⟦f:9|12⟧; giữ nguyên ⟦f:5|12⟧. Ta có ⟦f:7|6⟧ > ⟦f:3|4⟧ > ⟦f:5|12⟧ > ⟦f:1|3⟧."
+ }
+]
