@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "doc",
+  "prompt": "Nhiệt độ lúc 12 giờ trưa trong 5 ngày liên tiếp được ghi thành dãy số liệu (đơn vị °C): 27; 30; 32; 29; 32. Điền số thích hợp:",
+  "template": "a) Trung bình mỗi ngày, nhiệt độ lúc 12 giờ là ___ °C.\nb) Có ___ ngày nhiệt độ cao hơn mức trung bình đó.",
+  "boxes": 2,
+  "answer": [
+   "30",
+   "2"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính tổng các số liệu rồi chia cho số ngày. Sau đó so sánh từng số liệu.",
+  "feedback_full": "Trung bình: (27 + 30 + 32 + 29 + 32) : 5 = 150 : 5 = 30 (°C). Có 2 ngày cao hơn 30 °C, đều là 32 °C."
+ },
+ {
+  "type": "mcq",
+  "skill": "van-dung",
+  "stem": "Số bút chì của 5 bạn là dãy số liệu: 6; 9; 4; ?; 8. Biết trung bình mỗi bạn có 7 cái bút chì. Số liệu còn thiếu là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "7"
+   },
+   {
+    "id": "B",
+    "text": "9"
+   },
+   {
+    "id": "C",
+    "text": "6"
+   },
+   {
+    "id": "D",
+    "text": "8"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính tổng số bút chì của 5 bạn từ số trung bình.",
+  "feedback_full": "Tổng số bút chì: 7 × 5 = 35 (cái). Số còn thiếu: 35 − 6 − 9 − 4 − 8 = 8."
+ },
+ {
+  "type": "number-fill",
+  "skill": "so-sanh",
+  "prompt": "Số trang sách bạn An đọc trong 6 ngày là: 12; 15; 18; 21; 24; 27. Điền số thích hợp:",
+  "template": "a) Nếu ngày thứ bảy An đọc tiếp theo đúng quy luật đó thì An đọc ___ trang.\nb) Cả 7 ngày, An đọc được ___ trang.",
+  "boxes": 2,
+  "answer": [
+   "30",
+   "147"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Số trang ngày sau hơn ngày trước bao nhiêu? Có thể ghép số đầu với số cuối để tính nhanh.",
+  "feedback_full": "Ngày sau đọc nhiều hơn ngày trước 3 trang. Ngày thứ bảy: 27 + 3 = 30 (trang). Cả 7 ngày: (12 + 30) + (15 + 27) + (18 + 24) + 21 = 42 × 3 + 21 = 147 (trang)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "so-sanh",
+  "stem": "Số bàn thắng của một đội bóng trong 8 trận là: 2; 0; 3; 1; 2; 4; 0; 4. Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Đội bóng ghi được tất cả 16 bàn thắng.",
+    "answer": true
+   },
+   {
+    "text": "Có 2 trận đội bóng không ghi được bàn thắng nào.",
+    "answer": true
+   },
+   {
+    "text": "Trung bình mỗi trận đội bóng ghi được 3 bàn thắng.",
+    "answer": false
+   },
+   {
+    "text": "Số trận ghi được từ 2 bàn thắng trở lên nhiều gấp đôi số trận còn lại.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Tính tổng, rồi đếm số trận theo từng yêu cầu. \"Từ 2 bàn trở lên\" gồm cả các trận có 2 bàn.",
+  "feedback_full": "a) Đúng: 2 + 0 + 3 + 1 + 2 + 4 + 0 + 4 = 16. b) Đúng. c) Sai: 16 : 8 = 2 (bàn). d) Sai: có 5 trận từ 2 bàn trở lên và 3 trận còn lại."
+ }
+]

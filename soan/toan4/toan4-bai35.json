@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một hình chữ nhật dài 12 cm, rộng 8 cm có cùng chu vi với một hình thoi. Điền số thích hợp:",
+  "template": "a) Cạnh hình thoi dài ___ cm.\nb) Một hình bình hành cũng có chu vi như vậy, cạnh dài 13 cm thì cạnh ngắn dài ___ cm.",
+  "boxes": 2,
+  "answer": [
+   "10",
+   "7"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính chu vi hình chữ nhật trước.",
+  "feedback_full": "Chu vi: (12 + 8) × 2 = 40 (cm). Cạnh hình thoi: 40 : 4 = 10 (cm). Cạnh ngắn của hình bình hành: 40 : 2 − 13 = 7 (cm)."
+ },
+ {
+  "type": "mcq",
+  "skill": "goc",
+  "stem": "Góc đỉnh O; cạnh OA, OD bằng 150°. Tia OB và tia OC nằm trong góc đó (thứ tự OA, OB, OC, OD). Góc đỉnh O; cạnh OA, OB bằng 40° và góc đỉnh O; cạnh OC, OD bằng 50°. Góc đỉnh O; cạnh OB, OC là góc gì?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Góc tù"
+   },
+   {
+    "id": "B",
+    "text": "Góc nhọn"
+   },
+   {
+    "id": "C",
+    "text": "Góc vuông"
+   },
+   {
+    "id": "D",
+    "text": "Góc bẹt"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Lấy số đo góc lớn trừ đi số đo hai góc đã biết.",
+  "feedback_full": "Góc đỉnh O; cạnh OB, OC bằng: 150 − 40 − 50 = 60 (độ), bé hơn 90° nên là góc nhọn."
+ },
+ {
+  "type": "number-fill",
+  "skill": "hinh",
+  "prompt": "Xếp các que tính dài bằng nhau thành một hàng các hình vuông liền nhau, hai hình vuông cạnh nhau chung một que tính. Hình vuông đầu tiên cần 4 que. Điền số thích hợp:",
+  "template": "a) Xếp 5 hình vuông liền nhau cần ___ que tính.\nb) Có 31 que tính thì xếp được nhiều nhất ___ hình vuông liền nhau.",
+  "boxes": 2,
+  "answer": [
+   "16",
+   "10"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Từ hình vuông thứ hai trở đi, mỗi hình chỉ cần thêm mấy que tính?",
+  "feedback_full": "Mỗi hình vuông sau cần thêm 3 que. 5 hình cần: 4 + 3 × 4 = 16 (que). Với 31 que: (31 − 4) : 3 = 9 (hình thêm), tất cả 9 + 1 = 10 (hình)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "song-song-vuong-goc",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Mọi hình chữ nhật đều là hình bình hành.",
+    "answer": true
+   },
+   {
+    "text": "Trong hình thoi, cạnh nào cũng song song với cạnh đối diện của nó.",
+    "answer": true
+   },
+   {
+    "text": "Một hình tam giác có thể có hai góc vuông.",
+    "answer": false
+   },
+   {
+    "text": "Tứ giác có 4 cặp cạnh vuông góc với nhau thì có 4 góc vuông.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Vẽ hình ra nháp. Với câu c, thử vẽ hai góc vuông có chung một cạnh.",
+  "feedback_full": "a) Đúng: hình chữ nhật có các cặp cạnh đối diện song song và bằng nhau. b) Đúng. c) Sai: hai góc vuông chung một cạnh tạo ra hai cạnh song song, không cắt nhau để thành tam giác. d) Đúng."
+ }
+]

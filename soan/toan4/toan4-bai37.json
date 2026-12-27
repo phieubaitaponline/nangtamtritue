@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một trại có 1 260 con gà và vịt. Sau khi bán đi 60 con gà thì số gà bằng số vịt. Điền số thích hợp:",
+  "template": "a) Trại có ___ con vịt.\nb) Lúc đầu trại có ___ con gà.",
+  "boxes": 2,
+  "answer": [
+   "600",
+   "660"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Sau khi bán 60 con gà thì còn tất cả bao nhiêu con, trong đó gà và vịt bằng nhau?",
+  "feedback_full": "Còn lại: 1 260 − 60 = 1 200 (con). Số vịt: 1 200 : 2 = 600 (con). Số gà lúc đầu: 600 + 60 = 660 (con)."
+ },
+ {
+  "type": "mcq",
+  "skill": "so",
+  "stem": "Số chẵn bé nhất có sáu chữ số khi làm tròn đến hàng trăm nghìn được 800 000 là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "800 000"
+   },
+   {
+    "id": "B",
+    "text": "700 000"
+   },
+   {
+    "id": "C",
+    "text": "752 000"
+   },
+   {
+    "id": "D",
+    "text": "750 000"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Khi làm tròn lên thành 800 000, chữ số hàng trăm nghìn là 7 và chữ số hàng chục nghìn từ mấy trở lên?",
+  "feedback_full": "Số đó phải từ 750 000 trở lên. 750 000 là số chẵn nên là số cần tìm."
+ },
+ {
+  "type": "number-fill",
+  "skill": "do-luong",
+  "prompt": "Một vườn cây hình vuông có chu vi 200 m. Điền số thích hợp:",
+  "template": "a) Diện tích vườn cây là ___ m².\nb) Cứ 100 m² trồng được 8 cây thì cả vườn trồng được ___ cây.",
+  "boxes": 2,
+  "answer": [
+   "2500",
+   "200"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm cạnh hình vuông trước. Ở câu b, xem diện tích gồm mấy lần 100 m².",
+  "feedback_full": "Cạnh: 200 : 4 = 50 (m). Diện tích: 50 × 50 = 2 500 (m²). 2 500 : 100 = 25 (lần). Số cây: 8 × 25 = 200 (cây)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "tinh",
+  "prompt": "Bạn Nam nghĩ một số, lấy số đó chia cho 4, được bao nhiêu cộng với 3 500 rồi nhân với 2 thì được 12 000. Điền số thích hợp:",
+  "template": "a) Trước khi nhân với 2, Nam có số ___.\nb) Số Nam nghĩ là ___.",
+  "boxes": 2,
+  "answer": [
+   "6000",
+   "10000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính ngược từ kết quả cuối cùng về số ban đầu.",
+  "feedback_full": "Trước khi nhân: 12 000 : 2 = 6 000. Trước khi cộng: 6 000 − 3 500 = 2 500. Số Nam nghĩ: 2 500 × 4 = 10 000."
+ }
+]

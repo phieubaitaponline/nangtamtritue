@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "chia",
+  "prompt": "Một số chia cho 35 được thương là 26 và số dư là số dư lớn nhất có thể. Điền số thích hợp:",
+  "template": "a) Số đó là ___.\nb) Phải thêm vào số đó ___ đơn vị để được phép chia hết cho 35 với thương là 27.",
+  "boxes": 2,
+  "answer": [
+   "944",
+   "1"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Số dư lớn nhất bé hơn số chia 1 đơn vị.",
+  "feedback_full": "Số dư lớn nhất là 34. Số đó: 26 × 35 + 34 = 944. 27 × 35 = 945 nên phải thêm 945 − 944 = 1 đơn vị."
+ },
+ {
+  "type": "mcq",
+  "skill": "van-dung",
+  "stem": "Một đoàn 415 học sinh đi tham quan bằng xe ô tô, mỗi xe chở được nhiều nhất 45 học sinh. Cần ít nhất bao nhiêu xe?",
+  "options": [
+   {
+    "id": "A",
+    "text": "9 xe"
+   },
+   {
+    "id": "B",
+    "text": "10 xe"
+   },
+   {
+    "id": "C",
+    "text": "11 xe"
+   },
+   {
+    "id": "D",
+    "text": "45 xe"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Thực hiện phép chia. Nếu còn dư học sinh thì cần thêm một xe nữa.",
+  "feedback_full": "415 : 45 = 9 (dư 10). 9 xe chở được 405 học sinh, còn 10 học sinh cần thêm 1 xe. Cần ít nhất 9 + 1 = 10 (xe)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một cửa hàng bán 15 thùng sữa, mỗi thùng 48 hộp. Số sữa đó được chia đều cho 24 lớp học. Điền số thích hợp:",
+  "template": "a) Mỗi lớp nhận được ___ hộp sữa.\nb) Nếu mỗi lớp chỉ nhận 20 hộp thì chia được cho ___ lớp.",
+  "boxes": 2,
+  "answer": [
+   "30",
+   "36"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính tổng số hộp sữa trước.",
+  "feedback_full": "Tổng số hộp sữa: 48 × 15 = 720 (hộp). Mỗi lớp nhận: 720 : 24 = 30 (hộp). Nếu mỗi lớp nhận 20 hộp: 720 : 20 = 36 (lớp)."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "bieu-thuc",
+  "stem": "Kéo các phép tính vào chỗ trống theo thứ tự giá trị từ lớn đến bé.",
+  "sentences": [
+   "Lớn nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Bé nhất: ___"
+  ],
+  "cards": [
+   "1 512 : 36",
+   "1 200 : 25",
+   "2 250 : 50",
+   "(480 + 120) : 12"
+  ],
+  "thutu": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Tính giá trị của từng phép tính rồi so sánh.",
+  "feedback_full": "1 512 : 36 = 42; 1 200 : 25 = 48; 2 250 : 50 = 45; (480 + 120) : 12 = 50. Ta có 50 > 48 > 45 > 42."
+ }
+]

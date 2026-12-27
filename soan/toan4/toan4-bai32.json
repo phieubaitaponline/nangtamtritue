@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Người ta ghép một hình thoi và một hình vuông có chung một cạnh. Chu vi hình thoi là 36 cm. Điền số thích hợp:",
+  "template": "a) Diện tích hình vuông là ___ cm².\nb) Độ dài đường viền bao quanh hình ghép (không tính cạnh chung) là ___ cm.",
+  "boxes": 2,
+  "answer": [
+   "81",
+   "54"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Hình thoi và hình vuông có chung cạnh nên các cạnh của hai hình đều bằng nhau. Đường viền gồm mấy cạnh?",
+  "feedback_full": "Cạnh chung: 36 : 4 = 9 (cm). Diện tích hình vuông: 9 × 9 = 81 (cm²). Đường viền gồm 3 cạnh của hình thoi và 3 cạnh của hình vuông: 9 × 6 = 54 (cm)."
+ },
+ {
+  "type": "mcq",
+  "skill": "hinh",
+  "stem": "Cho hình bình hành ABCD có góc đỉnh A là góc vuông và AB = AD. Hình ABCD là hình gì?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hình thoi nhưng không phải hình vuông"
+   },
+   {
+    "id": "B",
+    "text": "Hình chữ nhật nhưng không phải hình vuông"
+   },
+   {
+    "id": "C",
+    "text": "Hình vuông"
+   },
+   {
+    "id": "D",
+    "text": "Hình tam giác"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Hình bình hành có một góc vuông thì các góc còn lại thế nào? Hai cạnh liền nhau bằng nhau thì bốn cạnh thế nào?",
+  "feedback_full": "Hình bình hành có một góc vuông là hình chữ nhật. Hình chữ nhật có hai cạnh liền nhau bằng nhau là hình vuông."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Hình chữ nhật ABCD có chiều dài 14 cm, chiều rộng 8 cm. Trên AB lấy điểm M, trên DC lấy điểm N sao cho AM = CN = 4 cm. Biết đoạn thẳng AN dài khoảng 13 cm. Điền số thích hợp:",
+  "template": "a) Đoạn thẳng MB dài ___ cm.\nb) AMCN là hình bình hành, chu vi của hình đó khoảng ___ cm.",
+  "boxes": 2,
+  "answer": [
+   "10",
+   "34"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Hai cạnh đối diện của hình bình hành bằng nhau. AMCN có hai cạnh liền nhau là AM và AN.",
+  "feedback_full": "MB = 14 − 4 = 10 (cm). Hình bình hành AMCN có AM = CN = 4 cm, AN = MC, khoảng 13 cm. Chu vi: (13 + 4) × 2 = 34 (cm)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "song-song-vuong-goc",
+  "stem": "Cho hình vuông ABCD, hai đường chéo AC và BD cắt nhau tại O. Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "AC vuông góc với BD.",
+    "answer": true
+   },
+   {
+    "text": "Có 4 cặp cạnh của hình vuông vuông góc với nhau.",
+    "answer": true
+   },
+   {
+    "text": "OA song song với OB.",
+    "answer": false
+   },
+   {
+    "text": "Đường thẳng qua O song song với AB thì vuông góc với AD.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Hình vuông cũng có các đặc điểm của hình thoi. Vẽ hình ra giấy kẻ ô để kiểm tra.",
+  "feedback_full": "a) Đúng: hai đường chéo của hình vuông vuông góc với nhau. b) Đúng: AB và BC, BC và CD, CD và DA, DA và AB. c) Sai: OA và OB cắt nhau tại O. d) Đúng: AB vuông góc với AD."
+ }
+]

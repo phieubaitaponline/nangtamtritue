@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "thuan-tien",
+  "prompt": "Tính bằng cách thuận tiện rồi điền kết quả:",
+  "template": "a) 125 × 3 × 8 × 2 = ___\nb) 5 × 25 × 2 × 4 × 7 = ___",
+  "boxes": 2,
+  "answer": [
+   "6000",
+   "7000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Ghép các thừa số có tích là số tròn trăm, tròn nghìn.",
+  "feedback_full": "a) (125 × 8) × (3 × 2) = 1 000 × 6 = 6 000. b) (5 × 2) × (25 × 4) × 7 = 10 × 100 × 7 = 7 000."
+ },
+ {
+  "type": "mcq",
+  "skill": "ket-hop",
+  "stem": "Biết a × b = 36. Giá trị của biểu thức (a × 5) × (b × 2) là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "72"
+   },
+   {
+    "id": "B",
+    "text": "180"
+   },
+   {
+    "id": "C",
+    "text": "360"
+   },
+   {
+    "id": "D",
+    "text": "252"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Đổi chỗ và nhóm các thừa số để xuất hiện a × b.",
+  "feedback_full": "(a × 5) × (b × 2) = (a × b) × (5 × 2) = 36 × 10 = 360."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một khu nhà có 4 toà, mỗi toà có 9 tầng, mỗi tầng có 5 căn hộ. Điền số thích hợp:",
+  "template": "a) Khu nhà có tất cả ___ căn hộ.\nb) Mỗi căn hộ có 5 bóng đèn tiết kiệm điện thì cả khu nhà có ___ bóng đèn.",
+  "boxes": 2,
+  "answer": [
+   "180",
+   "900"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Nhân số toà, số tầng, số căn hộ theo thứ tự thuận tiện nhất.",
+  "feedback_full": "Số căn hộ: 4 × 9 × 5 = (4 × 5) × 9 = 180 (căn hộ). Số bóng đèn: 180 × 5 = 900 (bóng đèn)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "giao-hoan",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Nếu a × 7 = 7 × 45 thì a = 45.",
+    "answer": true
+   },
+   {
+    "text": "(12 × 5) × 6 lớn hơn 12 × (6 × 5).",
+    "answer": false
+   },
+   {
+    "text": "Tích 2 × 3 × 4 × 5 có chữ số tận cùng là 0.",
+    "answer": true
+   },
+   {
+    "text": "Gấp thừa số thứ nhất lên 2 lần và gấp thừa số thứ hai lên 3 lần thì tích gấp lên 5 lần.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Dùng tính chất giao hoán, kết hợp để so sánh mà không cần tính hết. Với câu d, thử với 1 × 1.",
+  "feedback_full": "a) Đúng: đổi chỗ các thừa số thì tích không đổi. b) Sai: hai biểu thức có giá trị bằng nhau. c) Đúng: 2 × 5 = 10 nên tích tận cùng là 0. d) Sai: tích gấp lên 2 × 3 = 6 lần."
+ }
+]

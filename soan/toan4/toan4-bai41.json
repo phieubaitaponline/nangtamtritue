@@ -1,0 +1,77 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "nhan-chia",
+  "prompt": "Bạn Vy nhân một số với 1 000 nhưng viết thiếu một chữ số 0 nên được kết quả bé hơn kết quả đúng 81 000. Điền số thích hợp:",
+  "template": "a) Kết quả đúng là ___.\nb) Số bạn Vy đem nhân là ___.",
+  "boxes": 2,
+  "answer": [
+   "90000",
+   "90"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Viết thiếu một chữ số 0 thì kết quả sai bằng một phần mười kết quả đúng. Phần kém bằng mấy lần kết quả sai?",
+  "feedback_full": "Kết quả đúng gấp 10 lần kết quả sai, hơn 9 lần. Kết quả sai: 81 000 : 9 = 9 000. Kết quả đúng: 9 000 × 10 = 90 000. Số đem nhân: 90 000 : 1 000 = 90."
+ },
+ {
+  "type": "mcq",
+  "skill": "van-dung",
+  "stem": "Đường từ nhà đến trường dài 1 km 200 m. Hai bên đường đều trồng cây, cứ 10 m trồng một cây, trồng cả ở hai đầu. Có tất cả bao nhiêu cây?",
+  "options": [
+   {
+    "id": "A",
+    "text": "120 cây"
+   },
+   {
+    "id": "B",
+    "text": "121 cây"
+   },
+   {
+    "id": "C",
+    "text": "240 cây"
+   },
+   {
+    "id": "D",
+    "text": "242 cây"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Số cây ở một bên nhiều hơn số khoảng cách 1 cây. Nhớ là trồng ở hai bên đường.",
+  "feedback_full": "1 km 200 m = 1 200 m. Số khoảng cách: 1 200 : 10 = 120. Một bên có 120 + 1 = 121 (cây). Hai bên: 121 × 2 = 242 (cây)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "doi-don-vi",
+  "prompt": "Điền số thích hợp:",
+  "template": "a) 25 tạ + 300 yến = ___ kg\nb) 8 tấn 5 tạ : 10 = ___ kg",
+  "boxes": 2,
+  "answer": [
+   "5500",
+   "850"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi các số đo ra ki-lô-gam trước khi tính.",
+  "feedback_full": "a) 25 tạ = 2 500 kg; 300 yến = 3 000 kg; tổng là 5 500 kg. b) 8 tấn 5 tạ = 8 500 kg; 8 500 : 10 = 850 (kg)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một xưởng đóng 36 000 viên bi vào các túi, mỗi túi 10 viên, rồi xếp các túi vào hộp, mỗi hộp 100 túi. Điền số thích hợp:",
+  "template": "a) Có tất cả ___ túi bi.\nb) Xếp được ___ hộp.\nc) Nếu mỗi viên bi giá 1 000 đồng thì một hộp bi giá ___ đồng.",
+  "boxes": 3,
+  "answer": [
+   "3600",
+   "36",
+   "1000000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Mỗi hộp có bao nhiêu viên bi?",
+  "feedback_full": "Số túi: 36 000 : 10 = 3 600 (túi). Số hộp: 3 600 : 100 = 36 (hộp). Mỗi hộp có 100 × 10 = 1 000 (viên), giá 1 000 × 1 000 = 1 000 000 (đồng)."
+ }
+]

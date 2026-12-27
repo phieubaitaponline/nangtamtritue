@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Khi thực hiện một phép trừ, bạn Lan viết thiếu chữ số 0 ở tận cùng của số trừ nên lấy 80 000 trừ đi 2 450. Điền số thích hợp:",
+  "template": "a) Kết quả Lan tính được là ___.\nb) Kết quả đúng là ___.",
+  "boxes": 2,
+  "answer": [
+   "77550",
+   "55500"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Viết lại số trừ đúng bằng cách thêm chữ số 0 vào tận cùng.",
+  "feedback_full": "Lan tính: 80 000 − 2 450 = 77 550. Số trừ đúng là 24 500. Kết quả đúng: 80 000 − 24 500 = 55 500."
+ },
+ {
+  "type": "mcq",
+  "skill": "bieu-thuc",
+  "stem": "Cho biểu thức 500 000 − (125 000 + m). Với giá trị nào của m thì biểu thức có giá trị bằng 300 000?",
+  "options": [
+   {
+    "id": "A",
+    "text": "m = 75 000"
+   },
+   {
+    "id": "B",
+    "text": "m = 175 000"
+   },
+   {
+    "id": "C",
+    "text": "m = 200 000"
+   },
+   {
+    "id": "D",
+    "text": "m = 325 000"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Coi (125 000 + m) là số trừ, tìm số trừ trước.",
+  "feedback_full": "125 000 + m = 500 000 − 300 000 = 200 000. m = 200 000 − 125 000 = 75 000."
+ },
+ {
+  "type": "number-fill",
+  "skill": "thuan-tien",
+  "prompt": "Tính bằng cách thuận tiện rồi điền kết quả:",
+  "template": "a) 20 − 19 + 18 − 17 + 16 − 15 + 14 − 13 + 12 − 11 = ___\nb) 68 250 + 31 999 − 8 250 + 1 = ___",
+  "boxes": 2,
+  "answer": [
+   "5",
+   "92000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Câu a: ghép từng cặp hai số liền nhau. Câu b: ghép các số để được số tròn nghìn.",
+  "feedback_full": "a) (20 − 19) + (18 − 17) + (16 − 15) + (14 − 13) + (12 − 11) = 5. b) (68 250 − 8 250) + (31 999 + 1) = 60 000 + 32 000 = 92 000."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Trong ba ngày, một trạm xăng bán được 45 600 l xăng. Ngày thứ nhất và ngày thứ hai bán được bằng nhau, ngày thứ ba bán được nhiều hơn mỗi ngày trước đó 1 500 l. Điền số thích hợp:",
+  "template": "a) Ngày thứ nhất bán được ___ l xăng.\nb) Ngày thứ ba bán được ___ l xăng.",
+  "boxes": 2,
+  "answer": [
+   "14700",
+   "16200"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Nếu ngày thứ ba bán ít đi 1 500 l thì ba ngày bán được bằng nhau.",
+  "feedback_full": "Ba lần số xăng ngày thứ nhất: 45 600 − 1 500 = 44 100 (l). Ngày thứ nhất: 44 100 : 3 = 14 700 (l). Ngày thứ ba: 14 700 + 1 500 = 16 200 (l)."
+ }
+]

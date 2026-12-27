@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Từ số 7 308 945, xoá đi ba chữ số và giữ nguyên thứ tự các chữ số còn lại. Điền số thích hợp:",
+  "template": "a) Số lớn nhất có thể nhận được là ___.\nb) Số bé nhất có bốn chữ số có thể nhận được là ___.",
+  "boxes": 2,
+  "answer": [
+   "8945",
+   "3045"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Còn lại bốn chữ số. Để được số lớn nhất, chữ số đầu tiên phải lớn nhất mà phía sau vẫn còn đủ ba chữ số.",
+  "feedback_full": "a) Bốn chữ số cuối là 8; 9; 4; 5. Chữ số 8 là chữ số đầu lớn nhất có thể chọn: 8 945. b) Chữ số đầu bé nhất khác 0 là 3, tiếp theo là 0, rồi 4 và 5: 3 045."
+ },
+ {
+  "type": "mcq",
+  "skill": "lam-tron",
+  "stem": "Số tự nhiên lớn nhất có bảy chữ số khác nhau, khi làm tròn đến hàng trăm nghìn được số nào?",
+  "options": [
+   {
+    "id": "A",
+    "text": "9 800 000"
+   },
+   {
+    "id": "B",
+    "text": "9 900 000"
+   },
+   {
+    "id": "C",
+    "text": "10 000 000"
+   },
+   {
+    "id": "D",
+    "text": "9 880 000"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Viết số lớn nhất có bảy chữ số khác nhau rồi xét chữ số hàng chục nghìn.",
+  "feedback_full": "Số đó là 9 876 543. Chữ số hàng chục nghìn là 7 > 5 nên làm tròn lên, được 9 900 000."
+ },
+ {
+  "type": "number-fill",
+  "skill": "hang-lop",
+  "prompt": "Tìm một số có bảy chữ số, biết: chữ số hàng triệu gấp đôi chữ số hàng trăm nghìn; chữ số hàng trăm nghìn là số lẻ lớn hơn 1 và bé hơn 5; các chữ số thuộc lớp đơn vị đều bằng nhau và có tổng bằng 15; hai chữ số còn lại là 0. Điền số thích hợp:",
+  "template": "a) Chữ số hàng triệu là ___.\nb) Số đó là ___.",
+  "boxes": 2,
+  "answer": [
+   "6",
+   "6300555"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm chữ số hàng trăm nghìn trước. Ba chữ số bằng nhau có tổng bằng 15 thì mỗi chữ số là mấy?",
+  "feedback_full": "Chữ số hàng trăm nghìn là 3. Chữ số hàng triệu: 3 × 2 = 6. Mỗi chữ số thuộc lớp đơn vị: 15 : 3 = 5. Số đó là 6 300 555."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "so-sanh",
+  "stem": "Kéo các thẻ vào chỗ trống theo thứ tự giá trị từ bé đến lớn.",
+  "sentences": [
+   "Bé nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Lớn nhất: ___"
+  ],
+  "cards": [
+   "3 triệu và 45 nghìn",
+   "345 nghìn",
+   "30 triệu 4 nghìn",
+   "3 triệu và 405 nghìn"
+  ],
+  "thutu": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Viết mỗi thẻ thành một số có đủ các lớp rồi so sánh.",
+  "feedback_full": "Các số lần lượt là 3 045 000; 345 000; 30 004 000; 3 405 000. Thứ tự: 345 000 < 3 045 000 < 3 405 000 < 30 004 000."
+ }
+]

@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một hình bình hành có chu vi 72 cm, cạnh dài gấp 3 lần cạnh ngắn. Điền số thích hợp:",
+  "template": "a) Cạnh ngắn dài ___ cm.\nb) Một hình thoi có cạnh bằng cạnh dài của hình bình hành đó thì có chu vi ___ cm.",
+  "boxes": 2,
+  "answer": [
+   "9",
+   "108"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tổng của cạnh dài và cạnh ngắn bằng nửa chu vi. Tổng đó gồm mấy lần cạnh ngắn?",
+  "feedback_full": "Nửa chu vi: 72 : 2 = 36 (cm), gồm 4 lần cạnh ngắn. Cạnh ngắn: 36 : 4 = 9 (cm). Cạnh dài: 9 × 3 = 27 (cm). Chu vi hình thoi: 27 × 4 = 108 (cm)."
+ },
+ {
+  "type": "mcq",
+  "skill": "van-dung",
+  "stem": "Một sợi dây thép uốn vừa đủ thành một hình bình hành có hai cạnh dài 17 cm và 11 cm. Nếu dùng sợi dây đó uốn thành một hình thoi thì cạnh hình thoi dài:",
+  "options": [
+   {
+    "id": "A",
+    "text": "28 cm"
+   },
+   {
+    "id": "B",
+    "text": "7 cm"
+   },
+   {
+    "id": "C",
+    "text": "56 cm"
+   },
+   {
+    "id": "D",
+    "text": "14 cm"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Hai hình có chu vi bằng nhau, bằng độ dài sợi dây.",
+  "feedback_full": "Độ dài sợi dây: (17 + 11) × 2 = 56 (cm). Cạnh hình thoi: 56 : 4 = 14 (cm)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "thoi",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Hình vuông có đủ các đặc điểm của hình thoi.",
+    "answer": true
+   },
+   {
+    "text": "Hình bình hành có hai cạnh liền nhau bằng nhau thì bốn cạnh bằng nhau.",
+    "answer": true
+   },
+   {
+    "text": "Hai đường chéo của mọi hình thoi đều dài bằng nhau.",
+    "answer": false
+   },
+   {
+    "text": "Ghép hai hình thoi bằng nhau, chung một cạnh, có thể được một hình bình hành.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Nhớ lại: hình thoi có hai cặp cạnh đối diện song song và bốn cạnh bằng nhau.",
+  "feedback_full": "a) Đúng: hình vuông có hai cặp cạnh đối diện song song và bốn cạnh bằng nhau. b) Đúng: các cạnh đối diện bằng nhau nên cả bốn cạnh bằng nhau. c) Sai: ví dụ hình thoi có hai đường chéo 8 cm và 6 cm. d) Đúng."
+ },
+ {
+  "type": "number-fill",
+  "skill": "binh-hanh",
+  "prompt": "Ghép 3 hình bình hành giống nhau thành một hàng (cạnh ngắn áp sát nhau) thì được một hình bình hành lớn. Mỗi hình nhỏ có cạnh dài 8 cm, cạnh ngắn 5 cm. Điền số thích hợp:",
+  "template": "a) Chu vi hình bình hành lớn là ___ cm.\nb) Trên hình vẽ có tất cả ___ hình bình hành.",
+  "boxes": 2,
+  "answer": [
+   "58",
+   "6"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Cạnh dài của hình lớn bằng 3 lần cạnh dài hình nhỏ. Khi đếm, em đếm cả hình ghép từ 2 hình và từ 3 hình.",
+  "feedback_full": "a) Cạnh dài của hình lớn: 8 × 3 = 24 (cm). Chu vi: (24 + 5) × 2 = 58 (cm). b) Có 3 hình đơn, 2 hình ghép từ 2 hình và 1 hình ghép từ 3 hình: 3 + 2 + 1 = 6 (hình)."
+ }
+]

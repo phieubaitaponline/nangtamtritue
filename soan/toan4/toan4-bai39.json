@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "chia",
+  "prompt": "Trong một phép chia cho 9, thương là 12 345 và số dư là số dư lớn nhất có thể. Điền số thích hợp:",
+  "template": "a) Số dư là ___.\nb) Số bị chia là ___.",
+  "boxes": 2,
+  "answer": [
+   "8",
+   "111113"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Số dư lớn nhất bé hơn số chia 1 đơn vị.",
+  "feedback_full": "Số dư lớn nhất: 9 − 1 = 8. Số bị chia: 12 345 × 9 + 8 = 111 105 + 8 = 111 113."
+ },
+ {
+  "type": "mcq",
+  "skill": "van-dung",
+  "stem": "Có 100 000 quyển vở chia đều cho một số trường, mỗi trường nhận 7 thùng, mỗi thùng 1 000 quyển. Chia được cho nhiều nhất bao nhiêu trường và còn thừa mấy thùng?",
+  "options": [
+   {
+    "id": "A",
+    "text": "14 trường, thừa 2 000 thùng"
+   },
+   {
+    "id": "B",
+    "text": "14 trường, thừa 2 thùng"
+   },
+   {
+    "id": "C",
+    "text": "15 trường, thừa 5 thùng"
+   },
+   {
+    "id": "D",
+    "text": "13 trường, thừa 9 thùng"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính xem có bao nhiêu thùng vở, rồi chia cho 7.",
+  "feedback_full": "Số thùng: 100 000 : 1 000 = 100 (thùng). 100 : 7 = 14 (dư 2). Chia được cho 14 trường, thừa 2 thùng."
+ },
+ {
+  "type": "number-fill",
+  "skill": "chia",
+  "prompt": "Một số chia cho 6 được thương là 20 415 và dư 3. Điền số thích hợp:",
+  "template": "a) Số đó là ___.\nb) Lấy số đó chia cho 3 được thương là ___.",
+  "boxes": 2,
+  "answer": [
+   "122493",
+   "40831"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Số bị chia bằng thương nhân số chia rồi cộng số dư.",
+  "feedback_full": "Số đó: 20 415 × 6 + 3 = 122 493. Chia cho 3: 122 493 : 3 = 40 831."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Kho A có 48 000 kg ngô, gấp 4 lần số ngô ở kho B. Người ta chuyển ngô từ kho A sang kho B để hai kho có số ngô bằng nhau. Điền số thích hợp:",
+  "template": "a) Kho B lúc đầu có ___ kg ngô.\nb) Phải chuyển ___ kg ngô.",
+  "boxes": 2,
+  "answer": [
+   "12000",
+   "18000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính số ngô ở kho B, rồi tìm phần hơn. Muốn bằng nhau thì chuyển đi một nửa phần hơn.",
+  "feedback_full": "Kho B: 48 000 : 4 = 12 000 (kg). Kho A nhiều hơn: 48 000 − 12 000 = 36 000 (kg). Phải chuyển: 36 000 : 2 = 18 000 (kg)."
+ }
+]

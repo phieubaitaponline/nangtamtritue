@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "thuan-tien",
+  "prompt": "Tính bằng cách thuận tiện rồi điền kết quả:",
+  "template": "a) 38 × 7 + 38 × 2 + 38 = ___\nb) 145 × 12 − 145 × 2 + 550 = ___",
+  "boxes": 2,
+  "answer": [
+   "380",
+   "2000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Câu a: viết 38 thành 38 × 1. Câu b: đặt 145 làm thừa số chung.",
+  "feedback_full": "a) 38 × (7 + 2 + 1) = 38 × 10 = 380. b) 145 × (12 − 2) + 550 = 1 450 + 550 = 2 000."
+ },
+ {
+  "type": "mcq",
+  "skill": "phan-phoi",
+  "stem": "Biết a + b = 25. Giá trị của biểu thức a × 8 + b × 8 + 50 là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "250"
+   },
+   {
+    "id": "B",
+    "text": "200"
+   },
+   {
+    "id": "C",
+    "text": "83"
+   },
+   {
+    "id": "D",
+    "text": "400"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Đặt 8 làm thừa số chung.",
+  "feedback_full": "a × 8 + b × 8 = (a + b) × 8 = 25 × 8 = 200. 200 + 50 = 250."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một mảnh vườn hình chữ nhật dài 25 m, rộng 9 m. Người ta mở rộng chiều dài thêm 5 m và giữ nguyên chiều rộng. Điền số thích hợp:",
+  "template": "a) Diện tích tăng thêm ___ m².\nb) Diện tích mảnh vườn sau khi mở rộng là ___ m².",
+  "boxes": 2,
+  "answer": [
+   "45",
+   "270"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Phần tăng thêm là hình chữ nhật có hai cạnh là phần kéo dài và chiều rộng.",
+  "feedback_full": "Phần tăng thêm: 5 × 9 = 45 (m²). Diện tích sau khi mở rộng: (25 + 5) × 9 = 270 (m²)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "nhan-hieu",
+  "prompt": "Mua 6 hộp bút màu, mỗi hộp giá 32 000 đồng và 6 tập giấy vẽ. Tiền mua bút nhiều hơn tiền mua giấy 72 000 đồng. Điền số thích hợp:",
+  "template": "a) Mỗi hộp bút màu đắt hơn mỗi tập giấy vẽ ___ đồng.\nb) Mỗi tập giấy vẽ giá ___ đồng.",
+  "boxes": 2,
+  "answer": [
+   "12000",
+   "20000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Số hộp bút bằng số tập giấy, nên phần chênh lệch gấp 6 lần chênh lệch giá của một món.",
+  "feedback_full": "Mỗi hộp bút đắt hơn: 72 000 : 6 = 12 000 (đồng). Mỗi tập giấy: 32 000 − 12 000 = 20 000 (đồng)."
+ }
+]

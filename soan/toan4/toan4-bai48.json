@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một đội xe có 4 xe lớn, mỗi xe chở 60 bao gạo và 6 xe nhỏ, mỗi xe chở 35 bao gạo. Mỗi bao gạo nặng 50 kg. Điền số thích hợp:",
+  "template": "a) Cả đội xe chở được ___ bao gạo.\nb) Trung bình mỗi xe chở được ___ kg gạo.",
+  "boxes": 2,
+  "answer": [
+   "450",
+   "2250"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính tổng số bao gạo, rồi chia cho tổng số xe.",
+  "feedback_full": "Tổng số bao: 60 × 4 + 35 × 6 = 240 + 210 = 450 (bao). Trung bình mỗi xe: 450 : 10 = 45 (bao), nặng 45 × 50 = 2 250 (kg)."
+ },
+ {
+  "type": "mcq",
+  "skill": "thuan-tien",
+  "stem": "Giá trị của biểu thức 48 × 125 : 6 × 2 là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "500"
+   },
+   {
+    "id": "B",
+    "text": "2 000"
+   },
+   {
+    "id": "C",
+    "text": "1 000"
+   },
+   {
+    "id": "D",
+    "text": "4 000"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính lần lượt từ trái sang phải, hoặc chia 48 cho 6 trước.",
+  "feedback_full": "48 × 125 = 6 000; 6 000 : 6 = 1 000; 1 000 × 2 = 2 000."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Hai mảnh ruộng có diện tích bằng nhau. Mảnh thứ nhất là hình vuông cạnh 60 m. Mảnh thứ hai là hình chữ nhật có chiều rộng 45 m. Điền số thích hợp:",
+  "template": "a) Chiều dài mảnh thứ hai là ___ m.\nb) Chu vi mảnh thứ hai hơn chu vi mảnh thứ nhất ___ m.",
+  "boxes": 2,
+  "answer": [
+   "80",
+   "10"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính diện tích mảnh hình vuông rồi tìm chiều dài mảnh hình chữ nhật.",
+  "feedback_full": "Diện tích: 60 × 60 = 3 600 (m²). Chiều dài mảnh thứ hai: 3 600 : 45 = 80 (m). Chu vi mảnh thứ hai: (80 + 45) × 2 = 250 (m). Chu vi mảnh thứ nhất: 60 × 4 = 240 (m). Hơn: 250 − 240 = 10 (m)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "tinh",
+  "prompt": "Thương của hai số là 24. Nếu gấp số bị chia lên 5 lần và giữ nguyên số chia thì được thương mới. Điền số thích hợp:",
+  "template": "a) Thương mới là ___.\nb) Nếu số chia là 15 thì số bị chia lúc đầu là ___.",
+  "boxes": 2,
+  "answer": [
+   "120",
+   "360"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Thử với số chia là 15 để thấy thương thay đổi thế nào.",
+  "feedback_full": "a) Số bị chia gấp lên 5 lần thì thương gấp lên 5 lần: 24 × 5 = 120. b) Số bị chia lúc đầu: 24 × 15 = 360."
+ }
+]

@@ -1,0 +1,77 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Khi nhân một số với 24, bạn Mai đặt hai tích riêng thẳng cột (không viết lùi tích riêng thứ hai) nên được kết quả là 270. Điền số thích hợp:",
+  "template": "a) Số bạn Mai đem nhân là ___.\nb) Kết quả đúng là ___.",
+  "boxes": 2,
+  "answer": [
+   "45",
+   "1080"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Viết hai tích riêng thẳng cột thì bạn Mai đã nhân số đó với 4 + 2.",
+  "feedback_full": "Bạn Mai đã nhân số đó với 4 + 2 = 6. Số đó: 270 : 6 = 45. Kết quả đúng: 45 × 24 = 1 080."
+ },
+ {
+  "type": "mcq",
+  "skill": "nhan",
+  "stem": "Tích của số chẵn lớn nhất có hai chữ số và số lẻ bé nhất có hai chữ số khác nhau là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "1 089"
+   },
+   {
+    "id": "B",
+    "text": "1 078"
+   },
+   {
+    "id": "C",
+    "text": "1 274"
+   },
+   {
+    "id": "D",
+    "text": "1 372"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Số lẻ bé nhất có hai chữ số khác nhau không phải là 11.",
+  "feedback_full": "Số chẵn lớn nhất có hai chữ số là 98. Số lẻ bé nhất có hai chữ số khác nhau là 13. Tích: 98 × 13 = 1 274."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một rạp hát có 24 hàng ghế, mỗi hàng 28 ghế. Buổi diễn tối nay còn trống 72 ghế. Mỗi vé giá 50 000 đồng. Điền số thích hợp:",
+  "template": "a) Rạp hát có ___ ghế.\nb) Đã bán được ___ vé.\nc) Số tiền bán vé là ___ đồng.",
+  "boxes": 3,
+  "answer": [
+   "672",
+   "600",
+   "30000000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính tổng số ghế, trừ đi số ghế trống để được số vé đã bán.",
+  "feedback_full": "Số ghế: 28 × 24 = 672 (ghế). Số vé đã bán: 672 − 72 = 600 (vé). Tiền bán vé: 50 000 × 600 = 30 000 000 (đồng)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "tron-chuc",
+  "prompt": "Tính bằng cách thuận tiện rồi điền kết quả:",
+  "template": "a) 36 × 45 + 64 × 45 = ___\nb) 50 × 37 × 20 = ___",
+  "boxes": 2,
+  "answer": [
+   "4500",
+   "37000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Câu a: có thừa số chung. Câu b: đổi chỗ các thừa số.",
+  "feedback_full": "a) (36 + 64) × 45 = 100 × 45 = 4 500. b) (50 × 20) × 37 = 1 000 × 37 = 37 000."
+ }
+]

@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "nhan",
+  "prompt": "Khi nhân một số với 5, bạn Hùng viết nhầm chữ số hàng đơn vị của số đó từ 3 thành 8 nên được tích là 120 640. Điền số thích hợp:",
+  "template": "a) Số bạn Hùng đã viết nhầm là ___.\nb) Tích đúng là ___.",
+  "boxes": 2,
+  "answer": [
+   "24128",
+   "120615"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm số viết nhầm bằng phép chia. Sau đó sửa lại chữ số hàng đơn vị.",
+  "feedback_full": "Số viết nhầm: 120 640 : 5 = 24 128. Số đúng là 24 123. Tích đúng: 24 123 × 5 = 120 615."
+ },
+ {
+  "type": "mcq",
+  "skill": "van-dung",
+  "stem": "Một nhà máy có 3 tổ, mỗi tổ làm được 12 500 sản phẩm trong một tháng. Sau khi cải tiến máy móc, mỗi tổ làm thêm được 1 500 sản phẩm một tháng. Trong 2 tháng sau khi cải tiến, cả nhà máy làm được:",
+  "options": [
+   {
+    "id": "A",
+    "text": "84 000 sản phẩm"
+   },
+   {
+    "id": "B",
+    "text": "42 000 sản phẩm"
+   },
+   {
+    "id": "C",
+    "text": "78 000 sản phẩm"
+   },
+   {
+    "id": "D",
+    "text": "75 000 sản phẩm"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính số sản phẩm mỗi tổ làm được trong một tháng sau khi cải tiến.",
+  "feedback_full": "Mỗi tổ làm được: 12 500 + 1 500 = 14 000 (sản phẩm). 3 tổ một tháng: 14 000 × 3 = 42 000 (sản phẩm). 2 tháng: 42 000 × 2 = 84 000 (sản phẩm)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "nhan",
+  "prompt": "Tìm các chữ số a, b trong phép nhân: 2a 5b4 × 3 = 82 542.",
+  "template": "a = ___\nb = ___",
+  "boxes": 2,
+  "answer": [
+   "7",
+   "1"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm thừa số còn lại bằng phép chia rồi so sánh từng chữ số.",
+  "feedback_full": "Thừa số thứ nhất: 82 542 : 3 = 27 514. Vậy a = 7, b = 1."
+ },
+ {
+  "type": "number-fill",
+  "skill": "bieu-thuc",
+  "prompt": "Điền số thích hợp:",
+  "template": "a) Nếu tăng thừa số thứ nhất của phép nhân 15 200 × 4 thêm 300 đơn vị thì tích tăng thêm ___ đơn vị.\nb) 25 000 × 8 − 25 000 × 3 = ___",
+  "boxes": 2,
+  "answer": [
+   "1200",
+   "125000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Câu a: mỗi lần 4 tăng thêm bao nhiêu? Câu b: 8 lần bớt đi 3 lần còn mấy lần?",
+  "feedback_full": "a) Tích tăng thêm: 300 × 4 = 1 200. b) 25 000 × 8 = 200 000; 25 000 × 3 = 75 000; 200 000 − 75 000 = 125 000."
+ }
+]

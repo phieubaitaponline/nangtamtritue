@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "5 người thợ trong một ngày lát được 60 m² nền nhà (mức làm của mỗi người như nhau). Điền số thích hợp:",
+  "template": "a) 8 người thợ trong một ngày lát được ___ m².\nb) Muốn lát 180 m² trong một ngày thì cần ___ người thợ.",
+  "boxes": 2,
+  "answer": [
+   "96",
+   "15"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính xem mỗi người thợ một ngày lát được bao nhiêu mét vuông.",
+  "feedback_full": "Mỗi người lát được: 60 : 5 = 12 (m²). 8 người: 12 × 8 = 96 (m²). Số người để lát 180 m²: 180 : 12 = 15 (người)."
+ },
+ {
+  "type": "mcq",
+  "skill": "van-dung",
+  "stem": "6 bao gạo như nhau cân nặng 300 kg. Cửa hàng có 15 bao gạo như vậy, đã bán 8 bao. Số gạo còn lại nặng:",
+  "options": [
+   {
+    "id": "A",
+    "text": "400 kg"
+   },
+   {
+    "id": "B",
+    "text": "750 kg"
+   },
+   {
+    "id": "C",
+    "text": "350 kg"
+   },
+   {
+    "id": "D",
+    "text": "300 kg"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tìm cân nặng một bao gạo và số bao gạo còn lại.",
+  "feedback_full": "Mỗi bao nặng: 300 : 6 = 50 (kg). Số bao còn lại: 15 − 8 = 7 (bao). Còn lại: 50 × 7 = 350 (kg)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một vòi nước chảy đều, trong 4 phút được 72 l nước. Bể chứa được 450 l và đang có sẵn 90 l nước. Điền số thích hợp:",
+  "template": "a) Mỗi phút vòi chảy được ___ l nước.\nb) Cần ___ phút để vòi chảy đầy bể.",
+  "boxes": 2,
+  "answer": [
+   "18",
+   "20"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính số lít nước còn thiếu để đầy bể.",
+  "feedback_full": "Mỗi phút chảy được: 72 : 4 = 18 (l). Bể còn thiếu: 450 − 90 = 360 (l). Thời gian: 360 : 18 = 20 (phút)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "rut-don-vi",
+  "prompt": "Mua 3 quyển vở và 1 cái bút hết 34 000 đồng. Mua 5 quyển vở và 1 cái bút cùng loại hết 50 000 đồng. Điền số thích hợp:",
+  "template": "a) Mỗi quyển vở giá ___ đồng.\nb) Mua 7 quyển vở và 2 cái bút hết ___ đồng.",
+  "boxes": 2,
+  "answer": [
+   "8000",
+   "76000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Hai lần mua có số bút như nhau. Số tiền chênh lệch là giá của mấy quyển vở?",
+  "feedback_full": "2 quyển vở giá: 50 000 − 34 000 = 16 000 (đồng). Mỗi quyển vở: 16 000 : 2 = 8 000 (đồng). Cái bút: 34 000 − 8 000 × 3 = 10 000 (đồng). Mua 7 quyển vở và 2 cái bút: 56 000 + 20 000 = 76 000 (đồng)."
+ }
+]

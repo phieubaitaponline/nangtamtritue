@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "tong",
+  "prompt": "Trung bình cộng của bốn số là 45. Ba số đầu là 38, 50 và 47. Điền số thích hợp:",
+  "template": "a) Tổng của bốn số là ___.\nb) Số thứ tư là ___.",
+  "boxes": 2,
+  "answer": [
+   "180",
+   "45"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tổng bằng số trung bình cộng nhân với số các số hạng.",
+  "feedback_full": "Tổng của bốn số: 45 × 4 = 180. Số thứ tư: 180 − 38 − 50 − 47 = 45."
+ },
+ {
+  "type": "mcq",
+  "skill": "van-dung",
+  "stem": "Sau 4 bài kiểm tra, điểm trung bình của Hà là 8. Hà cần được mấy điểm ở bài thứ năm để điểm trung bình của 5 bài cũng là 8?",
+  "options": [
+   {
+    "id": "A",
+    "text": "8 điểm"
+   },
+   {
+    "id": "B",
+    "text": "9 điểm"
+   },
+   {
+    "id": "C",
+    "text": "10 điểm"
+   },
+   {
+    "id": "D",
+    "text": "7 điểm"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính tổng số điểm của 4 bài và tổng số điểm cần có của 5 bài.",
+  "feedback_full": "Tổng điểm 4 bài: 8 × 4 = 32. Tổng điểm 5 bài: 8 × 5 = 40. Bài thứ năm: 40 − 32 = 8 (điểm)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Tuổi trung bình của bố, mẹ và Lan là 27 tuổi. Tuổi trung bình của bố và mẹ là 36 tuổi. Bố hơn mẹ 4 tuổi. Điền số thích hợp:",
+  "template": "a) Lan ___ tuổi.\nb) Bố ___ tuổi.",
+  "boxes": 2,
+  "answer": [
+   "9",
+   "38"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính tổng số tuổi của ba người và tổng số tuổi của bố và mẹ.",
+  "feedback_full": "Tổng tuổi ba người: 27 × 3 = 81 (tuổi). Tổng tuổi bố và mẹ: 36 × 2 = 72 (tuổi). Lan: 81 − 72 = 9 (tuổi). Bố: (72 + 4) : 2 = 38 (tuổi)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "tbc",
+  "prompt": "Điền số thích hợp:",
+  "template": "a) Trung bình cộng của các số lẻ từ 1 đến 9 là ___.\nb) Trung bình cộng của năm số chẵn liên tiếp là 20. Số lớn nhất trong năm số đó là ___.",
+  "boxes": 2,
+  "answer": [
+   "5",
+   "24"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Với các số cách đều nhau và số các số hạng là số lẻ, số ở chính giữa có gì đặc biệt?",
+  "feedback_full": "a) (1 + 3 + 5 + 7 + 9) : 5 = 25 : 5 = 5. b) Trung bình cộng bằng số ở giữa là 20. Năm số đó là 16; 18; 20; 22; 24. Số lớn nhất là 24."
+ }
+]

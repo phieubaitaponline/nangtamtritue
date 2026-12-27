@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "dien-tich",
+  "prompt": "Một bức tường hình chữ nhật dài 5 m, cao 3 m có một cửa sổ hình vuông cạnh 1 m. Người ta sơn bức tường (không sơn cửa sổ), cứ 1 kg sơn thì sơn được 7 m². Điền số thích hợp:",
+  "template": "a) Diện tích cần sơn là ___ m².\nb) Cần ___ kg sơn.",
+  "boxes": 2,
+  "answer": [
+   "14",
+   "2"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Lấy diện tích bức tường trừ đi diện tích cửa sổ.",
+  "feedback_full": "Diện tích bức tường: 5 × 3 = 15 (m²). Diện tích cửa sổ: 1 × 1 = 1 (m²). Diện tích cần sơn: 15 − 1 = 14 (m²). Số sơn: 14 : 7 = 2 (kg)."
+ },
+ {
+  "type": "mcq",
+  "skill": "khoi-luong",
+  "stem": "Một xe chở 4 tấn hàng gồm gạo và ngô. Số gạo nhiều hơn số ngô 6 tạ. Xe chở bao nhiêu ki-lô-gam gạo?",
+  "options": [
+   {
+    "id": "A",
+    "text": "1 700 kg"
+   },
+   {
+    "id": "B",
+    "text": "2 600 kg"
+   },
+   {
+    "id": "C",
+    "text": "2 300 kg"
+   },
+   {
+    "id": "D",
+    "text": "3 400 kg"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Đổi ra tạ rồi giải bài toán tìm hai số khi biết tổng và hiệu.",
+  "feedback_full": "4 tấn = 40 tạ. Số gạo: (40 + 6) : 2 = 23 (tạ) = 2 300 kg."
+ },
+ {
+  "type": "number-fill",
+  "skill": "thoi-gian",
+  "prompt": "Một chiếc đồng hồ cứ mỗi giờ chạy chậm 4 giây. Lúc 6 giờ sáng, người ta chỉnh đồng hồ cho đúng. Điền số thích hợp:",
+  "template": "a) Đến 6 giờ tối cùng ngày, đồng hồ chạy chậm ___ giây.\nb) Sau ___ giờ kể từ lúc chỉnh, đồng hồ chạy chậm đúng 2 phút.",
+  "boxes": 2,
+  "answer": [
+   "48",
+   "30"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Từ 6 giờ sáng đến 6 giờ tối là bao nhiêu giờ? Đổi 2 phút ra giây.",
+  "feedback_full": "Từ 6 giờ sáng đến 6 giờ tối là 12 giờ: 4 × 12 = 48 (giây). 2 phút = 120 giây: 120 : 4 = 30 (giờ)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "van-dung",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Một phần năm của 1 tấn bằng 2 tạ.",
+    "answer": true
+   },
+   {
+    "text": "Hình vuông có diện tích 1 m² được chia thành 4 hình vuông nhỏ bằng nhau thì mỗi hình có diện tích 25 dm².",
+    "answer": true
+   },
+   {
+    "text": "Một phần tư giờ dài hơn 1 000 giây.",
+    "answer": false
+   },
+   {
+    "text": "Hai người sinh cách nhau 50 năm thì chắc chắn sinh ở hai thế kỉ khác nhau.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Đổi ra đơn vị bé hơn rồi so sánh. Với câu d, em lấy ví dụ cụ thể.",
+  "feedback_full": "a) Đúng: 10 tạ : 5 = 2 tạ. b) Đúng: 100 : 4 = 25 (dm²). c) Sai: một phần tư giờ là 15 phút = 900 giây. d) Sai: ví dụ năm 1910 và năm 1960 cùng thuộc thế kỉ XX."
+ }
+]

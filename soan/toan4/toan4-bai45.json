@@ -1,0 +1,88 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Cô Hoa mua 19 hộp bánh, mỗi hộp giá 48 500 đồng. Để ước lượng, cô làm tròn số hộp bánh đến hàng chục và giá tiền đến hàng chục nghìn. Điền số thích hợp:",
+  "template": "a) Số tiền cô ước lượng là ___ đồng.\nb) Số tiền thật là ___ đồng.\nc) Số tiền ước lượng nhiều hơn số tiền thật ___ đồng.",
+  "boxes": 3,
+  "answer": [
+   "1000000",
+   "921500",
+   "78500"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Làm tròn từng số trước khi nhân. Để tính số tiền thật, em nhân hai số ban đầu.",
+  "feedback_full": "Ước lượng: 20 × 50 000 = 1 000 000 (đồng). Số tiền thật: 48 500 × 19 = 921 500 (đồng). Nhiều hơn: 1 000 000 − 921 500 = 78 500 (đồng)."
+ },
+ {
+  "type": "mcq",
+  "skill": "uoc-luong",
+  "stem": "Không tính chính xác, hãy ước lượng xem phép tính nào có kết quả gần 60 000 nhất.",
+  "options": [
+   {
+    "id": "A",
+    "text": "39 × 1 020"
+   },
+   {
+    "id": "B",
+    "text": "612 × 51"
+   },
+   {
+    "id": "C",
+    "text": "58 × 498"
+   },
+   {
+    "id": "D",
+    "text": "19 950 + 39 980"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Làm tròn các số rồi tính nhẩm từng kết quả.",
+  "feedback_full": "39 × 1 020 khoảng 40 000; 612 × 51 khoảng 30 000; 58 × 498 khoảng 30 000; 19 950 + 39 980 khoảng 20 000 + 40 000 = 60 000."
+ },
+ {
+  "type": "number-fill",
+  "skill": "lam-tron",
+  "prompt": "Một hiệu sách bán được một số quyển vở, làm tròn đến hàng trăm được 3 600 quyển. Điền số thích hợp:",
+  "template": "a) Hiệu sách bán được ít nhất ___ quyển vở.\nb) Hiệu sách bán được nhiều nhất ___ quyển vở.",
+  "boxes": 2,
+  "answer": [
+   "3550",
+   "3649"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Khi làm tròn đến hàng trăm, em xét chữ số hàng chục.",
+  "feedback_full": "Các số làm tròn đến hàng trăm được 3 600 là các số từ 3 550 đến 3 649."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "van-dung",
+  "stem": "Mẹ có 200 000 đồng. Giá tiền: 1 kg thịt 128 000 đồng, 1 kg cam 39 500 đồng, 1 hộp sữa 27 900 đồng, 1 mớ rau 9 800 đồng. Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Mẹ đủ tiền mua cả bốn món.",
+    "answer": false
+   },
+   {
+    "text": "Mẹ đủ tiền mua 1 kg thịt, 1 kg cam và 1 hộp sữa.",
+    "answer": true
+   },
+   {
+    "text": "Mua 5 kg cam thì vừa đủ hoặc còn thừa tiền.",
+    "answer": true
+   },
+   {
+    "text": "Mua 7 hộp sữa thì hết khoảng 300 000 đồng.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Làm tròn từng giá tiền đến hàng nghìn hoặc hàng chục nghìn để ước lượng, câu nào sát 200 000 đồng thì tính chính xác.",
+  "feedback_full": "a) Sai: 128 000 + 39 500 + 27 900 + 9 800 = 205 200 (đồng), nhiều hơn 200 000 đồng. b) Đúng: 195 400 đồng. c) Đúng: 39 500 × 5 = 197 500 (đồng). d) Sai: 28 000 × 7 = 196 000, khoảng 200 000 đồng."
+ }
+]
