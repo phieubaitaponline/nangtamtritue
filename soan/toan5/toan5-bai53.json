@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "the-tich-hlp",
+  "prompt": "Một hình lập phương có diện tích toàn phần 216 cm². Điền số thích hợp:",
+  "template": "a) Cạnh hình lập phương dài ___ cm.\nb) Thể tích hình lập phương là ___ cm³.",
+  "boxes": 2,
+  "answer": [
+   "6",
+   "216"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm diện tích một mặt, từ đó tìm cạnh rồi mới tính thể tích.",
+  "feedback_full": "Diện tích một mặt: 216 : 6 = 36 (cm²). Vì 6 × 6 = 36 nên cạnh dài 6 cm. Thể tích: 6 × 6 × 6 = 216 (cm³)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "the-tich-hlp",
+  "prompt": "Một bể kính hình lập phương cạnh 4 dm đang chứa nước cao 2,5 dm. Người ta thả vào bể một khối đá, khối đá chìm hẳn và mực nước dâng lên cao 3,1 dm. Điền số thích hợp:",
+  "template": "a) Lúc đầu trong bể có ___ l nước (1 l = 1 dm³).\nb) Thể tích khối đá là ___ dm³.",
+  "boxes": 2,
+  "answer": [
+   "40",
+   "9,6"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Thể tích khối đá bằng thể tích phần nước dâng lên.",
+  "feedback_full": "Lượng nước lúc đầu: 4 × 4 × 2,5 = 40 (dm³) = 40 (l). Mực nước dâng thêm: 3,1 − 2,5 = 0,6 (dm). Thể tích khối đá: 4 × 4 × 0,6 = 9,6 (dm³)."
+ },
+ {
+  "type": "mcq",
+  "skill": "the-tich-hlp",
+  "stem": "Một hình hộp chữ nhật dài 16 cm, rộng 8 cm, cao 4 cm có thể tích bằng thể tích một hình lập phương. Cạnh của hình lập phương đó dài:",
+  "options": [
+   {
+    "id": "A",
+    "text": "28 cm"
+   },
+   {
+    "id": "B",
+    "text": "9 cm"
+   },
+   {
+    "id": "C",
+    "text": "10 cm"
+   },
+   {
+    "id": "D",
+    "text": "8 cm"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính thể tích hình hộp chữ nhật rồi thử xem số nào nhân với chính nó hai lần thì được số đó.",
+  "feedback_full": "Thể tích hình hộp chữ nhật: 16 × 8 × 4 = 512 (cm³). Vì 8 × 8 × 8 = 512 nên cạnh hình lập phương dài 8 cm."
+ },
+ {
+  "type": "number-fill",
+  "skill": "the-tich-hlp",
+  "prompt": "Một khối kim loại hình lập phương cạnh 0,5 dm. Mỗi xăng-ti-mét khối kim loại đó nặng 8 g. Điền số thích hợp:",
+  "template": "a) Thể tích khối kim loại là ___ cm³.\nb) Khối kim loại nặng ___ kg.",
+  "boxes": 2,
+  "answer": [
+   "125",
+   "1"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi cạnh ra xăng-ti-mét trước khi tính thể tích.",
+  "feedback_full": "Đổi 0,5 dm = 5 cm. Thể tích: 5 × 5 × 5 = 125 (cm³). Khối lượng: 8 × 125 = 1 000 (g) = 1 (kg)."
+ }
+]

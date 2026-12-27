@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "khai-trien",
+  "prompt": "Hình khai triển của một hình lập phương có diện tích 150 cm². Điền số thích hợp:",
+  "template": "a) Diện tích mỗi mặt của hình lập phương là ___ cm².\nb) Cạnh của hình lập phương dài ___ cm.",
+  "boxes": 2,
+  "answer": [
+   "25",
+   "5"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Hình khai triển gồm mấy hình vuông bằng nhau? Tìm số tự nhiên nhân với chính nó bằng diện tích một mặt.",
+  "feedback_full": "Hình khai triển gồm 6 hình vuông bằng nhau. Diện tích mỗi mặt: 150 : 6 = 25 (cm²). Vì 5 × 5 = 25 nên cạnh hình lập phương dài 5 cm."
+ },
+ {
+  "type": "number-fill",
+  "skill": "khai-trien",
+  "prompt": "Hình khai triển của một hình trụ gồm hai hình tròn bán kính 5 cm và một hình chữ nhật. Khi gấp lại, chiều dài hình chữ nhật cuốn vừa khít quanh hình tròn, chiều rộng hình chữ nhật là 8 cm. Điền số thích hợp:",
+  "template": "a) Chiều dài hình chữ nhật là ___ cm.\nb) Diện tích hình chữ nhật là ___ cm².",
+  "boxes": 2,
+  "answer": [
+   "31,4",
+   "251,2"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Chiều dài hình chữ nhật bằng chu vi của hình tròn đáy.",
+  "feedback_full": "Chiều dài hình chữ nhật bằng chu vi hình tròn: 3,14 × 5 × 2 = 31,4 (cm). Diện tích hình chữ nhật: 31,4 × 8 = 251,2 (cm²)."
+ },
+ {
+  "type": "mcq",
+  "skill": "khai-trien",
+  "stem": "Hình khai triển của một hình lập phương gồm 4 hình vuông xếp thành một hàng, lần lượt ghi số 1, 2, 3, 4; phía trên hình số 2 là hình vuông số 5, phía dưới hình số 2 là hình vuông số 6. Khi gấp thành hình lập phương, mặt đối diện với mặt số 1 là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mặt số 2"
+   },
+   {
+    "id": "B",
+    "text": "Mặt số 3"
+   },
+   {
+    "id": "C",
+    "text": "Mặt số 4"
+   },
+   {
+    "id": "D",
+    "text": "Mặt số 5"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Khi gấp 4 hình vuông trong một hàng thành 4 mặt bên, hai mặt đối diện cách nhau mấy hình?",
+  "feedback_full": "Bốn hình vuông 1, 2, 3, 4 gấp thành bốn mặt bên nối tiếp nhau. Mặt 1 và mặt 3 cách nhau một mặt nên đối diện nhau, mặt 2 đối diện với mặt 4, mặt 5 đối diện với mặt 6."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "khai-trien",
+  "stem": "Một hộp hình hộp chữ nhật dài 9 cm, rộng 6 cm, cao 4 cm. Các nhận định về hình khai triển của hộp đúng hay sai?",
+  "rows": [
+   {
+    "text": "Có đúng 2 hình chữ nhật dài 9 cm, rộng 6 cm.",
+    "answer": true
+   },
+   {
+    "text": "Cả 6 hình chữ nhật trong hình khai triển đều bằng nhau.",
+    "answer": false
+   },
+   {
+    "text": "Tổng diện tích các hình chữ nhật là 228 cm².",
+    "answer": true
+   },
+   {
+    "text": "Hình chữ nhật bé nhất có diện tích 36 cm².",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Các mặt của hộp chia thành ba cặp bằng nhau. Em tính diện tích từng cặp mặt.",
+  "feedback_full": "a) Đúng: đó là hai mặt đáy. b) Sai: chỉ có từng cặp mặt đối diện bằng nhau. c) Đúng: (9 × 6 + 9 × 4 + 6 × 4) × 2 = 228 (cm²). d) Sai: hình bé nhất là 6 × 4 = 24 (cm²)."
+ }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "dien-tich-hhcn",
+  "prompt": "Một hình hộp chữ nhật có diện tích xung quanh 240 cm², chiều cao 8 cm, chiều dài hơn chiều rộng 3 cm. Điền số thích hợp:",
+  "template": "a) Chu vi mặt đáy là ___ cm.\nb) Chiều dài là ___ cm, chiều rộng là ___ cm.\nc) Diện tích toàn phần là ___ cm².",
+  "boxes": 4,
+  "answer": [
+   "30",
+   "9",
+   "6",
+   "348"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Diện tích xung quanh bằng chu vi mặt đáy nhân với chiều cao. Từ đó em tính ngược lại chu vi mặt đáy.",
+  "feedback_full": "Chu vi mặt đáy: 240 : 8 = 30 (cm). Nửa chu vi: 30 : 2 = 15 (cm). Chiều dài: (15 + 3) : 2 = 9 (cm). Chiều rộng: 9 − 3 = 6 (cm). Diện tích toàn phần: 240 + 9 × 6 × 2 = 348 (cm²)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "dien-tich-hhcn",
+  "prompt": "Một phòng học dạng hình hộp chữ nhật dài 8 m, rộng 6 m, cao 4 m. Người ta sơn bốn bức tường và trần nhà, biết tổng diện tích các cửa là 12 m² (không sơn cửa). Điền số thích hợp:",
+  "template": "a) Diện tích cần sơn là ___ m².\nb) Mỗi mét vuông hết 0,2 l sơn thì cần ___ l sơn.",
+  "boxes": 2,
+  "answer": [
+   "148",
+   "29,6"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Diện tích bốn bức tường chính là diện tích xung quanh. Chỉ sơn trần nhà, không sơn nền nhà.",
+  "feedback_full": "Diện tích xung quanh: (8 + 6) × 2 × 4 = 112 (m²). Diện tích trần: 8 × 6 = 48 (m²). Diện tích cần sơn: 112 + 48 − 12 = 148 (m²). Số lít sơn: 0,2 × 148 = 29,6 (l)."
+ },
+ {
+  "type": "mcq",
+  "skill": "dien-tich-hhcn",
+  "stem": "Một hình hộp chữ nhật có diện tích xung quanh 60 cm². Nếu gấp đôi chiều cao và giữ nguyên chiều dài, chiều rộng thì diện tích xung quanh là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "60 cm²"
+   },
+   {
+    "id": "B",
+    "text": "90 cm²"
+   },
+   {
+    "id": "C",
+    "text": "120 cm²"
+   },
+   {
+    "id": "D",
+    "text": "240 cm²"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Diện tích xung quanh bằng chu vi đáy nhân chiều cao. Khi thay đổi chiều cao, chu vi đáy có đổi không?",
+  "feedback_full": "Chu vi đáy không đổi, chiều cao gấp đôi nên diện tích xung quanh gấp đôi: 60 × 2 = 120 (cm²)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "dien-tich-hhcn",
+  "prompt": "Ba hình hộp chữ nhật bằng nhau, mỗi hình dài 10 cm, rộng 6 cm, cao 2 cm, được xếp chồng khít lên nhau (mặt đáy 10 cm × 6 cm chồng lên nhau) thành một hình hộp chữ nhật mới. Điền số thích hợp:",
+  "template": "a) Chiều cao hình mới là ___ cm.\nb) Diện tích toàn phần hình mới là ___ cm².\nc) Tổng diện tích toàn phần của ba hình lúc đầu lớn hơn diện tích toàn phần hình mới ___ cm².",
+  "boxes": 3,
+  "answer": [
+   "6",
+   "312",
+   "240"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Khi xếp chồng, một số mặt áp vào nhau nên không còn nằm ở bên ngoài.",
+  "feedback_full": "Chiều cao mới: 2 × 3 = 6 (cm). Diện tích toàn phần hình mới: (10 + 6) × 2 × 6 + 10 × 6 × 2 = 192 + 120 = 312 (cm²). Mỗi hình lúc đầu: (10 + 6) × 2 × 2 + 120 = 184 (cm²), ba hình: 552 cm². Lớn hơn: 552 − 312 = 240 (cm²)."
+ }
+]

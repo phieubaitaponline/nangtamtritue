@@ -1,0 +1,85 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "don-vi-thoi-gian",
+  "prompt": "Một người thợ làm mỗi sản phẩm hết 24 phút. Người đó làm việc 2 buổi, mỗi buổi 3 giờ 36 phút. Điền số thích hợp:",
+  "template": "a) Trong 2 buổi, người đó làm việc ___ giờ.\nb) Người đó làm được ___ sản phẩm.",
+  "boxes": 2,
+  "answer": [
+   "7,2",
+   "18"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi thời gian ra phút để tính. Khi đổi phút ra giờ, em chia cho 60.",
+  "feedback_full": "Mỗi buổi: 3 giờ 36 phút = 216 phút. Hai buổi: 216 × 2 = 432 (phút) = 7,2 (giờ). Số sản phẩm: 432 : 24 = 18 (sản phẩm)."
+ },
+ {
+  "type": "mcq",
+  "skill": "don-vi-do",
+  "stem": "Có 1,2 tấn gạo đóng vào các bao, mỗi bao 25 kg. Người ta đã bán ⟦f:3|4⟧ số bao. Còn lại bao nhiêu ki-lô-gam gạo?",
+  "options": [
+   {
+    "id": "A",
+    "text": "900 kg"
+   },
+   {
+    "id": "B",
+    "text": "30 kg"
+   },
+   {
+    "id": "C",
+    "text": "300 kg"
+   },
+   {
+    "id": "D",
+    "text": "12 kg"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Đổi khối lượng gạo ra ki-lô-gam. Phần còn lại chiếm mấy phần số bao?",
+  "feedback_full": "Đổi 1,2 tấn = 1 200 kg. Số bao: 1 200 : 25 = 48 (bao). Còn lại 1 − ⟦f:3|4⟧ = ⟦f:1|4⟧ số bao: 48 × ⟦f:1|4⟧ = 12 (bao). Số gạo còn lại: 25 × 12 = 300 (kg)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "don-vi-dien-tich",
+  "prompt": "Một cánh đồng hình chữ nhật có chu vi 2,8 km, chiều rộng bằng ⟦f:3|4⟧ chiều dài. Điền số thích hợp:",
+  "template": "a) Chiều dài cánh đồng là ___ m.\nb) Chiều rộng cánh đồng là ___ m.\nc) Diện tích cánh đồng là ___ ha.",
+  "boxes": 3,
+  "answer": [
+   "800",
+   "600",
+   "48"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi chu vi ra mét, tìm nửa chu vi rồi dùng cách tìm hai số khi biết tổng và tỉ số.",
+  "feedback_full": "Đổi 2,8 km = 2 800 m. Nửa chu vi: 2 800 : 2 = 1 400 (m). Tổng số phần: 3 + 4 = 7 (phần). Chiều rộng: 1 400 : 7 × 3 = 600 (m). Chiều dài: 1 400 − 600 = 800 (m). Diện tích: 800 × 600 = 480 000 (m²) = 48 (ha)."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "don-vi-thoi-gian",
+  "stem": "Kéo các số đo thời gian vào chỗ trống theo thứ tự từ ngắn đến dài.",
+  "sentences": [
+   "___  <  ___  <  ___  <  ___"
+  ],
+  "cards": [
+   "1,2 giờ",
+   "70 phút",
+   "1 giờ 15 phút",
+   "4 260 giây"
+  ],
+  "thutu": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Đổi tất cả ra phút: 1 giờ = 60 phút, 60 giây = 1 phút.",
+  "feedback_full": "Đổi ra phút: 70 phút; 4 260 giây = 71 phút; 1,2 giờ = 72 phút; 1 giờ 15 phút = 75 phút. Thứ tự: 70 phút; 4 260 giây; 1,2 giờ; 1 giờ 15 phút."
+ }
+]

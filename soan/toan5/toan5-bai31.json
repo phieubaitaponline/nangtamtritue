@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "stp-chia",
+  "prompt": "Trung bình cộng của ba số là 8,4. Số thứ nhất là 7,5, số thứ hai gấp 1,2 lần số thứ nhất. Điền số thích hợp:",
+  "template": "a) Tổng của ba số là ___.\nb) Số thứ ba là ___.",
+  "boxes": 2,
+  "answer": [
+   "25,2",
+   "8,7"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Biết trung bình cộng của ba số, em tìm tổng của ba số trước.",
+  "feedback_full": "Tổng ba số: 8,4 × 3 = 25,2. Số thứ hai: 7,5 × 1,2 = 9. Số thứ ba: 25,2 − 7,5 − 9 = 8,7."
+ },
+ {
+  "type": "number-fill",
+  "skill": "stp-nhan",
+  "prompt": "Một can chứa đầy dầu nặng 17,2 kg. Sau khi rót ra một nửa số dầu thì can dầu còn nặng 9,1 kg. Điền số thích hợp:",
+  "template": "a) Số dầu lúc đầu trong can nặng ___ kg.\nb) Vỏ can nặng ___ kg.",
+  "boxes": 2,
+  "answer": [
+   "16,2",
+   "1"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Phần giảm đi là khối lượng của một nửa số dầu. Vỏ can không thay đổi.",
+  "feedback_full": "Một nửa số dầu nặng: 17,2 − 9,1 = 8,1 (kg). Số dầu lúc đầu: 8,1 × 2 = 16,2 (kg). Vỏ can nặng: 17,2 − 16,2 = 1 (kg)."
+ },
+ {
+  "type": "mcq",
+  "skill": "stp-chia",
+  "stem": "Tìm số thích hợp thay cho dấu ? biết: ? × 2,5 + 1,4 = 10,4.",
+  "options": [
+   {
+    "id": "A",
+    "text": "3,6"
+   },
+   {
+    "id": "B",
+    "text": "4,72"
+   },
+   {
+    "id": "C",
+    "text": "22,5"
+   },
+   {
+    "id": "D",
+    "text": "36"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tìm giá trị của tích ? × 2,5 trước.",
+  "feedback_full": "? × 2,5 = 10,4 − 1,4 = 9. Số cần tìm: 9 : 2,5 = 3,6."
+ },
+ {
+  "type": "number-fill",
+  "skill": "stp-nhan",
+  "prompt": "Tính bằng cách thuận tiện rồi điền kết quả:",
+  "template": "a) 3,2 × 6,7 + 3,3 × 3,2 = ___\nb) 12,5 × 0,8 × 4,56 = ___",
+  "boxes": 2,
+  "answer": [
+   "32",
+   "45,6"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Câu a: tìm thừa số chung của hai tích. Câu b: nhân hai thừa số cho tích là số tròn chục trước.",
+  "feedback_full": "a) 3,2 × (6,7 + 3,3) = 3,2 × 10 = 32. b) (12,5 × 0,8) × 4,56 = 10 × 4,56 = 45,6."
+ }
+]

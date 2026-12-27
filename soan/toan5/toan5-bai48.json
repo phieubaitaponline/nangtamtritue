@@ -1,0 +1,84 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "the-tich-hhcn",
+  "prompt": "Một thùng hình hộp chữ nhật dài 6 dm, rộng 4 dm, cao 5 dm. Bạn Nam đã xếp vào thùng các hộp hình lập phương cạnh 1 dm được 2 lớp đầy và 7 hộp ở lớp thứ ba. Điền số thích hợp:",
+  "template": "a) Bạn Nam đã xếp ___ hộp.\nb) Cần xếp thêm ___ hộp nữa để đầy thùng.",
+  "boxes": 2,
+  "answer": [
+   "55",
+   "65"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính số hộp của một lớp và số lớp để đầy thùng.",
+  "feedback_full": "Mỗi lớp có: 6 × 4 = 24 (hộp). Đã xếp: 24 × 2 + 7 = 55 (hộp). Đầy thùng cần: 24 × 5 = 120 (hộp). Cần thêm: 120 − 55 = 65 (hộp)."
+ },
+ {
+  "type": "mcq",
+  "skill": "don-vi-the-tich",
+  "stem": "Bể thứ nhất chứa 1,8 m³ nước, bể thứ hai chứa 1 200 dm³ nước. Phải chuyển bao nhiêu đề-xi-mét khối nước từ bể thứ nhất sang bể thứ hai để lượng nước ở hai bể bằng nhau?",
+  "options": [
+   {
+    "id": "A",
+    "text": "600 dm³"
+   },
+   {
+    "id": "B",
+    "text": "1 500 dm³"
+   },
+   {
+    "id": "C",
+    "text": "30 dm³"
+   },
+   {
+    "id": "D",
+    "text": "300 dm³"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tìm lượng nước ở mỗi bể khi hai bể bằng nhau.",
+  "feedback_full": "Đổi 1,8 m³ = 1 800 dm³. Khi bằng nhau, mỗi bể có: (1 800 + 1 200) : 2 = 1 500 (dm³). Cần chuyển: 1 800 − 1 500 = 300 (dm³)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "don-vi-the-tich",
+  "prompt": "Một bể có thể tích 5 m³ đang chứa nước đến 40% thể tích bể. Người ta bơm thêm 1 500 dm³ nước. Điền số thích hợp:",
+  "template": "a) Lúc đầu trong bể có ___ m³ nước.\nb) Sau khi bơm thêm, lượng nước chiếm ___% thể tích bể.",
+  "boxes": 2,
+  "answer": [
+   "2",
+   "70"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính lượng nước lúc đầu, cộng thêm lượng nước bơm vào rồi so với thể tích bể.",
+  "feedback_full": "Lúc đầu: 5 × 40 : 100 = 2 (m³). Đổi 1 500 dm³ = 1,5 m³. Sau khi bơm: 2 + 1,5 = 3,5 (m³). Tỉ số phần trăm: 3,5 : 5 = 0,7 = 70%."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "don-vi-the-tich",
+  "stem": "Kéo các số đo thể tích vào chỗ trống theo thứ tự từ lớn đến bé.",
+  "sentences": [
+   "___  >  ___  >  ___  >  ___"
+  ],
+  "cards": [
+   "605 dm³",
+   "0,65 m³",
+   "6 500 cm³",
+   "645 000 cm³"
+  ],
+  "thutu": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Đổi tất cả ra đề-xi-mét khối. Chú ý số chữ số 0 của các số đo theo xăng-ti-mét khối.",
+  "feedback_full": "Đổi ra đề-xi-mét khối: 0,65 m³ = 650 dm³; 645 000 cm³ = 645 dm³; 605 dm³; 6 500 cm³ = 6,5 dm³. Thứ tự từ lớn đến bé: 0,65 m³; 645 000 cm³; 605 dm³; 6 500 cm³."
+ }
+]

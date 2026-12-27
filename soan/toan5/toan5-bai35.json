@@ -1,0 +1,84 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "hinh-chu-nhat-vuong",
+  "prompt": "Một mảnh vườn hình chữ nhật có chiều dài 24,5 m, chiều rộng kém chiều dài 8,9 m. Người ta làm hàng rào xung quanh vườn, để lại lối vào rộng 2,2 m. Điền số thích hợp:",
+  "template": "a) Chiều rộng mảnh vườn là ___ m.\nb) Hàng rào dài ___ m.",
+  "boxes": 2,
+  "answer": [
+   "15,6",
+   "78"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Hàng rào dài bằng chu vi mảnh vườn bớt đi phần lối vào.",
+  "feedback_full": "Chiều rộng: 24,5 − 8,9 = 15,6 (m). Chu vi: (24,5 + 15,6) × 2 = 80,2 (m). Hàng rào dài: 80,2 − 2,2 = 78 (m)."
+ },
+ {
+  "type": "mcq",
+  "skill": "stp-chia",
+  "stem": "Giá trị của biểu thức 4,5 : 0,5 − 2,4 × 2,5 là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "3"
+   },
+   {
+    "id": "B",
+    "text": "16,5"
+   },
+   {
+    "id": "C",
+    "text": "6"
+   },
+   {
+    "id": "D",
+    "text": "1,5"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Thực hiện phép chia và phép nhân trước, phép trừ sau.",
+  "feedback_full": "4,5 : 0,5 = 9; 2,4 × 2,5 = 6; 9 − 6 = 3."
+ },
+ {
+  "type": "number-fill",
+  "skill": "don-vi-do",
+  "prompt": "Hai xe chở tất cả 8,1 tấn hàng. Nếu chuyển 0,6 tấn hàng từ xe thứ nhất sang xe thứ hai thì hai xe chở số hàng bằng nhau. Điền số thích hợp:",
+  "template": "a) Xe thứ nhất chở ___ tấn hàng.\nb) Xe thứ hai chở ___ tấn hàng.",
+  "boxes": 2,
+  "answer": [
+   "4,65",
+   "3,45"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Sau khi chuyển, mỗi xe chở một nửa tổng số hàng. Em tính ngược lại số hàng lúc đầu.",
+  "feedback_full": "Sau khi chuyển, mỗi xe chở: 8,1 : 2 = 4,05 (tấn). Lúc đầu xe thứ nhất chở: 4,05 + 0,6 = 4,65 (tấn). Xe thứ hai chở: 4,05 − 0,6 = 3,45 (tấn)."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "hon-so",
+  "stem": "Kéo các số vào chỗ trống theo thứ tự từ bé đến lớn.",
+  "sentences": [
+   "___  <  ___  <  ___  <  ___"
+  ],
+  "cards": [
+   "2⟦f:3|4⟧",
+   "2,8",
+   "⟦f:13|5⟧",
+   "2,58"
+  ],
+  "thutu": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Viết tất cả dưới dạng số thập phân rồi so sánh.",
+  "feedback_full": "2⟦f:3|4⟧ = 2,75; ⟦f:13|5⟧ = 2,6. Vì 2,58 < 2,6 < 2,75 < 2,8 nên thứ tự là 2,58; ⟦f:13|5⟧; 2⟦f:3|4⟧; 2,8."
+ }
+]

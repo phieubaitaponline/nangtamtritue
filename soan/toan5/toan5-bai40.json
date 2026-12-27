@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "ti-so-phan-tram",
+  "prompt": "Trong 200 g nước muối có 10 g muối. Người ta đổ thêm 50 g nước vào. Điền số thích hợp:",
+  "template": "a) Lúc đầu, tỉ số phần trăm của lượng muối và lượng nước muối là ___%.\nb) Sau khi đổ thêm nước, tỉ số phần trăm đó là ___%.",
+  "boxes": 2,
+  "answer": [
+   "5",
+   "4"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Khi đổ thêm nước, lượng muối không đổi nhưng lượng nước muối tăng lên.",
+  "feedback_full": "a) 10 : 200 = 0,05 = 5%. b) Lượng nước muối: 200 + 50 = 250 (g). 10 : 250 = 0,04 = 4%."
+ },
+ {
+  "type": "mcq",
+  "skill": "ti-so-phan-tram",
+  "stem": "Một cửa hàng bán một chiếc quạt được lãi 25% so với giá vốn (giá mua vào). Tiền lãi bằng bao nhiêu phần trăm giá bán?",
+  "options": [
+   {
+    "id": "A",
+    "text": "25%"
+   },
+   {
+    "id": "B",
+    "text": "20%"
+   },
+   {
+    "id": "C",
+    "text": "75%"
+   },
+   {
+    "id": "D",
+    "text": "80%"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Coi giá vốn là 100 phần thì tiền lãi là bao nhiêu phần, giá bán là bao nhiêu phần?",
+  "feedback_full": "Coi giá vốn là 100 phần thì tiền lãi là 25 phần, giá bán là 100 + 25 = 125 (phần). Tỉ số phần trăm của tiền lãi và giá bán: 25 : 125 = 0,2 = 20%."
+ },
+ {
+  "type": "number-fill",
+  "skill": "ti-so-phan-tram",
+  "prompt": "Diện tích trồng ngô của bác Ba năm ngoái là 400 m², năm nay là 500 m². Điền số thích hợp:",
+  "template": "a) Diện tích trồng ngô năm nay bằng ___% diện tích năm ngoái.\nb) Diện tích trồng ngô năm ngoái ít hơn năm nay ___% (so với diện tích năm nay).",
+  "boxes": 2,
+  "answer": [
+   "125",
+   "20"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Chú ý mỗi câu so với diện tích của năm nào, vì đó là số chia.",
+  "feedback_full": "a) 500 : 400 = 1,25 = 125%. b) Năm ngoái ít hơn năm nay: 500 − 400 = 100 (m²). So với diện tích năm nay: 100 : 500 = 0,2 = 20%."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "ti-so-phan-tram",
+  "stem": "Một hình vuông có cạnh 10 cm. Tăng độ dài cạnh thêm 20%. Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Cạnh hình vuông mới dài 12 cm.",
+    "answer": true
+   },
+   {
+    "text": "Chu vi hình vuông tăng thêm 20%.",
+    "answer": true
+   },
+   {
+    "text": "Diện tích hình vuông tăng thêm 20%.",
+    "answer": false
+   },
+   {
+    "text": "Diện tích hình vuông mới bằng 144% diện tích hình vuông ban đầu.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Tính cạnh mới trước, sau đó tính chu vi và diện tích của cả hai hình rồi so sánh.",
+  "feedback_full": "Cạnh mới: 10 + 10 × 20 : 100 = 12 (cm). Chu vi: 40 cm thành 48 cm, tăng 8 : 40 = 20%. Diện tích: 100 cm² thành 144 cm², bằng 144% diện tích ban đầu, tức là tăng 44%."
+ }
+]

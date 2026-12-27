@@ -1,0 +1,88 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "hinh-chu-nhat-vuong",
+  "prompt": "Dùng một sợi dây vừa đủ để uốn thành một hình thoi có cạnh 15 cm. Duỗi sợi dây ra rồi uốn lại vừa đủ thành một hình chữ nhật có chiều dài gấp đôi chiều rộng. Điền số thích hợp:",
+  "template": "a) Sợi dây dài ___ cm.\nb) Chiều rộng hình chữ nhật là ___ cm.\nc) Chiều dài hình chữ nhật là ___ cm.",
+  "boxes": 3,
+  "answer": [
+   "60",
+   "10",
+   "20"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Độ dài sợi dây bằng chu vi của cả hai hình. Em tìm nửa chu vi hình chữ nhật.",
+  "feedback_full": "Sợi dây dài: 15 × 4 = 60 (cm). Nửa chu vi hình chữ nhật: 60 : 2 = 30 (cm). Tổng số phần: 1 + 2 = 3 (phần). Chiều rộng: 30 : 3 = 10 (cm). Chiều dài: 10 × 2 = 20 (cm)."
+ },
+ {
+  "type": "mcq",
+  "skill": "goc",
+  "stem": "Kẻ cả hai đường chéo của một hình vuông thì chúng cắt nhau tại một điểm. Trên hình có tất cả bao nhiêu hình tam giác?",
+  "options": [
+   {
+    "id": "A",
+    "text": "4 hình"
+   },
+   {
+    "id": "B",
+    "text": "8 hình"
+   },
+   {
+    "id": "C",
+    "text": "6 hình"
+   },
+   {
+    "id": "D",
+    "text": "5 hình"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Đếm các hình tam giác nhỏ, rồi đếm các hình tam giác lớn ghép từ hai hình tam giác nhỏ.",
+  "feedback_full": "Có 4 hình tam giác nhỏ. Ghép hai hình tam giác nhỏ cạnh nhau được 4 hình tam giác lớn. Tất cả: 4 + 4 = 8 (hình)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "hinh-thang",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Hình thang có một góc vuông thì có ít nhất hai góc vuông.",
+    "answer": true
+   },
+   {
+    "text": "Mỗi hình chữ nhật đều là hình bình hành.",
+    "answer": true
+   },
+   {
+    "text": "Mỗi hình thoi đều là hình vuông.",
+    "answer": false
+   },
+   {
+    "text": "Một hình tam giác có thể có hai góc vuông.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Em vẽ thử từng hình ra nháp. Với hình thang, chú ý cạnh bên vuông góc với một đáy thì có vuông góc với đáy kia không.",
+  "feedback_full": "a) Đúng: hai đáy song song nên cạnh bên vuông góc với đáy này thì cũng vuông góc với đáy kia. b) Đúng: hình chữ nhật có hai cặp cạnh đối diện song song và bằng nhau. c) Sai: hình thoi có thể không có góc vuông. d) Sai: nếu hai góc vuông thì hai cạnh còn lại song song với nhau, không cắt nhau để tạo thành tam giác."
+ },
+ {
+  "type": "number-fill",
+  "skill": "tam-giac",
+  "prompt": "Hình tam giác ABC có chu vi 36 cm, cạnh BC dài 12 cm, cạnh AB dài hơn cạnh AC 4 cm. Điền số thích hợp:",
+  "template": "a) Cạnh AB dài ___ cm.\nb) Cạnh AC dài ___ cm.",
+  "boxes": 2,
+  "answer": [
+   "14",
+   "10"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm tổng độ dài hai cạnh AB và AC, rồi dùng cách tìm hai số khi biết tổng và hiệu.",
+  "feedback_full": "AB + AC = 36 − 12 = 24 (cm). AB = (24 + 4) : 2 = 14 (cm). AC = 24 − 14 = 10 (cm)."
+ }
+]

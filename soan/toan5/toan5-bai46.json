@@ -1,0 +1,84 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "don-vi-the-tich",
+  "prompt": "Một can có 3,5 dm³ nước. Người ta rót nước vào các cốc, mỗi cốc 250 cm³. Điền số thích hợp:",
+  "template": "a) Rót đầy được ___ cốc nước.\nb) Nếu chỉ rót 9 cốc thì trong can còn lại ___ dm³ nước.",
+  "boxes": 2,
+  "answer": [
+   "14",
+   "1,25"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi 3,5 dm³ ra xăng-ti-mét khối trước khi tính.",
+  "feedback_full": "Đổi 3,5 dm³ = 3 500 cm³. Số cốc rót đầy: 3 500 : 250 = 14 (cốc). Rót 9 cốc hết: 250 × 9 = 2 250 (cm³). Còn lại: 3 500 − 2 250 = 1 250 (cm³) = 1,25 (dm³)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "don-vi-the-tich",
+  "prompt": "Hai hộp có tổng thể tích là 2,4 dm³. Hộp thứ nhất có thể tích lớn hơn hộp thứ hai 600 cm³. Điền số thích hợp:",
+  "template": "a) Thể tích hộp thứ nhất là ___ cm³.\nb) Thể tích hộp thứ hai là ___ dm³.",
+  "boxes": 2,
+  "answer": [
+   "1500",
+   "0,9"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi tổng thể tích ra xăng-ti-mét khối rồi dùng cách tìm hai số khi biết tổng và hiệu.",
+  "feedback_full": "Đổi 2,4 dm³ = 2 400 cm³. Hộp thứ nhất: (2 400 + 600) : 2 = 1 500 (cm³). Hộp thứ hai: 1 500 − 600 = 900 (cm³) = 0,9 (dm³)."
+ },
+ {
+  "type": "mcq",
+  "skill": "don-vi-the-tich",
+  "stem": "Một khối gỗ có thể tích 1,2 dm³. Mỗi đề-xi-mét khối gỗ nặng 0,75 kg. Khối gỗ đó nặng bao nhiêu gam?",
+  "options": [
+   {
+    "id": "A",
+    "text": "90 g"
+   },
+   {
+    "id": "B",
+    "text": "1 600 g"
+   },
+   {
+    "id": "C",
+    "text": "900 g"
+   },
+   {
+    "id": "D",
+    "text": "1 950 g"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính khối lượng theo ki-lô-gam rồi đổi ra gam.",
+  "feedback_full": "Khối gỗ nặng: 0,75 × 1,2 = 0,9 (kg) = 900 (g)."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "don-vi-the-tich",
+  "stem": "Kéo các số đo thể tích vào chỗ trống theo thứ tự từ bé đến lớn.",
+  "sentences": [
+   "___  <  ___  <  ___  <  ___"
+  ],
+  "cards": [
+   "1,08 dm³",
+   "1 dm³ 8 cm³",
+   "1 800 cm³",
+   "1,18 dm³"
+  ],
+  "thutu": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Đổi tất cả ra xăng-ti-mét khối: 1 dm³ = 1 000 cm³.",
+  "feedback_full": "Đổi ra xăng-ti-mét khối: 1 dm³ 8 cm³ = 1 008 cm³; 1,08 dm³ = 1 080 cm³; 1,18 dm³ = 1 180 cm³; 1 800 cm³. Thứ tự: 1 dm³ 8 cm³; 1,08 dm³; 1,18 dm³; 1 800 cm³."
+ }
+]

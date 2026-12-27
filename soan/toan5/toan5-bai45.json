@@ -1,0 +1,88 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "the-tich",
+  "prompt": "Một hình hộp chữ nhật được xếp từ các hình lập phương nhỏ như nhau, gồm 3 lớp, mỗi lớp 4 hàng, mỗi hàng 5 hình. Bạn Lan lấy đi 8 hình lập phương nhỏ ở 8 đỉnh. Điền số thích hợp:",
+  "template": "a) Lúc đầu hình hộp chữ nhật gồm ___ hình lập phương nhỏ.\nb) Sau khi lấy đi, hình còn lại gồm ___ hình lập phương nhỏ.",
+  "boxes": 2,
+  "answer": [
+   "60",
+   "52"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính số hình của một lớp trước. Mỗi đỉnh của hình hộp chữ nhật có một hình lập phương nhỏ.",
+  "feedback_full": "Mỗi lớp có: 5 × 4 = 20 (hình). Ba lớp có: 20 × 3 = 60 (hình). Còn lại: 60 − 8 = 52 (hình)."
+ },
+ {
+  "type": "mcq",
+  "skill": "the-tich",
+  "stem": "Dùng cả 24 hình lập phương nhỏ như nhau xếp thành một hình hộp chữ nhật có 2 lớp, mỗi lớp có ít nhất 2 hàng và số hình ở mỗi hàng nhiều hơn số hàng. Có bao nhiêu cách chọn số hàng và số hình ở mỗi hàng?",
+  "options": [
+   {
+    "id": "A",
+    "text": "1 cách"
+   },
+   {
+    "id": "B",
+    "text": "3 cách"
+   },
+   {
+    "id": "C",
+    "text": "4 cách"
+   },
+   {
+    "id": "D",
+    "text": "2 cách"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính số hình ở mỗi lớp, rồi tìm các cặp số có tích bằng số đó.",
+  "feedback_full": "Mỗi lớp có: 24 : 2 = 12 (hình). 12 = 2 × 6 = 3 × 4. Vậy có 2 cách: 2 hàng, mỗi hàng 6 hình; hoặc 3 hàng, mỗi hàng 4 hình."
+ },
+ {
+  "type": "number-fill",
+  "skill": "the-tich",
+  "prompt": "Một hình lập phương lớn được ghép từ 27 hình lập phương nhỏ, mỗi cạnh gồm 3 hình nhỏ. Người ta sơn đỏ tất cả các mặt ngoài của hình lập phương lớn. Điền số thích hợp:",
+  "template": "a) Có ___ hình lập phương nhỏ được sơn đúng 3 mặt.\nb) Có ___ hình lập phương nhỏ được sơn đúng 2 mặt.\nc) Có ___ hình lập phương nhỏ được sơn đúng 1 mặt.",
+  "boxes": 3,
+  "answer": [
+   "8",
+   "12",
+   "6"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Em xem các hình nhỏ nằm ở đỉnh, ở giữa mỗi cạnh và ở giữa mỗi mặt của hình lập phương lớn.",
+  "feedback_full": "Hình nhỏ ở đỉnh được sơn 3 mặt: có 8 đỉnh nên có 8 hình. Hình nhỏ ở giữa mỗi cạnh được sơn 2 mặt: có 12 cạnh nên có 12 hình. Hình nhỏ ở giữa mỗi mặt được sơn 1 mặt: có 6 mặt nên có 6 hình."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "the-tich",
+  "stem": "Các hình dưới đây đều được xếp kín từ những hình lập phương nhỏ như nhau. Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Hình hộp chữ nhật 2 lớp, mỗi lớp 9 hình có thể tích bằng hình hộp chữ nhật 3 lớp, mỗi lớp 6 hình.",
+    "answer": true
+   },
+   {
+    "text": "Hình lập phương có mỗi cạnh 4 hình nhỏ có thể tích gấp đôi hình lập phương có mỗi cạnh 2 hình nhỏ.",
+    "answer": false
+   },
+   {
+    "text": "Tháo rời một hình rồi dùng hết các hình lập phương nhỏ để xếp hình khác thì thể tích không đổi.",
+    "answer": true
+   },
+   {
+    "text": "Hình hộp chữ nhật 5 lớp, mỗi lớp 12 hình có thể tích bé hơn hình lập phương có mỗi cạnh 4 hình nhỏ.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Thể tích của mỗi hình được so sánh bằng số hình lập phương nhỏ tạo thành hình đó.",
+  "feedback_full": "a) Đúng: 9 × 2 = 18 và 6 × 3 = 18. b) Sai: 4 × 4 × 4 = 64, 2 × 2 × 2 = 8, gấp 8 lần. c) Đúng: số hình lập phương nhỏ không đổi. d) Đúng: 12 × 5 = 60 bé hơn 64."
+ }
+]

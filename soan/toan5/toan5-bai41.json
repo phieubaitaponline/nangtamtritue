@@ -1,0 +1,78 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "gia-tri-phan-tram",
+  "prompt": "Một chiếc áo giá 200 000 đồng. Đợt một cửa hàng giảm giá 10%, đợt hai giảm tiếp 10% so với giá sau đợt một. Điền số thích hợp:",
+  "template": "a) Sau đợt một, giá chiếc áo là ___ đồng.\nb) Sau đợt hai, giá chiếc áo là ___ đồng.\nc) Sau hai đợt, chiếc áo được giảm tất cả ___% so với giá ban đầu.",
+  "boxes": 3,
+  "answer": [
+   "180000",
+   "162000",
+   "19"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đợt hai giảm 10% của giá mới, không phải của giá ban đầu.",
+  "feedback_full": "Sau đợt một: 200 000 − 200 000 × 10 : 100 = 180 000 (đồng). Sau đợt hai: 180 000 − 180 000 × 10 : 100 = 162 000 (đồng). Giảm tất cả: 200 000 − 162 000 = 38 000 (đồng), bằng 38 000 : 200 000 = 0,19 = 19%."
+ },
+ {
+  "type": "number-fill",
+  "skill": "gia-tri-phan-tram",
+  "prompt": "Cô Hoa gửi tiết kiệm 100 000 000 đồng với lãi suất 6% một năm. Sau năm thứ nhất, tiền lãi được gộp vào tiền gửi để tính lãi cho năm thứ hai. Điền số thích hợp:",
+  "template": "a) Sau năm thứ nhất, cô Hoa có tất cả ___ đồng.\nb) Tiền lãi của riêng năm thứ hai là ___ đồng.",
+  "boxes": 2,
+  "answer": [
+   "106000000",
+   "6360000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tiền lãi năm thứ hai được tính trên cả tiền gửi và tiền lãi của năm thứ nhất.",
+  "feedback_full": "Tiền lãi năm thứ nhất: 100 000 000 × 6 : 100 = 6 000 000 (đồng). Sau năm thứ nhất có: 106 000 000 đồng. Tiền lãi năm thứ hai: 106 000 000 × 6 : 100 = 6 360 000 (đồng)."
+ },
+ {
+  "type": "mcq",
+  "skill": "gia-tri-phan-tram",
+  "stem": "Một trường có 800 học sinh, trong đó 45% là học sinh nữ. Trong số học sinh nữ có 25% tham gia câu lạc bộ đọc sách. Có bao nhiêu học sinh nữ tham gia câu lạc bộ đọc sách?",
+  "options": [
+   {
+    "id": "A",
+    "text": "200 học sinh"
+   },
+   {
+    "id": "B",
+    "text": "360 học sinh"
+   },
+   {
+    "id": "C",
+    "text": "110 học sinh"
+   },
+   {
+    "id": "D",
+    "text": "90 học sinh"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tìm số học sinh nữ trước. 25% ở đây là của số học sinh nào?",
+  "feedback_full": "Số học sinh nữ: 800 × 45 : 100 = 360 (học sinh). Số học sinh nữ tham gia câu lạc bộ: 360 × 25 : 100 = 90 (học sinh)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "gia-tri-phan-tram",
+  "prompt": "Hạt tươi chứa 16% nước. Người ta phơi 500 kg hạt tươi, sau khi phơi khối lượng hạt giảm đi 40 kg (chỉ mất nước). Điền số thích hợp:",
+  "template": "a) Lượng nước trong 500 kg hạt tươi là ___ kg.\nb) Lượng nước còn lại trong hạt đã phơi là ___ kg.\nc) Hạt đã phơi nặng ___ kg.",
+  "boxes": 3,
+  "answer": [
+   "80",
+   "40",
+   "460"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Phần giảm đi khi phơi là nước bay hơi. Phần còn lại của hạt không thay đổi.",
+  "feedback_full": "Lượng nước lúc đầu: 500 × 16 : 100 = 80 (kg). Phơi mất 40 kg nước nên còn 80 − 40 = 40 (kg) nước. Hạt đã phơi nặng: 500 − 40 = 460 (kg)."
+ }
+]

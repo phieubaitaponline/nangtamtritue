@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "stp-cau-tao",
+  "prompt": "Chuyển dấu phẩy của một số thập phân sang bên trái một chữ số thì được số mới bé hơn số ban đầu 24,3 đơn vị. Điền số thích hợp:",
+  "template": "a) Số ban đầu là ___.\nb) Số mới là ___.",
+  "boxes": 2,
+  "answer": [
+   "27",
+   "2,7"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Chuyển dấu phẩy sang trái một chữ số thì số đó giảm đi 10 lần. Coi số mới là 1 phần thì số ban đầu là mấy phần?",
+  "feedback_full": "Coi số mới là 1 phần thì số ban đầu là 10 phần. Hiệu số phần: 10 − 1 = 9 (phần), ứng với 24,3. Số mới: 24,3 : 9 = 2,7. Số ban đầu: 2,7 × 10 = 27,0 = 27."
+ },
+ {
+  "type": "mcq",
+  "skill": "stp-so-sanh",
+  "stem": "Số thập phân nào lớn hơn ⟦f:3|8⟧ và bé hơn ⟦f:2|5⟧?",
+  "options": [
+   {
+    "id": "A",
+    "text": "0,43"
+   },
+   {
+    "id": "B",
+    "text": "0,35"
+   },
+   {
+    "id": "C",
+    "text": "0,38"
+   },
+   {
+    "id": "D",
+    "text": "0,405"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Viết hai phân số dưới dạng số thập phân rồi so sánh.",
+  "feedback_full": "⟦f:3|8⟧ = 3 : 8 = 0,375 và ⟦f:2|5⟧ = 0,4. Số lớn hơn 0,375 và bé hơn 0,4 là 0,38."
+ },
+ {
+  "type": "number-fill",
+  "skill": "stp-cau-tao",
+  "prompt": "Xét các số thập phân có bốn chữ số khác nhau và khác 0, phần thập phân có hai chữ số. Điền số thích hợp:",
+  "template": "a) Số lớn nhất là ___.\nb) Số bé nhất là ___.",
+  "boxes": 2,
+  "answer": [
+   "98,76",
+   "12,34"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Phần nguyên có mấy chữ số? Em chọn chữ số cho từng hàng, bắt đầu từ hàng cao nhất.",
+  "feedback_full": "Số có bốn chữ số, phần thập phân có hai chữ số nên phần nguyên có hai chữ số. Số lớn nhất: chọn lần lượt 9, 8, 7, 6 được 98,76. Số bé nhất: chọn lần lượt 1, 2, 3, 4 được 12,34."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "lam-tron",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "9,96 làm tròn đến hàng phần mười được 10,0.",
+    "answer": true
+   },
+   {
+    "text": "0,3 lớn hơn 0,2999.",
+    "answer": true
+   },
+   {
+    "text": "Giữa 1,2 và 1,3 không có số thập phân nào.",
+    "answer": false
+   },
+   {
+    "text": "Chữ số 7 trong số 4,071 có giá trị bằng ⟦f:7|10⟧.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Em có thể viết thêm chữ số 0 vào bên phải phần thập phân để so sánh. Với câu a, em xét chữ số hàng phần trăm.",
+  "feedback_full": "a) Đúng: chữ số hàng phần trăm là 6 nên làm tròn lên, 9,9 + 0,1 = 10,0. b) Đúng: 0,3000 > 0,2999. c) Sai: ví dụ 1,25 nằm giữa 1,20 và 1,30. d) Sai: chữ số 7 ở hàng phần trăm nên có giá trị ⟦f:7|100⟧."
+ }
+]

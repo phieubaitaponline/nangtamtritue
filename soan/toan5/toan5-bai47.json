@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "don-vi-the-tich",
+  "prompt": "Một xe bồn chở 9 m³ nước, bơm vào các thùng, mỗi thùng chứa 450 dm³. Điền số thích hợp:",
+  "template": "a) Số nước đó bơm đầy ___ thùng.\nb) Sau khi bơm đầy 13 thùng, trong xe bồn còn lại ___ m³ nước.",
+  "boxes": 2,
+  "answer": [
+   "20",
+   "3,15"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi 9 m³ ra đề-xi-mét khối. Số nước đã bơm bằng số thùng nhân với thể tích mỗi thùng.",
+  "feedback_full": "Đổi 9 m³ = 9 000 dm³. Số thùng: 9 000 : 450 = 20 (thùng). Bơm 13 thùng hết: 450 × 13 = 5 850 (dm³). Còn lại: 9 000 − 5 850 = 3 150 (dm³) = 3,15 (m³)."
+ },
+ {
+  "type": "mcq",
+  "skill": "don-vi-the-tich",
+  "stem": "Hai đống cát có tất cả 14 m³ cát. Thể tích đống cát thứ nhất bằng ⟦f:3|4⟧ thể tích đống cát thứ hai. Đống cát thứ hai có thể tích là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "8 m³"
+   },
+   {
+    "id": "B",
+    "text": "6 m³"
+   },
+   {
+    "id": "C",
+    "text": "10,5 m³"
+   },
+   {
+    "id": "D",
+    "text": "2 m³"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Coi đống thứ nhất là 3 phần thì đống thứ hai là 4 phần như thế.",
+  "feedback_full": "Tổng số phần: 3 + 4 = 7 (phần). Đống cát thứ hai: 14 : 7 × 4 = 8 (m³)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "don-vi-the-tich",
+  "prompt": "Một vòi nước mỗi phút chảy được 25 dm³ nước vào một bể rỗng có thể tích 3 m³. Điền số thích hợp:",
+  "template": "a) Sau 48 phút, trong bể có ___ m³ nước.\nb) Để đầy bể, vòi phải chảy trong ___ giờ.",
+  "boxes": 2,
+  "answer": [
+   "1,2",
+   "2"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi các số đo thể tích về cùng một đơn vị. Đổi số phút ra giờ ở câu b.",
+  "feedback_full": "Sau 48 phút có: 25 × 48 = 1 200 (dm³) = 1,2 (m³). Đổi 3 m³ = 3 000 dm³. Thời gian để đầy bể: 3 000 : 25 = 120 (phút) = 2 (giờ)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "don-vi-the-tich",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "5 m³ 6 dm³ = 5,006 m³.",
+    "answer": true
+   },
+   {
+    "text": "⟦f:2|5⟧ m³ lớn hơn 390 dm³.",
+    "answer": true
+   },
+   {
+    "text": "0,07 m³ = 700 dm³.",
+    "answer": false
+   },
+   {
+    "text": "Xếp 1 000 000 hình lập phương 1 cm³ thì được hình có thể tích 1 m³.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Hai đơn vị đo thể tích liền nhau gấp, kém nhau 1 000 lần.",
+  "feedback_full": "a) Đúng: 6 dm³ = ⟦f:6|1000⟧ m³ = 0,006 m³. b) Đúng: ⟦f:2|5⟧ m³ = 400 dm³. c) Sai: 0,07 m³ = 70 dm³. d) Đúng: 1 m³ = 1 000 000 cm³."
+ }
+]

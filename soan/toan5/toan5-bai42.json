@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "may-tinh",
+  "prompt": "Phím 7 của một máy tính cầm tay bị hỏng. Để tính 57 × 24, bạn Mai tính 56 × 24 rồi cộng thêm một số. Điền số thích hợp:",
+  "template": "a) Số bạn Mai cần cộng thêm là ___.\nb) Kết quả của phép tính 57 × 24 là ___.",
+  "boxes": 2,
+  "answer": [
+   "24",
+   "1368"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "57 × 24 nhiều hơn 56 × 24 mấy lần 24?",
+  "feedback_full": "57 × 24 = 56 × 24 + 1 × 24 nên cần cộng thêm 24. Kết quả: 1 344 + 24 = 1 368."
+ },
+ {
+  "type": "mcq",
+  "skill": "may-tinh",
+  "stem": "Bạn Nam định tính 480 : 16 nhưng bấm nhầm phím × thay cho phím ÷, màn hình hiện 7 680. Không xoá màn hình, Nam cần bấm tiếp thế nào để được kết quả đúng?",
+  "options": [
+   {
+    "id": "A",
+    "text": "÷ 1 6 ="
+   },
+   {
+    "id": "B",
+    "text": "× 1 6 ="
+   },
+   {
+    "id": "C",
+    "text": "÷ 1 6 ÷ 1 6 ="
+   },
+   {
+    "id": "D",
+    "text": "− 1 6 ="
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Từ 7 680, bấm thế nào để trở về 480? Sau đó cần làm thêm phép tính nào?",
+  "feedback_full": "7 680 : 16 = 480 là số ban đầu, rồi 480 : 16 = 30 là kết quả đúng. Vậy Nam bấm ÷ 1 6 ÷ 1 6 =."
+ },
+ {
+  "type": "number-fill",
+  "skill": "may-tinh",
+  "prompt": "Cô Tư gửi tiết kiệm 60 000 000 đồng. Sau một năm, cô nhận được cả tiền gửi và tiền lãi là 63 300 000 đồng. Dùng máy tính cầm tay để tính rồi điền số thích hợp:",
+  "template": "a) Tiền lãi sau một năm là ___ đồng.\nb) Lãi suất tiết kiệm là ___% một năm.",
+  "boxes": 2,
+  "answer": [
+   "3300000",
+   "5,5"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm tiền lãi trước, rồi tìm tỉ số phần trăm của tiền lãi và tiền gửi.",
+  "feedback_full": "Tiền lãi: 63 300 000 − 60 000 000 = 3 300 000 (đồng). Lãi suất: 3 300 000 : 60 000 000 = 0,055 = 5,5%."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "may-tinh",
+  "stem": "Máy tính cầm tay thực hiện phép tính theo thứ tự nhập. Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Bấm 1 2 + 8 × 3 = thì màn hình hiện 60.",
+    "answer": true
+   },
+   {
+    "text": "Bấm 8 × 3 + 1 2 = thì được giá trị của biểu thức 12 + 8 × 3.",
+    "answer": true
+   },
+   {
+    "text": "Bấm 2 5 0 × 4 0 % = thì màn hình hiện 1 000.",
+    "answer": false
+   },
+   {
+    "text": "Bấm 1 0 0 − 6 0 ÷ 5 = thì được giá trị của biểu thức 100 − 60 : 5.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Máy tính lần lượt từ trái sang phải. Em so sánh với thứ tự thực hiện phép tính trong biểu thức.",
+  "feedback_full": "a) Đúng: (12 + 8) × 3 = 60. b) Đúng: 8 × 3 + 12 = 36, đúng bằng 12 + 8 × 3. c) Sai: 40% của 250 là 100. d) Sai: máy hiện (100 − 60) : 5 = 8, còn giá trị của biểu thức là 100 − 12 = 88."
+ }
+]

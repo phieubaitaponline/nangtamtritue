@@ -1,0 +1,77 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "tong-ti",
+  "prompt": "Một mảnh đất hình chữ nhật có chu vi 160 m, chiều rộng bằng ⟦f:3|5⟧ chiều dài. Người ta dùng 12% diện tích để làm lối đi. Điền số thích hợp:",
+  "template": "a) Diện tích mảnh đất là ___ m².\nb) Diện tích lối đi là ___ m².",
+  "boxes": 2,
+  "answer": [
+   "1500",
+   "180"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm nửa chu vi, rồi tìm chiều dài và chiều rộng theo tổng và tỉ số.",
+  "feedback_full": "Nửa chu vi: 160 : 2 = 80 (m). Tổng số phần: 3 + 5 = 8 (phần). Chiều rộng: 80 : 8 × 3 = 30 (m). Chiều dài: 80 − 30 = 50 (m). Diện tích: 50 × 30 = 1 500 (m²). Lối đi: 1 500 × 12 : 100 = 180 (m²)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "hieu-ti",
+  "prompt": "Hiệu của hai số là 36. Số bé bằng 60% số lớn. Điền số thích hợp:",
+  "template": "a) Số bé là ___.\nb) Số lớn là ___.",
+  "boxes": 2,
+  "answer": [
+   "54",
+   "90"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Viết 60% dưới dạng phân số tối giản để biết số bé và số lớn gồm mấy phần bằng nhau.",
+  "feedback_full": "60% = ⟦f:60|100⟧ = ⟦f:3|5⟧. Hiệu số phần: 5 − 3 = 2 (phần). Số bé: 36 : 2 × 3 = 54. Số lớn: 54 + 36 = 90."
+ },
+ {
+  "type": "mcq",
+  "skill": "ti-le-ban-do",
+  "stem": "Trên bản đồ tỉ lệ 1 : 500 000, quãng đường từ A đến B dài 9 cm. Một ô tô đã đi được 40% quãng đường đó. Ô tô còn phải đi bao nhiêu ki-lô-mét nữa để đến B?",
+  "options": [
+   {
+    "id": "A",
+    "text": "18 km"
+   },
+   {
+    "id": "B",
+    "text": "27 km"
+   },
+   {
+    "id": "C",
+    "text": "45 km"
+   },
+   {
+    "id": "D",
+    "text": "270 km"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tìm độ dài thật của quãng đường AB. Ô tô còn phải đi bao nhiêu phần trăm quãng đường?",
+  "feedback_full": "Độ dài thật: 9 × 500 000 = 4 500 000 (cm) = 45 (km). Còn phải đi: 100% − 40% = 60% (quãng đường). Độ dài còn lại: 45 × 60 : 100 = 27 (km)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "ti-so-phan-tram",
+  "prompt": "Một đội công nhân ngày thứ nhất sửa được 30% đoạn đường, ngày thứ hai sửa được 45% đoạn đường thì còn lại 150 m chưa sửa. Điền số thích hợp:",
+  "template": "a) Phần chưa sửa chiếm ___% đoạn đường.\nb) Cả đoạn đường dài ___ m.\nc) Ngày thứ hai đội sửa nhiều hơn ngày thứ nhất ___ m.",
+  "boxes": 3,
+  "answer": [
+   "25",
+   "600",
+   "90"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm xem 150 m chiếm bao nhiêu phần trăm đoạn đường, rồi tìm độ dài của 1% đoạn đường.",
+  "feedback_full": "Phần chưa sửa: 100% − 30% − 45% = 25%. 1% đoạn đường: 150 : 25 = 6 (m). Cả đoạn đường: 6 × 100 = 600 (m). Ngày thứ hai sửa nhiều hơn: 45% − 30% = 15%, tức là 6 × 15 = 90 (m)."
+ }
+]

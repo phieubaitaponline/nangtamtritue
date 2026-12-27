@@ -1,0 +1,78 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "may-tinh",
+  "prompt": "Lớp 5A bán móc khoá, giá 12 000 đồng một chiếc; ai mua từ 10 chiếc trở lên được giảm 15%. Cô Hà mua 10 chiếc, bác Tâm mua 9 chiếc. Điền số thích hợp:",
+  "template": "a) Cô Hà phải trả ___ đồng.\nb) Bác Tâm phải trả ___ đồng.\nc) Bác Tâm phải trả nhiều hơn cô Hà ___ đồng.",
+  "boxes": 3,
+  "answer": [
+   "102000",
+   "108000",
+   "6000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Chỉ người mua từ 10 chiếc trở lên mới được giảm giá.",
+  "feedback_full": "Cô Hà: 12 000 × 10 = 120 000 (đồng), được giảm 120 000 × 15 : 100 = 18 000 (đồng), phải trả 102 000 đồng. Bác Tâm: 12 000 × 9 = 108 000 (đồng). Bác Tâm trả nhiều hơn: 108 000 − 102 000 = 6 000 (đồng)."
+ },
+ {
+  "type": "mcq",
+  "skill": "may-tinh",
+  "stem": "Gian hàng nước chanh của lớp 5B có tiền vốn là 450 000 đồng. Lớp muốn lãi 40% so với tiền vốn. Nếu bán 90 cốc thì mỗi cốc phải bán với giá bao nhiêu?",
+  "options": [
+   {
+    "id": "A",
+    "text": "7 000 đồng"
+   },
+   {
+    "id": "B",
+    "text": "5 000 đồng"
+   },
+   {
+    "id": "C",
+    "text": "2 000 đồng"
+   },
+   {
+    "id": "D",
+    "text": "9 000 đồng"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính tổng số tiền cần thu về, gồm tiền vốn và tiền lãi.",
+  "feedback_full": "Tiền lãi: 450 000 × 40 : 100 = 180 000 (đồng). Tổng số tiền cần thu: 450 000 + 180 000 = 630 000 (đồng). Giá mỗi cốc: 630 000 : 90 = 7 000 (đồng)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "may-tinh",
+  "prompt": "Hội chợ có 640 vé vào cửa. Buổi sáng bán được 35% số vé, buổi chiều bán được 50% số vé còn lại. Điền số thích hợp:",
+  "template": "a) Buổi sáng bán được ___ vé.\nb) Buổi chiều bán được ___ vé.\nc) Sau hai buổi còn lại ___ vé.",
+  "boxes": 3,
+  "answer": [
+   "224",
+   "208",
+   "208"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "50% của buổi chiều là tính trên số vé còn lại sau buổi sáng.",
+  "feedback_full": "Buổi sáng: 640 × 35 : 100 = 224 (vé). Còn lại: 640 − 224 = 416 (vé). Buổi chiều: 416 × 50 : 100 = 208 (vé). Sau hai buổi còn: 416 − 208 = 208 (vé)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "may-tinh",
+  "prompt": "Một cửa hàng giảm giá 20% cho mỗi quyển sổ. Sau khi giảm, giá một quyển sổ là 28 000 đồng. Điền số thích hợp:",
+  "template": "a) Giá sau khi giảm bằng ___% giá ban đầu.\nb) Giá ban đầu của quyển sổ là ___ đồng.",
+  "boxes": 2,
+  "answer": [
+   "80",
+   "35000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Coi giá ban đầu là 100%. Sau khi giảm 20% thì còn bao nhiêu phần trăm? Tìm giá trị của 1% trước.",
+  "feedback_full": "Giá sau khi giảm bằng: 100% − 20% = 80% (giá ban đầu). 1% giá ban đầu là: 28 000 : 80 = 350 (đồng). Giá ban đầu: 350 × 100 = 35 000 (đồng)."
+ }
+]

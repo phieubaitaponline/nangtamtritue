@@ -1,0 +1,77 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "tong-ti",
+  "prompt": "Tổng của hai số là 165. Nếu xoá chữ số 0 ở tận cùng của số lớn thì được số bé. Điền số thích hợp:",
+  "template": "a) Số bé là ___.\nb) Số lớn là ___.",
+  "boxes": 2,
+  "answer": [
+   "15",
+   "150"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Xoá chữ số 0 ở tận cùng của một số thì số đó giảm đi 10 lần. Vậy số lớn gấp mấy lần số bé?",
+  "feedback_full": "Số lớn gấp 10 lần số bé. Tổng số phần: 1 + 10 = 11 (phần). Số bé: 165 : 11 = 15. Số lớn: 15 × 10 = 150."
+ },
+ {
+  "type": "number-fill",
+  "skill": "tong-ti",
+  "prompt": "Ba lớp trồng được tất cả 120 cây. Lớp 5A trồng được gấp đôi lớp 5B, lớp 5C trồng được bằng tổng số cây của hai lớp 5A và 5B. Điền số thích hợp:",
+  "template": "a) Lớp 5A trồng được ___ cây.\nb) Lớp 5B trồng được ___ cây.\nc) Lớp 5C trồng được ___ cây.",
+  "boxes": 3,
+  "answer": [
+   "40",
+   "20",
+   "60"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Coi số cây của lớp 5B là 1 phần, em tìm số phần của lớp 5A và lớp 5C.",
+  "feedback_full": "Coi lớp 5B là 1 phần thì lớp 5A là 2 phần, lớp 5C là 1 + 2 = 3 (phần). Tổng số phần: 1 + 2 + 3 = 6 (phần). Lớp 5B: 120 : 6 = 20 (cây). Lớp 5A: 20 × 2 = 40 (cây). Lớp 5C: 20 × 3 = 60 (cây)."
+ },
+ {
+  "type": "mcq",
+  "skill": "tong-ti",
+  "stem": "Tổng số tuổi hiện nay của bố và con là 48 tuổi. Biết sau 4 năm nữa, tuổi con bằng ⟦f:1|3⟧ tuổi bố. Tuổi con hiện nay là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "14 tuổi"
+   },
+   {
+    "id": "B",
+    "text": "12 tuổi"
+   },
+   {
+    "id": "C",
+    "text": "10 tuổi"
+   },
+   {
+    "id": "D",
+    "text": "9 tuổi"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Sau 4 năm nữa, mỗi người thêm 4 tuổi. Tổng số tuổi của hai người lúc đó là bao nhiêu?",
+  "feedback_full": "Tổng số tuổi sau 4 năm nữa: 48 + 4 × 2 = 56 (tuổi). Tổng số phần: 1 + 3 = 4 (phần). Tuổi con lúc đó: 56 : 4 = 14 (tuổi). Tuổi con hiện nay: 14 − 4 = 10 (tuổi)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "tong-ti",
+  "prompt": "Hai ngăn sách có tất cả 96 quyển. Nếu chuyển 6 quyển từ ngăn trên xuống ngăn dưới thì số sách ngăn trên bằng ⟦f:3|5⟧ số sách ngăn dưới. Điền số thích hợp:",
+  "template": "a) Lúc đầu ngăn trên có ___ quyển sách.\nb) Lúc đầu ngăn dưới có ___ quyển sách.",
+  "boxes": 2,
+  "answer": [
+   "42",
+   "54"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Khi chuyển sách từ ngăn này sang ngăn kia thì tổng số sách không đổi. Tìm số sách mỗi ngăn sau khi chuyển trước.",
+  "feedback_full": "Tổng số sách vẫn là 96 quyển. Tổng số phần: 3 + 5 = 8 (phần). Sau khi chuyển, ngăn trên có: 96 : 8 × 3 = 36 (quyển). Lúc đầu ngăn trên có: 36 + 6 = 42 (quyển). Ngăn dưới có: 96 − 42 = 54 (quyển)."
+ }
+]

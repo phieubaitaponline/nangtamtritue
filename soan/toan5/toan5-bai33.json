@@ -1,0 +1,77 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "hinh-chu-nhat-vuong",
+  "prompt": "Một sân chơi gồm một hình chữ nhật dài 20 m, rộng 10 m và hai nửa hình tròn ở hai đầu, đường kính mỗi nửa hình tròn bằng chiều rộng hình chữ nhật. Điền số thích hợp:",
+  "template": "a) Chu vi sân chơi là ___ m.\nb) Diện tích sân chơi là ___ m².",
+  "boxes": 2,
+  "answer": [
+   "71,4",
+   "278,5"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Hai nửa hình tròn ghép lại thành một hình tròn. Đường viền của sân không gồm hai chiều rộng.",
+  "feedback_full": "Hai nửa hình tròn ghép thành hình tròn đường kính 10 m. Chu vi hình tròn: 3,14 × 10 = 31,4 (m). Chu vi sân: 31,4 + 20 × 2 = 71,4 (m). Diện tích hình tròn: 3,14 × 5 × 5 = 78,5 (m²). Diện tích sân: 20 × 10 + 78,5 = 278,5 (m²)."
+ },
+ {
+  "type": "mcq",
+  "skill": "hinh-tron",
+  "stem": "Một hình tròn có diện tích 12,56 cm². Chu vi của hình tròn đó là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "6,28 cm"
+   },
+   {
+    "id": "B",
+    "text": "25,12 cm"
+   },
+   {
+    "id": "C",
+    "text": "4 cm"
+   },
+   {
+    "id": "D",
+    "text": "12,56 cm"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính tích của bán kính với bán kính trước, rồi tìm bán kính.",
+  "feedback_full": "Bán kính × bán kính = 12,56 : 3,14 = 4. Vì 2 × 2 = 4 nên bán kính là 2 cm. Chu vi: 3,14 × 2 × 2 = 12,56 (cm)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "tam-giac",
+  "prompt": "Hình tam giác ABC có diện tích 48 cm². Trên cạnh BC lấy điểm M sao cho BM bằng ⟦f:1|3⟧ BC. Nối A với M. Điền số thích hợp:",
+  "template": "a) Diện tích hình tam giác ABM là ___ cm².\nb) Diện tích hình tam giác AMC là ___ cm².",
+  "boxes": 2,
+  "answer": [
+   "16",
+   "32"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Hai hình tam giác ABM và ABC có chung chiều cao hạ từ A. Đáy BM bằng mấy phần đáy BC?",
+  "feedback_full": "Tam giác ABM và tam giác ABC có chung chiều cao hạ từ A, đáy BM = ⟦f:1|3⟧ BC nên diện tích ABM bằng ⟦f:1|3⟧ diện tích ABC: 48 × ⟦f:1|3⟧ = 16 (cm²). Diện tích AMC: 48 − 16 = 32 (cm²)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "hinh-thang",
+  "prompt": "Một hình thang có đáy bé 9 cm, đáy lớn gấp đôi đáy bé, chiều cao bằng ⟦f:2|3⟧ đáy bé. Điền số thích hợp:",
+  "template": "a) Chiều cao của hình thang là ___ cm.\nb) Diện tích của hình thang là ___ cm².\nc) Một hình chữ nhật có cùng diện tích và chiều rộng 6 cm thì dài ___ cm.",
+  "boxes": 3,
+  "answer": [
+   "6",
+   "81",
+   "13,5"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính lần lượt đáy lớn, chiều cao rồi diện tích hình thang.",
+  "feedback_full": "Đáy lớn: 9 × 2 = 18 (cm). Chiều cao: 9 × ⟦f:2|3⟧ = 6 (cm). Diện tích: (18 + 9) × 6 : 2 = 81 (cm²). Chiều dài hình chữ nhật: 81 : 6 = 13,5 (cm)."
+ }
+]

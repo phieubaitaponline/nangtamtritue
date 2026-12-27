@@ -1,0 +1,77 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "hieu-ti",
+  "prompt": "Viết thêm chữ số 0 vào bên phải một số tự nhiên thì được số mới lớn hơn số ban đầu 243 đơn vị. Điền số thích hợp:",
+  "template": "a) Số ban đầu là ___.\nb) Số mới là ___.",
+  "boxes": 2,
+  "answer": [
+   "27",
+   "270"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Viết thêm chữ số 0 vào bên phải thì số đó gấp lên 10 lần. Hiệu ứng với mấy phần?",
+  "feedback_full": "Số mới gấp 10 lần số ban đầu. Hiệu số phần: 10 − 1 = 9 (phần). Số ban đầu: 243 : 9 = 27. Số mới: 27 × 10 = 270."
+ },
+ {
+  "type": "mcq",
+  "skill": "hieu-ti",
+  "stem": "Hiện nay mẹ 36 tuổi, con 8 tuổi. Sau bao nhiêu năm nữa thì tuổi mẹ gấp 3 lần tuổi con?",
+  "options": [
+   {
+    "id": "A",
+    "text": "6 năm"
+   },
+   {
+    "id": "B",
+    "text": "4 năm"
+   },
+   {
+    "id": "C",
+    "text": "14 năm"
+   },
+   {
+    "id": "D",
+    "text": "8 năm"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Hiệu số tuổi của mẹ và con không thay đổi theo thời gian. Tìm tuổi con khi tuổi mẹ gấp 3 lần tuổi con.",
+  "feedback_full": "Mẹ luôn hơn con: 36 − 8 = 28 (tuổi). Khi tuổi mẹ gấp 3 lần tuổi con, hiệu số phần: 3 − 1 = 2 (phần). Tuổi con lúc đó: 28 : 2 = 14 (tuổi). Số năm nữa: 14 − 8 = 6 (năm)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "hieu-ti",
+  "prompt": "Lúc đầu số gạo ở kho A bằng số gạo ở kho B. Sau khi kho A chuyển đi 18 tấn thì số gạo còn lại ở kho A bằng ⟦f:5|7⟧ số gạo ở kho B. Điền số thích hợp:",
+  "template": "a) Sau khi chuyển, kho B có nhiều hơn kho A ___ tấn gạo.\nb) Lúc đầu mỗi kho có ___ tấn gạo.",
+  "boxes": 2,
+  "answer": [
+   "18",
+   "63"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Số gạo ở kho B không đổi. Lúc đầu hai kho bằng nhau nên hiệu sau khi chuyển là bao nhiêu?",
+  "feedback_full": "Lúc đầu hai kho bằng nhau, kho A chuyển đi 18 tấn nên kho B nhiều hơn kho A 18 tấn. Hiệu số phần: 7 − 5 = 2 (phần). Kho B có: 18 : 2 × 7 = 63 (tấn). Lúc đầu mỗi kho có 63 tấn gạo."
+ },
+ {
+  "type": "number-fill",
+  "skill": "hieu-ti",
+  "prompt": "Một mảnh đất hình chữ nhật có chiều dài gấp 3 lần chiều rộng. Nếu tăng chiều rộng thêm 24 m và giữ nguyên chiều dài thì mảnh đất trở thành hình vuông. Điền số thích hợp:",
+  "template": "a) Chiều rộng mảnh đất là ___ m.\nb) Chiều dài mảnh đất là ___ m.\nc) Diện tích mảnh đất là ___ m².",
+  "boxes": 3,
+  "answer": [
+   "12",
+   "36",
+   "432"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Khi trở thành hình vuông thì chiều rộng bằng chiều dài. Vậy chiều dài hơn chiều rộng bao nhiêu mét?",
+  "feedback_full": "Chiều dài hơn chiều rộng 24 m. Hiệu số phần: 3 − 1 = 2 (phần). Chiều rộng: 24 : 2 = 12 (m). Chiều dài: 12 × 3 = 36 (m). Diện tích: 36 × 12 = 432 (m²)."
+ }
+]

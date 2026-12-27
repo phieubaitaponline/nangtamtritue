@@ -1,0 +1,77 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "dien-tich-hlp",
+  "prompt": "Một hình lập phương có diện tích xung quanh 196 cm². Điền số thích hợp:",
+  "template": "a) Diện tích một mặt là ___ cm².\nb) Cạnh hình lập phương dài ___ cm.\nc) Diện tích toàn phần là ___ cm².",
+  "boxes": 3,
+  "answer": [
+   "49",
+   "7",
+   "294"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Diện tích xung quanh gồm mấy mặt? Tìm số tự nhiên nhân với chính nó bằng diện tích một mặt.",
+  "feedback_full": "Diện tích một mặt: 196 : 4 = 49 (cm²). Vì 7 × 7 = 49 nên cạnh dài 7 cm. Diện tích toàn phần: 49 × 6 = 294 (cm²)."
+ },
+ {
+  "type": "mcq",
+  "skill": "dien-tich-hlp",
+  "stem": "Nếu gấp cạnh của một hình lập phương lên 3 lần thì diện tích toàn phần của hình đó gấp lên mấy lần?",
+  "options": [
+   {
+    "id": "A",
+    "text": "9 lần"
+   },
+   {
+    "id": "B",
+    "text": "3 lần"
+   },
+   {
+    "id": "C",
+    "text": "6 lần"
+   },
+   {
+    "id": "D",
+    "text": "27 lần"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em thử với hình lập phương cạnh 1 cm và hình lập phương cạnh 3 cm.",
+  "feedback_full": "Hình lập phương cạnh 1 cm: 1 × 1 × 6 = 6 (cm²). Hình lập phương cạnh 3 cm: 3 × 3 × 6 = 54 (cm²). 54 : 6 = 9 (lần)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "dien-tich-hlp",
+  "prompt": "Ba hình lập phương cạnh 4 cm được xếp khít nhau thành một hàng, tạo thành một hình hộp chữ nhật. Điền số thích hợp:",
+  "template": "a) Tổng diện tích toàn phần của ba hình lập phương là ___ cm².\nb) Diện tích toàn phần của hình hộp chữ nhật là ___ cm².",
+  "boxes": 2,
+  "answer": [
+   "288",
+   "224"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Hình hộp chữ nhật tạo thành có chiều dài bao nhiêu? Có những mặt nào không còn nằm ở bên ngoài?",
+  "feedback_full": "Ba hình lập phương: 4 × 4 × 6 × 3 = 288 (cm²). Hình hộp chữ nhật dài 12 cm, rộng 4 cm, cao 4 cm: (12 + 4) × 2 × 4 + 12 × 4 × 2 = 128 + 96 = 224 (cm²)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "dien-tich-hlp",
+  "prompt": "Người ta làm một thùng tôn hình lập phương không có nắp, cạnh 6 dm. Diện tích các mép hàn bằng 5% diện tích tôn làm các mặt thùng. Điền số thích hợp:",
+  "template": "a) Diện tích tôn làm các mặt thùng là ___ dm².\nb) Diện tích tôn cần dùng, kể cả mép hàn, là ___ dm².",
+  "boxes": 2,
+  "answer": [
+   "180",
+   "189"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Thùng không có nắp nên chỉ có mấy mặt?",
+  "feedback_full": "Thùng có 5 mặt: 6 × 6 × 5 = 180 (dm²). Mép hàn: 180 × 5 : 100 = 9 (dm²). Tôn cần dùng: 180 + 9 = 189 (dm²)."
+ }
+]

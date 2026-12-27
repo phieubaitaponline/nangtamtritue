@@ -1,0 +1,84 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "ti-so",
+  "prompt": "Một lớp có 40 học sinh, tỉ số của số bạn nữ và số bạn nam là ⟦f:3|5⟧. Điền số thích hợp:",
+  "template": "a) Lớp đó có ___ bạn nữ.\nb) Số bạn nam chiếm ___% số học sinh cả lớp.",
+  "boxes": 2,
+  "answer": [
+   "15",
+   "62,5"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Coi số bạn nữ là 3 phần thì số bạn nam là 5 phần. Cả lớp là mấy phần?",
+  "feedback_full": "Tổng số phần: 3 + 5 = 8 (phần). Số bạn nữ: 40 : 8 × 3 = 15 (bạn). Số bạn nam: 40 − 15 = 25 (bạn). Tỉ số của số bạn nam và số học sinh cả lớp: ⟦f:25|40⟧ = ⟦f:5|8⟧ = 0,625 = 62,5%."
+ },
+ {
+  "type": "mcq",
+  "skill": "ti-so",
+  "stem": "Tỉ số của số bi xanh và số bi đỏ là ⟦f:2|3⟧, tỉ số của số bi đỏ và số bi vàng là ⟦f:3|7⟧. Tỉ số của số bi xanh và số bi vàng là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "⟦f:3|7⟧"
+   },
+   {
+    "id": "B",
+    "text": "⟦f:2|7⟧"
+   },
+   {
+    "id": "C",
+    "text": "⟦f:7|2⟧"
+   },
+   {
+    "id": "D",
+    "text": "⟦f:2|10⟧"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Coi số bi đỏ là 3 phần thì số bi xanh và số bi vàng là mấy phần như thế?",
+  "feedback_full": "Coi số bi đỏ là 3 phần bằng nhau thì số bi xanh là 2 phần, số bi vàng là 7 phần như thế. Tỉ số của số bi xanh và số bi vàng là ⟦f:2|7⟧."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "ti-so",
+  "stem": "Kéo các tỉ số vào chỗ trống theo thứ tự từ bé đến lớn.",
+  "sentences": [
+   "___  <  ___  <  ___  <  ___"
+  ],
+  "cards": [
+   "⟦f:3|5⟧",
+   "58%",
+   "0,605",
+   "⟦f:13|20⟧"
+  ],
+  "thutu": [
+   1,
+   0,
+   2,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Viết tất cả dưới dạng tỉ số phần trăm rồi so sánh.",
+  "feedback_full": "⟦f:3|5⟧ = 60%; 0,605 = 60,5%; ⟦f:13|20⟧ = 65%. Vì 58% < 60% < 60,5% < 65% nên thứ tự là 58%; ⟦f:3|5⟧; 0,605; ⟦f:13|20⟧."
+ },
+ {
+  "type": "number-fill",
+  "skill": "ti-so",
+  "prompt": "Hình vuông M có cạnh 3 cm, hình vuông N có cạnh 6 cm. Điền số thích hợp:",
+  "template": "a) Tỉ số phần trăm của chu vi hình M và chu vi hình N là ___%.\nb) Tỉ số phần trăm của diện tích hình M và diện tích hình N là ___%.",
+  "boxes": 2,
+  "answer": [
+   "50",
+   "25"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính chu vi và diện tích của từng hình rồi lập tỉ số. Hai tỉ số này không bằng nhau.",
+  "feedback_full": "Chu vi: 3 × 4 = 12 (cm) và 6 × 4 = 24 (cm), tỉ số ⟦f:12|24⟧ = ⟦f:50|100⟧ = 50%. Diện tích: 3 × 3 = 9 (cm²) và 6 × 6 = 36 (cm²), tỉ số ⟦f:9|36⟧ = ⟦f:1|4⟧ = ⟦f:25|100⟧ = 25%."
+ }
+]

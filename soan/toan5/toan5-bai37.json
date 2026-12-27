@@ -1,0 +1,88 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "ti-le-ban-do",
+  "prompt": "Trên bản đồ tỉ lệ 1 : 1 000, một khu đất hình chữ nhật có chu vi 28 cm, chiều dài hơn chiều rộng 2 cm. Điền số thích hợp:",
+  "template": "a) Chiều dài thật của khu đất là ___ m.\nb) Chiều rộng thật của khu đất là ___ m.\nc) Diện tích thật của khu đất là ___ m².",
+  "boxes": 3,
+  "answer": [
+   "80",
+   "60",
+   "4800"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm chiều dài, chiều rộng trên bản đồ trước rồi mới tính độ dài thật.",
+  "feedback_full": "Nửa chu vi trên bản đồ: 28 : 2 = 14 (cm). Chiều dài: (14 + 2) : 2 = 8 (cm). Chiều rộng: 8 − 2 = 6 (cm). Độ dài thật: 8 × 1 000 = 8 000 (cm) = 80 (m); 6 × 1 000 = 6 000 (cm) = 60 (m). Diện tích thật: 80 × 60 = 4 800 (m²)."
+ },
+ {
+  "type": "mcq",
+  "skill": "ti-le-ban-do",
+  "stem": "Một đoạn đường thật dài 4,5 km được vẽ trên bản đồ dài 9 cm. Tỉ lệ của bản đồ là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "1 : 5 000"
+   },
+   {
+    "id": "B",
+    "text": "1 : 500 000"
+   },
+   {
+    "id": "C",
+    "text": "1 : 45 000"
+   },
+   {
+    "id": "D",
+    "text": "1 : 50 000"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Đổi độ dài thật ra xăng-ti-mét rồi xem 1 cm trên bản đồ ứng với bao nhiêu xăng-ti-mét thật.",
+  "feedback_full": "Đổi 4,5 km = 450 000 cm. 1 cm trên bản đồ ứng với: 450 000 : 9 = 50 000 (cm). Tỉ lệ bản đồ là 1 : 50 000."
+ },
+ {
+  "type": "number-fill",
+  "skill": "ti-le-ban-do",
+  "prompt": "Trên bản đồ tỉ lệ 1 : 200 000, quãng đường AB dài 7 cm. Trên một bản đồ khác, quãng đường AB dài 2,8 cm. Điền số thích hợp:",
+  "template": "a) Quãng đường AB thật dài ___ km.\nb) 1 cm trên bản đồ thứ hai ứng với ___ km trên thực tế.",
+  "boxes": 2,
+  "answer": [
+   "14",
+   "5"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm độ dài thật từ bản đồ thứ nhất. Độ dài thật không thay đổi khi vẽ trên bản đồ khác.",
+  "feedback_full": "Độ dài thật: 7 × 200 000 = 1 400 000 (cm) = 14 (km). Trên bản đồ thứ hai, 1 cm ứng với: 14 : 2,8 = 5 (km), tức là tỉ lệ 1 : 500 000."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "ti-le-ban-do",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Cùng một con đường, vẽ trên bản đồ tỉ lệ 1 : 10 000 dài hơn vẽ trên bản đồ tỉ lệ 1 : 50 000.",
+    "answer": true
+   },
+   {
+    "text": "Trên bản đồ tỉ lệ 1 : 100, hình vuông cạnh 1 cm ứng với mảnh đất thật có diện tích 1 m².",
+    "answer": true
+   },
+   {
+    "text": "Trên bản đồ tỉ lệ 1 : 2 000, 0,5 cm ứng với 100 m thật.",
+    "answer": false
+   },
+   {
+    "text": "Độ dài thật 3 km vẽ trên bản đồ tỉ lệ 1 : 60 000 thì dài 5 cm.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Em thử với độ dài thật 1 km cho câu a. Với câu b, tính cạnh thật trước rồi mới tính diện tích.",
+  "feedback_full": "a) Đúng: 1 km = 100 000 cm, vẽ được 10 cm và 2 cm. b) Đúng: 1 cm ứng với 100 cm = 1 m, diện tích thật 1 × 1 = 1 (m²). c) Sai: 0,5 × 2 000 = 1 000 (cm) = 10 (m). d) Đúng: 300 000 : 60 000 = 5 (cm)."
+ }
+]

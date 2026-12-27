@@ -1,0 +1,77 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "the-tich-hhcn",
+  "prompt": "Một thùng hình hộp chữ nhật dài 60 cm, rộng 40 cm, cao 30 cm dùng để xếp các hộp sữa hình hộp chữ nhật dài 10 cm, rộng 8 cm, cao 15 cm (xếp đứng, theo đúng chiều). Điền số thích hợp:",
+  "template": "a) Mỗi lớp xếp được ___ hộp sữa.\nb) Thùng xếp được nhiều nhất ___ hộp sữa.\nc) Thể tích một hộp sữa là ___ dm³.",
+  "boxes": 3,
+  "answer": [
+   "30",
+   "60",
+   "1,2"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính xem theo chiều dài, chiều rộng và chiều cao của thùng xếp được mấy hộp.",
+  "feedback_full": "Theo chiều dài: 60 : 10 = 6 (hộp). Theo chiều rộng: 40 : 8 = 5 (hộp). Mỗi lớp: 6 × 5 = 30 (hộp). Số lớp: 30 : 15 = 2 (lớp). Cả thùng: 30 × 2 = 60 (hộp). Thể tích một hộp: 10 × 8 × 15 = 1 200 (cm³) = 1,2 (dm³)."
+ },
+ {
+  "type": "mcq",
+  "skill": "the-tich-hhcn",
+  "stem": "Một hộp quà hình lập phương cạnh 2,9 dm. Để ước lượng thể tích, bạn An làm tròn độ dài cạnh đến số tự nhiên gần nhất. Bạn An ước lượng được thể tích khoảng:",
+  "options": [
+   {
+    "id": "A",
+    "text": "8 dm³"
+   },
+   {
+    "id": "B",
+    "text": "27 dm³"
+   },
+   {
+    "id": "C",
+    "text": "9 dm³"
+   },
+   {
+    "id": "D",
+    "text": "24 dm³"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Làm tròn độ dài cạnh trước rồi mới tính thể tích.",
+  "feedback_full": "2,9 làm tròn đến số tự nhiên gần nhất là 3. Thể tích khoảng: 3 × 3 × 3 = 27 (dm³)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "the-tich-hhcn",
+  "prompt": "Thùng xe tải dạng hình hộp chữ nhật dài 4 m, rộng 2 m, cao 1,5 m. Xe chở cát đến 80% thể tích thùng. Mỗi mét khối cát nặng 1,4 tấn. Điền số thích hợp:",
+  "template": "a) Thể tích cát trên xe là ___ m³.\nb) Số cát trên xe nặng ___ tấn.",
+  "boxes": 2,
+  "answer": [
+   "9,6",
+   "13,44"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính thể tích thùng xe trước, rồi tính 80% của thể tích đó.",
+  "feedback_full": "Thể tích thùng xe: 4 × 2 × 1,5 = 12 (m³). Thể tích cát: 12 × 80 : 100 = 9,6 (m³). Khối lượng cát: 1,4 × 9,6 = 13,44 (tấn)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "the-tich-hhcn",
+  "prompt": "Một bể bơi dạng hình hộp chữ nhật dài 25 m, rộng 10 m. Người ta bơm vào bể rỗng 300 m³ nước. Điền số thích hợp:",
+  "template": "a) Mực nước trong bể cao ___ m.\nb) Muốn mực nước cao 1,6 m thì phải bơm thêm ___ m³ nước.",
+  "boxes": 2,
+  "answer": [
+   "1,2",
+   "100"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Mực nước bằng thể tích nước chia cho diện tích đáy bể.",
+  "feedback_full": "Diện tích đáy bể: 25 × 10 = 250 (m²). Mực nước: 300 : 250 = 1,2 (m). Nước cao 1,6 m có thể tích: 250 × 1,6 = 400 (m³). Bơm thêm: 400 − 300 = 100 (m³)."
+ }
+]
