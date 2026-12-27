@@ -1564,27 +1564,35 @@ renderIntro();
       const d=Date.parse(r.headers.get('Date')||''); if(d) lech=d-Date.now(); }catch(e){}
   }
   async function kiem(){
-    const k=new URLSearchParams(location.search).get('k')||'';
+    const kk=(new URLSearchParams(location.search).get('kk')||'').split('.'), laKhoa=kk.length===3&&/^[a-z0-9]{1,30}$/.test(kk[0])&&/^[0-9a-z]{1,8}$/.test(kk[1]);
+    const k=laKhoa?kk[1]+'.'+kk[2]:new URLSearchParams(location.search).get('k')||'';
     const p=k.split('.');
     if(p.length!==2) return chan('Link chưa đúng','Phiếu này chỉ mở được bằng link thầy cô gửi từ cổng của trung tâm.');
     /* dạng gọn (13/12): k=<phút hết hạn, cơ số 36>.<chữ ký> – ký trên "LESSON_ID|<phút>"; dạng cũ: k=<JSON base64>.<chữ ký> */
     let tt, tin;
-    if(/^[0-9a-z]{1,8}$/.test(p[0])){ tt={l:LESSON_ID,e:parseInt(p[0],36)*60}; tin=LESSON_ID+'|'+p[0]; }
+    if(/^[0-9a-z]{1,8}$/.test(p[0])){ tt={l:LESSON_ID,e:parseInt(p[0],36)*60}; tin=(laKhoa?'KHOA:'+kk[0]:LESSON_ID)+'|'+p[0]; }   /* 27/12: link cả khoá ký trên "KHOA:<mã bộ>|<phút>", chỉ mở phiếu cùng bộ */
     else { try{ tt=JSON.parse(new TextDecoder().decode(b64(p[0]))); }catch(e){ return chan('Link chưa đúng','Link bị thiếu hoặc sai ký tự. Em kiểm tra lại link nhé.'); } tin=p[0]; }
     let dung=false;
     try{ const key=await crypto.subtle.importKey('jwk',PUB,{name:'ECDSA',namedCurve:'P-256'},false,['verify']);
       dung=await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},key,b64(p[1]),new TextEncoder().encode(tin)); }catch(e){ dung=false; }
-    if(!dung||tt.l!==LESSON_ID) return chan('Link chưa đúng','Link không phải của phiếu này hoặc đã bị sửa.');
+    if(!dung||tt.l!==LESSON_ID||(laKhoa&&kk[0]!==LESSON_ID.split('_')[0].toLowerCase())) return chan('Link chưa đúng','Link không phải của phiếu này hoặc đã bị sửa.');
     await gioMayChu();
     const con=tt.e*1000-bay(), dl=hanLuot();
     if(con<=0&&!(dl&&bay()<dl)){
       const d=new Date(tt.e*1000), p2=n=>(n<10?'0':'')+n;
       return chan('Link đã hết hạn',`Link này hết hạn lúc ${p2(d.getHours())}:${p2(d.getMinutes())} ngày ${p2(d.getDate())}/${p2(d.getMonth()+1)}/${d.getFullYear()}.`);
     }
-    man.remove(); window.NT_HAN=tt.e*1000;
+    man.remove(); window.NT_HAN=tt.e*1000; if(laKhoa) VE='../khoa/?k='+kk.join('.');
   }
+  /* ---------- mở từ link cả khoá: nút về danh sách + đánh dấu phiếu đã nộp trên máy này ---------- */
+  let VE='';
+  document.addEventListener('click',e=>{ const b=VE&&e.target&&e.target.closest&&e.target.closest('#endBtn'); if(!b) return;
+    e.stopImmediatePropagation(); e.preventDefault(); b.disabled=true; b.textContent='Đang về danh sách phiếu…'; setTimeout(()=>{ location.href=VE; },500); },true);
+  function nutVe(){ if(!VE) return; const b=document.getElementById('endBtn'); if(b&&b.textContent==='Kết thúc') b.textContent='← Về danh sách phiếu';
+    const s=document.getElementById('startBtn'); if(s&&!document.getElementById('ntVe')){ const a=document.createElement('a'); a.id='ntVe'; a.href=VE; a.textContent='← Danh sách phiếu';
+      a.style.cssText='display:inline-block;margin:10px 12px 0 0;font-weight:700;color:#5B3CC4;text-decoration:none'; s.insertAdjacentElement('afterend',a); } }
   /* ---------- đồng hồ 40 phút ---------- */
-  const TONG=PHUT*60000; let pill=null, daBao=false, daNop=false;
+  const TONG=PHUT*60000; let pill=null, daBao=false, daNop=false, daGhi=false;
   function hien(){ const sb=document.querySelector('.statusbar'); if(!sb) return null;
     if(!pill){ pill=document.createElement('span'); pill.className='pill nt-gio'; pill.id='ntGio'; pill.setAttribute('aria-live','off'); sb.appendChild(pill); }
     return pill; }
@@ -1592,7 +1600,8 @@ renderIntro();
     b.innerHTML=txt+'<button type="button">Đã hiểu</button>'; b.querySelector('button').onclick=()=>b.remove(); document.body.appendChild(b);
     if(ms) setTimeout(()=>b.remove(),ms); }
   function tick(){
-    if(typeof phase==='undefined') return;
+    if(typeof phase==='undefined') return; nutVe();
+    if(phase==='result'&&!daGhi){ daGhi=true; try{ const o=JSON.parse(localStorage.getItem('nttt_xong')||'{}'); o[LESSON_ID]=Date.now(); localStorage.setItem('nttt_xong',JSON.stringify(o)); }catch(e){} }
     if(phase!=='quiz'){ if(pill&&phase!=='intro'){ pill.classList.remove('it'); } return; }
     if(!t0) return;
     try{ const dl=t0+TONG; if(hanLuot()!==dl) localStorage.setItem(KDL,String(dl)); }catch(e){}
