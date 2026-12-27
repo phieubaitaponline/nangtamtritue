@@ -1,0 +1,88 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "bieu-do-quat",
+  "prompt": "Một biểu đồ hình quạt tròn cho biết các loại cây trong vườn: cam 40%, bưởi 35%, còn lại là chanh. Số cây cam nhiều hơn số cây chanh 24 cây. Điền số thích hợp:",
+  "template": "a) Phần cây chanh chiếm ___%.\nb) Cả vườn có ___ cây.\nc) Có ___ cây bưởi.",
+  "boxes": 3,
+  "answer": [
+   "25",
+   "160",
+   "56"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Số cây cam nhiều hơn số cây chanh ứng với bao nhiêu phần trăm số cây cả vườn?",
+  "feedback_full": "Cây chanh: 100% − 40% − 35% = 25%. Cam nhiều hơn chanh: 40% − 25% = 15%, ứng với 24 cây. Cả vườn: 24 : 15 × 100 = 160 (cây). Bưởi: 160 × 35 : 100 = 56 (cây)."
+ },
+ {
+  "type": "mcq",
+  "skill": "ti-so-su-kien",
+  "stem": "Trong hộp có 5 viên bi đỏ, 4 viên bi xanh và 3 viên bi vàng. Không nhìn vào hộp, phải lấy ra ít nhất bao nhiêu viên bi để chắc chắn có 2 viên bi cùng màu?",
+  "options": [
+   {
+    "id": "A",
+    "text": "2 viên"
+   },
+   {
+    "id": "B",
+    "text": "5 viên"
+   },
+   {
+    "id": "C",
+    "text": "4 viên"
+   },
+   {
+    "id": "D",
+    "text": "6 viên"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Nghĩ đến trường hợp kém may mắn nhất: các viên lấy ra đều khác màu nhau.",
+  "feedback_full": "Có 3 màu nên trường hợp kém may mắn nhất là 3 viên đầu có 3 màu khác nhau. Lấy thêm 1 viên nữa thì chắc chắn trùng màu với một viên đã lấy: 3 + 1 = 4 (viên)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "ti-so-su-kien",
+  "prompt": "Bạn Bình tung hai đồng xu cùng lúc 40 lần. Cả hai đồng xu đều ra mặt hình 9 lần, cả hai đều ra mặt số 11 lần. Điền số thích hợp:",
+  "template": "a) Có ___ lần một đồng xu ra mặt hình, đồng xu kia ra mặt số.\nb) Tỉ số phần trăm của số lần đó và tổng số lần tung là ___%.",
+  "boxes": 2,
+  "answer": [
+   "20",
+   "50"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Mỗi lần tung chỉ có ba khả năng: cùng ra mặt hình, cùng ra mặt số, hoặc hai mặt khác nhau.",
+  "feedback_full": "Số lần hai mặt khác nhau: 40 − 9 − 11 = 20 (lần). Tỉ số phần trăm: 20 : 40 = 0,5 = 50%."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "bieu-do-quat",
+  "stem": "Biểu đồ hình quạt tròn cho biết 300 quyển sách của một thư viện nhỏ gồm: truyện 48%, sách khoa học 27%, sách lịch sử 15%, còn lại là từ điển. Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Có 30 quyển từ điển.",
+    "answer": true
+   },
+   {
+    "text": "Số truyện nhiều hơn tổng số sách khoa học và sách lịch sử.",
+    "answer": true
+   },
+   {
+    "text": "Số sách khoa học là 27 quyển.",
+    "answer": false
+   },
+   {
+    "text": "Tỉ số của số sách lịch sử và số từ điển là ⟦f:3|2⟧.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Tìm số phần trăm của từ điển trước. Có thể so sánh các số phần trăm mà không cần tính số quyển sách.",
+  "feedback_full": "Từ điển: 100% − 48% − 27% − 15% = 10%. a) Đúng: 300 × 10 : 100 = 30 (quyển). b) Đúng: 48% > 27% + 15% = 42%. c) Sai: 300 × 27 : 100 = 81 (quyển). d) Đúng: 15 : 10 = ⟦f:3|2⟧."
+ }
+]

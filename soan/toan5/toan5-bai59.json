@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-toc",
+  "prompt": "Bác Hùng đi ô tô từ nhà lúc 7 giờ 20 phút, đến tỉnh lúc 10 giờ 5 phút, giữa đường nghỉ 15 phút. Quãng đường dài 120 km. Điền số thích hợp:",
+  "template": "a) Thời gian ô tô chạy trên đường, không kể lúc nghỉ, là ___ giờ.\nb) Vận tốc của ô tô khi chạy là ___ km/h.",
+  "boxes": 2,
+  "answer": [
+   "2,5",
+   "48"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính thời gian từ lúc đi đến lúc đến nơi, rồi bớt đi thời gian nghỉ.",
+  "feedback_full": "Từ lúc đi đến lúc đến nơi: 10 giờ 5 phút − 7 giờ 20 phút = 2 giờ 45 phút. Thời gian chạy: 2 giờ 45 phút − 15 phút = 2 giờ 30 phút = 2,5 giờ. Vận tốc: 120 : 2,5 = 48 (km/h)."
+ },
+ {
+  "type": "mcq",
+  "skill": "van-toc",
+  "stem": "Trong 4 phút, một con ong bay được 1,2 km. Vận tốc của con ong là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "5 m/s"
+   },
+   {
+    "id": "B",
+    "text": "3 m/s"
+   },
+   {
+    "id": "C",
+    "text": "30 m/s"
+   },
+   {
+    "id": "D",
+    "text": "0,3 m/s"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Đổi quãng đường ra mét và thời gian ra giây.",
+  "feedback_full": "Đổi 1,2 km = 1 200 m; 4 phút = 240 giây. Vận tốc: 1 200 : 240 = 5 (m/s)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-toc",
+  "prompt": "Quãng đường AB dài 90 km. Một ô tô đi hết 1 giờ 30 phút, một xe máy đi hết 2 giờ 15 phút. Điền số thích hợp:",
+  "template": "a) Vận tốc của ô tô là ___ km/h.\nb) Mỗi giờ ô tô đi được nhiều hơn xe máy ___ km.",
+  "boxes": 2,
+  "answer": [
+   "60",
+   "20"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi thời gian ra giờ dưới dạng số thập phân rồi tính vận tốc từng xe.",
+  "feedback_full": "Đổi 1 giờ 30 phút = 1,5 giờ; 2 giờ 15 phút = 2,25 giờ. Ô tô: 90 : 1,5 = 60 (km/h). Xe máy: 90 : 2,25 = 40 (km/h). Mỗi giờ ô tô đi nhiều hơn: 60 − 40 = 20 (km)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "van-toc",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Đi cùng một quãng đường, xe nào hết ít thời gian hơn thì có vận tốc lớn hơn.",
+    "answer": true
+   },
+   {
+    "text": "Vận tốc 15 m/s bằng vận tốc 54 km/h.",
+    "answer": true
+   },
+   {
+    "text": "Quãng đường gấp đôi và thời gian gấp đôi thì vận tốc gấp đôi.",
+    "answer": false
+   },
+   {
+    "text": "Đi 5 km trong 20 phút thì vận tốc là 15 km/h.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Đổi các đơn vị đo về cùng loại. Với câu c, em thử với quãng đường 40 km đi trong 1 giờ.",
+  "feedback_full": "a) Đúng. b) Đúng: 15 m/s nghĩa là mỗi giờ đi 15 × 3 600 = 54 000 (m) = 54 (km). c) Sai: 80 km đi trong 2 giờ vẫn có vận tốc 40 km/h. d) Đúng: 20 phút = ⟦f:1|3⟧ giờ, 5 : ⟦f:1|3⟧ = 15 (km/h)."
+ }
+]

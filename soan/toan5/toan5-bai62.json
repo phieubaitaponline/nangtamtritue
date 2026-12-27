@@ -1,0 +1,89 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "quang-duong-thoi-gian",
+  "prompt": "Lúc 7 giờ, một ô tô đi từ A với vận tốc 50 km/h và một xe máy đi từ B với vận tốc 40 km/h, hai xe đi ngược chiều nhau trên quãng đường AB dài 135 km. Điền số thích hợp:",
+  "template": "a) Sau mỗi giờ, cả hai xe đi được tất cả ___ km.\nb) Hai xe gặp nhau sau ___ giờ.\nc) Chỗ gặp nhau cách A ___ km.",
+  "boxes": 3,
+  "answer": [
+   "90",
+   "1,5",
+   "75"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Khi hai xe gặp nhau, tổng quãng đường hai xe đã đi đúng bằng quãng đường AB.",
+  "feedback_full": "Mỗi giờ cả hai xe đi được: 50 + 40 = 90 (km). Thời gian để gặp nhau: 135 : 90 = 1,5 (giờ). Chỗ gặp nhau cách A: 50 × 1,5 = 75 (km)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "quang-duong-thoi-gian",
+  "prompt": "Một ca nô đi từ bến A đến bến B dài 36 km với vận tốc 24 km/h, nghỉ ở B 30 phút rồi quay về A với vận tốc 18 km/h. Điền số thích hợp:",
+  "template": "a) Thời gian đi từ A đến B là ___ giờ.\nb) Thời gian quay về từ B đến A là ___ giờ.\nc) Tính từ lúc rời A đến lúc về lại A, ca nô hết ___ giờ.",
+  "boxes": 3,
+  "answer": [
+   "1,5",
+   "2",
+   "4"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính riêng thời gian đi, thời gian về, rồi cộng thêm thời gian nghỉ.",
+  "feedback_full": "Đi: 36 : 24 = 1,5 (giờ). Về: 36 : 18 = 2 (giờ). Nghỉ 30 phút = 0,5 giờ. Tất cả: 1,5 + 0,5 + 2 = 4 (giờ)."
+ },
+ {
+  "type": "mcq",
+  "skill": "cong-tru-thoi-gian",
+  "stem": "Một cửa hàng mở cửa từ 8 giờ 15 phút đến 11 giờ 45 phút và từ 13 giờ 30 phút đến 20 giờ mỗi ngày. Mỗi ngày cửa hàng mở cửa trong bao lâu?",
+  "options": [
+   {
+    "id": "A",
+    "text": "9 giờ 30 phút"
+   },
+   {
+    "id": "B",
+    "text": "10 giờ"
+   },
+   {
+    "id": "C",
+    "text": "10 giờ 30 phút"
+   },
+   {
+    "id": "D",
+    "text": "11 giờ 45 phút"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính thời gian mở cửa của từng buổi rồi cộng lại.",
+  "feedback_full": "Buổi sáng: 11 giờ 45 phút − 8 giờ 15 phút = 3 giờ 30 phút. Buổi chiều và tối: 20 giờ − 13 giờ 30 phút = 6 giờ 30 phút. Cả ngày: 3 giờ 30 phút + 6 giờ 30 phút = 10 giờ."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "quang-duong-thoi-gian",
+  "stem": "Bốn thẻ ghi quãng đường và thời gian đi của bốn xe. Kéo thẻ vào chỗ trống theo thứ tự vận tốc từ bé đến lớn.",
+  "sentences": [
+   "Chậm nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Nhanh nhất: ___"
+  ],
+  "cards": [
+   "25 km trong 30 phút",
+   "14 m trong 1 giây",
+   "2,9 km trong 4 phút",
+   "96 km trong 2 giờ"
+  ],
+  "thutu": [
+   2,
+   3,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Đổi tất cả ra ki-lô-mét trên giờ: tìm xem trong 1 giờ mỗi xe đi được bao nhiêu ki-lô-mét.",
+  "feedback_full": "2,9 km trong 4 phút: 2,9 × 15 = 43,5 (km/h). 96 km trong 2 giờ: 48 km/h. 25 km trong 30 phút: 50 km/h. 14 m trong 1 giây: 14 × 3 600 = 50 400 (m) = 50,4 (km) trong 1 giờ, tức là 50,4 km/h."
+ }
+]

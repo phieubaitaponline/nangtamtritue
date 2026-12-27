@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "thong-ke5",
+  "prompt": "Điểm trung bình bốn bài kiểm tra của bạn Linh là 8,5. Sau khi có thêm bài thứ năm, điểm trung bình của năm bài là 8,8. Điền số thích hợp:",
+  "template": "a) Tổng điểm của bốn bài đầu là ___.\nb) Điểm bài kiểm tra thứ năm là ___.",
+  "boxes": 2,
+  "answer": [
+   "34",
+   "10"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính tổng điểm của bốn bài và tổng điểm của năm bài.",
+  "feedback_full": "Tổng điểm bốn bài đầu: 8,5 × 4 = 34. Tổng điểm năm bài: 8,8 × 5 = 44. Bài thứ năm: 44 − 34 = 10 (điểm)."
+ },
+ {
+  "type": "mcq",
+  "skill": "xac-suat4",
+  "stem": "Trong hộp có 5 quả bóng đỏ và 3 quả bóng xanh. Không nhìn vào hộp, bạn Mai lấy ra cùng lúc 4 quả bóng. Sự kiện nào sau đây chắc chắn xảy ra?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Lấy được 4 quả bóng cùng màu đỏ"
+   },
+   {
+    "id": "B",
+    "text": "Lấy được ít nhất 1 quả bóng màu đỏ"
+   },
+   {
+    "id": "C",
+    "text": "Lấy được 4 quả bóng cùng màu xanh"
+   },
+   {
+    "id": "D",
+    "text": "Lấy được đúng 2 quả bóng màu xanh"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Trong hộp có mấy quả bóng xanh? Lấy ra 4 quả thì có thể tất cả đều màu xanh không?",
+  "feedback_full": "Chỉ có 3 quả bóng xanh nên khi lấy 4 quả thì chắc chắn có ít nhất 1 quả màu đỏ. Lấy được 4 quả đỏ hoặc đúng 2 quả xanh là có thể xảy ra; lấy được 4 quả xanh là không thể."
+ },
+ {
+  "type": "number-fill",
+  "skill": "xac-suat4",
+  "prompt": "Bạn Nam gieo cùng lúc một con xúc xắc màu đỏ và một con xúc xắc màu xanh. Mỗi khả năng gồm số chấm của con màu đỏ và số chấm của con màu xanh. Điền số thích hợp:",
+  "template": "a) Có ___ khả năng để tổng số chấm bằng 4.\nb) Có ___ khả năng để tổng số chấm bằng 7.",
+  "boxes": 2,
+  "answer": [
+   "3",
+   "6"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Liệt kê số chấm của con màu đỏ từ 1 đến 6, rồi tìm số chấm của con màu xanh cho đúng tổng.",
+  "feedback_full": "Tổng bằng 4: đỏ 1 – xanh 3; đỏ 2 – xanh 2; đỏ 3 – xanh 1, có 3 khả năng. Tổng bằng 7: 1 – 6; 2 – 5; 3 – 4; 4 – 3; 5 – 2; 6 – 1, có 6 khả năng."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "thong-ke5",
+  "stem": "Số cây bốn lớp trồng được: lớp 5A 32 cây, lớp 5B 28 cây, lớp 5C 40 cây, lớp 5D 20 cây. Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Trung bình mỗi lớp trồng được 30 cây.",
+    "answer": true
+   },
+   {
+    "text": "Có hai lớp trồng được nhiều cây hơn mức trung bình.",
+    "answer": true
+   },
+   {
+    "text": "Số cây lớp 5D bằng 50% số cây lớp 5C.",
+    "answer": true
+   },
+   {
+    "text": "Số cây lớp 5A chiếm 32% tổng số cây.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Tính tổng số cây của cả bốn lớp trước.",
+  "feedback_full": "Tổng: 32 + 28 + 40 + 20 = 120 (cây). a) Đúng: 120 : 4 = 30. b) Đúng: 5A và 5C. c) Đúng: 20 : 40 = 50%. d) Sai: 32 : 120 = ⟦f:4|15⟧, chưa đến 27%."
+ }
+]

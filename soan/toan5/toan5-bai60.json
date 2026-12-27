@@ -1,0 +1,78 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "quang-duong-thoi-gian",
+  "prompt": "Một người đi xe đạp từ nhà với vận tốc 12 km/h trong 1 giờ 45 phút. Sau đó người đó đi bộ 2,5 km nữa với vận tốc 5 km/h. Điền số thích hợp:",
+  "template": "a) Quãng đường đi xe đạp dài ___ km.\nb) Thời gian đi bộ là ___ phút.\nc) Cả quãng đường dài ___ km.",
+  "boxes": 3,
+  "answer": [
+   "21",
+   "30",
+   "23,5"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi 1 giờ 45 phút ra giờ. Tính riêng từng đoạn đường.",
+  "feedback_full": "1 giờ 45 phút = 1,75 giờ. Đi xe đạp: 12 × 1,75 = 21 (km). Thời gian đi bộ: 2,5 : 5 = 0,5 (giờ) = 30 (phút). Cả quãng đường: 21 + 2,5 = 23,5 (km)."
+ },
+ {
+  "type": "mcq",
+  "skill": "quang-duong-thoi-gian",
+  "stem": "Một ô tô dự định đi từ A đến B với vận tốc 60 km/h hết 2 giờ. Do đường đông, ô tô chỉ đi với vận tốc 48 km/h. Ô tô đến B muộn hơn dự định bao nhiêu phút?",
+  "options": [
+   {
+    "id": "A",
+    "text": "12 phút"
+   },
+   {
+    "id": "B",
+    "text": "15 phút"
+   },
+   {
+    "id": "C",
+    "text": "30 phút"
+   },
+   {
+    "id": "D",
+    "text": "50 phút"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính độ dài quãng đường AB trước, sau đó tính thời gian đi thực tế.",
+  "feedback_full": "Quãng đường AB: 60 × 2 = 120 (km). Thời gian đi thực tế: 120 : 48 = 2,5 (giờ). Muộn hơn: 2,5 − 2 = 0,5 (giờ) = 30 (phút)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "quang-duong-thoi-gian",
+  "prompt": "Tiếng sấm truyền trong không khí với vận tốc khoảng 340 m/s. Sau khi nhìn thấy tia chớp 6 giây, bạn An nghe thấy tiếng sấm. Điền số thích hợp:",
+  "template": "a) Chỗ có tia chớp cách bạn An khoảng ___ km.\nb) Nếu chỗ có tia chớp cách 3,4 km thì sau khoảng ___ giây bạn An mới nghe thấy tiếng sấm.",
+  "boxes": 2,
+  "answer": [
+   "2,04",
+   "10"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Coi như nhìn thấy tia chớp ngay lập tức. Chú ý đổi mét ra ki-lô-mét.",
+  "feedback_full": "a) 340 × 6 = 2 040 (m) = 2,04 (km). b) Đổi 3,4 km = 3 400 m. Thời gian: 3 400 : 340 = 10 (giây)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "quang-duong-thoi-gian",
+  "prompt": "Một xe tải đi từ A lúc 8 giờ với vận tốc 45 km/h. Lúc 8 giờ 40 phút, xe tải còn cách B 75 km. Điền số thích hợp:",
+  "template": "a) Từ 8 giờ đến 8 giờ 40 phút, xe tải đi được ___ km.\nb) Quãng đường AB dài ___ km.\nc) Để đi hết phần đường còn lại, xe tải cần thêm ___ phút.",
+  "boxes": 3,
+  "answer": [
+   "30",
+   "105",
+   "100"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "40 phút bằng mấy phần của 1 giờ? Tính quãng đường đã đi trước.",
+  "feedback_full": "40 phút = ⟦f:2|3⟧ giờ. Đã đi: 45 × ⟦f:2|3⟧ = 30 (km). Quãng đường AB: 30 + 75 = 105 (km). Thời gian đi tiếp: 75 : 45 = ⟦f:5|3⟧ (giờ) = 100 (phút)."
+ }
+]

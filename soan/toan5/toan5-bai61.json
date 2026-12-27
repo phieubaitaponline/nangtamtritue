@@ -1,0 +1,88 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "quang-duong-thoi-gian",
+  "prompt": "Bạn Tú đếm được cứ 10 giây mình đi được 16 bước, mỗi bước dài khoảng 0,5 m. Điền số thích hợp:",
+  "template": "a) Vận tốc đi bộ của Tú là ___ m/s.\nb) Tú đi từ nhà đến trường hết 15 phút. Quãng đường đó dài khoảng ___ m.",
+  "boxes": 2,
+  "answer": [
+   "0,8",
+   "720"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính quãng đường Tú đi được trong 10 giây trước. Đổi 15 phút ra giây.",
+  "feedback_full": "Trong 10 giây Tú đi được: 0,5 × 16 = 8 (m). Vận tốc: 8 : 10 = 0,8 (m/s). 15 phút = 900 giây. Quãng đường: 0,8 × 900 = 720 (m)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "quang-duong-thoi-gian",
+  "prompt": "Một nhóm bạn đi tham quan theo hai chặng: chặng một dài 45 km đi ô tô với vận tốc 50 km/h, chặng hai dài 6 km đi xe đạp với vận tốc 12 km/h. Nhóm xuất phát lúc 7 giờ 30 phút. Điền số thích hợp:",
+  "template": "a) Chặng một đi hết ___ phút.\nb) Chặng hai đi hết ___ phút.\nc) Nhóm đến nơi lúc 8 giờ ___ phút.",
+  "boxes": 3,
+  "answer": [
+   "54",
+   "30",
+   "54"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính thời gian của từng chặng theo giờ rồi đổi ra phút.",
+  "feedback_full": "Chặng một: 45 : 50 = 0,9 (giờ) = 54 (phút). Chặng hai: 6 : 12 = 0,5 (giờ) = 30 (phút). Tổng: 54 + 30 = 84 (phút) = 1 giờ 24 phút. Đến nơi lúc: 7 giờ 30 phút + 1 giờ 24 phút = 8 giờ 54 phút."
+ },
+ {
+  "type": "mcq",
+  "skill": "quang-duong-thoi-gian",
+  "stem": "Một con đường dài 2 km. Bạn Mai đi bộ với vận tốc khoảng 1,2 m/s. Cách ước lượng nào gần đúng nhất với thời gian Mai đi hết con đường?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Khoảng 2 phút"
+   },
+   {
+    "id": "B",
+    "text": "Khoảng 17 phút"
+   },
+   {
+    "id": "C",
+    "text": "Khoảng 1 giờ"
+   },
+   {
+    "id": "D",
+    "text": "Khoảng 28 phút"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Đổi 2 km ra mét, tính số giây rồi đổi ra phút và làm tròn.",
+  "feedback_full": "2 km = 2 000 m. Thời gian: 2 000 : 1,2 ≈ 1 667 (giây). 1 667 : 60 ≈ 28 (phút)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "quang-duong-thoi-gian",
+  "stem": "Đi từ trường đến bảo tàng có hai con đường. Đường thứ nhất dài 24 km, ô tô đi được với vận tốc 40 km/h. Đường thứ hai dài 27 km, ô tô đi được với vận tốc 54 km/h. Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Đi đường thứ nhất hết 36 phút.",
+    "answer": true
+   },
+   {
+    "text": "Đi đường thứ hai hết ít thời gian hơn 6 phút.",
+    "answer": true
+   },
+   {
+    "text": "Con đường ngắn hơn luôn đi hết ít thời gian hơn.",
+    "answer": false
+   },
+   {
+    "text": "Nếu xuất phát lúc 7 giờ 45 phút, đi đường thứ hai thì đến bảo tàng lúc 8 giờ 15 phút.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Tính thời gian đi mỗi con đường theo giờ rồi đổi ra phút.",
+  "feedback_full": "Đường thứ nhất: 24 : 40 = 0,6 (giờ) = 36 (phút). Đường thứ hai: 27 : 54 = 0,5 (giờ) = 30 (phút). a) Đúng. b) Đúng: 36 − 30 = 6 (phút). c) Sai: đường thứ nhất ngắn hơn nhưng đi lâu hơn. d) Đúng: 7 giờ 45 phút + 30 phút = 8 giờ 15 phút."
+ }
+]

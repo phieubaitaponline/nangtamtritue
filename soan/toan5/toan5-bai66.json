@@ -1,0 +1,89 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "thong-ke5",
+  "prompt": "Lớp 5D khảo sát 50 bạn về đồ uống yêu thích: nước cam 18 bạn, sữa 16 bạn, nước dừa 9 bạn, còn lại chọn nước lọc. Điền số thích hợp:",
+  "template": "a) Có ___ bạn chọn nước lọc.\nb) Trên biểu đồ hình quạt tròn, phần nước cam chiếm ___%.\nc) Phần sữa chiếm nhiều hơn phần nước lọc ___%.",
+  "boxes": 3,
+  "answer": [
+   "7",
+   "36",
+   "18"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm số bạn chọn nước lọc, rồi tính tỉ số phần trăm của mỗi loại so với 50 bạn.",
+  "feedback_full": "Nước lọc: 50 − 18 − 16 − 9 = 7 (bạn). Nước cam: 18 : 50 = 36%. Sữa: 16 : 50 = 32%; nước lọc: 7 : 50 = 14%. Nhiều hơn: 32% − 14% = 18%."
+ },
+ {
+  "type": "mcq",
+  "skill": "thong-ke5",
+  "stem": "Ba tổ đầu trồng được lần lượt 14 cây, 17 cây và 14 cây. Số cây Tổ 4 trồng được bằng trung bình cộng số cây của cả bốn tổ. Tổ 4 trồng được bao nhiêu cây?",
+  "options": [
+   {
+    "id": "A",
+    "text": "14 cây"
+   },
+   {
+    "id": "B",
+    "text": "17 cây"
+   },
+   {
+    "id": "C",
+    "text": "45 cây"
+   },
+   {
+    "id": "D",
+    "text": "15 cây"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Nếu Tổ 4 bằng trung bình cộng của cả bốn tổ thì cũng bằng trung bình cộng của ba tổ còn lại.",
+  "feedback_full": "Ba tổ đầu trồng được: 14 + 17 + 14 = 45 (cây). Tổ 4 bằng trung bình cộng của cả bốn tổ nên bằng trung bình cộng của ba tổ đầu: 45 : 3 = 15 (cây). Thử lại: (45 + 15) : 4 = 15."
+ },
+ {
+  "type": "number-fill",
+  "skill": "thong-ke5",
+  "prompt": "Các bạn đổi giấy vụn lấy cây xanh: cứ 5 kg giấy vụn đổi được 1 cây sen đá, cứ 8 kg giấy vụn đổi được 1 cây kim tiền. Lớp 5E có 61 kg giấy vụn và đã đổi lấy 5 cây sen đá. Điền số thích hợp:",
+  "template": "a) Sau khi đổi lấy sen đá, lớp còn ___ kg giấy vụn.\nb) Với số giấy vụn còn lại, lớp đổi được nhiều nhất ___ cây kim tiền.\nc) Cuối cùng còn thừa ___ kg giấy vụn.",
+  "boxes": 3,
+  "answer": [
+   "36",
+   "4",
+   "4"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính số giấy vụn đã dùng để đổi sen đá. Với phần còn lại, thực hiện phép chia có dư.",
+  "feedback_full": "Đổi 5 cây sen đá hết: 5 × 5 = 25 (kg). Còn lại: 61 − 25 = 36 (kg). 36 : 8 = 4 (dư 4) nên đổi được nhiều nhất 4 cây kim tiền và thừa 4 kg."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "thong-ke5",
+  "stem": "Kết quả khảo sát thời gian đọc sách mỗi ngày của 40 bạn: dưới 15 phút có 6 bạn; từ 15 phút đến 30 phút có 20 bạn; trên 30 phút đến 45 phút có 10 bạn; trên 45 phút có 4 bạn. Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Một nửa số bạn đọc sách từ 15 phút đến 30 phút mỗi ngày.",
+    "answer": true
+   },
+   {
+    "text": "Có 35% số bạn đọc sách trên 30 phút mỗi ngày.",
+    "answer": true
+   },
+   {
+    "text": "Số bạn đọc sách dưới 15 phút chiếm 6%.",
+    "answer": false
+   },
+   {
+    "text": "Số bạn đọc sách trên 45 phút bằng ⟦f:1|9⟧ số bạn còn lại.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Số bạn đọc sách trên 30 phút gồm mấy nhóm? Với câu d, tìm số bạn còn lại trước.",
+  "feedback_full": "a) Đúng: 20 : 40 = ⟦f:1|2⟧. b) Đúng: 10 + 4 = 14 (bạn), 14 : 40 = 35%. c) Sai: 6 : 40 = 15%. d) Đúng: số bạn còn lại là 40 − 4 = 36, 4 : 36 = ⟦f:1|9⟧."
+ }
+]

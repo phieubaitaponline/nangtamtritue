@@ -1,0 +1,84 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "thoi-gian",
+  "prompt": "Năm nhuận có 366 ngày, năm thường có 365 ngày. Điền số thích hợp:",
+  "template": "a) Năm thường gồm ___ tuần lễ và 1 ngày.\nb) Trong một năm nhuận, từ ngày 1 tháng 1 đến hết ngày 31 tháng 3 có ___ ngày.",
+  "boxes": 2,
+  "answer": [
+   "52",
+   "91"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Mỗi tuần lễ có 7 ngày. Năm nhuận tháng 2 có bao nhiêu ngày?",
+  "feedback_full": "a) 365 : 7 = 52 (dư 1) nên năm thường gồm 52 tuần lễ và 1 ngày. b) Năm nhuận tháng 1 có 31 ngày, tháng 2 có 29 ngày, tháng 3 có 31 ngày: 31 + 29 + 31 = 91 (ngày)."
+ },
+ {
+  "type": "mcq",
+  "skill": "thoi-gian",
+  "stem": "Một thị trấn được thành lập năm 1896, đến khi tổ chức kỉ niệm 150 năm thành lập thì năm đó thuộc thế kỉ nào?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Thế kỉ XIX"
+   },
+   {
+    "id": "B",
+    "text": "Thế kỉ XX"
+   },
+   {
+    "id": "C",
+    "text": "Thế kỉ XXI"
+   },
+   {
+    "id": "D",
+    "text": "Thế kỉ XXII"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính năm tổ chức kỉ niệm trước, rồi xác định thế kỉ của năm đó.",
+  "feedback_full": "Năm tổ chức kỉ niệm: 1896 + 150 = 2046. Từ năm 2001 đến năm 2100 là thế kỉ XXI nên năm 2046 thuộc thế kỉ XXI."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "thoi-gian",
+  "stem": "Kéo các số đo thời gian vào chỗ trống theo thứ tự từ ngắn đến dài.",
+  "sentences": [
+   "___  <  ___  <  ___  <  ___"
+  ],
+  "cards": [
+   "0,6 giờ",
+   "2 250 giây",
+   "⟦f:7|12⟧ giờ",
+   "36,5 phút"
+  ],
+  "thutu": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Đổi tất cả ra phút rồi so sánh.",
+  "feedback_full": "Đổi ra phút: ⟦f:7|12⟧ giờ = 35 phút; 0,6 giờ = 36 phút; 36,5 phút; 2 250 giây = 37,5 phút. Thứ tự: ⟦f:7|12⟧ giờ; 0,6 giờ; 36,5 phút; 2 250 giây."
+ },
+ {
+  "type": "number-fill",
+  "skill": "thoi-gian",
+  "prompt": "Bạn Nam tập đàn mỗi ngày 0,75 giờ, từ thứ Hai đến thứ Sáu. Thứ Bảy, Nam tập 1 giờ 30 phút. Chủ nhật Nam nghỉ. Điền số thích hợp:",
+  "template": "a) Mỗi ngày từ thứ Hai đến thứ Sáu, Nam tập đàn ___ phút.\nb) Cả tuần Nam tập đàn ___ giờ (viết dưới dạng số thập phân).",
+  "boxes": 2,
+  "answer": [
+   "45",
+   "5,25"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi các số đo ra phút, tính tổng rồi đổi ra giờ.",
+  "feedback_full": "0,75 giờ = 45 phút. Năm ngày: 45 × 5 = 225 (phút). Thứ Bảy: 1 giờ 30 phút = 90 phút. Cả tuần: 225 + 90 = 315 (phút) = 5,25 (giờ)."
+ }
+]

@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "cong-tru-thoi-gian",
+  "prompt": "Một buổi biểu diễn gồm ba phần: phần một dài 45 phút, phần hai dài hơn phần một 20 phút, phần ba dài 38 phút. Giữa hai phần liền nhau nghỉ 5 phút. Buổi biểu diễn bắt đầu lúc 19 giờ 30 phút. Điền số thích hợp:",
+  "template": "a) Cả buổi biểu diễn, kể cả thời gian nghỉ, kéo dài ___ phút.\nb) Buổi biểu diễn kết thúc lúc 22 giờ ___ phút.",
+  "boxes": 2,
+  "answer": [
+   "158",
+   "8"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Ba phần thì có mấy lần nghỉ? Đổi tổng thời gian ra giờ và phút rồi cộng với giờ bắt đầu.",
+  "feedback_full": "Phần hai: 45 + 20 = 65 (phút). Có 2 lần nghỉ: 5 × 2 = 10 (phút). Cả buổi: 45 + 65 + 38 + 10 = 158 (phút) = 2 giờ 38 phút. Kết thúc: 19 giờ 30 phút + 2 giờ 38 phút = 22 giờ 8 phút."
+ },
+ {
+  "type": "mcq",
+  "skill": "cong-tru-thoi-gian",
+  "stem": "Bạn Hoa phải có mặt ở trường lúc 7 giờ 10 phút. Hoa cần 25 phút để ăn sáng và chuẩn bị, sau đó đi bộ đến trường hết 18 phút. Muốn đến sớm hơn 5 phút thì Hoa phải bắt đầu ăn sáng lúc mấy giờ?",
+  "options": [
+   {
+    "id": "A",
+    "text": "6 giờ 27 phút"
+   },
+   {
+    "id": "B",
+    "text": "6 giờ 32 phút"
+   },
+   {
+    "id": "C",
+    "text": "6 giờ 12 phút"
+   },
+   {
+    "id": "D",
+    "text": "6 giờ 22 phút"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính ngược từ giờ đến trường: trừ đi thời gian đến sớm, thời gian đi bộ và thời gian chuẩn bị.",
+  "feedback_full": "Hoa muốn đến trường lúc: 7 giờ 10 phút − 5 phút = 7 giờ 5 phút. Tổng thời gian cần: 25 + 18 = 43 (phút). Hoa phải bắt đầu lúc: 7 giờ 5 phút − 43 phút = 6 giờ 22 phút."
+ },
+ {
+  "type": "number-fill",
+  "skill": "cong-tru-thoi-gian",
+  "prompt": "Hai người thợ cùng làm một loại sản phẩm. Người thứ nhất làm hết 2 giờ 15 phút, người thứ hai làm nhanh hơn người thứ nhất 28 phút. Điền số thích hợp:",
+  "template": "a) Người thứ hai làm hết 1 giờ ___ phút.\nb) Tổng thời gian làm của cả hai người là 4 giờ ___ phút.",
+  "boxes": 2,
+  "answer": [
+   "47",
+   "2"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi 2 giờ 15 phút thành 1 giờ và bao nhiêu phút để trừ được.",
+  "feedback_full": "Người thứ hai: 2 giờ 15 phút − 28 phút = 1 giờ 75 phút − 28 phút = 1 giờ 47 phút. Cả hai người: 2 giờ 15 phút + 1 giờ 47 phút = 3 giờ 62 phút = 4 giờ 2 phút."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "cong-tru-thoi-gian",
+  "stem": "Kéo các phép tính vào chỗ trống theo thứ tự kết quả từ ngắn đến dài.",
+  "sentences": [
+   "Ngắn nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Dài nhất: ___"
+  ],
+  "cards": [
+   "3 giờ 5 phút − 1 giờ 20 phút",
+   "55 phút + 45 phút",
+   "1 giờ 10 phút + 38 phút",
+   "4 giờ − 2 giờ 18 phút"
+  ],
+  "thutu": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Tính từng phép tính rồi đổi kết quả ra phút để so sánh.",
+  "feedback_full": "55 phút + 45 phút = 100 phút; 4 giờ − 2 giờ 18 phút = 1 giờ 42 phút = 102 phút; 3 giờ 5 phút − 1 giờ 20 phút = 1 giờ 45 phút = 105 phút; 1 giờ 10 phút + 38 phút = 1 giờ 48 phút = 108 phút."
+ }
+]

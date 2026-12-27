@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "ti-so-su-kien",
+  "prompt": "Bạn Hải gieo một con xúc xắc 50 lần. Mặt 6 chấm xuất hiện 8 lần, các mặt còn lại có số chấm chẵn xuất hiện 19 lần. Điền số thích hợp:",
+  "template": "a) Các mặt có số chấm lẻ xuất hiện ___ lần.\nb) Tỉ số phần trăm của số lần xuất hiện mặt có số chấm lẻ và tổng số lần gieo là ___%.",
+  "boxes": 2,
+  "answer": [
+   "23",
+   "46"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính số lần xuất hiện mặt có số chấm chẵn trước, nhớ tính cả mặt 6 chấm.",
+  "feedback_full": "Mặt chẵn xuất hiện: 8 + 19 = 27 (lần). Mặt lẻ xuất hiện: 50 − 27 = 23 (lần). Tỉ số phần trăm: 23 : 50 = 0,46 = 46%."
+ },
+ {
+  "type": "mcq",
+  "skill": "ti-so-su-kien",
+  "stem": "Bạn Lan ném bóng vào rổ 20 lần, trúng 13 lần. Lan ném thêm 5 lần nữa và đều trúng. Tỉ số của số lần ném trúng và tổng số lần ném bây giờ là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "⟦f:18|25⟧"
+   },
+   {
+    "id": "B",
+    "text": "⟦f:13|25⟧"
+   },
+   {
+    "id": "C",
+    "text": "⟦f:18|20⟧"
+   },
+   {
+    "id": "D",
+    "text": "⟦f:13|20⟧"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Khi ném thêm, cả số lần ném trúng và tổng số lần ném đều thay đổi.",
+  "feedback_full": "Số lần ném trúng: 13 + 5 = 18 (lần). Tổng số lần ném: 20 + 5 = 25 (lần). Tỉ số là ⟦f:18|25⟧."
+ },
+ {
+  "type": "number-fill",
+  "skill": "ti-so-su-kien",
+  "prompt": "Trong hộp có các viên bi màu đỏ và màu xanh. Bạn An lấy ra một viên, xem màu rồi trả lại, làm 60 lần. Tỉ số của số lần lấy được bi đỏ và số lần lấy được bi xanh là ⟦f:7|5⟧. Điền số thích hợp:",
+  "template": "a) Số lần lấy được bi đỏ là ___ lần.\nb) Số lần lấy được bi xanh là ___ lần.",
+  "boxes": 2,
+  "answer": [
+   "35",
+   "25"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tổng số lần lấy là 60. Dùng cách tìm hai số khi biết tổng và tỉ số.",
+  "feedback_full": "Tổng số phần: 7 + 5 = 12 (phần). Bi đỏ: 60 : 12 × 7 = 35 (lần). Bi xanh: 60 − 35 = 25 (lần)."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "ti-so-su-kien",
+  "stem": "Bốn tổ tung đồng xu, thẻ ghi số lần nhận được mặt hình trong tổng số lần tung. Kéo thẻ theo thứ tự tỉ số của số lần nhận được mặt hình và tổng số lần tung từ lớn đến bé.",
+  "sentences": [
+   "Lớn nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Bé nhất: ___"
+  ],
+  "cards": [
+   "Tổ 1: 9 trong 20 lần",
+   "Tổ 2: 14 trong 40 lần",
+   "Tổ 3: 11 trong 25 lần",
+   "Tổ 4: 23 trong 50 lần"
+  ],
+  "thutu": [
+   3,
+   0,
+   2,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Viết từng tỉ số dưới dạng tỉ số phần trăm rồi so sánh, không so sánh số lần nhận được mặt hình.",
+  "feedback_full": "Tổ 1: ⟦f:9|20⟧ = 45%. Tổ 2: ⟦f:14|40⟧ = 35%. Tổ 3: ⟦f:11|25⟧ = 44%. Tổ 4: ⟦f:23|50⟧ = 46%. Thứ tự từ lớn đến bé: Tổ 4, Tổ 1, Tổ 3, Tổ 2."
+ }
+]

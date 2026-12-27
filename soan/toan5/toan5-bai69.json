@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "stp-chia",
+  "prompt": "Tìm số thích hợp thay cho dấu ? rồi điền kết quả:",
+  "template": "a) (? + 3,5) × 4 = 30. Số cần tìm là ___.\nb) 18 : ? − 2,5 = 5. Số cần tìm là ___.",
+  "boxes": 2,
+  "answer": [
+   "4",
+   "2,4"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Câu a: tìm giá trị trong ngoặc trước. Câu b: tìm giá trị của phép chia trước.",
+  "feedback_full": "a) ? + 3,5 = 30 : 4 = 7,5 nên số cần tìm là 7,5 − 3,5 = 4. b) 18 : ? = 5 + 2,5 = 7,5 nên số cần tìm là 18 : 7,5 = 2,4."
+ },
+ {
+  "type": "mcq",
+  "skill": "tinh-thuan-tien",
+  "stem": "Giá trị của biểu thức 7,5 × 3,6 + 7,5 × 5,4 + 7,5 là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "67,5"
+   },
+   {
+    "id": "B",
+    "text": "75"
+   },
+   {
+    "id": "C",
+    "text": "82,5"
+   },
+   {
+    "id": "D",
+    "text": "90"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Viết 7,5 thành 7,5 × 1 rồi đặt thừa số chung.",
+  "feedback_full": "7,5 × 3,6 + 7,5 × 5,4 + 7,5 × 1 = 7,5 × (3,6 + 5,4 + 1) = 7,5 × 10 = 75."
+ },
+ {
+  "type": "number-fill",
+  "skill": "phan-so-nhan-chia",
+  "prompt": "Một cửa hàng có một tấm vải. Buổi sáng bán ⟦f:2|5⟧ tấm vải, buổi chiều bán ⟦f:1|3⟧ số vải còn lại thì còn 16 m. Điền số thích hợp:",
+  "template": "a) Sau buổi sáng, tấm vải còn lại ___ m.\nb) Lúc đầu tấm vải dài ___ m.",
+  "boxes": 2,
+  "answer": [
+   "24",
+   "40"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính ngược từ cuối: 16 m ứng với mấy phần số vải còn lại sau buổi sáng?",
+  "feedback_full": "16 m ứng với 1 − ⟦f:1|3⟧ = ⟦f:2|3⟧ số vải còn lại sau buổi sáng. Số vải còn lại sau buổi sáng: 16 : ⟦f:2|3⟧ = 24 (m). 24 m ứng với 1 − ⟦f:2|5⟧ = ⟦f:3|5⟧ tấm vải. Tấm vải dài: 24 : ⟦f:3|5⟧ = 40 (m)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "giai-toan",
+  "prompt": "Mua 3 quyển vở và 2 hộp bút hết 64 000 đồng. Mua 1 quyển vở và 1 hộp bút cùng loại hết 25 000 đồng. Điền số thích hợp:",
+  "template": "a) Giá tiền 1 quyển vở là ___ đồng.\nb) Giá tiền 1 hộp bút là ___ đồng.",
+  "boxes": 2,
+  "answer": [
+   "14000",
+   "11000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính số tiền mua 2 quyển vở và 2 hộp bút, rồi so sánh với lần mua thứ nhất.",
+  "feedback_full": "2 quyển vở và 2 hộp bút hết: 25 000 × 2 = 50 000 (đồng). Lần thứ nhất mua nhiều hơn đúng 1 quyển vở nên giá 1 quyển vở: 64 000 − 50 000 = 14 000 (đồng). Giá 1 hộp bút: 25 000 − 14 000 = 11 000 (đồng)."
+ }
+]

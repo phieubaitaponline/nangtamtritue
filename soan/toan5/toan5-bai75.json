@@ -1,0 +1,77 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "giai-toan",
+  "prompt": "Một cửa hàng nhập 200 kg xoài với giá 25 000 đồng một ki-lô-gam. Có 10% số xoài bị hỏng không bán được. Số còn lại bán với giá 35 000 đồng một ki-lô-gam. Điền số thích hợp:",
+  "template": "a) Số xoài bán được là ___ kg.\nb) Tiền lãi của cửa hàng là ___ đồng.\nc) Tiền lãi bằng ___% tiền vốn.",
+  "boxes": 3,
+  "answer": [
+   "180",
+   "1300000",
+   "26"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tiền lãi bằng tiền bán được trừ đi tiền vốn. Tiền vốn tính cho tất cả số xoài đã nhập.",
+  "feedback_full": "Xoài bán được: 200 − 200 × 10 : 100 = 180 (kg). Tiền bán: 35 000 × 180 = 6 300 000 (đồng). Tiền vốn: 25 000 × 200 = 5 000 000 (đồng). Tiền lãi: 6 300 000 − 5 000 000 = 1 300 000 (đồng). Tỉ số phần trăm: 1 300 000 : 5 000 000 = 0,26 = 26%."
+ },
+ {
+  "type": "mcq",
+  "skill": "thu-tu-phep-tinh",
+  "stem": "Giá trị của biểu thức 100 − (12,5 + 7,5 × 3) : 0,5 là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "130"
+   },
+   {
+    "id": "B",
+    "text": "82,5"
+   },
+   {
+    "id": "C",
+    "text": "20"
+   },
+   {
+    "id": "D",
+    "text": "30"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính trong ngoặc trước: nhân rồi mới cộng. Sau đó chia, cuối cùng mới trừ.",
+  "feedback_full": "7,5 × 3 = 22,5. 12,5 + 22,5 = 35. 35 : 0,5 = 70. 100 − 70 = 30."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-toc",
+  "prompt": "Một ô tô đi từ A lúc 7 giờ 15 phút và đến B lúc 9 giờ 45 phút với vận tốc 48 km/h. Lúc về, ô tô đi với vận tốc 60 km/h. Điền số thích hợp:",
+  "template": "a) Quãng đường AB dài ___ km.\nb) Thời gian lúc về ít hơn lúc đi ___ phút.",
+  "boxes": 2,
+  "answer": [
+   "120",
+   "30"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính thời gian đi, từ đó tính quãng đường. Quãng đường lúc về bằng quãng đường lúc đi.",
+  "feedback_full": "Thời gian đi: 9 giờ 45 phút − 7 giờ 15 phút = 2 giờ 30 phút = 2,5 giờ. Quãng đường: 48 × 2,5 = 120 (km). Thời gian về: 120 : 60 = 2 (giờ). Ít hơn: 2,5 − 2 = 0,5 (giờ) = 30 (phút)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "the-tich-hlp",
+  "prompt": "Một khối kim loại hình lập phương cạnh 6 cm được nấu chảy rồi đúc thành các hình lập phương nhỏ cạnh 2 cm (lượng hao hụt không đáng kể). Điền số thích hợp:",
+  "template": "a) Đúc được ___ hình lập phương nhỏ.\nb) Tổng diện tích toàn phần của các hình nhỏ gấp ___ lần diện tích toàn phần của khối ban đầu.",
+  "boxes": 2,
+  "answer": [
+   "27",
+   "3"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Khi nấu chảy rồi đúc lại, thể tích kim loại không đổi. Tính diện tích toàn phần của từng loại hình.",
+  "feedback_full": "Thể tích khối ban đầu: 6 × 6 × 6 = 216 (cm³). Mỗi hình nhỏ: 2 × 2 × 2 = 8 (cm³). Số hình nhỏ: 216 : 8 = 27 (hình). Diện tích toàn phần các hình nhỏ: 2 × 2 × 6 × 27 = 648 (cm²). Khối ban đầu: 6 × 6 × 6 = 216 (cm²). Gấp: 648 : 216 = 3 (lần)."
+ }
+]

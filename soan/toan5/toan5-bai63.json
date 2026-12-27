@@ -1,0 +1,88 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "thong-ke5",
+  "prompt": "Số quyển sách mỗi bạn trong một tổ đọc được trong tháng là: 1; 2; 0; 3; 1; 2; 1; 0; 4; 2; 1; 3. Điền số thích hợp:",
+  "template": "a) Tổ có ___ bạn.\nb) Có ___ bạn đọc từ 2 quyển sách trở lên.\nc) Cả tổ đọc được tất cả ___ quyển sách.",
+  "boxes": 3,
+  "answer": [
+   "12",
+   "6",
+   "20"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đếm số số liệu trong dãy. Muốn tìm tổng, em cộng tất cả các số liệu.",
+  "feedback_full": "Dãy có 12 số liệu nên tổ có 12 bạn. Các bạn đọc từ 2 quyển trở lên: 2; 3; 2; 4; 2; 3, có 6 bạn. Tổng số sách: 1 + 2 + 0 + 3 + 1 + 2 + 1 + 0 + 4 + 2 + 1 + 3 = 20 (quyển)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "thong-ke5",
+  "prompt": "Chiều cao của năm bạn trong đội bóng (cm): 142; 138; 145; 140 và chiều cao của bạn Khoa. Chiều cao trung bình của năm bạn là 142 cm. Điền số thích hợp:",
+  "template": "a) Tổng chiều cao của năm bạn là ___ cm.\nb) Bạn Khoa cao ___ cm.",
+  "boxes": 2,
+  "answer": [
+   "710",
+   "145"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Từ số trung bình cộng, em tính ngược ra tổng của năm số liệu.",
+  "feedback_full": "Tổng chiều cao: 142 × 5 = 710 (cm). Tổng của bốn bạn đã biết: 142 + 138 + 145 + 140 = 565 (cm). Bạn Khoa cao: 710 − 565 = 145 (cm)."
+ },
+ {
+  "type": "mcq",
+  "skill": "thong-ke5",
+  "stem": "Một lớp có 36 bạn tham gia ba câu lạc bộ, mỗi bạn chỉ tham gia một câu lạc bộ. Câu lạc bộ Cờ vua có số bạn bằng ⟦f:1|3⟧ số bạn của lớp, câu lạc bộ Vẽ có nhiều hơn câu lạc bộ Hát 4 bạn. Câu lạc bộ Vẽ có bao nhiêu bạn?",
+  "options": [
+   {
+    "id": "A",
+    "text": "10 bạn"
+   },
+   {
+    "id": "B",
+    "text": "12 bạn"
+   },
+   {
+    "id": "C",
+    "text": "14 bạn"
+   },
+   {
+    "id": "D",
+    "text": "16 bạn"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tìm số bạn của câu lạc bộ Cờ vua, rồi tìm tổng số bạn của hai câu lạc bộ còn lại.",
+  "feedback_full": "Cờ vua: 36 × ⟦f:1|3⟧ = 12 (bạn). Vẽ và Hát: 36 − 12 = 24 (bạn). Vẽ: (24 + 4) : 2 = 14 (bạn)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "thong-ke5",
+  "stem": "Nhiệt độ buổi trưa của bảy ngày trong tuần, từ thứ Hai đến Chủ nhật, lần lượt là: 28 °C; 30 °C; 31 °C; 29 °C; 33 °C; 32 °C; 27 °C. Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Ngày nóng nhất là thứ Sáu.",
+    "answer": true
+   },
+   {
+    "text": "Có 4 ngày nhiệt độ từ 30 °C trở lên.",
+    "answer": true
+   },
+   {
+    "text": "Nhiệt độ trung bình buổi trưa của bảy ngày là 30 °C.",
+    "answer": true
+   },
+   {
+    "text": "Ngày nóng nhất hơn ngày mát nhất 5 °C.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Viết tên từng ngày ứng với mỗi số liệu. Muốn tìm nhiệt độ trung bình, lấy tổng chia cho số ngày.",
+  "feedback_full": "a) Đúng: số lớn nhất là 33, là số liệu thứ năm, ứng với thứ Sáu. b) Đúng: 30; 31; 33; 32. c) Đúng: 28 + 30 + 31 + 29 + 33 + 32 + 27 = 210, 210 : 7 = 30. d) Sai: 33 − 27 = 6 (°C)."
+ }
+]

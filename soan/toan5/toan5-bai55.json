@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "dien-tich-hhcn",
+  "prompt": "Một bể cá bằng kính dạng hình hộp chữ nhật không có nắp, dài 8 dm, rộng 5 dm, cao 6 dm. Mực nước trong bể cao bằng ⟦f:3|4⟧ chiều cao bể. Điền số thích hợp:",
+  "template": "a) Diện tích kính dùng làm bể là ___ dm².\nb) Trong bể có ___ l nước (1 l = 1 dm³).",
+  "boxes": 2,
+  "answer": [
+   "196",
+   "180"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Bể không có nắp nên chỉ có một mặt đáy. Tính chiều cao mực nước trước khi tính thể tích nước.",
+  "feedback_full": "Diện tích xung quanh: (8 + 5) × 2 × 6 = 156 (dm²). Diện tích đáy: 8 × 5 = 40 (dm²). Diện tích kính: 156 + 40 = 196 (dm²). Mực nước cao: 6 × ⟦f:3|4⟧ = 4,5 (dm). Thể tích nước: 8 × 5 × 4,5 = 180 (dm³) = 180 (l)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "the-tich-hhcn",
+  "prompt": "Hai hộp có cùng thể tích. Hộp thứ nhất là hình lập phương cạnh 6 cm. Hộp thứ hai là hình hộp chữ nhật dài 9 cm, rộng 8 cm. Điền số thích hợp:",
+  "template": "a) Chiều cao hộp thứ hai là ___ cm.\nb) Diện tích toàn phần của hộp thứ hai lớn hơn diện tích toàn phần của hộp thứ nhất ___ cm².",
+  "boxes": 2,
+  "answer": [
+   "3",
+   "30"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính thể tích hình lập phương rồi chia cho diện tích đáy của hộp thứ hai.",
+  "feedback_full": "Thể tích: 6 × 6 × 6 = 216 (cm³). Chiều cao hộp thứ hai: 216 : (9 × 8) = 3 (cm). Diện tích toàn phần hộp thứ hai: (9 + 8) × 2 × 3 + 9 × 8 × 2 = 246 (cm²). Hộp thứ nhất: 6 × 6 × 6 = 216 (cm²). Lớn hơn: 246 − 216 = 30 (cm²)."
+ },
+ {
+  "type": "mcq",
+  "skill": "the-tich-hlp",
+  "stem": "Một khối gỗ hình lập phương cạnh 10 cm bị cắt đi ở một góc một hình lập phương nhỏ cạnh 4 cm. Thể tích phần gỗ còn lại là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "936 cm³"
+   },
+   {
+    "id": "B",
+    "text": "984 cm³"
+   },
+   {
+    "id": "C",
+    "text": "960 cm³"
+   },
+   {
+    "id": "D",
+    "text": "1 064 cm³"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính thể tích từng hình lập phương rồi lấy hiệu.",
+  "feedback_full": "Khối gỗ lúc đầu: 10 × 10 × 10 = 1 000 (cm³). Phần cắt đi: 4 × 4 × 4 = 64 (cm³). Còn lại: 1 000 − 64 = 936 (cm³)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "dien-tich-hlp",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Hình lập phương có diện tích toàn phần 54 cm² thì cạnh dài 3 cm.",
+    "answer": true
+   },
+   {
+    "text": "Gấp đôi cạnh của một hình lập phương thì thể tích gấp lên 8 lần.",
+    "answer": true
+   },
+   {
+    "text": "Hai hình hộp chữ nhật có thể tích bằng nhau thì diện tích toàn phần luôn bằng nhau.",
+    "answer": false
+   },
+   {
+    "text": "Hình lập phương cạnh 1,5 dm có diện tích xung quanh là 9 dm².",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Với câu b và c, em thử với các hình có số đo cụ thể.",
+  "feedback_full": "a) Đúng: 54 : 6 = 9 và 3 × 3 = 9. b) Đúng: ví dụ 2 × 2 × 2 = 8 và 1 × 1 × 1 = 1. c) Sai: hình 4 cm × 1 cm × 1 cm có diện tích toàn phần 18 cm², hình 2 cm × 2 cm × 1 cm có diện tích toàn phần 16 cm². d) Đúng: 1,5 × 1,5 × 4 = 9 (dm²)."
+ }
+]

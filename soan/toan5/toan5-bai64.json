@@ -1,0 +1,88 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "bieu-do-quat",
+  "prompt": "Biểu đồ hình quạt tròn về phương tiện đến trường của học sinh một trường gồm bốn phần: đi bộ 30%, xe đạp 25%, xe buýt 10%, còn lại là xe máy do bố mẹ chở. Trường có 140 bạn được bố mẹ chở bằng xe máy. Điền số thích hợp:",
+  "template": "a) Phần xe máy chiếm ___% biểu đồ.\nb) Trường có tất cả ___ học sinh.\nc) Có ___ học sinh đi bộ.",
+  "boxes": 3,
+  "answer": [
+   "35",
+   "400",
+   "120"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Cả hình tròn biểu diễn 100%. Tìm số học sinh ứng với 1% trước.",
+  "feedback_full": "Xe máy: 100% − 30% − 25% − 10% = 35%. 1% ứng với: 140 : 35 = 4 (học sinh). Cả trường: 4 × 100 = 400 (học sinh). Đi bộ: 4 × 30 = 120 (học sinh)."
+ },
+ {
+  "type": "mcq",
+  "skill": "bieu-do-quat",
+  "stem": "Trên một biểu đồ hình quạt tròn có ba phần: phần màu xanh chiếm ⟦f:1|4⟧ hình tròn, phần màu đỏ gấp đôi phần màu vàng. Phần màu đỏ biểu diễn bao nhiêu phần trăm?",
+  "options": [
+   {
+    "id": "A",
+    "text": "25%"
+   },
+   {
+    "id": "B",
+    "text": "50%"
+   },
+   {
+    "id": "C",
+    "text": "75%"
+   },
+   {
+    "id": "D",
+    "text": "37,5%"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tìm số phần trăm còn lại sau khi bớt phần màu xanh, rồi dùng cách tìm hai số khi biết tổng và tỉ số.",
+  "feedback_full": "Màu xanh: ⟦f:1|4⟧ = 25%. Màu đỏ và màu vàng: 100% − 25% = 75%. Màu đỏ gấp đôi màu vàng nên tổng có 3 phần. Màu đỏ: 75% : 3 × 2 = 50%."
+ },
+ {
+  "type": "number-fill",
+  "skill": "bieu-do-quat",
+  "prompt": "Một biểu đồ hình quạt tròn cho biết chi tiêu một tháng của gia đình bạn Hà: ăn uống 45%, học tập 20%, đi lại 15%, còn lại là tiết kiệm. Tháng đó gia đình có 16 000 000 đồng. Điền số thích hợp:",
+  "template": "a) Số tiền tiết kiệm là ___ đồng.\nb) Tiền ăn uống nhiều hơn tiền học tập ___ đồng.",
+  "boxes": 2,
+  "answer": [
+   "3200000",
+   "4000000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm số phần trăm của phần tiết kiệm. Ở câu b, có thể lấy hiệu hai số phần trăm trước.",
+  "feedback_full": "Tiết kiệm: 100% − 45% − 20% − 15% = 20%, tức là 16 000 000 × 20 : 100 = 3 200 000 (đồng). Ăn uống nhiều hơn học tập: 45% − 20% = 25%, tức là 16 000 000 × 25 : 100 = 4 000 000 (đồng)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "bieu-do-quat",
+  "stem": "Biểu đồ hình quạt tròn M cho biết 40% trong số 50 học sinh lớp A thích bơi. Biểu đồ hình quạt tròn N cho biết 50% trong số 36 học sinh lớp B thích bơi. Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Số học sinh thích bơi ở lớp A nhiều hơn ở lớp B.",
+    "answer": true
+   },
+   {
+    "text": "Trên hai biểu đồ có cùng kích thước, phần biểu diễn học sinh thích bơi ở lớp B lớn hơn.",
+    "answer": true
+   },
+   {
+    "text": "Có 18 học sinh lớp A thích bơi.",
+    "answer": false
+   },
+   {
+    "text": "Gộp cả hai lớp thì có 45% số học sinh thích bơi.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Tính số học sinh thích bơi của từng lớp. Muốn biết tỉ số phần trăm khi gộp, em tính lại từ số học sinh.",
+  "feedback_full": "Lớp A: 50 × 40 : 100 = 20 (học sinh). Lớp B: 36 × 50 : 100 = 18 (học sinh). a) Đúng: 20 > 18. b) Đúng: 50% > 40%. c) Sai: có 20 học sinh. d) Sai: cả hai lớp có 86 học sinh, 38 bạn thích bơi; 45% của 86 là 38,7."
+ }
+]

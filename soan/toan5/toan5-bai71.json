@@ -1,0 +1,78 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "hinh-thang",
+  "prompt": "Một mảnh đất hình thang có đáy lớn 30 m, đáy bé 20 m. Kéo dài đáy lớn thêm 6 m thì diện tích tăng thêm 45 m². Điền số thích hợp:",
+  "template": "a) Chiều cao của mảnh đất là ___ m.\nb) Diện tích ban đầu của mảnh đất là ___ m².",
+  "boxes": 2,
+  "answer": [
+   "15",
+   "375"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Phần tăng thêm là một hình tam giác có đáy 6 m và chiều cao bằng chiều cao hình thang.",
+  "feedback_full": "Chiều cao: 45 × 2 : 6 = 15 (m). Diện tích ban đầu: (30 + 20) × 15 : 2 = 375 (m²)."
+ },
+ {
+  "type": "mcq",
+  "skill": "hinh-tron",
+  "stem": "Một hình vuông có chu vi 40 cm. Vẽ hình tròn lớn nhất nằm trong hình vuông đó. Diện tích hình tròn là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "31,4 cm²"
+   },
+   {
+    "id": "B",
+    "text": "314 cm²"
+   },
+   {
+    "id": "C",
+    "text": "100 cm²"
+   },
+   {
+    "id": "D",
+    "text": "78,5 cm²"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Đường kính của hình tròn lớn nhất bằng độ dài đoạn thẳng nào của hình vuông?",
+  "feedback_full": "Cạnh hình vuông: 40 : 4 = 10 (cm). Đường kính hình tròn bằng cạnh hình vuông nên bán kính là 5 cm. Diện tích: 3,14 × 5 × 5 = 78,5 (cm²)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "the-tich-hhcn",
+  "prompt": "Một bể nước hình hộp chữ nhật có đáy dài 2 m, rộng 1,5 m. Bể đang chứa 2,4 m³ nước, chiếm 80% thể tích bể. Điền số thích hợp:",
+  "template": "a) Mực nước trong bể cao ___ m.\nb) Thể tích của bể là ___ m³.\nc) Chiều cao của bể là ___ m.",
+  "boxes": 3,
+  "answer": [
+   "0,8",
+   "3",
+   "1"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Chia thể tích cho diện tích đáy để tìm chiều cao. Tìm 1% thể tích bể trước khi tìm cả thể tích.",
+  "feedback_full": "Diện tích đáy: 2 × 1,5 = 3 (m²). Mực nước cao: 2,4 : 3 = 0,8 (m). Thể tích bể: 2,4 : 80 × 100 = 3 (m³). Chiều cao bể: 3 : 3 = 1 (m)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "tam-giac",
+  "prompt": "Hình chữ nhật ABCD có AB = 16 cm, BC = 10 cm. M là điểm chính giữa của cạnh AB, N là điểm chính giữa của cạnh BC. Điền số thích hợp:",
+  "template": "a) Diện tích hình tam giác MBN là ___ cm².\nb) Diện tích hình tam giác DCN là ___ cm².\nc) Diện tích hình tam giác DMN là ___ cm².",
+  "boxes": 3,
+  "answer": [
+   "20",
+   "40",
+   "60"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Lấy diện tích hình chữ nhật trừ đi diện tích ba hình tam giác vuông ở ba góc A, B, C.",
+  "feedback_full": "MB = 8 cm, BN = NC = 5 cm. Diện tích MBN: 8 × 5 : 2 = 20 (cm²). Diện tích DCN: 16 × 5 : 2 = 40 (cm²). Diện tích AMD: 8 × 10 : 2 = 40 (cm²). Diện tích ABCD: 16 × 10 = 160 (cm²). Diện tích DMN: 160 − 20 − 40 − 40 = 60 (cm²)."
+ }
+]

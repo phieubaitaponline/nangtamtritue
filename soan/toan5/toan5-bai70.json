@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "ti-so-phan-tram",
+  "prompt": "Giá một chiếc xe đạp tăng 25% thì được 2 500 000 đồng. Sau đó cửa hàng lại giảm 20% so với giá mới. Điền số thích hợp:",
+  "template": "a) Giá ban đầu của xe đạp là ___ đồng.\nb) Giá xe đạp sau khi giảm là ___ đồng.",
+  "boxes": 2,
+  "answer": [
+   "2000000",
+   "2000000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Giá mới bằng 125% giá ban đầu. Khi giảm 20%, em tính trên giá mới.",
+  "feedback_full": "Giá ban đầu: 2 500 000 : 125 × 100 = 2 000 000 (đồng). Giảm: 2 500 000 × 20 : 100 = 500 000 (đồng). Giá sau khi giảm: 2 500 000 − 500 000 = 2 000 000 (đồng), đúng bằng giá ban đầu."
+ },
+ {
+  "type": "number-fill",
+  "skill": "hieu-ti",
+  "prompt": "Hai kho chứa thóc, kho thứ nhất nhiều hơn kho thứ hai 24 tấn. Nếu mỗi kho nhập thêm 6 tấn thì số thóc kho thứ hai bằng ⟦f:3|5⟧ số thóc kho thứ nhất. Điền số thích hợp:",
+  "template": "a) Lúc đầu kho thứ nhất có ___ tấn thóc.\nb) Lúc đầu kho thứ hai có ___ tấn thóc.",
+  "boxes": 2,
+  "answer": [
+   "54",
+   "30"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Khi cả hai kho cùng nhập thêm như nhau thì hiệu số thóc không đổi.",
+  "feedback_full": "Hiệu vẫn là 24 tấn. Hiệu số phần: 5 − 3 = 2 (phần). Sau khi nhập, kho thứ nhất có: 24 : 2 × 5 = 60 (tấn). Lúc đầu kho thứ nhất có: 60 − 6 = 54 (tấn). Kho thứ hai có: 54 − 24 = 30 (tấn)."
+ },
+ {
+  "type": "mcq",
+  "skill": "ti-le-ban-do",
+  "stem": "Một khu vườn hình vuông có diện tích thật là 2 500 m². Trên bản đồ tỉ lệ 1 : 1 000, cạnh khu vườn dài bao nhiêu xăng-ti-mét?",
+  "options": [
+   {
+    "id": "A",
+    "text": "5 cm"
+   },
+   {
+    "id": "B",
+    "text": "2,5 cm"
+   },
+   {
+    "id": "C",
+    "text": "50 cm"
+   },
+   {
+    "id": "D",
+    "text": "25 cm"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tìm cạnh thật của khu vườn trước, rồi đổi ra xăng-ti-mét.",
+  "feedback_full": "Vì 50 × 50 = 2 500 nên cạnh thật dài 50 m = 5 000 cm. Trên bản đồ, cạnh dài: 5 000 : 1 000 = 5 (cm)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "ti-so",
+  "stem": "Lớp 5A có 16 bạn nữ và 24 bạn nam. Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Tỉ số của số bạn nữ và số bạn nam là ⟦f:2|3⟧.",
+    "answer": true
+   },
+   {
+    "text": "Số bạn nữ chiếm 40% số học sinh cả lớp.",
+    "answer": true
+   },
+   {
+    "text": "Số bạn nam bằng 150% số bạn nữ.",
+    "answer": true
+   },
+   {
+    "text": "Nếu có thêm 4 bạn nữ vào lớp thì số bạn nữ chiếm 50% số học sinh cả lớp.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Xác định đúng số bị chia và số chia trong mỗi tỉ số. Với câu d, cả số bạn nữ và số học sinh cả lớp đều thay đổi.",
+  "feedback_full": "a) Đúng: ⟦f:16|24⟧ = ⟦f:2|3⟧. b) Đúng: 16 : 40 = 40%. c) Đúng: 24 : 16 = 1,5 = 150%. d) Sai: có 20 bạn nữ trong 44 học sinh, ít hơn 50%."
+ }
+]
