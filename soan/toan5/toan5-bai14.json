@@ -19,7 +19,10 @@
   "skill": "don-vi-do",
   "stem": "Bốn thẻ ghi quãng đường từ nhà đến trường của bốn bạn. Kéo thẻ vào chỗ trống theo thứ tự từ ngắn đến dài.",
   "sentences": [
-   "___  <  ___  <  ___  <  ___"
+   "Bé nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Lớn nhất: ___"
   ],
   "cards": [
    "1,25 km",

@@ -63,7 +63,10 @@
   "skill": "hon-so",
   "stem": "Kéo các số vào chỗ trống theo thứ tự từ bé đến lớn.",
   "sentences": [
-   "___  <  ___  <  ___  <  ___"
+   "Bé nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Lớn nhất: ___"
   ],
   "cards": [
    "2⟦f:3|4⟧",

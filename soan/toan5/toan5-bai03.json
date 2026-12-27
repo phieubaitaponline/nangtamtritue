@@ -55,7 +55,10 @@
   "skill": "phan-so",
   "stem": "Không quy đồng mẫu số, hãy so sánh phần còn thiếu để bằng 1 rồi kéo các phân số vào thứ tự từ bé đến lớn.",
   "sentences": [
-   "___  <  ___  <  ___  <  ___"
+   "Bé nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Lớn nhất: ___"
   ],
   "cards": [
    "⟦f:14|15⟧",

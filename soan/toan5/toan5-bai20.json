@@ -64,7 +64,10 @@
   "skill": "stp-cong-tru",
   "stem": "Kéo các phép trừ vào chỗ trống theo thứ tự hiệu từ lớn đến bé.",
   "sentences": [
-   "___  >  ___  >  ___  >  ___"
+   "Lớn nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Bé nhất: ___"
   ],
   "cards": [
    "10 − 4,85",

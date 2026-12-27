@@ -48,7 +48,10 @@
   "skill": "stp-luy-thua-10",
   "stem": "Kéo các phép tính vào chỗ trống theo thứ tự kết quả từ bé đến lớn.",
   "sentences": [
-   "___  <  ___  <  ___  <  ___"
+   "Bé nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Lớn nhất: ___"
   ],
   "cards": [
    "4,5 : 0,1",

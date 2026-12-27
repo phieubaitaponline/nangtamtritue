@@ -64,7 +64,10 @@
   "skill": "don-vi-thoi-gian",
   "stem": "Kéo các số đo thời gian vào chỗ trống theo thứ tự từ ngắn đến dài.",
   "sentences": [
-   "___  <  ___  <  ___  <  ___"
+   "Bé nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Lớn nhất: ___"
   ],
   "cards": [
    "1,2 giờ",

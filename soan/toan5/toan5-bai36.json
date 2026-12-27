@@ -48,7 +48,10 @@
   "skill": "ti-so",
   "stem": "Kéo các tỉ số vào chỗ trống theo thứ tự từ bé đến lớn.",
   "sentences": [
-   "___  <  ___  <  ___  <  ___"
+   "Bé nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Lớn nhất: ___"
   ],
   "cards": [
    "⟦f:3|5⟧",

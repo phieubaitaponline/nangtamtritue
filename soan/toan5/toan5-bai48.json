@@ -63,7 +63,10 @@
   "skill": "don-vi-the-tich",
   "stem": "Kéo các số đo thể tích vào chỗ trống theo thứ tự từ lớn đến bé.",
   "sentences": [
-   "___  >  ___  >  ___  >  ___"
+   "Lớn nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Bé nhất: ___"
   ],
   "cards": [
    "605 dm³",

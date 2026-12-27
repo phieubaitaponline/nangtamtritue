@@ -19,7 +19,10 @@
   "skill": "don-vi-do",
   "stem": "Kéo các số đo khối lượng vào chỗ trống theo thứ tự từ nhẹ đến nặng.",
   "sentences": [
-   "___  <  ___  <  ___  <  ___"
+   "Bé nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Lớn nhất: ___"
   ],
   "cards": [
    "0,27 tấn",

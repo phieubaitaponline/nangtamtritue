@@ -49,7 +49,10 @@
   "skill": "don-vi-dien-tich",
   "stem": "Bốn thẻ ghi diện tích bốn hồ nước. Kéo thẻ vào chỗ trống theo thứ tự từ lớn đến bé.",
   "sentences": [
-   "___  >  ___  >  ___  >  ___"
+   "Lớn nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Bé nhất: ___"
   ],
   "cards": [
    "5 km² 3 ha",
