@@ -1,0 +1,126 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những ý nào giải thích đúng vì sao ếch con cho rằng ao nhà là nơi tuyệt nhất với mình?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì các bạn chim sẻ không cho ếch con chơi cùng."
+   },
+   {
+    "id": "B",
+    "text": "Vì về ao, ếch con được ngâm mình trong nước mát, thấy dễ chịu."
+   },
+   {
+    "id": "C",
+    "text": "Vì da ếch cần được ở nơi mát, ẩm; lên đồi nắng da ếch khô rát."
+   },
+   {
+    "id": "D",
+    "text": "Vì trên đồi không có cây cối nào cả."
+   },
+   {
+    "id": "E",
+    "text": "Vì ao nhà đẹp hơn mọi nơi ở của các loài khác."
+   }
+  ],
+  "answer": [
+   "B",
+   "C"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em so sánh cảm giác của ếch con lúc ở trên đồi và lúc về ao.",
+  "feedback_full": "Trên đồi, da ếch khô rát, nhảy không nổi; về ao, ếch ngâm mình trong nước mát. Chim sẻ không hề đuổi ếch, trên đồi vẫn có bụi tre. Ếch nói ao tuyệt nhất “với mình”, không chê nơi ở của loài khác."
+ },
+ {
+  "type": "dropdown",
+  "skill": "danh-tu",
+  "stem": "Chọn danh từ chỉ hiện tượng tự nhiên phù hợp nghĩa của mỗi câu.",
+  "lines": [
+   "Một tia ___ loé sáng rạch ngang bầu trời đen kịt.",
+   " Sáng sớm, ___ giăng trắng xoá, đứng gần cũng không thấy rõ mặt nhau.",
+   " Sau cơn mưa, ___ bảy sắc hiện ra phía chân trời."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "nắng",
+    "chớp",
+    "sương"
+   ],
+   [
+    "cầu vồng",
+    "sấm",
+    "sương mù"
+   ],
+   [
+    "cầu vồng",
+    "bão",
+    "chớp"
+   ]
+  ],
+  "dung": [
+   1,
+   2,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em chú ý các từ gợi tả đi kèm: loé sáng, giăng trắng xoá, bảy sắc.",
+  "feedback_full": "Chớp loé sáng rạch ngang trời; sương mù giăng trắng xoá làm khó nhìn; cầu vồng có bảy sắc, thường hiện sau mưa."
+ },
+ {
+  "type": "mcq",
+  "skill": "danh-tu",
+  "stem": "Trong câu nào dưới đây, từ “mưa” là danh từ?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ngoài kia lại sắp mưa rồi."
+   },
+   {
+    "id": "B",
+    "text": "Cơn mưa làm cây cối xanh tươi hẳn lên."
+   },
+   {
+    "id": "C",
+    "text": "Trời đang mưa rất to."
+   },
+   {
+    "id": "D",
+    "text": "Hôm qua mưa suốt cả ngày."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em xem ở câu nào “mưa” gọi tên một sự vật, có thể đếm được, và ở câu nào “mưa” nói trời đang ra sao.",
+  "feedback_full": "Trong “cơn mưa”, từ “mưa” gọi tên một hiện tượng tự nhiên, đứng sau từ chỉ đơn vị “cơn”. Ở ba câu kia, “mưa” đi với “đang”, “suốt cả ngày”, “sắp” để nói sự việc diễn ra nên không phải danh từ."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-y-kien",
+  "stem": "Bạn Nam viết đoạn văn nêu ý kiến về một câu chuyện còn mắc lỗi. Kéo câu đã sửa đúng vào sau mỗi câu có lỗi. Có một thẻ thừa.",
+  "sentences": [
+   "“Em thích truyện vì truyện hay.” (lí do chung chung) → ___",
+   "“Thỏ con rất tốt, thỏ con rất ngoan, thỏ con rất vui.” (lặp từ) → ___",
+   "“Vì ham chơi. Nên thỏ con về muộn.” (ngắt câu sai) → ___"
+  ],
+  "cards": [
+   "Vì ham chơi nên thỏ con về muộn.",
+   "Em thích truyện vì chú thỏ con biết nhận lỗi và sửa lỗi.",
+   "Thỏ con tốt bụng, ngoan ngoãn và vui tính.",
+   "Thỏ con có bộ lông trắng như bông."
+  ],
+  "thutu": [
+   1,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Đọc lỗi ghi trong ngoặc rồi tìm câu khắc phục đúng lỗi đó mà vẫn giữ ý.",
+  "feedback_full": "Lí do chung chung cần thay bằng chi tiết cụ thể. Lặp “thỏ con rất” thì gộp lại thành một câu. Câu bị ngắt giữa “vì” và “nên” cần nối lại. Câu tả bộ lông không sửa lỗi nào."
+ }
+]

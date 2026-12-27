@@ -1,0 +1,135 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Chi tiết nào cho thấy rõ nhất tính kiên trì của Tùng?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Cây sáo đầu tiên của Tùng do ông nội làm."
+   },
+   {
+    "id": "B",
+    "text": "Tùng sống ở một bản làng dưới chân núi."
+   },
+   {
+    "id": "C",
+    "text": "Tiếng sáo của Tùng vang lên ở nhiều nhà hát lớn."
+   },
+   {
+    "id": "D",
+    "text": "Nhiều hôm tập đến tối mịt, môi rát bỏng nhưng không bỏ cuộc."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Kiên trì nghĩa là cố gắng làm đến cùng dù gặp khó khăn. Em tìm chi tiết có khó khăn.",
+  "feedback_full": "Tập đến tối mịt, môi rát bỏng là khó khăn; “không bỏ cuộc” là kiên trì. Các chi tiết khác nói về nơi ở, cây sáo và kết quả sau này."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "danh-tu",
+  "stem": "Mỗi nhóm có một từ khác nhóm. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "đàn nhị",
+     "nhạc công",
+     "đàn tranh",
+     "trống cơm"
+    ],
+    "reasons": [
+     "Từ này chỉ nơi chốn, các từ còn lại chỉ nhạc cụ.",
+     "Từ này chỉ người, các từ còn lại chỉ nhạc cụ.",
+     "Từ này chỉ nhạc cụ, các từ còn lại chỉ người."
+    ],
+    "odd": 1,
+    "reason": 1
+   },
+   {
+    "cards": [
+     "phòng thu",
+     "sân khấu",
+     "biểu diễn",
+     "nhà hát"
+    ],
+    "reasons": [
+     "Từ này chỉ người, các từ còn lại chỉ nơi chốn.",
+     "Từ này chỉ thời gian, các từ còn lại chỉ nơi chốn.",
+     "Từ này chỉ hoạt động, các từ còn lại chỉ nơi chốn."
+    ],
+    "odd": 2,
+    "reason": 2
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em hỏi mỗi từ trả lời cho câu hỏi “Ai?”, “Cái gì?”, “Ở đâu?” hay “Làm gì?”.",
+  "feedback_full": "Nhóm 1: đàn nhị, trống cơm, đàn tranh là nhạc cụ; “nhạc công” là người chơi nhạc cụ. Nhóm 2: nhà hát, sân khấu, phòng thu là nơi chốn; “biểu diễn” là hoạt động."
+ },
+ {
+  "type": "dropdown",
+  "skill": "danh-tu",
+  "stem": "Chọn từ thích hợp để hoàn thành đoạn văn nói về nghề nghiệp và sản phẩm.",
+  "lines": [
+   "Bác ___ ở làng em có đôi bàn tay rất khéo.",
+   " Chỉ bằng cưa, bào và đục, bác làm ra những ___ chắc chắn.",
+   " Nhiều ___ từ làng bên cũng tìm đến đặt hàng."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "đóng tủ",
+    "cái cưa",
+    "thợ mộc"
+   ],
+   [
+    "khúc nhạc",
+    "chiếc bàn",
+    "bác thợ"
+   ],
+   [
+    "chăm chỉ",
+    "cái ghế",
+    "người mua"
+   ]
+  ],
+  "dung": [
+   2,
+   1,
+   2
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Mỗi câu cần một danh từ: em xem câu nói về người hay về vật được làm ra.",
+  "feedback_full": "“Bác thợ mộc” chỉ người làm nghề; “chiếc bàn” là sản phẩm làm từ cưa, bào, đục; “người mua” là người đến đặt hàng."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-bao-cao",
+  "stem": "Kéo mỗi thông tin vào đúng mục của báo cáo thảo luận nhóm về việc trang trí lớp học. Có một thẻ thừa.",
+  "sentences": [
+   "Người nhận báo cáo: ___",
+   "Mục đích báo cáo: ___",
+   "Kết quả thảo luận: ___",
+   "Người viết báo cáo: ___"
+  ],
+  "cards": [
+   "Nhóm trưởng Trần Minh Tú",
+   "Cô giáo chủ nhiệm lớp 4B",
+   "trình bày kết quả thảo luận về việc trang trí lớp",
+   "Tranh của bạn Tú có màu xanh rất đẹp mắt",
+   "bạn Hoa mang cây xanh, bạn Tú vẽ tranh treo tường"
+  ],
+  "thutu": [
+   1,
+   2,
+   4,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em đọc tên từng mục rồi tìm thông tin trả lời: gửi cho ai, để làm gì, thống nhất điều gì, ai viết.",
+  "feedback_full": "Báo cáo gửi cô giáo chủ nhiệm; mục đích là trình bày kết quả thảo luận; kết quả là phân công cụ thể; cuối báo cáo ghi người viết. Lời khen tranh không phải nội dung của báo cáo."
+ }
+]

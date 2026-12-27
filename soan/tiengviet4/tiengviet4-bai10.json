@@ -1,0 +1,114 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Lời của ông “Cây cũng như người, được chăm sóc chu đáo thì sẽ lớn nhanh” được chứng minh bằng chi tiết nào?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Bạn nhỏ reo to gọi ông ra xem."
+   },
+   {
+    "id": "B",
+    "text": "Mùa hè, bạn nhỏ về quê thăm ông bà."
+   },
+   {
+    "id": "C",
+    "text": "Bạn nhỏ gieo mấy hạt ớt vào chậu."
+   },
+   {
+    "id": "D",
+    "text": "Nhờ được tưới nước, đặt chỗ có nắng, sau một tuần hạt đã nảy mầm."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em tìm chi tiết vừa có việc chăm sóc, vừa có kết quả.",
+  "feedback_full": "Sáng nào cũng tưới nước, đặt chậu ra chỗ có nắng là chăm sóc chu đáo; mầm xanh nhú lên sau một tuần là kết quả. Các chi tiết khác không cho thấy cả hai điều đó."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "dong-tu",
+  "stem": "Đọc câu: “Ta-nhi-a tưới cây, bắt sâu rồi ngồi ngắm khóm hoa.” Mỗi ý đúng hay sai?",
+  "rows": [
+   {
+    "text": "Câu có bốn động từ: tưới, bắt, ngồi, ngắm.",
+    "answer": true
+   },
+   {
+    "text": "“Sâu” trong câu này là động từ.",
+    "answer": false
+   },
+   {
+    "text": "“Cây”, “sâu”, “khóm hoa” là các danh từ.",
+    "answer": true
+   },
+   {
+    "text": "“Ngắm” là danh từ chỉ vật.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi ý.",
+  "hint": "Em gạch chân các từ chỉ việc Ta-nhi-a làm, các từ còn lại chỉ sự vật.",
+  "feedback_full": "Ta-nhi-a làm bốn việc: tưới, bắt, ngồi, ngắm. “Sâu” ở đây là con sâu, chỉ sự vật. “Ngắm” là hoạt động nhìn kĩ nên là động từ."
+ },
+ {
+  "type": "mcq",
+  "skill": "dong-tu",
+  "stem": "Trong câu nào từ “cày” là động từ?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Lưỡi cày sáng loáng dưới nắng."
+   },
+   {
+    "id": "B",
+    "text": "Bác Hai đang cày thửa ruộng sau nhà."
+   },
+   {
+    "id": "C",
+    "text": "Chiếc cày dựng ở góc sân."
+   },
+   {
+    "id": "D",
+    "text": "Cái cày này do ông nội làm."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em xem ở câu nào “cày” chỉ việc làm của người, ở câu nào “cày” chỉ một đồ vật.",
+  "feedback_full": "“Đang cày” chỉ hoạt động của bác Hai nên là động từ. “Chiếc cày”, “lưỡi cày”, “cái cày” chỉ nông cụ nên “cày” là danh từ."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-thuat-lai",
+  "stem": "Kéo mỗi câu vào đúng chỗ trong dàn ý bài văn thuật lại buổi quét dọn nghĩa trang liệt sĩ. Có một câu không dùng được.",
+  "sentences": [
+   "Mở bài: ___",
+   "Hoạt động đầu tiên: ___",
+   "Hoạt động tiếp theo: ___",
+   "Kết bài: ___"
+  ],
+  "cards": [
+   "Vừa đến nơi, chúng em xếp hàng, nghe bác quản trang phân công việc.",
+   "Ra về, em thầm hứa sẽ học thật giỏi để xứng đáng với các chú.",
+   "Em rất thích ăn kem vào mùa hè.",
+   "Nhận việc xong, bạn quét lá, bạn lau bia mộ, bạn cắm hoa.",
+   "Nhân ngày 27 tháng 7, trường em tổ chức dọn dẹp nghĩa trang liệt sĩ."
+  ],
+  "thutu": [
+   4,
+   0,
+   3,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em chú ý các cụm từ “Vừa đến nơi”, “Nhận việc xong”, “Ra về”.",
+  "feedback_full": "Mở bài giới thiệu sự việc; thân bài kể việc theo thứ tự: đến nơi nhận việc rồi làm việc; kết bài nêu suy nghĩ khi ra về. Câu về ăn kem không liên quan."
+ }
+]

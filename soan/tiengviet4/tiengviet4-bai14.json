@@ -1,0 +1,121 @@
+[
+ {
+  "type": "truefalse-grid",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Mỗi suy luận về Minh đúng hay sai?",
+  "tho": true,
+  "rows": [
+   {
+    "text": "Minh thấy biển nhỏ hơn mình tưởng.",
+    "answer": false
+   },
+   {
+    "text": "Minh sợ sóng nên chỉ đứng trên bờ.",
+    "answer": false
+   },
+   {
+    "text": "Chiếc vỏ ốc sẽ giúp Minh nhớ lại chuyến đi.",
+    "answer": true
+   },
+   {
+    "text": "Trước chuyến đi này, Minh chưa từng ra biển.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi ý.",
+  "hint": "Em tìm các chi tiết: “Lần đầu tiên”, lời reo của Minh, việc Minh làm dưới nước và lời Minh nói với bố.",
+  "feedback_full": "“Lần đầu tiên được bố đưa ra biển” cho biết Minh chưa từng ra biển. Minh reo “Biển rộng quá!” và chạy ào xuống nước nên không sợ, không thấy biển nhỏ. Minh giữ vỏ ốc “để nhớ mãi chuyến đi”."
+ },
+ {
+  "type": "mcq",
+  "skill": "dau-hai-cham",
+  "stem": "Câu nào dùng dấu hai chấm đúng để báo hiệu phần liệt kê?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Trên: bàn có nhiều đồ dùng sách, vở, bút, thước."
+   },
+   {
+    "id": "B",
+    "text": "Trên bàn có: nhiều đồ dùng sách, vở, bút, thước."
+   },
+   {
+    "id": "C",
+    "text": "Trên bàn có nhiều đồ dùng: sách, vở, bút, thước."
+   },
+   {
+    "id": "D",
+    "text": "Trên bàn có nhiều đồ dùng sách, vở: bút, thước."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Dấu hai chấm đứng sau phần nói chung và ngay trước sự vật đầu tiên được kể ra.",
+  "feedback_full": "“Nhiều đồ dùng” là phần nói chung; sách, vở, bút, thước là phần liệt kê, nên dấu hai chấm đặt giữa hai phần đó."
+ },
+ {
+  "type": "dropdown",
+  "skill": "tu-ngu",
+  "stem": "Chọn từ có nghĩa giống từ in trong ngoặc và hợp với câu.",
+  "lines": [
+   "Đêm khuya, xóm nhỏ thật ___ (yên tĩnh).",
+   " Trước mắt em là cánh đồng ___ (rất rộng).",
+   " Được điểm mười, Na ___ (vui mừng) chạy về khoe mẹ."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "náo nhiệt",
+    "tĩnh mịch",
+    "rộn ràng"
+   ],
+   [
+    "nhỏ xíu",
+    "chật hẹp",
+    "bao la"
+   ],
+   [
+    "lo âu",
+    "hớn hở",
+    "ủ rũ"
+   ]
+  ],
+  "dung": [
+   1,
+   2,
+   1
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em loại những từ có nghĩa trái ngược với từ trong ngoặc trước.",
+  "feedback_full": "“Tĩnh mịch” nghĩa là rất yên tĩnh; “bao la” nghĩa là rất rộng; “hớn hở” nghĩa là vui mừng lộ ra nét mặt. Các từ khác trái nghĩa hoặc không hợp."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-ke-chuyen",
+  "stem": "Kéo mỗi câu vào đúng phần của bài văn kể lại câu chuyện «Sói và cừu». Có một câu không dùng được.",
+  "sentences": [
+   "Mở bài gián tiếp: ___",
+   "Sự việc đầu tiên: ___",
+   "Sự việc cuối cùng: ___",
+   "Kết bài mở rộng: ___"
+  ],
+  "cards": [
+   "Từ câu chuyện ấy, em luôn tự nhắc mình phải nói thật.",
+   "Ai cũng có lần nói đùa, nhưng nói dối thì thật tai hại, như cậu bé trong câu chuyện em sắp kể.",
+   "Buồn chán, cậu bé chăn cừu kêu cứu có sói để trêu mọi người.",
+   "Khi sói đến thật, cậu kêu cứu nhưng chẳng ai tin nữa.",
+   "Kính gửi: Ban giám hiệu nhà trường."
+  ],
+  "thutu": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Mở bài gián tiếp nói chuyện khác để dẫn vào; hai sự việc xếp theo trước, sau; kết bài mở rộng nêu suy nghĩ của em.",
+  "feedback_full": "Câu nói về việc nói dối dẫn vào truyện là mở bài gián tiếp. Cậu bé nói dối trước, sói đến thật sau. Câu “em luôn tự nhắc mình” là kết bài mở rộng. “Kính gửi” dùng trong đơn, thư, báo cáo."
+ }
+]

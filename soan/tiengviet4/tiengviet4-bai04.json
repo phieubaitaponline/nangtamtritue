@@ -1,0 +1,138 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Chi tiết nào cho thấy rõ nhất chú Bình luôn sẵn lòng giúp đỡ mọi người?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Chú có một chiếc xe đạp cũ."
+   },
+   {
+    "id": "B",
+    "text": "Ngày ngày chú đi khắp xóm."
+   },
+   {
+    "id": "C",
+    "text": "Nhà nào hỏng bóng đèn, chú sửa giúp ngay."
+   },
+   {
+    "id": "D",
+    "text": "Chú làm nghề thợ điện."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em phân biệt chi tiết nói về đồ dùng, nghề nghiệp với chi tiết nói về việc làm tốt.",
+  "feedback_full": "“Nhà nào hỏng bóng đèn, chú sửa giúp ngay” cho thấy chú nhiệt tình, không ngại việc. Các chi tiết còn lại chỉ cho biết nghề nghiệp, đồ dùng, đường đi của chú."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "danh-tu",
+  "stem": "Mỗi nhóm danh từ có một từ không cùng nhóm. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "bệnh viện",
+     "y tá",
+     "bệnh nhân",
+     "bác sĩ"
+    ],
+    "reasons": [
+     "Từ này chỉ nơi chốn, các từ còn lại chỉ người.",
+     "Từ này chỉ người, các từ còn lại chỉ nơi chốn.",
+     "Từ này chỉ thời gian, các từ còn lại chỉ người."
+    ],
+    "odd": 0,
+    "reason": 0
+   },
+   {
+    "cards": [
+     "xi măng",
+     "cái bay",
+     "thợ xây",
+     "viên gạch"
+    ],
+    "reasons": [
+     "Từ này chỉ người, các từ còn lại chỉ vật.",
+     "Từ này chỉ hiện tượng tự nhiên, các từ còn lại chỉ vật.",
+     "Từ này chỉ hoạt động, các từ còn lại chỉ vật."
+    ],
+    "odd": 2,
+    "reason": 0
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Các từ trong nhóm cùng gợi đến một nghề; em xem từ nào chỉ người, từ nào không.",
+  "feedback_full": "Nhóm 1 đều gợi đến nghề y nhưng “bệnh viện” là nơi chốn, còn lại là người. Nhóm 2 đều gợi đến nghề xây dựng nhưng “thợ xây” là người, còn lại là vật (cái bay là dụng cụ của thợ xây)."
+ },
+ {
+  "type": "multi-select",
+  "skill": "danh-tu",
+  "stem": "Đọc câu: “Người bán hàng tươi cười đưa cho bà cụ túi cam, còn em bé vẫy tay chào tạm biệt.” Những từ ngữ nào là danh từ chỉ người?",
+  "options": [
+   {
+    "id": "A",
+    "text": "vẫy tay"
+   },
+   {
+    "id": "B",
+    "text": "bà cụ"
+   },
+   {
+    "id": "C",
+    "text": "người bán hàng"
+   },
+   {
+    "id": "D",
+    "text": "em bé"
+   },
+   {
+    "id": "E",
+    "text": "túi cam"
+   },
+   {
+    "id": "F",
+    "text": "tươi cười"
+   }
+  ],
+  "answer": [
+   "B",
+   "C",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em hỏi “Ai?” cho từng hoạt động trong câu.",
+  "feedback_full": "Người bán hàng, bà cụ, em bé đều chỉ người. “Túi cam” chỉ vật; “tươi cười”, “vẫy tay” chỉ hoạt động, trạng thái."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-y-kien",
+  "stem": "Sắp xếp các câu thành đoạn văn nêu lí do yêu thích một câu chuyện. Có một câu không phù hợp với đoạn văn.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Mỗi lần đọc lại truyện, em lại muốn chạy đến ôm mẹ thật chặt.",
+   "Vú sữa bán ở chợ có giá rất rẻ.",
+   "Em thương người mẹ ngày nào cũng ngồi trước cửa ngóng con.",
+   "Em cũng mừng vì cuối cùng cậu bé đã hiểu ra lỗi của mình.",
+   "«Sự tích cây vú sữa» là câu chuyện làm em xúc động nhất."
+  ],
+  "thutu": [
+   4,
+   2,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Câu mở đầu nêu tên truyện; câu có từ “cũng” phải đứng sau một câu nêu cảm xúc khác; câu kết nói điều truyện để lại trong em.",
+  "feedback_full": "Mở đầu giới thiệu truyện và cảm xúc chung. Lí do 1: thương người mẹ. Lí do 2 có từ “cũng” nên đứng sau. Câu kết nêu điều câu chuyện gợi ra. Câu về giá vú sữa không liên quan."
+ }
+]

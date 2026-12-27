@@ -1,0 +1,130 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những suy luận nào đúng về hai chị em Mai và Hoa?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Hoa khoẻ mạnh nên khuân được những chồng sách nặng."
+   },
+   {
+    "id": "B",
+    "text": "Mai không muốn em mình chơi thể thao nữa."
+   },
+   {
+    "id": "C",
+    "text": "Hoa buồn vì không được giới thiệu sách."
+   },
+   {
+    "id": "D",
+    "text": "Việc mỗi người xin làm ở hội chợ đều hợp với sở thích, sức lực của mình."
+   },
+   {
+    "id": "E",
+    "text": "Mai cho rằng khác nhau không có nghĩa là hơn kém nhau."
+   }
+  ],
+  "answer": [
+   "A",
+   "D",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em nối sở thích của mỗi người với việc họ làm, rồi đọc kĩ câu nói cuối đoạn của Mai.",
+  "feedback_full": "Mai mê sách nên giới thiệu sách; Hoa mê thể thao, khoẻ mạnh nên khuân sách. Mai nói hai chị em “đều có ích”, tức là khác nhau nhưng không ai kém ai. Hoa “cười tít mắt” nên không hề buồn; Mai cũng không chê việc em chạy nhảy."
+ },
+ {
+  "type": "mcq",
+  "skill": "dt-chung-rieng",
+  "stem": "Câu nào viết hoa đúng tất cả các danh từ riêng?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mùa hè, bạn Hồng về thăm Sông Hương ở Thành phố huế."
+   },
+   {
+    "id": "B",
+    "text": "Mùa hè, bạn Hồng về thăm sông Hương ở thành phố Huế."
+   },
+   {
+    "id": "C",
+    "text": "Mùa hè, Bạn Hồng về thăm sông hương ở thành phố Huế."
+   },
+   {
+    "id": "D",
+    "text": "Mùa hè, bạn hồng về thăm sông Hương ở thành phố Huế."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em tìm tên riêng của người, của dòng sông, của thành phố; các từ “bạn”, “sông”, “thành phố” chỉ gọi chung.",
+  "feedback_full": "Danh từ riêng trong câu là Hồng, Hương, Huế nên phải viết hoa. “Bạn”, “sông”, “thành phố” là danh từ chung, không viết hoa khi đứng giữa câu."
+ },
+ {
+  "type": "dropdown",
+  "skill": "dt-chung-rieng",
+  "stem": "Có những từ khi là danh từ chung, khi là danh từ riêng. Chọn cách viết đúng cho mỗi chỗ trống.",
+  "lines": [
+   "Mẹ cắm một bông ___ trắng muốt vào lọ.",
+   " Cô ___ là giáo viên dạy nhạc của trường em.",
+   " Trong vườn, cây ___ đã ra quả chín vàng.",
+   " Bạn ___ ngồi cạnh em rất hay cười."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "huệ",
+    "Huệ"
+   ],
+   [
+    "huệ",
+    "Huệ"
+   ],
+   [
+    "mơ",
+    "Mơ"
+   ],
+   [
+    "mơ",
+    "Mơ"
+   ]
+  ],
+  "dung": [
+   0,
+   1,
+   0,
+   1
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em xem ở mỗi câu, từ đó gọi tên một loài hoa, loài cây hay tên của một người.",
+  "feedback_full": "“Huệ”, “Mơ” là tên người nên là danh từ riêng, phải viết hoa. “Bông huệ”, “cây mơ” gọi tên loài hoa, loài cây nên là danh từ chung, viết thường."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-y-kien",
+  "stem": "Bạn Lan nêu lí do yêu thích câu chuyện «Cây khế». Kéo dẫn chứng phù hợp vào sau mỗi lí do. Có một thẻ thừa.",
+  "sentences": [
+   "Truyện khen ngợi người thật thà, không tham lam: ___",
+   "Truyện nhắc nhở mọi người đừng tham lam: ___",
+   "Truyện có nhân vật kì lạ, hấp dẫn: ___"
+  ],
+  "cards": [
+   "chim thần biết nói tiếng người và trả ơn bằng vàng.",
+   "người em chỉ may túi ba gang và lấy vàng vừa đủ.",
+   "người anh lấy quá nhiều vàng nên rơi xuống biển.",
+   "cây khế có hoa màu tím hồng."
+  ],
+  "thutu": [
+   1,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Mỗi dẫn chứng phải là một chi tiết trong truyện làm rõ cho đúng lí do đứng trước.",
+  "feedback_full": "Người em lấy vàng vừa đủ chứng tỏ không tham. Người anh tham nên rơi xuống biển, là lời nhắc nhở. Chim thần biết nói là nhân vật kì lạ. Màu hoa khế không làm rõ cho lí do nào."
+ }
+]

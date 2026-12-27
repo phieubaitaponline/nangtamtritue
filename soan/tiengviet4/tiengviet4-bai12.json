@@ -1,0 +1,128 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Vì sao bố khen Nam quan sát giỏi nhưng lại nói “chưa hẳn đúng”?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì Nam mới thử vài đồ vật, cần thí nghiệm thêm mới kết luận được."
+   },
+   {
+    "id": "B",
+    "text": "Vì Nam đã nói dối về kết quả thí nghiệm."
+   },
+   {
+    "id": "C",
+    "text": "Vì chiếc đinh sắt thật ra nổi trên mặt nước."
+   },
+   {
+    "id": "D",
+    "text": "Vì bố không muốn Nam làm thí nghiệm nữa."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc tiếp câu cuối: bố rủ Nam làm gì vào ngày mai?",
+  "feedback_full": "Nam quan sát đúng mấy vật mình thử, nhưng kết luận “nhẹ thì nổi, nặng thì chìm” cho mọi vật là vội. Vì vậy bố rủ Nam “làm thêm vài thí nghiệm”. Đinh sắt chìm nghỉm, Nam không nói dối."
+ },
+ {
+  "type": "mcq",
+  "skill": "dau-cau",
+  "stem": "Câu nào dùng dấu câu đúng để đánh dấu lời nói của nhân vật?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nam hỏi: Bố ơi, “vì sao thuyền sắt lại nổi ạ?”"
+   },
+   {
+    "id": "B",
+    "text": "“Nam hỏi:” Bố ơi, vì sao thuyền sắt lại nổi ạ?"
+   },
+   {
+    "id": "C",
+    "text": "Nam hỏi “Bố ơi: vì sao thuyền sắt lại nổi ạ?”"
+   },
+   {
+    "id": "D",
+    "text": "Nam hỏi: “Bố ơi, vì sao thuyền sắt lại nổi ạ?”"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Dấu hai chấm đứng ngay trước lời nói; dấu ngoặc kép bao trọn cả lời nói.",
+  "feedback_full": "Lời nói của Nam là toàn bộ câu “Bố ơi, vì sao thuyền sắt lại nổi ạ?”, nên dấu hai chấm đặt sau “hỏi” và dấu ngoặc kép bao trọn lời nói đó. Các câu khác đặt sai vị trí dấu."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-ngu",
+  "stem": "Mỗi nhóm có một từ mà tiếng in đầu mang nghĩa khác. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "gia vị",
+     "gia tài",
+     "gia đình",
+     "gia súc"
+    ],
+    "reasons": [
+     "Từ này chỉ người, các từ còn lại chỉ con vật.",
+     "Tiếng “gia” trong từ này nghĩa là nhà, trong các từ còn lại nghĩa là thêm vào.",
+     "Tiếng “gia” trong từ này nghĩa là thêm vào, trong các từ còn lại nghĩa là nhà."
+    ],
+    "odd": 0,
+    "reason": 2
+   },
+   {
+    "cards": [
+     "tài nghệ",
+     "tài năng",
+     "tài giỏi",
+     "tài sản"
+    ],
+    "reasons": [
+     "Từ này chỉ hoạt động, các từ còn lại chỉ thời gian.",
+     "Tiếng “tài” trong từ này nghĩa là của cải, trong các từ còn lại nghĩa là giỏi, có khả năng.",
+     "Tiếng “tài” trong từ này nghĩa là giỏi, trong các từ còn lại nghĩa là của cải."
+    ],
+    "odd": 3,
+    "reason": 1
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em thử giải nghĩa từng từ: vật nuôi trong nhà, của cải trong nhà, thứ cho thêm vào món ăn…",
+  "feedback_full": "Gia đình, gia súc (vật nuôi trong nhà), gia tài (của cải của nhà) có “gia” là nhà; “gia vị” là thứ cho thêm vào món ăn. Tài năng, tài giỏi, tài nghệ có “tài” là giỏi; “tài sản” là của cải."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-ke-chuyen",
+  "stem": "Sắp xếp các câu thành phần thân bài kể lại câu chuyện «Con quạ thông minh». Có một câu không thuộc phần này.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Câu chuyện dạy em phải biết suy nghĩ khi gặp khó khăn.",
+   "Nhìn thấy mấy viên sỏi gần đó, quạ nảy ra một ý hay.",
+   "Quạ gắp từng viên sỏi thả vào bình, nước dâng lên và quạ được uống thoả thích.",
+   "Ngày hè nóng nực, một con quạ khát khô cả cổ, bay mãi mới tìm thấy một chiếc bình có nước.",
+   "Nhưng nước trong bình quá ít, mỏ quạ không sao với tới."
+  ],
+  "thutu": [
+   3,
+   4,
+   1,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm: hoàn cảnh, khó khăn, ý nghĩ của quạ, việc làm và kết quả. Câu nêu bài học thuộc phần khác của bài.",
+  "feedback_full": "Trình tự: quạ khát, tìm thấy bình; nước ít không uống được; thấy sỏi, nghĩ ra cách; thả sỏi và uống được nước. Câu nêu bài học thuộc phần kết bài nên không xếp vào thân bài."
+ }
+]

@@ -1,0 +1,140 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Bạn nhỏ đã quan sát cánh đồng quê bằng những cách nào?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Đọc: tìm ý trong một quyển sách tả cảnh."
+   },
+   {
+    "id": "B",
+    "text": "Hỏi: nhờ người chăn trâu kể chuyện."
+   },
+   {
+    "id": "C",
+    "text": "Nhìn: đàn trâu gặm cỏ, con diều trên bầu trời xanh thẳm."
+   },
+   {
+    "id": "D",
+    "text": "Nghe: tiếng chim chiền chiện hót ríu ran."
+   },
+   {
+    "id": "E",
+    "text": "Nếm: vị ngọt của cỏ non."
+   }
+  ],
+  "answer": [
+   "C",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Mỗi chi tiết trong đoạn được cảm nhận bằng mắt, bằng tai hay bằng cách khác?",
+  "feedback_full": "Đàn trâu, con diều được nhìn thấy; tiếng hót ríu ran được nghe thấy. Đoạn văn không kể bạn nhỏ nếm cỏ, hỏi người chăn trâu hay đọc sách."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "dong-tu",
+  "stem": "Mỗi nhóm có một động từ khác loại. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "bơi",
+     "gặm",
+     "phi",
+     "bay"
+    ],
+    "reasons": [
+     "Từ này chỉ hoạt động ăn, các từ còn lại chỉ hoạt động di chuyển.",
+     "Từ này chỉ tiếng kêu, các từ còn lại chỉ hoạt động di chuyển.",
+     "Từ này chỉ hoạt động di chuyển, các từ còn lại chỉ hoạt động ăn."
+    ],
+    "odd": 1,
+    "reason": 0
+   },
+   {
+    "cards": [
+     "bò",
+     "sủa",
+     "gầm",
+     "hí"
+    ],
+    "reasons": [
+     "Từ này chỉ hoạt động ăn, các từ còn lại chỉ tiếng kêu.",
+     "Từ này chỉ tiếng kêu, các từ còn lại chỉ hoạt động di chuyển.",
+     "Từ này chỉ hoạt động di chuyển, các từ còn lại chỉ tiếng kêu."
+    ],
+    "odd": 0,
+    "reason": 2
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em nghĩ đến con vật thường có hoạt động đó: trâu gặm…, chó sủa…, ngựa phi…",
+  "feedback_full": "Nhóm 1: bay, bơi, phi là di chuyển; “gặm” là ăn. Nhóm 2: chó sủa, hổ gầm, ngựa hí là tiếng kêu; “bò” là di chuyển."
+ },
+ {
+  "type": "dropdown",
+  "skill": "dong-tu",
+  "stem": "Chọn động từ chỉ tiếng kêu phù hợp với mỗi con vật.",
+  "lines": [
+   "Thấy khách lạ, chú chó ___ inh ỏi.",
+   " Trong rừng sâu, hổ ___ vang cả núi đồi.",
+   " Trên cành cao, chim hoạ mi ___ véo von."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "hót",
+    "gáy",
+    "sủa"
+   ],
+   [
+    "gáy",
+    "gầm",
+    "kêu chiếp chiếp"
+   ],
+   [
+    "rống",
+    "sủa",
+    "hót"
+   ]
+  ],
+  "dung": [
+   2,
+   1,
+   2
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Mỗi con vật có từ riêng để chỉ tiếng kêu của nó.",
+  "feedback_full": "Chó sủa, hổ gầm, chim hoạ mi hót. Gà trống gáy, gà con kêu chiếp chiếp, voi hoặc bò rống."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-thuat-lai",
+  "stem": "Sắp xếp các câu thành đoạn văn thuật lại buổi thả diều. Có một câu không thuộc đoạn văn.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Lần này, con diều chao nhẹ rồi vút lên cao, em sung sướng nhảy cẫng lên.",
+   "Anh bèn chỉnh lại dây rồi bảo em chạy ngược chiều gió.",
+   "Anh trai em học lớp 9.",
+   "Chiều qua, em cùng anh trai ra đồng thả diều.",
+   "Ban đầu, em chạy mãi mà con diều cứ chúi xuống đất."
+  ],
+  "thutu": [
+   3,
+   4,
+   1,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Có một khó khăn xuất hiện trước, sau đó mới có cách giải quyết và kết quả.",
+  "feedback_full": "Mở đầu giới thiệu sự việc; ban đầu diều không bay; anh chỉnh dây; “Lần này” diều bay lên. Câu nói anh học lớp 9 không thuật lại buổi thả diều."
+ }
+]

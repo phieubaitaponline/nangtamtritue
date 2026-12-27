@@ -1,0 +1,129 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Câu nói của bác Ba: “Việc nào cũng đáng quý, miễn là các con làm hết lòng” khuyên các con điều gì?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Điều quan trọng là tận tâm với công việc, dù đó là việc gì."
+   },
+   {
+    "id": "B",
+    "text": "Cả ba anh em nên chọn cùng một nghề."
+   },
+   {
+    "id": "C",
+    "text": "Chỉ nên làm những việc nhẹ nhàng."
+   },
+   {
+    "id": "D",
+    "text": "Phải làm việc ở xa nhà mới đáng quý."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "“Hết lòng” nghĩa là gì? “Việc nào cũng” cho biết bác có phân biệt nghề này với nghề khác không?",
+  "feedback_full": "“Việc nào cũng đáng quý” nghĩa là không nghề nào hơn nghề nào; “miễn là làm hết lòng” nghĩa là cần tận tâm. Bác không bắt các con làm cùng nghề, không chọn việc nhẹ hay việc xa."
+ },
+ {
+  "type": "dropdown",
+  "skill": "thanh-ngu",
+  "stem": "Chọn thành ngữ phù hợp với tình huống.",
+  "lines": [
+   "Chị Hà vừa kể chuyện vừa thoăn thoắt nhặt rau, đúng là ___.",
+   " Anh thanh niên ấy ___, vác bao thóc nặng mà bước đi nhẹ nhàng.",
+   " Hai chị em đều xinh nhưng ___, chị dịu dàng, em tinh nghịch."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "chậm như rùa",
+    "sức dài vai rộng",
+    "miệng nói tay làm"
+   ],
+   [
+    "mỗi người một vẻ",
+    "sức dài vai rộng",
+    "miệng nói tay làm"
+   ],
+   [
+    "mỗi người một vẻ",
+    "chậm như rùa",
+    "dám nghĩ dám làm"
+   ]
+  ],
+  "dung": [
+   2,
+   1,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em tìm chi tiết trong câu gợi ý nghĩa: vừa kể vừa làm, vác nặng, hai người khác nhau.",
+  "feedback_full": "“Miệng nói tay làm”: vừa nói vừa làm nhanh nhẹn. “Sức dài vai rộng”: có sức khoẻ, gánh vác việc nặng. “Mỗi người một vẻ”: mỗi người có nét riêng."
+ },
+ {
+  "type": "multi-select",
+  "skill": "thanh-ngu",
+  "stem": "Những câu nào dùng thành ngữ “dám nghĩ dám làm” đúng nghĩa?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nhờ dám nghĩ dám làm, nhóm bạn đã chế tạo được chiếc máy tưới cây tự động."
+   },
+   {
+    "id": "B",
+    "text": "Vì dám nghĩ dám làm nên Tí chẳng bao giờ thử điều gì mới."
+   },
+   {
+    "id": "C",
+    "text": "Bé Na dám nghĩ dám làm nên ngủ rất say."
+   },
+   {
+    "id": "D",
+    "text": "Cô Lan dám nghĩ dám làm, biến bãi đất hoang thành vườn cây ăn quả."
+   },
+   {
+    "id": "E",
+    "text": "Trời mưa to nên con đường trở nên dám nghĩ dám làm."
+   }
+  ],
+  "answer": [
+   "A",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Thành ngữ này khen người mạnh dạn, có sáng kiến và làm thật. Em xem việc trong câu có như vậy không.",
+  "feedback_full": "Biến đất hoang thành vườn, chế tạo máy tưới đều là việc mới, cần mạnh dạn thực hiện. Ngủ say, con đường mưa không hợp nghĩa; “chẳng bao giờ thử điều gì mới” thì trái nghĩa với thành ngữ."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-bao-cao",
+  "stem": "Nhóm em thảo luận về việc giúp đỡ một bạn bị ốm. Kéo mỗi ý thống nhất vào đúng dòng của báo cáo. Có một thẻ thừa.",
+  "sentences": [
+   "Việc cần làm: ___",
+   "Người thực hiện: ___",
+   "Thời gian: ___",
+   "Địa điểm: ___"
+  ],
+  "cards": [
+   "bạn Dũng thích ăn cam nhất",
+   "chép bài và giảng lại bài cho bạn Dũng",
+   "bạn Hà và bạn Long",
+   "vào 5 giờ chiều các ngày trong tuần",
+   "tại nhà bạn Dũng"
+  ],
+  "thutu": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Bốn dòng lần lượt trả lời các câu hỏi: làm gì, ai làm, khi nào, ở đâu.",
+  "feedback_full": "Làm gì: chép bài, giảng bài. Ai làm: Hà và Long. Khi nào: 5 giờ chiều. Ở đâu: tại nhà Dũng. Sở thích ăn cam không phải kết quả thảo luận."
+ }
+]

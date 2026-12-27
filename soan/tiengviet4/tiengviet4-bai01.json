@@ -1,0 +1,129 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những nhận xét nào có thể rút ra từ đoạn văn?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Cô giáo mong các bạn cố gắng giống hệt nhau."
+   },
+   {
+    "id": "B",
+    "text": "Tiết mục thành công là nhờ một mình giọng hát của Lan."
+   },
+   {
+    "id": "C",
+    "text": "Có bạn không lên hát, không đệm đàn nhưng vẫn góp phần làm nên thành công của tiết mục."
+   },
+   {
+    "id": "D",
+    "text": "Việc của mỗi bạn được phân công dựa vào điểm mạnh của bạn ấy."
+   },
+   {
+    "id": "E",
+    "text": "Hùng nói năng nhỏ nhẹ nên không giúp được gì cho tiết mục."
+   }
+  ],
+  "answer": [
+   "C",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em xem mỗi bạn nhận việc gì và việc đó có hợp với bạn ấy không, rồi đọc lại lời cô giáo.",
+  "feedback_full": "Lan hát hay thì hát, Minh khéo tay thì trang trí, Hà nhanh nhẹn thì nhắc giờ tập: ai cũng được giao việc hợp với mình. Minh, Hà không biểu diễn nhưng việc của hai bạn rất cần thiết. Hùng đệm đàn rất giỏi. Cô giáo khen “mỗi em một vẻ”, tức là không cần giống nhau."
+ },
+ {
+  "type": "mcq",
+  "skill": "danh-tu",
+  "stem": "Dòng nào dưới đây chỉ gồm các danh từ?",
+  "options": [
+   {
+    "id": "A",
+    "text": "học sinh, cơn mưa, buổi trưa, thước kẻ"
+   },
+   {
+    "id": "B",
+    "text": "cái bàn, rực rỡ, tia nắng, bác sĩ"
+   },
+   {
+    "id": "C",
+    "text": "cô giáo, ngọn gió, trồng cây, mùa đông"
+   },
+   {
+    "id": "D",
+    "text": "năm học, quyển vở, sấm, chăm chỉ"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Ở mỗi dòng, em thử tìm xem có từ nào chỉ hoạt động hoặc đặc điểm không.",
+  "feedback_full": "“Học sinh” chỉ người, “cơn mưa” chỉ hiện tượng tự nhiên, “buổi trưa” chỉ thời gian, “thước kẻ” chỉ vật. Ba dòng kia có từ không phải danh từ: “trồng cây” (hoạt động), “rực rỡ” và “chăm chỉ” (đặc điểm)."
+ },
+ {
+  "type": "dropdown",
+  "skill": "danh-tu",
+  "stem": "Chọn danh từ đúng với loại ghi trong ngoặc để hoàn thành đoạn văn.",
+  "lines": [
+   "___ (thời gian), sân trường vắng lặng.",
+   " Bỗng ___ (hiện tượng tự nhiên) ào đến.",
+   " Dưới hiên, ___ (người) vội cất mấy chậu hoa vào trong."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "Cổng trường",
+    "Bác bảo vệ",
+    "Chiều tối"
+   ],
+   [
+    "học trò",
+    "mưa rào",
+    "xe máy"
+   ],
+   [
+    "bác bảo vệ",
+    "ghế đá",
+    "gió lớn"
+   ]
+  ],
+  "dung": [
+   2,
+   1,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em đọc loại danh từ ghi trong ngoặc trước, rồi thử đặt từ vào câu.",
+  "feedback_full": "“Chiều tối” chỉ thời gian; “mưa rào” chỉ hiện tượng tự nhiên; “bác bảo vệ” chỉ người. Các từ còn lại là danh từ nhưng không đúng loại hoặc không hợp nghĩa của câu."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Sắp xếp các câu thành đoạn văn có câu chủ đề đứng đầu. Có một câu không thuộc đoạn văn.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Hôm qua, trời mưa rất to.",
+   "Mỗi bạn trong tổ em có một sở trường riêng.",
+   "Còn em thì thích vẽ và hay trang trí báo tường cho cả tổ.",
+   "Trước hết phải kể đến Nga, cây toán của tổ.",
+   "Kế đến là Phong, bạn đá bóng giỏi nhất lớp."
+  ],
+  "thutu": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Câu chủ đề nêu ý chung cho cả đoạn. Sau đó em dựa vào các từ nối để xếp thứ tự.",
+  "feedback_full": "Câu “Mỗi bạn trong tổ em có một sở trường riêng.” nêu ý chính nên đứng đầu. Các câu sau lần lượt kể từng bạn: “Trước hết”, “Kế đến”, “Còn em”. Câu về trời mưa không liên quan đến ý chính."
+ }
+]

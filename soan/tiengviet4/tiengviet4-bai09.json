@@ -1,0 +1,129 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những suy luận nào đúng về chuyến trải nghiệm?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Các hoạt động được kể theo trình tự thời gian."
+   },
+   {
+    "id": "B",
+    "text": "Bạn nhỏ được trực tiếp làm việc nên hiểu công sức của người nông dân."
+   },
+   {
+    "id": "C",
+    "text": "Bạn nhỏ thấy trồng rau là việc nhàn nhã."
+   },
+   {
+    "id": "D",
+    "text": "Các bạn chỉ đứng xem, không làm việc gì."
+   },
+   {
+    "id": "E",
+    "text": "Lớp em ăn trưa rồi mới đi hái cà chua."
+   }
+  ],
+  "answer": [
+   "A",
+   "B"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em tìm các từ chỉ thứ tự trong đoạn và các việc bạn nhỏ tự tay làm.",
+  "feedback_full": "Các bạn tưới nước, nhổ cỏ, hái cà chua rồi mới ăn trưa. Đoạn văn dùng “Đầu tiên, Tiếp theo, Sau đó, Cuối cùng” để kể theo thời gian. Câu cuối cho thấy bạn nhỏ hiểu người nông dân vất vả."
+ },
+ {
+  "type": "mcq",
+  "skill": "dong-tu",
+  "stem": "Dòng nào dưới đây chỉ gồm các động từ?",
+  "options": [
+   {
+    "id": "A",
+    "text": "đọc, bạn bè, chạy, ngủ"
+   },
+   {
+    "id": "B",
+    "text": "vẽ, bức tranh, tô, cắt"
+   },
+   {
+    "id": "C",
+    "text": "đọc, suy nghĩ, chạy, ngủ"
+   },
+   {
+    "id": "D",
+    "text": "cười, nhổ, cao lớn, ăn"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Mỗi dòng nhiễu có một từ chỉ sự vật hoặc đặc điểm. Em thử ghép từng từ với “đang”.",
+  "feedback_full": "Đọc, chạy chỉ hoạt động; suy nghĩ, ngủ chỉ hoạt động trong đầu, trạng thái: đều là động từ. “Bạn bè”, “bức tranh” là danh từ; “cao lớn” chỉ đặc điểm."
+ },
+ {
+  "type": "dropdown",
+  "skill": "dong-tu",
+  "stem": "Chọn động từ phù hợp nhất với sự vật trong mỗi câu.",
+  "lines": [
+   "Gà mẹ ___ cánh che chở đàn con.",
+   " Chú gà con ___ vỏ trứng để chui ra.",
+   " Trên cao, diều hâu ___ tìm mồi."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "lăn",
+    "chớp",
+    "xoè"
+   ],
+   [
+    "mổ vỡ",
+    "khâu",
+    "rót"
+   ],
+   [
+    "bơi",
+    "lượn",
+    "bò"
+   ]
+  ],
+  "dung": [
+   2,
+   0,
+   1
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em hình dung động tác thật của mỗi con vật.",
+  "feedback_full": "Gà mẹ xoè cánh để che cho con; gà con mổ vỡ vỏ trứng; diều hâu lượn trên trời. Các động từ còn lại không hợp với con vật trong câu."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-thuat-lai",
+  "stem": "Sắp xếp các câu thuật lại buổi làm bánh ở lớp theo đúng trình tự. Có một câu không thuộc đoạn văn.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Trước hết, cô giáo hướng dẫn chúng em nhào bột.",
+   "Chiều thứ Sáu, lớp em được học làm bánh trôi.",
+   "Khi những chiếc bánh nổi lên trong nồi nước sôi, cả lớp reo hò vì mẻ bánh đầu tiên đã chín.",
+   "Bánh mì được làm từ bột mì.",
+   "Bột dẻo rồi, chúng em nặn thành từng viên tròn, bọc đường ở giữa."
+  ],
+  "thutu": [
+   1,
+   0,
+   4,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em nghĩ xem khi làm bánh thì nhào bột, nặn bánh, luộc bánh, việc nào trước, việc nào sau.",
+  "feedback_full": "Câu mở đầu giới thiệu thời gian, sự việc. Sau đó nhào bột, nặn bánh, luộc bánh đến khi chín. Câu về bánh mì không thuộc buổi làm bánh trôi."
+ }
+]

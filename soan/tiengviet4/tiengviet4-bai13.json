@@ -1,0 +1,143 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những chi tiết nào thể hiện tình cảm của Lan dành cho bà qua việc làm?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Tối đến, bố mẹ đi làm về."
+   },
+   {
+    "id": "B",
+    "text": "Bà nội bị mệt, phải nằm nghỉ."
+   },
+   {
+    "id": "C",
+    "text": "Lan kể bà nghe chuyện ở lớp."
+   },
+   {
+    "id": "D",
+    "text": "Lan ngồi quạt cho bà."
+   },
+   {
+    "id": "E",
+    "text": "Lan nhẹ nhàng rót cốc nước ấm mang đến bên giường."
+   }
+  ],
+  "answer": [
+   "C",
+   "D",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em chọn những chi tiết nói Lan làm gì cho bà, bỏ qua chi tiết chỉ kể về người khác.",
+  "feedback_full": "Rót nước, quạt, kể chuyện là những việc Lan làm để chăm sóc và làm bà vui. Bà bị mệt và bố mẹ đi làm về là sự việc khác, không phải việc làm của Lan."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "dong-tu",
+  "stem": "Mỗi nhóm có một động từ khác loại. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "lo lắng",
+     "ghét",
+     "kính trọng",
+     "bế"
+    ],
+    "reasons": [
+     "Từ này chỉ tình cảm, cảm xúc, các từ còn lại chỉ hoạt động.",
+     "Từ này chỉ hoạt động, các từ còn lại chỉ tình cảm, cảm xúc.",
+     "Từ này chỉ trạng thái cơ thể, các từ còn lại chỉ hoạt động."
+    ],
+    "odd": 3,
+    "reason": 1
+   },
+   {
+    "cards": [
+     "ốm",
+     "sốt",
+     "giận",
+     "ngất"
+    ],
+    "reasons": [
+     "Từ này chỉ hoạt động di chuyển, các từ còn lại chỉ cảm xúc.",
+     "Từ này chỉ trạng thái của cơ thể, các từ còn lại chỉ cảm xúc.",
+     "Từ này chỉ cảm xúc, các từ còn lại chỉ trạng thái của cơ thể."
+    ],
+    "odd": 2,
+    "reason": 2
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em hỏi: từ này nói về việc tay chân làm, điều trong lòng hay tình trạng sức khoẻ?",
+  "feedback_full": "Nhóm 1: lo lắng, kính trọng, ghét là tình cảm, cảm xúc; “bế” là hoạt động của tay. Nhóm 2: sốt, ốm, ngất nói về cơ thể; “giận” là cảm xúc."
+ },
+ {
+  "type": "dropdown",
+  "skill": "dong-tu",
+  "stem": "Chọn động từ chỉ cảm xúc phù hợp với mỗi tình huống.",
+  "lines": [
+   "Vô ý làm vỡ lọ hoa của mẹ, Nam ___ mãi.",
+   " Nhìn lá cờ Việt Nam bay trên đỉnh cột cờ, em rất ___.",
+   " Đi học xa nhà, chị ___ từng bữa cơm của mẹ."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "ghen tị",
+    "tự hào",
+    "ân hận"
+   ],
+   [
+    "ân hận",
+    "tự hào",
+    "sợ hãi"
+   ],
+   [
+    "giận",
+    "ghét",
+    "nhớ"
+   ]
+  ],
+  "dung": [
+   2,
+   1,
+   2
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em đặt mình vào từng tình huống và nghĩ xem mình sẽ cảm thấy thế nào.",
+  "feedback_full": "Làm vỡ lọ hoa thì ân hận; nhìn cờ Tổ quốc thì tự hào; xa nhà thì nhớ bữa cơm của mẹ. Các từ khác không hợp với tình huống."
+ },
+ {
+  "type": "mcq",
+  "skill": "viet-mo-ket",
+  "stem": "Đâu là kết bài mở rộng cho bài văn kể lại câu chuyện «Rùa và Thỏ»?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Rùa chạm đích trước, còn thỏ thở hồng hộc chạy phía sau."
+   },
+   {
+    "id": "B",
+    "text": "Mỗi khi muốn bỏ cuộc, em lại nhớ đến chú rùa bền bỉ và tự nhủ: cứ cố gắng, rồi mình cũng sẽ tới đích."
+   },
+   {
+    "id": "C",
+    "text": "Câu chuyện «Rùa và Thỏ» đến đây là hết."
+   },
+   {
+    "id": "D",
+    "text": "Hôm nay, em xin kể cho các bạn nghe câu chuyện «Rùa và Thỏ»."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Kết bài mở rộng không chỉ báo hết truyện mà còn nêu liên tưởng, suy nghĩ của người kể.",
+  "feedback_full": "Đoạn nói đến việc em tự nhủ mình cố gắng là suy nghĩ, liên tưởng từ câu chuyện nên là kết bài mở rộng. “Đến đây là hết” chỉ báo kết thúc; “xin kể” là mở bài; rùa chạm đích là sự việc ở thân bài."
+ }
+]

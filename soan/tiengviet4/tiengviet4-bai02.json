@@ -1,0 +1,125 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Vì sao có thể nói sóc nâu cũng có “một tài riêng” như lời bác voi già?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì sóc đã dạy thỏ trắng nhún nhảy theo điệu nhạc."
+   },
+   {
+    "id": "B",
+    "text": "Vì sóc gõ trống thay cho gấu đen."
+   },
+   {
+    "id": "C",
+    "text": "Vì sóc hát hay không kém chim sơn ca."
+   },
+   {
+    "id": "D",
+    "text": "Vì sóc khéo léo trang trí sân khấu, làm hội diễn thêm đẹp."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em tìm câu kể việc sóc nâu làm trong lúc các bạn khác biểu diễn.",
+  "feedback_full": "Sóc nâu không biết hát, không biết múa nhưng lặng lẽ treo đèn lồng, kết hoa quanh sân khấu. Đó là tài khéo léo của sóc, cũng góp phần làm khu rừng thêm vui."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "danh-tu",
+  "stem": "Xét các danh từ trong câu: “Buổi sáng, nắng vàng trải trên mái nhà, bác nông dân dắt trâu ra đồng.” Mỗi ý đúng hay sai?",
+  "rows": [
+   {
+    "text": "“Bác nông dân” chỉ người.",
+    "answer": true
+   },
+   {
+    "text": "“Nắng” là danh từ chỉ hiện tượng tự nhiên.",
+    "answer": true
+   },
+   {
+    "text": "“Buổi sáng” là danh từ chỉ thời gian.",
+    "answer": true
+   },
+   {
+    "text": "“Dắt” là danh từ chỉ vật.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi ý.",
+  "hint": "Với mỗi từ, em tự hỏi: từ này gọi tên sự vật hay chỉ hoạt động?",
+  "feedback_full": "“Buổi sáng” chỉ thời gian, “nắng” chỉ hiện tượng tự nhiên, “bác nông dân” chỉ người. “Dắt” chỉ hoạt động của bác nông dân nên không phải danh từ."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "danh-tu",
+  "stem": "Mỗi nhóm có một danh từ khác loại. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "nhạc sĩ",
+     "ca sĩ",
+     "diễn viên",
+     "sương mù"
+    ],
+    "reasons": [
+     "Từ này chỉ thời gian, các từ còn lại chỉ người.",
+     "Từ này chỉ người, các từ còn lại chỉ vật.",
+     "Từ này chỉ hiện tượng tự nhiên, các từ còn lại chỉ người."
+    ],
+    "odd": 3,
+    "reason": 2
+   },
+   {
+    "cards": [
+     "sân khấu",
+     "cái micro",
+     "hoàng hôn",
+     "cây sáo"
+    ],
+    "reasons": [
+     "Từ này chỉ người, các từ còn lại chỉ vật.",
+     "Từ này chỉ thời gian, các từ còn lại chỉ vật.",
+     "Từ này chỉ hoạt động, các từ còn lại chỉ vật."
+    ],
+    "odd": 2,
+    "reason": 1
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em xếp từng từ vào một trong bốn loại: người, vật, hiện tượng tự nhiên, thời gian.",
+  "feedback_full": "Nhóm 1: nhạc sĩ, ca sĩ, diễn viên chỉ người; “sương mù” là hiện tượng tự nhiên. Nhóm 2: cây sáo, sân khấu, cái micro chỉ vật; “hoàng hôn” chỉ thời gian (lúc mặt trời lặn)."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-y-kien",
+  "stem": "Sắp xếp các câu thành đoạn văn nêu ý kiến về một câu chuyện. Có một câu không phù hợp với đoạn văn.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Vì những lẽ đó, em đã kể lại câu chuyện này cho em trai nghe.",
+   "Lí do thứ hai là nhân vật rùa chậm chạp nhưng kiên trì, khiến em khâm phục.",
+   "Lí do thứ nhất là câu chuyện có những tình tiết bất ngờ, hài hước.",
+   "Em rất thích câu chuyện «Rùa và Thỏ».",
+   "Thỏ là loài vật thích ăn cà rốt."
+  ],
+  "thutu": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Đoạn văn mở đầu bằng ý kiến chung, tiếp theo là các lí do theo thứ tự.",
+  "feedback_full": "Mở đầu: nêu ý kiến thích câu chuyện. Tiếp theo: lí do thứ nhất, lí do thứ hai. Kết: “Vì những lẽ đó…”. Câu nói thỏ thích ăn cà rốt không nêu ý kiến về câu chuyện."
+ }
+]

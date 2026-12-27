@@ -1,0 +1,109 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Hình ảnh “bộ quần áo ướt sũng nhưng đôi mắt Mỉ vẫn sáng lấp lánh” cho thấy điều gì?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Dù vất vả, Mỉ vẫn vui và ham học."
+   },
+   {
+    "id": "B",
+    "text": "Mỉ khóc nên mắt long lanh nước."
+   },
+   {
+    "id": "C",
+    "text": "Mỉ thích nghịch nước suối."
+   },
+   {
+    "id": "D",
+    "text": "Mỉ buồn vì quần áo bị ướt."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Từ “nhưng” nối hai điều trái ngược: một điều vất vả và một điều đẹp đẽ. Em nghĩ xem đôi mắt sáng nói lên điều gì.",
+  "feedback_full": "Quần áo ướt sũng là khó khăn; đôi mắt sáng lấp lánh là niềm vui được đến lớp. Từ “nhưng” cho thấy khó khăn không làm Mỉ nản lòng. Đoạn văn không nói Mỉ nghịch nước hay khóc."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-dien",
+  "stem": "Sắp xếp các từ theo đúng thứ tự xuất hiện trong từ điển. Có một thẻ thừa không phải là từ.",
+  "sentences": [
+   "Từ thứ nhất: ___",
+   "Từ thứ hai: ___",
+   "Từ thứ ba: ___",
+   "Từ thứ tư: ___"
+  ],
+  "cards": [
+   "xvk",
+   "thung lũng",
+   "dòng suối",
+   "đỉnh núi",
+   "rừng cây"
+  ],
+  "thutu": [
+   2,
+   3,
+   4,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em nhớ thứ tự bảng chữ cái: … c, d, đ, e, ê, g, … r, s, t, …",
+  "feedback_full": "Xét chữ cái đầu: d đứng trước đ, rồi đến r, rồi đến t. Vậy thứ tự là: dòng suối, đỉnh núi, rừng cây, thung lũng. “xvk” không phải là từ."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "tu-dien",
+  "stem": "Muốn tra nghĩa của từ “lấp lánh” trong từ điển, mỗi cách làm sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Tìm từ này ở mục chữ A vì trong từ có vần “âp”.",
+    "answer": false
+   },
+   {
+    "text": "Trước hết, tìm mục chữ L.",
+    "answer": true
+   },
+   {
+    "text": "Từ “lấp lánh” đứng trước từ “bao la” trong từ điển.",
+    "answer": false
+   },
+   {
+    "text": "Đọc cả ví dụ để hiểu cách dùng từ.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi ý.",
+  "hint": "Từ điển xếp các từ theo thứ tự bảng chữ cái, tính từ chữ cái đầu tiên của từ.",
+  "feedback_full": "“Lấp lánh” bắt đầu bằng chữ L nên tìm ở mục L. Ví dụ giúp hiểu cách dùng. B đứng trước L trong bảng chữ cái nên “bao la” đứng trước “lấp lánh”."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-ke-chuyen",
+  "stem": "Bạn Bin đọc soát bài văn kể lại một câu chuyện. Kéo câu đã sửa vào sau mỗi câu có lỗi. Có một thẻ thừa.",
+  "sentences": [
+   "“Rồi cậu bé đi rồi cậu bé gặp cụ già rồi cậu bé chào.” (lặp từ) → ___",
+   "“Cụ già cho cậu chiếc nón, cậu cảm ơn cụ sau khi gặp hổ.” (sai trình tự) → ___",
+   "“Con hổ rất to, cậu bé thấy vui sợ.” (dùng từ sai) → ___"
+  ],
+  "cards": [
+   "Được cụ già cho chiếc nón, cậu cảm ơn cụ rồi mới đi tiếp và gặp hổ.",
+   "Đi được một đoạn, cậu bé gặp một cụ già và lễ phép chào.",
+   "Cụ già có mái tóc bạc trắng.",
+   "Thấy con hổ to lớn, cậu bé hoảng sợ."
+  ],
+  "thutu": [
+   1,
+   0,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em đọc lỗi ghi trong ngoặc, rồi tìm câu giữ nguyên ý mà không còn lỗi đó.",
+  "feedback_full": "Câu 1 bỏ từ “rồi” lặp lại. Câu 2 xếp lại: được cho nón, cảm ơn, rồi mới gặp hổ. Câu 3 thay “vui sợ” bằng “hoảng sợ”. Câu tả mái tóc không sửa lỗi nào."
+ }
+]
