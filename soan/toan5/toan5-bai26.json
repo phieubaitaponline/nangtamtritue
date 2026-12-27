@@ -1,0 +1,77 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "hinh-thang",
+  "prompt": "Một thửa ruộng hình thang có tổng hai đáy là 90 m, chiều cao bằng ⟦f:2|5⟧ tổng hai đáy. Trung bình cứ 100 m² thu được 65 kg thóc. Điền số thích hợp:",
+  "template": "a) Diện tích thửa ruộng là ___ m².\nb) Cả thửa ruộng thu được ___ kg thóc.",
+  "boxes": 2,
+  "answer": [
+   "1620",
+   "1053"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính chiều cao trước. Sau đó xem diện tích thửa ruộng gấp mấy lần 100 m².",
+  "feedback_full": "Chiều cao: 90 × ⟦f:2|5⟧ = 36 (m). Diện tích: 90 × 36 : 2 = 1 620 (m²). 1 620 m² gấp 100 m² số lần: 1 620 : 100 = 16,2 (lần). Số thóc: 65 × 16,2 = 1 053 (kg)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "hinh-thang",
+  "prompt": "Một hình thang có diện tích 84 cm², chiều cao 7 cm. Đáy lớn dài hơn đáy bé 6 cm. Điền số thích hợp:",
+  "template": "a) Tổng độ dài hai đáy là ___ cm.\nb) Đáy lớn dài ___ cm.\nc) Đáy bé dài ___ cm.",
+  "boxes": 3,
+  "answer": [
+   "24",
+   "15",
+   "9"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính ngược từ công thức diện tích để tìm tổng hai đáy, rồi dùng cách tìm hai số khi biết tổng và hiệu.",
+  "feedback_full": "Tổng hai đáy: 84 × 2 : 7 = 24 (cm). Đáy lớn: (24 + 6) : 2 = 15 (cm). Đáy bé: 15 − 6 = 9 (cm)."
+ },
+ {
+  "type": "mcq",
+  "skill": "hinh-thang",
+  "stem": "Một hình thang có chiều cao 9 cm. Nếu kéo dài đáy lớn thêm 4 cm và giữ nguyên đáy bé, chiều cao thì diện tích tăng thêm bao nhiêu?",
+  "options": [
+   {
+    "id": "A",
+    "text": "36 cm²"
+   },
+   {
+    "id": "B",
+    "text": "18 cm²"
+   },
+   {
+    "id": "C",
+    "text": "13 cm²"
+   },
+   {
+    "id": "D",
+    "text": "9 cm²"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Phần diện tích tăng thêm là một hình tam giác. Đáy và chiều cao của hình tam giác đó là bao nhiêu?",
+  "feedback_full": "Phần tăng thêm là hình tam giác có đáy 4 cm và chiều cao 9 cm. Diện tích tăng thêm: 4 × 9 : 2 = 18 (cm²)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "hinh-thang",
+  "prompt": "Hình thang ABCD có đáy bé AB = 6 cm, đáy lớn CD = 10 cm, chiều cao 5 cm. Nối A với C, hình thang được chia thành hai hình tam giác. Điền số thích hợp:",
+  "template": "a) Diện tích hình tam giác ABC là ___ cm².\nb) Diện tích hình tam giác ACD là ___ cm².",
+  "boxes": 2,
+  "answer": [
+   "15",
+   "25"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Hai hình tam giác đều có chiều cao bằng chiều cao của hình thang. Đáy của mỗi hình là cạnh nào?",
+  "feedback_full": "Tam giác ABC có đáy AB = 6 cm, chiều cao 5 cm: 6 × 5 : 2 = 15 (cm²). Tam giác ACD có đáy CD = 10 cm, chiều cao 5 cm: 10 × 5 : 2 = 25 (cm²). Thử lại: (6 + 10) × 5 : 2 = 40 = 15 + 25."
+ }
+]

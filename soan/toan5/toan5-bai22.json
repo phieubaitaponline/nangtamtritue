@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "stp-chia",
+  "prompt": "Thực hiện phép chia 22,44 : 18, lấy đến hai chữ số ở phần thập phân của thương. Điền số thích hợp:",
+  "template": "a) Thương là ___.\nb) Số dư là ___.",
+  "boxes": 2,
+  "answer": [
+   "1,24",
+   "0,12"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Muốn biết giá trị của số dư, em dóng thẳng dấu phẩy của số bị chia xuống hoặc thử lại bằng phép nhân.",
+  "feedback_full": "22,44 : 18 được thương 1,24. Thử lại: 1,24 × 18 = 22,32. Số dư: 22,44 − 22,32 = 0,12."
+ },
+ {
+  "type": "number-fill",
+  "skill": "stp-chia",
+  "prompt": "May một bộ quần áo hết 2,8 m vải. Có 31 m vải. Điền số thích hợp:",
+  "template": "a) May được nhiều nhất ___ bộ quần áo như thế.\nb) Sau khi may, còn thừa ___ m vải.",
+  "boxes": 2,
+  "answer": [
+   "11",
+   "0,2"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Số bộ quần áo phải là số tự nhiên. Tìm số vải thừa bằng cách lấy số vải ban đầu trừ đi số vải đã may.",
+  "feedback_full": "31 : 2,8 = 310 : 28 = 11 (dư 2 phần mười). May được nhiều nhất 11 bộ. Số vải đã may: 2,8 × 11 = 30,8 (m). Số vải thừa: 31 − 30,8 = 0,2 (m)."
+ },
+ {
+  "type": "mcq",
+  "skill": "stp-chia",
+  "stem": "Một cuộn dây đồng: đoạn dài 2,5 m nặng 0,9 kg. Hỏi đoạn dài 4 m của cuộn dây đó nặng bao nhiêu ki-lô-gam?",
+  "options": [
+   {
+    "id": "A",
+    "text": "14,4 kg"
+   },
+   {
+    "id": "B",
+    "text": "2,25 kg"
+   },
+   {
+    "id": "C",
+    "text": "1,44 kg"
+   },
+   {
+    "id": "D",
+    "text": "1,6 kg"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tìm khối lượng của 1 m dây đồng trước.",
+  "feedback_full": "1 m dây đồng nặng: 0,9 : 2,5 = 0,36 (kg). 4 m dây đồng nặng: 0,36 × 4 = 1,44 (kg)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "stp-chia",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Chia một số cho 0,5 cũng bằng nhân số đó với 2.",
+    "answer": true
+   },
+   {
+    "text": "7,2 : 0,25 = 7,2 × 4.",
+    "answer": true
+   },
+   {
+    "text": "Chia một số lớn hơn 0 cho một số bé hơn 1 thì được thương bé hơn số bị chia.",
+    "answer": false
+   },
+   {
+    "text": "Nhân cả số bị chia và số chia với 10 thì thương gấp lên 10 lần.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Em thử với các số cụ thể, ví dụ 6 : 0,5 và 60 : 5.",
+  "feedback_full": "a) Đúng: ví dụ 6 : 0,5 = 12 = 6 × 2. b) Đúng: cả hai đều bằng 28,8. c) Sai: 6 : 0,5 = 12, lớn hơn 6. d) Sai: thương không đổi, ví dụ 6 : 0,5 = 60 : 5 = 12."
+ }
+]

@@ -1,0 +1,77 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "do-ve-ghep-hinh",
+  "prompt": "Hai hình tam giác vuông bằng nhau, mỗi hình có hai cạnh góc vuông dài 6 cm và 8 cm, được ghép thành một hình chữ nhật. Điền số thích hợp:",
+  "template": "a) Diện tích hình chữ nhật là ___ cm².\nb) Chu vi hình chữ nhật là ___ cm.",
+  "boxes": 2,
+  "answer": [
+   "48",
+   "28"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Hai cạnh góc vuông của hình tam giác trở thành hai cạnh của hình chữ nhật.",
+  "feedback_full": "Hình chữ nhật có chiều dài 8 cm, chiều rộng 6 cm. Diện tích: 8 × 6 = 48 (cm²). Chu vi: (8 + 6) × 2 = 28 (cm)."
+ },
+ {
+  "type": "mcq",
+  "skill": "do-ve-ghep-hinh",
+  "stem": "Một hình vuông lớn được kẻ thành lưới 3 × 3 gồm 9 ô vuông nhỏ bằng nhau. Trên hình có tất cả bao nhiêu hình vuông (tính cả các hình vuông ghép từ nhiều ô)?",
+  "options": [
+   {
+    "id": "A",
+    "text": "9 hình"
+   },
+   {
+    "id": "B",
+    "text": "10 hình"
+   },
+   {
+    "id": "C",
+    "text": "13 hình"
+   },
+   {
+    "id": "D",
+    "text": "14 hình"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Đếm riêng từng loại: hình vuông cạnh 1 ô, cạnh 2 ô, cạnh 3 ô.",
+  "feedback_full": "Hình vuông cạnh 1 ô: 9 hình. Hình vuông cạnh 2 ô: 4 hình. Hình vuông cạnh 3 ô: 1 hình. Tất cả: 9 + 4 + 1 = 14 (hình)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "hinh-chu-nhat-vuong",
+  "prompt": "Bạn Nam dùng hết 12 hình vuông cạnh 1 cm để ghép thành một hình chữ nhật. Điền số thích hợp:",
+  "template": "a) Có ___ hình chữ nhật có kích thước khác nhau ghép được.\nb) Chu vi lớn nhất của hình ghép được là ___ cm.\nc) Chu vi bé nhất của hình ghép được là ___ cm.",
+  "boxes": 3,
+  "answer": [
+   "3",
+   "26",
+   "14"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tích số ô theo chiều dài và chiều rộng phải bằng số hình vuông đã dùng. Em liệt kê các cặp số như vậy.",
+  "feedback_full": "12 = 12 × 1 = 6 × 2 = 4 × 3 nên ghép được 3 hình chữ nhật. Chu vi: (12 + 1) × 2 = 26 (cm); (6 + 2) × 2 = 16 (cm); (4 + 3) × 2 = 14 (cm). Lớn nhất là 26 cm, bé nhất là 14 cm."
+ },
+ {
+  "type": "number-fill",
+  "skill": "hinh-tron",
+  "prompt": "Từ một tờ giấy hình chữ nhật dài 20 cm, rộng 15 cm, bạn Hoa vẽ rồi cắt các hình tròn bán kính 2,5 cm xếp sát nhau thành hàng và cột. Điền số thích hợp:",
+  "template": "a) Cắt được tất cả ___ hình tròn.\nb) Diện tích phần giấy còn lại là ___ cm².",
+  "boxes": 2,
+  "answer": [
+   "12",
+   "64,5"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Mỗi hình tròn chiếm chỗ của một hình vuông có cạnh bằng đường kính. Xếp được mấy hình theo mỗi chiều?",
+  "feedback_full": "Đường kính: 2,5 × 2 = 5 (cm). Theo chiều dài: 20 : 5 = 4 (hình), theo chiều rộng: 15 : 5 = 3 (hình). Số hình tròn: 4 × 3 = 12 (hình). Diện tích 12 hình tròn: 3,14 × 2,5 × 2,5 × 12 = 235,5 (cm²). Phần còn lại: 20 × 15 − 235,5 = 64,5 (cm²)."
+ }
+]

@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "tinh-thuan-tien",
+  "prompt": "Tính bằng cách thuận tiện rồi điền kết quả:",
+  "template": "a) 2,5 × 3,7 × 0,4 = ___\nb) 6,8 × 4,5 + 6,8 × 5,5 = ___",
+  "boxes": 2,
+  "answer": [
+   "3,7",
+   "68"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Câu a: tìm hai thừa số có tích bằng 1. Câu b: hai tích có một thừa số giống nhau.",
+  "feedback_full": "a) (2,5 × 0,4) × 3,7 = 1 × 3,7 = 3,7. b) 6,8 × (4,5 + 5,5) = 6,8 × 10 = 68."
+ },
+ {
+  "type": "number-fill",
+  "skill": "stp-nhan",
+  "prompt": "Một mảnh đất hình chữ nhật dài 12,5 m, rộng 8,4 m. Người ta mở rộng mảnh đất về phía chiều dài thêm 2 m. Điền số thích hợp:",
+  "template": "a) Diện tích ban đầu là ___ m².\nb) Diện tích tăng thêm ___ m².",
+  "boxes": 2,
+  "answer": [
+   "105",
+   "16,8"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Phần đất mở rộng cũng là một hình chữ nhật. Hai cạnh của phần đó dài bao nhiêu?",
+  "feedback_full": "Diện tích ban đầu: 12,5 × 8,4 = 105 (m²). Phần mở rộng là hình chữ nhật có hai cạnh 2 m và 8,4 m, diện tích: 2 × 8,4 = 16,8 (m²)."
+ },
+ {
+  "type": "mcq",
+  "skill": "stp-nhan",
+  "stem": "Khi tính 2,4 × 1,5, bạn Lâm quên viết dấu phẩy ở cả hai thừa số. Tích bạn Lâm tính được gấp mấy lần tích đúng?",
+  "options": [
+   {
+    "id": "A",
+    "text": "10 lần"
+   },
+   {
+    "id": "B",
+    "text": "20 lần"
+   },
+   {
+    "id": "C",
+    "text": "1 000 lần"
+   },
+   {
+    "id": "D",
+    "text": "100 lần"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Mỗi lần quên dấu phẩy, thừa số đó gấp lên mấy lần?",
+  "feedback_full": "Quên dấu phẩy, 2,4 thành 24 (gấp 10 lần), 1,5 thành 15 (gấp 10 lần). Tích gấp lên 10 × 10 = 100 (lần). Thử lại: 24 × 15 = 360 và 2,4 × 1,5 = 3,6."
+ },
+ {
+  "type": "number-fill",
+  "skill": "stp-nhan",
+  "prompt": "Một lít dầu ăn nặng 0,8 kg. Một can chứa 12,5 l dầu ăn, vỏ can nặng 1,2 kg. Điền số thích hợp:",
+  "template": "a) Cả can dầu nặng ___ kg.\nb) Sau khi dùng hết một nửa lượng dầu thì cả can còn nặng ___ kg.",
+  "boxes": 2,
+  "answer": [
+   "11,2",
+   "6,2"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Khi dùng bớt dầu thì khối lượng vỏ can không đổi.",
+  "feedback_full": "Dầu trong can nặng: 0,8 × 12,5 = 10 (kg). Cả can nặng: 10 + 1,2 = 11,2 (kg). Dùng hết một nửa, dầu còn nặng 10 : 2 = 5 (kg). Cả can còn nặng: 5 + 1,2 = 6,2 (kg)."
+ }
+]

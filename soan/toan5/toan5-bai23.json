@@ -1,0 +1,84 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "stp-luy-thua-10",
+  "prompt": "Khi chuyển dấu phẩy của một số thập phân sang bên phải một chữ số thì được số mới lớn hơn số ban đầu 41,4 đơn vị. Điền số thích hợp:",
+  "template": "a) Số ban đầu là ___.\nb) Số mới là ___.",
+  "boxes": 2,
+  "answer": [
+   "4,6",
+   "46"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Chuyển dấu phẩy sang phải một chữ số thì số đó gấp lên 10 lần. Phần tăng thêm gấp mấy lần số ban đầu?",
+  "feedback_full": "Số mới gấp 10 lần số ban đầu, vậy số mới lớn hơn số ban đầu 9 lần số ban đầu. Số ban đầu: 41,4 : 9 = 4,6. Số mới: 4,6 × 10 = 46."
+ },
+ {
+  "type": "mcq",
+  "skill": "stp-luy-thua-10",
+  "stem": "Kết quả của phép tính 3,6 : 0,01 × 0,1 là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "36"
+   },
+   {
+    "id": "B",
+    "text": "0,036"
+   },
+   {
+    "id": "C",
+    "text": "3,6"
+   },
+   {
+    "id": "D",
+    "text": "360"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Thực hiện từ trái sang phải. Chia cho 0,01 giống như nhân với số nào?",
+  "feedback_full": "3,6 : 0,01 = 3,6 × 100 = 360. 360 × 0,1 = 360 : 10 = 36."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "stp-luy-thua-10",
+  "stem": "Kéo các phép tính vào chỗ trống theo thứ tự kết quả từ bé đến lớn.",
+  "sentences": [
+   "___  <  ___  <  ___  <  ___"
+  ],
+  "cards": [
+   "4,5 : 0,1",
+   "45 × 0,01",
+   "4,5 : 0,01",
+   "0,45 × 10"
+  ],
+  "thutu": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Nhân với 0,01 là chia cho 100. Chia cho 0,1 là nhân với 10.",
+  "feedback_full": "45 × 0,01 = 0,45; 0,45 × 10 = 4,5; 4,5 : 0,1 = 45; 4,5 : 0,01 = 450. Thứ tự: 45 × 0,01; 0,45 × 10; 4,5 : 0,1; 4,5 : 0,01."
+ },
+ {
+  "type": "number-fill",
+  "skill": "stp-luy-thua-10",
+  "prompt": "Một xấp giấy gồm 1 000 tờ giống nhau dày 9,5 cm. Điền số thích hợp:",
+  "template": "a) Mỗi tờ giấy dày ___ mm.\nb) Một xấp 500 tờ giấy như thế dày ___ mm.",
+  "boxes": 2,
+  "answer": [
+   "0,095",
+   "47,5"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi 9,5 cm ra mi-li-mét trước khi chia.",
+  "feedback_full": "Đổi 9,5 cm = 95 mm. Mỗi tờ dày: 95 : 1 000 = 0,095 (mm). 500 tờ dày: 0,095 × 500 = 47,5 (mm)."
+ }
+]

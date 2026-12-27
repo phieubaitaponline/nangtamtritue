@@ -1,0 +1,85 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "stp-cong-tru",
+  "prompt": "Hiệu của hai số thập phân là 8,4. Điền số thích hợp:",
+  "template": "a) Nếu tăng số bị trừ thêm 1,6 và giảm số trừ đi 2,5 thì hiệu mới là ___.\nb) Nếu tăng cả số bị trừ và số trừ thêm 3,7 thì hiệu mới là ___.",
+  "boxes": 2,
+  "answer": [
+   "12,5",
+   "8,4"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tăng số bị trừ thì hiệu tăng. Giảm số trừ thì hiệu tăng hay giảm? Em thử với một phép trừ cụ thể.",
+  "feedback_full": "a) Số bị trừ tăng 1,6 thì hiệu tăng 1,6; số trừ giảm 2,5 thì hiệu tăng thêm 2,5. Hiệu mới: 8,4 + 1,6 + 2,5 = 12,5. b) Cả hai số cùng tăng 3,7 thì hiệu không đổi, vẫn là 8,4."
+ },
+ {
+  "type": "number-fill",
+  "skill": "stp-cong-tru",
+  "prompt": "Có ba túi gạo. Túi Một và túi Hai nặng 9,5 kg. Túi Hai và túi Ba nặng 8,2 kg. Túi Một và túi Ba nặng 10,3 kg. Điền số thích hợp:",
+  "template": "a) Cả ba túi nặng ___ kg.\nb) Túi Một nặng ___ kg.\nc) Túi Hai nặng ___ kg.",
+  "boxes": 3,
+  "answer": [
+   "14",
+   "5,8",
+   "3,7"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Cộng cả ba số đo đã cho thì mỗi túi được tính mấy lần?",
+  "feedback_full": "Cộng ba số đo: 9,5 + 8,2 + 10,3 = 28 (kg), mỗi túi được tính 2 lần. Cả ba túi: 28 : 2 = 14 (kg). Túi Một: 14 − 8,2 = 5,8 (kg). Túi Hai: 14 − 10,3 = 3,7 (kg)."
+ },
+ {
+  "type": "mcq",
+  "skill": "stp-cong-tru",
+  "stem": "Khi lấy một số trừ đi 6,3, bạn Hà viết nhầm 6,3 thành 3,6 nên được hiệu là 8,75. Hiệu đúng là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "6,05"
+   },
+   {
+    "id": "B",
+    "text": "11,45"
+   },
+   {
+    "id": "C",
+    "text": "12,35"
+   },
+   {
+    "id": "D",
+    "text": "6,5"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tìm số bị trừ từ phép tính viết nhầm, rồi thực hiện phép trừ đúng.",
+  "feedback_full": "Số bị trừ: 8,75 + 3,6 = 12,35. Hiệu đúng: 12,35 − 6,3 = 6,05."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "stp-cong-tru",
+  "stem": "Kéo các phép trừ vào chỗ trống theo thứ tự hiệu từ lớn đến bé.",
+  "sentences": [
+   "___  >  ___  >  ___  >  ___"
+  ],
+  "cards": [
+   "10 − 4,85",
+   "7,2 − 2,35",
+   "6,08 − 0,9",
+   "9,5 − 4,45"
+  ],
+  "thutu": [
+   2,
+   0,
+   3,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Tính từng hiệu, chú ý viết các chữ số cùng hàng thẳng cột với nhau.",
+  "feedback_full": "10 − 4,85 = 5,15; 7,2 − 2,35 = 4,85; 6,08 − 0,9 = 5,18; 9,5 − 4,45 = 5,05. Vì 5,18 > 5,15 > 5,05 > 4,85 nên thứ tự là 6,08 − 0,9; 10 − 4,85; 9,5 − 4,45; 7,2 − 2,35."
+ }
+]

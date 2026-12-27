@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "hinh-thang",
+  "prompt": "Một thửa đất hình thang vuông có đáy bé 12 m, đáy lớn 18 m, chiều cao 10 m. Người ta mở rộng đáy bé để thửa đất trở thành hình chữ nhật có chiều dài bằng đáy lớn. Điền số thích hợp:",
+  "template": "a) Diện tích ban đầu của thửa đất là ___ m².\nb) Diện tích thửa đất tăng thêm ___ m².",
+  "boxes": 2,
+  "answer": [
+   "150",
+   "30"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Phần mở rộng là một hình tam giác vuông. Đáy của hình đó bằng hiệu hai đáy hình thang.",
+  "feedback_full": "Diện tích ban đầu: (12 + 18) × 10 : 2 = 150 (m²). Diện tích hình chữ nhật: 18 × 10 = 180 (m²). Diện tích tăng thêm: 180 − 150 = 30 (m²)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "hinh-tron",
+  "prompt": "Một sân hình chữ nhật dài 20 m, rộng 14 m. Trong sân có hai bồn hoa hình tròn, mỗi bồn có bán kính 3 m. Điền số thích hợp:",
+  "template": "a) Diện tích cả hai bồn hoa là ___ m².\nb) Diện tích phần sân còn lại là ___ m².",
+  "boxes": 2,
+  "answer": [
+   "56,52",
+   "223,48"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính diện tích một bồn hoa trước, rồi tính cả hai bồn.",
+  "feedback_full": "Một bồn hoa: 3,14 × 3 × 3 = 28,26 (m²). Hai bồn hoa: 28,26 × 2 = 56,52 (m²). Diện tích sân: 20 × 14 = 280 (m²). Phần còn lại: 280 − 56,52 = 223,48 (m²)."
+ },
+ {
+  "type": "mcq",
+  "skill": "tam-giac",
+  "stem": "Một hình tam giác có đáy dài 9 cm và có diện tích bằng diện tích hình vuông cạnh 6 cm. Chiều cao của hình tam giác là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "8 cm"
+   },
+   {
+    "id": "B",
+    "text": "4 cm"
+   },
+   {
+    "id": "C",
+    "text": "6 cm"
+   },
+   {
+    "id": "D",
+    "text": "12 cm"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính diện tích hình vuông trước, rồi tính ngược chiều cao của hình tam giác.",
+  "feedback_full": "Diện tích hình vuông: 6 × 6 = 36 (cm²). Chiều cao hình tam giác: 36 × 2 : 9 = 8 (cm)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "hinh-tron",
+  "prompt": "Một tấm bìa có dạng nửa hình tròn, đường kính 10 cm. Điền số thích hợp:",
+  "template": "a) Chu vi tấm bìa (gồm nửa đường tròn và đường kính) là ___ cm.\nb) Diện tích tấm bìa là ___ cm².",
+  "boxes": 2,
+  "answer": [
+   "25,7",
+   "39,25"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đường viền của tấm bìa gồm một nửa đường tròn và cả đoạn thẳng đường kính.",
+  "feedback_full": "Nửa đường tròn dài: 3,14 × 10 : 2 = 15,7 (cm). Chu vi tấm bìa: 15,7 + 10 = 25,7 (cm). Bán kính: 5 cm. Diện tích tấm bìa: 3,14 × 5 × 5 : 2 = 39,25 (cm²)."
+ }
+]

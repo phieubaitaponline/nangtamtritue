@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "stp-chia",
+  "prompt": "Tổng của hai số thập phân là 12,8. Số lớn gấp 3 lần số bé. Điền số thích hợp:",
+  "template": "a) Số bé là ___.\nb) Số lớn là ___.",
+  "boxes": 2,
+  "answer": [
+   "3,2",
+   "9,6"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Coi số bé là 1 phần thì số lớn là mấy phần? Tổng ứng với mấy phần?",
+  "feedback_full": "Tổng số phần bằng nhau: 3 + 1 = 4 (phần). Số bé: 12,8 : 4 = 3,2. Số lớn: 3,2 × 3 = 9,6."
+ },
+ {
+  "type": "number-fill",
+  "skill": "stp-nhan",
+  "prompt": "Mẹ mua 1,5 kg nho hết 96 000 đồng. Điền số thích hợp:",
+  "template": "a) Giá 1 kg nho là ___ đồng.\nb) Cô Lan mua 2,5 kg nho cùng loại thì phải trả ___ đồng.",
+  "boxes": 2,
+  "answer": [
+   "64000",
+   "160000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm giá tiền của 1 kg nho trước.",
+  "feedback_full": "Giá 1 kg nho: 96 000 : 1,5 = 64 000 (đồng). Cô Lan phải trả: 64 000 × 2,5 = 160 000 (đồng)."
+ },
+ {
+  "type": "mcq",
+  "skill": "stp-cong-tru",
+  "stem": "Giá trị của biểu thức (12,5 − 4,7) × 0,5 + 1,1 là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "12,48"
+   },
+   {
+    "id": "B",
+    "text": "5"
+   },
+   {
+    "id": "C",
+    "text": "6,1"
+   },
+   {
+    "id": "D",
+    "text": "4,9"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính trong ngoặc trước, sau đó nhân rồi mới cộng.",
+  "feedback_full": "12,5 − 4,7 = 7,8. 7,8 × 0,5 = 3,9. 3,9 + 1,1 = 5."
+ },
+ {
+  "type": "number-fill",
+  "skill": "don-vi-thoi-gian",
+  "prompt": "Bác An đi xe đạp trong 1,5 giờ, mỗi giờ đi được 12,4 km. Sau đó bác đi bộ trong 30 phút, mỗi giờ đi được 4,6 km. Điền số thích hợp:",
+  "template": "a) Bác An đi xe đạp được ___ km.\nb) Cả quãng đường bác An đi dài ___ km.",
+  "boxes": 2,
+  "answer": [
+   "18,6",
+   "20,9"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi 30 phút ra giờ trước khi tính quãng đường đi bộ.",
+  "feedback_full": "Quãng đường đi xe đạp: 12,4 × 1,5 = 18,6 (km). Đổi 30 phút = 0,5 giờ. Quãng đường đi bộ: 4,6 × 0,5 = 2,3 (km). Cả quãng đường: 18,6 + 2,3 = 20,9 (km)."
+ }
+]

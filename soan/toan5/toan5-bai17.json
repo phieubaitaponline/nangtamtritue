@@ -1,0 +1,88 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "hinh-chu-nhat-vuong",
+  "prompt": "Một phòng học hình chữ nhật dài 8 m, rộng 6 m được lát kín bằng gạch hình vuông cạnh 40 cm. Gạch đóng hộp, mỗi hộp 10 viên, giá 145 000 đồng một hộp. Điền số thích hợp (phần mạch vữa không đáng kể):",
+  "template": "a) Cần dùng ___ viên gạch.\nb) Cần mua ___ hộp gạch.\nc) Tiền mua gạch là ___ đồng.",
+  "boxes": 3,
+  "answer": [
+   "300",
+   "30",
+   "4350000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đếm số viên gạch xếp dọc theo chiều dài và chiều rộng căn phòng, nhớ đổi mét ra xăng-ti-mét.",
+  "feedback_full": "Theo chiều dài: 800 : 40 = 20 (viên). Theo chiều rộng: 600 : 40 = 15 (viên). Số gạch: 20 × 15 = 300 (viên). Số hộp: 300 : 10 = 30 (hộp). Số tiền: 145 000 × 30 = 4 350 000 (đồng)."
+ },
+ {
+  "type": "mcq",
+  "skill": "stn-phep-tinh",
+  "stem": "Cần lát sàn một căn phòng rộng 30 m². Gạch loại Một: mỗi hộp lát được 3 m², giá 360 000 đồng. Gạch loại Hai: mỗi hộp lát được 2 m², giá 230 000 đồng. Mua loại nào hết ít tiền hơn và ít hơn bao nhiêu?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Loại Một, ít hơn 130 000 đồng"
+   },
+   {
+    "id": "B",
+    "text": "Loại Một, ít hơn 150 000 đồng"
+   },
+   {
+    "id": "C",
+    "text": "Loại Hai, ít hơn 130 000 đồng"
+   },
+   {
+    "id": "D",
+    "text": "Loại Hai, ít hơn 150 000 đồng"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính số hộp cần mua của từng loại, rồi tính số tiền của từng loại.",
+  "feedback_full": "Loại Một: 30 : 3 = 10 (hộp), hết 360 000 × 10 = 3 600 000 (đồng). Loại Hai: 30 : 2 = 15 (hộp), hết 230 000 × 15 = 3 450 000 (đồng). Loại Hai ít hơn: 3 600 000 − 3 450 000 = 150 000 (đồng)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "hinh-chu-nhat-vuong",
+  "prompt": "Sàn một hội trường hình chữ nhật dài 9 m, rộng 6 m. Mỗi hộp gạch lát được 4 m² và cửa hàng chỉ bán nguyên hộp. Điền số thích hợp:",
+  "template": "a) Cần mua ít nhất ___ hộp gạch.\nb) Sau khi lát xong, số gạch thừa đủ lát ___ m².",
+  "boxes": 2,
+  "answer": [
+   "14",
+   "2"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Nếu phép chia còn dư thì phần sàn còn lại vẫn cần thêm gạch.",
+  "feedback_full": "Diện tích sàn: 9 × 6 = 54 (m²). Ta có 54 : 4 = 13 (dư 2), còn 2 m² chưa lát nên cần mua thêm 1 hộp: 13 + 1 = 14 (hộp). 14 hộp lát được 4 × 14 = 56 (m²). Số gạch thừa đủ lát: 56 − 54 = 2 (m²)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "hinh-chu-nhat-vuong",
+  "stem": "Một căn phòng hình chữ nhật dài 6 m, rộng 5 m. Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Lát kín sàn bằng gạch hình vuông cạnh 50 cm thì cần 120 viên.",
+    "answer": true
+   },
+   {
+    "text": "Nếu dùng loại gạch hình vuông có cạnh gấp đôi thì số viên gạch giảm đi 2 lần.",
+    "answer": false
+   },
+   {
+    "text": "Nếu tăng cả chiều dài và chiều rộng thêm 1 m thì diện tích tăng thêm 12 m².",
+    "answer": true
+   },
+   {
+    "text": "Diện tích sàn phòng là 0,003 ha.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Khi cạnh viên gạch gấp đôi, em xem một viên gạch lớn phủ kín mấy viên gạch nhỏ.",
+  "feedback_full": "a) Đúng: 12 × 10 = 120 (viên). b) Sai: một viên gạch lớn bằng 4 viên gạch nhỏ nên số viên giảm đi 4 lần. c) Đúng: 7 × 6 − 6 × 5 = 42 − 30 = 12 (m²). d) Đúng: 30 m² = ⟦f:30|10000⟧ ha = 0,003 ha."
+ }
+]

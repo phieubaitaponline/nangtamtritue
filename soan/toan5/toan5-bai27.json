@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "hinh-tron",
+  "prompt": "Bánh xe đạp có đường kính 0,6 m, xe lăn bánh trên đường thẳng. Điền số thích hợp:",
+  "template": "a) Bánh xe lăn 100 vòng thì xe đi được ___ m.\nb) Xe đi được 942 m thì bánh xe lăn ___ vòng.",
+  "boxes": 2,
+  "answer": [
+   "188,4",
+   "500"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Bánh xe lăn một vòng thì xe đi được quãng đường bằng chu vi bánh xe.",
+  "feedback_full": "Chu vi bánh xe: 3,14 × 0,6 = 1,884 (m). a) 1,884 × 100 = 188,4 (m). b) 942 : 1,884 = 500 (vòng)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "hinh-tron",
+  "prompt": "Một bồn hoa hình tròn có chu vi 31,4 m. Điền số thích hợp:",
+  "template": "a) Bán kính bồn hoa là ___ m.\nb) Diện tích bồn hoa là ___ m².",
+  "boxes": 2,
+  "answer": [
+   "5",
+   "78,5"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Từ chu vi, em tính ngược để tìm đường kính, rồi bán kính.",
+  "feedback_full": "Đường kính: 31,4 : 3,14 = 10 (m). Bán kính: 10 : 2 = 5 (m). Diện tích: 3,14 × 5 × 5 = 78,5 (m²)."
+ },
+ {
+  "type": "mcq",
+  "skill": "hinh-tron",
+  "stem": "Nếu bán kính của một hình tròn gấp lên 3 lần thì diện tích hình tròn đó gấp lên mấy lần?",
+  "options": [
+   {
+    "id": "A",
+    "text": "3 lần"
+   },
+   {
+    "id": "B",
+    "text": "6 lần"
+   },
+   {
+    "id": "C",
+    "text": "9 lần"
+   },
+   {
+    "id": "D",
+    "text": "12 lần"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em thử tính diện tích hình tròn bán kính 1 cm và hình tròn bán kính 3 cm.",
+  "feedback_full": "Diện tích hình tròn bán kính 1 cm: 3,14 × 1 × 1 = 3,14 (cm²). Diện tích hình tròn bán kính 3 cm: 3,14 × 3 × 3 = 28,26 (cm²). 28,26 : 3,14 = 9 (lần)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "hinh-tron",
+  "prompt": "Từ một tờ bìa hình vuông cạnh 10 cm, bạn Hoa cắt bỏ ở mỗi góc một phần tư hình tròn bán kính 5 cm. Điền số thích hợp:",
+  "template": "a) Tổng diện tích bốn phần bị cắt là ___ cm².\nb) Diện tích phần bìa còn lại là ___ cm².",
+  "boxes": 2,
+  "answer": [
+   "78,5",
+   "21,5"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Bốn phần tư hình tròn có cùng bán kính ghép lại thành hình gì?",
+  "feedback_full": "Bốn phần bị cắt ghép lại thành một hình tròn bán kính 5 cm, diện tích: 3,14 × 5 × 5 = 78,5 (cm²). Diện tích tờ bìa: 10 × 10 = 100 (cm²). Phần còn lại: 100 − 78,5 = 21,5 (cm²)."
+ }
+]

@@ -1,0 +1,88 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "tam-giac",
+  "prompt": "Một hình tam giác có diện tích 60 cm² và đáy dài 15 cm. Kéo dài đáy thêm 5 cm và giữ nguyên chiều cao. Điền số thích hợp:",
+  "template": "a) Chiều cao của hình tam giác là ___ cm.\nb) Diện tích hình tam giác tăng thêm ___ cm².",
+  "boxes": 2,
+  "answer": [
+   "8",
+   "20"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Từ diện tích và đáy, em tính ngược lại chiều cao. Phần tăng thêm là một hình tam giác có cùng chiều cao đó.",
+  "feedback_full": "Chiều cao: 60 × 2 : 15 = 8 (cm). Phần tăng thêm là hình tam giác có đáy 5 cm, chiều cao 8 cm. Diện tích tăng thêm: 5 × 8 : 2 = 20 (cm²)."
+ },
+ {
+  "type": "mcq",
+  "skill": "tam-giac",
+  "stem": "Hình chữ nhật ABCD có AB = 12 cm, BC = 8 cm. Trên cạnh AB lấy một điểm M bất kì (khác A và B). Diện tích hình tam giác MCD là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "96 cm²"
+   },
+   {
+    "id": "B",
+    "text": "24 cm²"
+   },
+   {
+    "id": "C",
+    "text": "40 cm²"
+   },
+   {
+    "id": "D",
+    "text": "48 cm²"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Lấy CD làm đáy. Chiều cao hạ từ M xuống CD bằng độ dài cạnh nào của hình chữ nhật?",
+  "feedback_full": "Tam giác MCD có đáy CD = 12 cm. Vì M nằm trên AB nên chiều cao hạ từ M xuống CD bằng BC = 8 cm. Diện tích: 12 × 8 : 2 = 48 (cm²)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "tam-giac",
+  "prompt": "Một hình tam giác vuông có tổng độ dài hai cạnh góc vuông là 28 cm, cạnh góc vuông thứ nhất bằng ⟦f:3|4⟧ cạnh góc vuông thứ hai. Điền số thích hợp:",
+  "template": "a) Cạnh góc vuông thứ nhất dài ___ cm.\nb) Cạnh góc vuông thứ hai dài ___ cm.\nc) Diện tích hình tam giác là ___ cm².",
+  "boxes": 3,
+  "answer": [
+   "12",
+   "16",
+   "96"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm hai cạnh theo cách tìm hai số khi biết tổng và tỉ số. Trong tam giác vuông, hai cạnh góc vuông là đáy và chiều cao.",
+  "feedback_full": "Tổng số phần bằng nhau: 3 + 4 = 7 (phần). Cạnh thứ nhất: 28 : 7 × 3 = 12 (cm). Cạnh thứ hai: 28 − 12 = 16 (cm). Diện tích: 12 × 16 : 2 = 96 (cm²)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "tam-giac",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Gấp đôi đáy và giảm chiều cao đi 2 lần thì diện tích hình tam giác không đổi.",
+    "answer": true
+   },
+   {
+    "text": "Gấp đôi cả đáy và chiều cao thì diện tích hình tam giác gấp đôi.",
+    "answer": false
+   },
+   {
+    "text": "Hai hình tam giác có đáy bằng nhau và chiều cao bằng nhau thì diện tích bằng nhau.",
+    "answer": true
+   },
+   {
+    "text": "Hình tam giác vuông có hai cạnh góc vuông 6 cm và 9 cm thì diện tích là 54 cm².",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Em thử với hình tam giác có đáy 6 cm, chiều cao 4 cm rồi thay đổi các kích thước.",
+  "feedback_full": "a) Đúng: 6 × 4 : 2 = 12 và 12 × 2 : 2 = 12. b) Sai: 12 × 8 : 2 = 48, gấp 4 lần 12. c) Đúng: diện tích chỉ phụ thuộc vào đáy và chiều cao. d) Sai: 6 × 9 : 2 = 27 (cm²)."
+ }
+]

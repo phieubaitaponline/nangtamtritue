@@ -1,0 +1,84 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "don-vi-dien-tich",
+  "prompt": "Một tấm kính có diện tích 2 m² 5 dm². Người thợ cắt bỏ 45 dm², phần còn lại cắt thành 8 miếng có diện tích bằng nhau. Điền số thích hợp:",
+  "template": "a) Phần kính còn lại có diện tích ___ m².\nb) Mỗi miếng kính có diện tích ___ cm².",
+  "boxes": 2,
+  "answer": [
+   "1,6",
+   "2000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi diện tích tấm kính ra đề-xi-mét vuông rồi mới tính. Hai đơn vị diện tích liền nhau gấp, kém nhau 100 lần.",
+  "feedback_full": "Đổi 2 m² 5 dm² = 205 dm². Phần còn lại: 205 − 45 = 160 (dm²) = 1,6 (m²). Mỗi miếng: 160 : 8 = 20 (dm²) = 2 000 (cm²)."
+ },
+ {
+  "type": "mcq",
+  "skill": "don-vi-dien-tich",
+  "stem": "Một khu đất rộng 0,5 ha được chia thành các lô bằng nhau, mỗi lô 250 m². Khu đất chia được thành bao nhiêu lô?",
+  "options": [
+   {
+    "id": "A",
+    "text": "2 lô"
+   },
+   {
+    "id": "B",
+    "text": "20 lô"
+   },
+   {
+    "id": "C",
+    "text": "200 lô"
+   },
+   {
+    "id": "D",
+    "text": "25 lô"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Đổi 0,5 ha ra mét vuông trước khi chia.",
+  "feedback_full": "Đổi 0,5 ha = 5 000 m². Số lô đất: 5 000 : 250 = 20 (lô)."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "don-vi-dien-tich",
+  "stem": "Kéo các số đo diện tích vào chỗ trống theo thứ tự từ bé đến lớn.",
+  "sentences": [
+   "___  <  ___  <  ___  <  ___"
+  ],
+  "cards": [
+   "350 dm²",
+   "3,05 m²",
+   "3 m² 8 dm²",
+   "30 400 cm²"
+  ],
+  "thutu": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Đổi tất cả ra đề-xi-mét vuông rồi so sánh.",
+  "feedback_full": "Đổi ra đề-xi-mét vuông: 30 400 cm² = 304 dm²; 3,05 m² = 305 dm²; 3 m² 8 dm² = 308 dm²; 350 dm². Thứ tự: 30 400 cm²; 3,05 m²; 3 m² 8 dm²; 350 dm²."
+ },
+ {
+  "type": "number-fill",
+  "skill": "don-vi-dien-tich",
+  "prompt": "Diện tích một tấm thảm là 6 m² 9 dm². Bạn Nam viết nhầm thành 6,9 m². Điền số thích hợp:",
+  "template": "a) Cách viết đúng là ___ m².\nb) Số đo bạn Nam viết lớn hơn diện tích đúng ___ dm².",
+  "boxes": 2,
+  "answer": [
+   "6,09",
+   "81"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "1 m² gồm 100 dm². Vậy 9 dm² bằng mấy phần trăm mét vuông?",
+  "feedback_full": "6 m² 9 dm² = 6⟦f:9|100⟧ m² = 6,09 m². Bạn Nam viết 6,9 m² = 690 dm², diện tích đúng là 609 dm². Chênh lệch: 690 − 609 = 81 (dm²)."
+ }
+]

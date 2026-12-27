@@ -1,0 +1,86 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "hinh-chu-nhat-vuong",
+  "prompt": "Một khu đất hình chữ nhật có chu vi 1 km, chiều dài hơn chiều rộng 100 m. Điền số thích hợp:",
+  "template": "a) Chiều dài khu đất là ___ m.\nb) Chiều rộng khu đất là ___ m.\nc) Diện tích khu đất là ___ ha.",
+  "boxes": 3,
+  "answer": [
+   "300",
+   "200",
+   "6"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi chu vi ra mét, tìm nửa chu vi rồi dùng cách tìm hai số khi biết tổng và hiệu.",
+  "feedback_full": "Đổi 1 km = 1 000 m. Nửa chu vi: 1 000 : 2 = 500 (m). Chiều dài: (500 + 100) : 2 = 300 (m). Chiều rộng: 300 − 100 = 200 (m). Diện tích: 300 × 200 = 60 000 (m²) = 6 (ha)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "don-vi-dien-tich",
+  "prompt": "Hai khu rừng có tổng diện tích là 1 km² 20 ha. Khu rừng thứ nhất rộng gấp 3 lần khu rừng thứ hai. Điền số thích hợp:",
+  "template": "a) Khu rừng thứ nhất rộng ___ ha.\nb) Khu rừng thứ hai rộng ___ ha.\nc) Khu rừng thứ nhất rộng hơn khu rừng thứ hai ___ m².",
+  "boxes": 3,
+  "answer": [
+   "90",
+   "30",
+   "600000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi tổng diện tích ra héc-ta rồi dùng cách tìm hai số khi biết tổng và tỉ số.",
+  "feedback_full": "Đổi 1 km² 20 ha = 120 ha. Tổng số phần bằng nhau: 3 + 1 = 4 (phần). Khu thứ hai: 120 : 4 = 30 (ha). Khu thứ nhất: 30 × 3 = 90 (ha). Khu thứ nhất rộng hơn: 90 − 30 = 60 (ha) = 600 000 (m²)."
+ },
+ {
+  "type": "mcq",
+  "skill": "don-vi-dien-tich",
+  "stem": "Trong một khu vườn ươm rộng 0,6 ha, cứ 10 m² người ta trồng 1 cây giống. Cả khu vườn trồng được bao nhiêu cây giống?",
+  "options": [
+   {
+    "id": "A",
+    "text": "60 cây"
+   },
+   {
+    "id": "B",
+    "text": "6 000 cây"
+   },
+   {
+    "id": "C",
+    "text": "600 cây"
+   },
+   {
+    "id": "D",
+    "text": "6 cây"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Đổi 0,6 ha ra mét vuông rồi xem diện tích đó gấp mấy lần 10 m².",
+  "feedback_full": "Đổi 0,6 ha = 6 000 m². Số cây giống trồng được: 6 000 : 10 = 600 (cây)."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "don-vi-dien-tich",
+  "stem": "Kéo các số đo diện tích vào chỗ trống theo thứ tự từ bé đến lớn.",
+  "sentences": [
+   "___  <  ___  <  ___  <  ___"
+  ],
+  "cards": [
+   "75 000 m²",
+   "0,08 km²",
+   "7,08 ha",
+   "7 ha 8 m²"
+  ],
+  "thutu": [
+   3,
+   2,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Đổi tất cả ra mét vuông. Chú ý 7 ha 8 m² khác 7,08 ha.",
+  "feedback_full": "Đổi ra mét vuông: 7 ha 8 m² = 70 008 m²; 7,08 ha = 70 800 m²; 75 000 m²; 0,08 km² = 80 000 m². Thứ tự: 7 ha 8 m²; 7,08 ha; 75 000 m²; 0,08 km²."
+ }
+]

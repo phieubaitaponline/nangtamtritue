@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "tinh-thuan-tien",
+  "prompt": "Tính bằng cách thuận tiện rồi điền kết quả:",
+  "template": "a) 12,37 + 4,8 + 7,63 + 5,2 = ___\nb) 0,1 + 0,2 + 0,3 + 0,4 + 0,5 + 0,6 + 0,7 + 0,8 + 0,9 = ___",
+  "boxes": 2,
+  "answer": [
+   "30",
+   "4,5"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm các cặp số có tổng là số tròn chục hoặc số tự nhiên rồi cộng trước.",
+  "feedback_full": "a) (12,37 + 7,63) + (4,8 + 5,2) = 20 + 10 = 30. b) (0,1 + 0,9) + (0,2 + 0,8) + (0,3 + 0,7) + (0,4 + 0,6) + 0,5 = 4 + 0,5 = 4,5."
+ },
+ {
+  "type": "number-fill",
+  "skill": "stp-cong-tru",
+  "prompt": "Khi cộng một số thập phân với 4,25, bạn Minh viết nhầm 4,25 thành 42,5 nên được tổng là 50,1. Điền số thích hợp:",
+  "template": "a) Số thập phân đem cộng với 4,25 là ___.\nb) Tổng đúng của phép cộng là ___.",
+  "boxes": 2,
+  "answer": [
+   "7,6",
+   "11,85"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Từ tổng sai, em tìm số hạng còn lại rồi thực hiện lại phép cộng đúng.",
+  "feedback_full": "Số hạng còn lại: 50,1 − 42,5 = 7,6. Tổng đúng: 7,6 + 4,25 = 11,85."
+ },
+ {
+  "type": "mcq",
+  "skill": "stp-cong-tru",
+  "stem": "Một mảnh vườn hình chữ nhật có chiều rộng 4,6 m, chiều dài hơn chiều rộng 2,75 m. Chu vi mảnh vườn là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "11,95 m"
+   },
+   {
+    "id": "B",
+    "text": "23,9 m"
+   },
+   {
+    "id": "C",
+    "text": "14,7 m"
+   },
+   {
+    "id": "D",
+    "text": "22,9 m"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tìm chiều dài trước. Chu vi là tổng độ dài của cả bốn cạnh.",
+  "feedback_full": "Chiều dài: 4,6 + 2,75 = 7,35 (m). Tổng chiều dài và chiều rộng: 7,35 + 4,6 = 11,95 (m). Chu vi: 11,95 + 11,95 = 23,9 (m)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "stp-cong-tru",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Thêm 1,5 vào số hạng thứ nhất và thêm 2,5 vào số hạng thứ hai thì tổng tăng thêm 4.",
+    "answer": true
+   },
+   {
+    "text": "3,75 + 6,3 lớn hơn 10.",
+    "answer": true
+   },
+   {
+    "text": "Tổng của hai số thập phân có phần thập phân khác 0 không bao giờ là số tự nhiên.",
+    "answer": false
+   },
+   {
+    "text": "0,9 + 0,09 + 0,009 = 1.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Em tính cụ thể từng câu. Với câu c, em thử tìm hai số thập phân cộng lại vừa đủ một số tự nhiên.",
+  "feedback_full": "a) Đúng: tổng tăng 1,5 + 2,5 = 4. b) Đúng: 3,75 + 6,3 = 10,05. c) Sai: ví dụ 1,5 + 2,5 = 4. d) Sai: 0,9 + 0,09 + 0,009 = 0,999."
+ }
+]
