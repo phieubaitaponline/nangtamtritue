@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "lam-tron",
+  "prompt": "Một số có năm chữ số khi làm tròn đến hàng nghìn thì được 46 000. Điền số thích hợp:",
+  "template": "a) Số bé nhất có thể là ___.\nb) Số lớn nhất có thể là ___.",
+  "boxes": 2,
+  "answer": [
+   "45500",
+   "46499"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Khi làm tròn đến hàng nghìn, em xét chữ số hàng trăm: từ 5 trở lên thì làm tròn lên, bé hơn 5 thì làm tròn xuống.",
+  "feedback_full": "Các số làm tròn lên thành 46 000 bắt đầu từ 45 500. Các số làm tròn xuống thành 46 000 kết thúc ở 46 499. Vậy số bé nhất là 45 500, số lớn nhất là 46 499."
+ },
+ {
+  "type": "number-fill",
+  "skill": "cau-tao",
+  "prompt": "Một số có năm chữ số, chữ số hàng chục nghìn là 4, chữ số hàng nghìn là 0, chữ số hàng trăm gấp đôi chữ số hàng chục nghìn, chữ số hàng chục kém chữ số hàng trăm 3 đơn vị. Tổng các chữ số của số đó là 20. Điền số thích hợp:",
+  "template": "a) Chữ số hàng đơn vị là ___.\nb) Số đó là ___.",
+  "boxes": 2,
+  "answer": [
+   "3",
+   "40853"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm lần lượt chữ số hàng trăm, hàng chục. Dùng tổng các chữ số để tìm chữ số hàng đơn vị.",
+  "feedback_full": "Chữ số hàng trăm: 4 × 2 = 8. Chữ số hàng chục: 8 − 3 = 5. Chữ số hàng đơn vị: 20 − 4 − 0 − 8 − 5 = 3. Số đó là 40 853."
+ },
+ {
+  "type": "mcq",
+  "skill": "cau-tao",
+  "stem": "Dùng cả năm chữ số 3; 0; 6; 1; 8, mỗi chữ số một lần, để viết các số có năm chữ số. Hiệu của số lớn nhất và số bé nhất viết được là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "86 310"
+   },
+   {
+    "id": "B",
+    "text": "76 942"
+   },
+   {
+    "id": "C",
+    "text": "75 942"
+   },
+   {
+    "id": "D",
+    "text": "73 242"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Số lớn nhất: xếp các chữ số từ lớn đến bé. Số bé nhất: chữ số đầu tiên phải khác 0.",
+  "feedback_full": "Số lớn nhất: 86 310. Số bé nhất: 10 368. Hiệu: 86 310 − 10 368 = 75 942."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "thu-tu",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Số lớn nhất có năm chữ số khác nhau là 98 765.",
+    "answer": true
+   },
+   {
+    "text": "Có 10 số tròn chục nghìn bé hơn 100 000 và lớn hơn 0.",
+    "answer": false
+   },
+   {
+    "text": "Số liền trước của số bé nhất có năm chữ số là 9 999.",
+    "answer": true
+   },
+   {
+    "text": "Giữa 39 998 và 40 002 có đúng 3 số tự nhiên.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Em liệt kê các số ra nháp rồi đếm, chú ý không tính hai số ở hai đầu.",
+  "feedback_full": "a) Đúng: chọn lần lượt 9, 8, 7, 6, 5. b) Sai: có 9 số là 10 000; 20 000; …; 90 000. c) Đúng: 10 000 − 1 = 9 999. d) Đúng: đó là 39 999; 40 000; 40 001."
+ }
+]

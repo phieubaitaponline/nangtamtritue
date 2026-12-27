@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "so-sanh",
+  "prompt": "Điền số thích hợp:",
+  "template": "a) Biết 45 ▢80 000 < 45 381 000. Chữ số lớn nhất viết được vào ▢ là ___.\nb) Có ___ số tròn triệu lớn hơn 98 500 000 và bé hơn 103 000 000.",
+  "boxes": 2,
+  "answer": [
+   "3",
+   "4"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Câu a: ▢ là chữ số hàng trăm nghìn, thử từ chữ số lớn. Câu b: liệt kê lần lượt các số tròn triệu.",
+  "feedback_full": "a) Nếu ▢ là 3 thì 45 380 000 < 45 381 000 (đúng); nếu ▢ là 4 thì 45 480 000 lớn hơn. Vậy chữ số lớn nhất là 3. b) Các số đó là 99 000 000; 100 000 000; 101 000 000; 102 000 000, có 4 số."
+ },
+ {
+  "type": "mcq",
+  "skill": "van-dung",
+  "stem": "Bốn bạn mỗi bạn cầm một trong các số: 6 099 999; 6 100 001; 6 010 999; 5 999 999. Số của An lớn hơn 6 100 000. Số của Chi bé hơn 6 000 000. Số của Bình lớn hơn số của Dũng. Bình cầm số nào?",
+  "options": [
+   {
+    "id": "A",
+    "text": "6 010 999"
+   },
+   {
+    "id": "B",
+    "text": "5 999 999"
+   },
+   {
+    "id": "C",
+    "text": "6 099 999"
+   },
+   {
+    "id": "D",
+    "text": "6 100 001"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tìm số của An và số của Chi trước, rồi so sánh hai số còn lại.",
+  "feedback_full": "Số lớn hơn 6 100 000 là 6 100 001 nên An cầm số này. Số bé hơn 6 000 000 là 5 999 999 nên Chi cầm số này. Hai số còn lại: 6 099 999 > 6 010 999 nên Bình cầm số 6 099 999."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "thu-tu",
+  "stem": "Kéo các số vào chỗ trống theo thứ tự từ lớn đến bé.",
+  "sentences": [
+   "Lớn nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Bé nhất: ___"
+  ],
+  "cards": [
+   "7 099 900",
+   "7 900 009",
+   "7 090 999",
+   "7 909 000"
+  ],
+  "thutu": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Các số đều có bảy chữ số và chữ số hàng triệu bằng nhau. So sánh tiếp từ hàng trăm nghìn.",
+  "feedback_full": "Chữ số hàng triệu đều là 7. Hàng trăm nghìn: 7 909 000 và 7 900 009 có chữ số 9, lớn hơn hai số kia; hàng nghìn của 7 909 000 là 9 > 0 nên 7 909 000 > 7 900 009. Còn lại 7 099 900 > 7 090 999 (hàng nghìn 9 > 0). Thứ tự: 7 909 000; 7 900 009; 7 099 900; 7 090 999."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Xét các số có bảy chữ số mà tổng các chữ số bằng 3. Điền số thích hợp:",
+  "template": "a) Số lớn nhất là ___.\nb) Số bé nhất là ___.",
+  "boxes": 2,
+  "answer": [
+   "3000000",
+   "1000002"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Muốn số lớn nhất, chữ số hàng triệu phải lớn nhất. Muốn số bé nhất, chữ số hàng triệu phải bé nhất nhưng khác 0.",
+  "feedback_full": "a) Chữ số hàng triệu lớn nhất là 3, các chữ số còn lại là 0: 3 000 000. b) Chữ số hàng triệu bé nhất là 1, còn lại tổng bằng 2 đặt ở hàng đơn vị: 1 000 002."
+ }
+]

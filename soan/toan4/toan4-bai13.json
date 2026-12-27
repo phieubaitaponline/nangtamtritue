@@ -1,0 +1,88 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Dân số một tỉnh khi làm tròn đến hàng trăm nghìn là 2 600 000 người. Điền số thích hợp:",
+  "template": "a) Tỉnh đó có ít nhất ___ người.\nb) Tỉnh đó có nhiều nhất ___ người.",
+  "boxes": 2,
+  "answer": [
+   "2550000",
+   "2649999"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Khi làm tròn đến hàng trăm nghìn, em xét chữ số hàng chục nghìn.",
+  "feedback_full": "Các số làm tròn lên thành 2 600 000 bắt đầu từ 2 550 000. Các số làm tròn xuống thành 2 600 000 kết thúc ở 2 649 999."
+ },
+ {
+  "type": "mcq",
+  "skill": "lam-tron",
+  "stem": "Có bao nhiêu chữ số thích hợp viết vào ▢ để số 7 4▢9 999 khi làm tròn đến hàng trăm nghìn thì được 7 500 000?",
+  "options": [
+   {
+    "id": "A",
+    "text": "4 chữ số"
+   },
+   {
+    "id": "B",
+    "text": "5 chữ số"
+   },
+   {
+    "id": "C",
+    "text": "6 chữ số"
+   },
+   {
+    "id": "D",
+    "text": "10 chữ số"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "▢ là chữ số hàng nào? Chữ số đó phải thế nào để làm tròn lên?",
+  "feedback_full": "▢ là chữ số hàng chục nghìn. Muốn làm tròn lên thành 7 500 000 thì ▢ phải từ 5 trở lên: 5; 6; 7; 8; 9. Có 5 chữ số."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một chiếc ti vi giá 8 650 000 đồng, một chiếc quạt giá 1 240 000 đồng. Cô Lan làm tròn mỗi giá tiền đến hàng trăm nghìn để tính nhẩm. Điền số thích hợp:",
+  "template": "a) Tổng số tiền cô Lan tính nhẩm được là ___ đồng.\nb) Tổng số tiền thật là ___ đồng.\nc) Số tiền tính nhẩm nhiều hơn số tiền thật ___ đồng.",
+  "boxes": 3,
+  "answer": [
+   "9900000",
+   "9890000",
+   "10000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Làm tròn từng giá tiền trước rồi mới cộng.",
+  "feedback_full": "8 650 000 làm tròn được 8 700 000; 1 240 000 làm tròn được 1 200 000. Tính nhẩm: 8 700 000 + 1 200 000 = 9 900 000 (đồng). Số tiền thật: 8 650 000 + 1 240 000 = 9 890 000 (đồng). Nhiều hơn: 10 000 đồng."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "lam-tron",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Làm tròn 9 963 000 đến hàng trăm nghìn được 10 000 000.",
+    "answer": true
+   },
+   {
+    "text": "Làm tròn 449 999 đến hàng trăm nghìn được 500 000.",
+    "answer": false
+   },
+   {
+    "text": "Hai số khác nhau có thể làm tròn đến hàng trăm nghìn được cùng một số.",
+    "answer": true
+   },
+   {
+    "text": "Số 350 000 làm tròn đến hàng trăm nghìn được 400 000.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Chỉ xét chữ số hàng chục nghìn của số ban đầu, không làm tròn nhiều lần liên tiếp.",
+  "feedback_full": "a) Đúng: chữ số hàng chục nghìn là 6 nên làm tròn lên, 99 trăm nghìn thành 100 trăm nghìn. b) Sai: chữ số hàng chục nghìn là 4 nên làm tròn xuống, được 400 000. c) Đúng: ví dụ 210 000 và 220 000 đều được 200 000. d) Đúng: chữ số hàng chục nghìn là 5 nên làm tròn lên."
+ }
+]

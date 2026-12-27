@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "tinh",
+  "prompt": "Trong một phép chia, số bị chia là 6 238, thương là 779, số dư là 6. Điền số thích hợp:",
+  "template": "a) Số chia là ___.\nb) Muốn phép chia trở thành phép chia hết và thương không đổi thì phải bớt số bị chia đi ___ đơn vị.",
+  "boxes": 2,
+  "answer": [
+   "8",
+   "6"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Bớt số dư ở số bị chia thì được một phép chia hết.",
+  "feedback_full": "Bớt số dư: 6 238 − 6 = 6 232. Số chia: 6 232 : 779 = 8. Muốn phép chia hết mà thương không đổi thì bớt số bị chia đi đúng bằng số dư là 6."
+ },
+ {
+  "type": "mcq",
+  "skill": "so",
+  "stem": "Số lẻ lớn nhất có năm chữ số khác nhau, khi làm tròn đến hàng nghìn được số nào?",
+  "options": [
+   {
+    "id": "A",
+    "text": "98 000"
+   },
+   {
+    "id": "B",
+    "text": "99 000"
+   },
+   {
+    "id": "C",
+    "text": "98 800"
+   },
+   {
+    "id": "D",
+    "text": "100 000"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tìm số lẻ lớn nhất có năm chữ số khác nhau trước, rồi xét chữ số hàng trăm.",
+  "feedback_full": "Số lẻ lớn nhất có năm chữ số khác nhau là 98 765. Chữ số hàng trăm là 7 nên làm tròn lên thành 99 000."
+ },
+ {
+  "type": "number-fill",
+  "skill": "giai-toan",
+  "prompt": "Một kho có 24 500 kg thóc. Ngày thứ nhất chuyển đi 6 xe, mỗi xe chở 1 250 kg. Ngày thứ hai chuyển đi 8 xe, mỗi xe chở 1 500 kg. Điền số thích hợp:",
+  "template": "a) Cả hai ngày chuyển đi ___ kg thóc.\nb) Trong kho còn lại ___ kg thóc.",
+  "boxes": 2,
+  "answer": [
+   "19500",
+   "5000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính số thóc chuyển đi của từng ngày trước.",
+  "feedback_full": "Ngày thứ nhất: 1 250 × 6 = 7 500 (kg). Ngày thứ hai: 1 500 × 8 = 12 000 (kg). Cả hai ngày: 7 500 + 12 000 = 19 500 (kg). Còn lại: 24 500 − 19 500 = 5 000 (kg)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "bieu-thuc",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Với a = 7 thì 1 200 − 150 × a = 150.",
+    "answer": true
+   },
+   {
+    "text": "Biểu thức (m + 25) × 4 với m = 25 có giá trị bằng 200.",
+    "answer": true
+   },
+   {
+    "text": "Với x = 9, giá trị của 81 000 : x lớn hơn 10 000.",
+    "answer": false
+   },
+   {
+    "text": "Giá trị của 3 × a + a bằng 4 × a với mọi số a.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Thay chữ bằng số rồi tính. Với câu d, a là 1 lần a, em xem có tất cả mấy lần a.",
+  "feedback_full": "a) Đúng: 150 × 7 = 1 050, 1 200 − 1 050 = 150. b) Đúng: (25 + 25) × 4 = 200. c) Sai: 81 000 : 9 = 9 000. d) Đúng: 3 lần a thêm 1 lần a là 4 lần a."
+ }
+]

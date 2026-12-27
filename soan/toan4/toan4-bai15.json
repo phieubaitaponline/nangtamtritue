@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "quy-luat",
+  "prompt": "Cho dãy số: 3; 8; 13; 18; 23; … Điền số thích hợp:",
+  "template": "a) Số thứ 10 của dãy là ___.\nb) Số 98 là số thứ ___ của dãy.",
+  "boxes": 2,
+  "answer": [
+   "48",
+   "20"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Mỗi số hơn số đứng ngay trước nó bao nhiêu đơn vị? Từ số thứ nhất đến số thứ 10 phải thêm mấy lần?",
+  "feedback_full": "Mỗi số hơn số đứng trước 5 đơn vị. Số thứ 10: 3 + 5 × 9 = 48. Từ 3 đến 98 hơn 98 − 3 = 95 (đơn vị), thêm 95 : 5 = 19 (lần) nên 98 là số thứ 20."
+ },
+ {
+  "type": "mcq",
+  "skill": "van-dung",
+  "stem": "Để đánh số trang của một quyển sách dày 120 trang (bắt đầu từ trang 1), người ta phải dùng tất cả bao nhiêu chữ số?",
+  "options": [
+   {
+    "id": "A",
+    "text": "252 chữ số"
+   },
+   {
+    "id": "B",
+    "text": "120 chữ số"
+   },
+   {
+    "id": "C",
+    "text": "240 chữ số"
+   },
+   {
+    "id": "D",
+    "text": "360 chữ số"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Chia các trang thành ba nhóm: số trang có một chữ số, có hai chữ số và có ba chữ số.",
+  "feedback_full": "Trang 1 đến 9: 9 chữ số. Trang 10 đến 99 có 90 trang: 90 × 2 = 180 (chữ số). Trang 100 đến 120 có 21 trang: 21 × 3 = 63 (chữ số). Tất cả: 9 + 180 + 63 = 252 (chữ số)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "lien-tiep",
+  "prompt": "Tổng của ba số tự nhiên liên tiếp là 3 000. Điền số thích hợp:",
+  "template": "a) Số bé nhất là ___.\nb) Số lớn nhất là ___.",
+  "boxes": 2,
+  "answer": [
+   "999",
+   "1001"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tổng của ba số tự nhiên liên tiếp gấp mấy lần số ở giữa?",
+  "feedback_full": "Số bé nhất kém số ở giữa 1, số lớn nhất hơn số ở giữa 1 nên tổng gấp 3 lần số ở giữa. Số ở giữa: 3 000 : 3 = 1 000. Số bé nhất: 999. Số lớn nhất: 1 001."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "day-so",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Trong dãy số tự nhiên, từ 25 đến 75 có tất cả 50 số.",
+    "answer": false
+   },
+   {
+    "text": "Trong ba số tự nhiên liên tiếp luôn có ít nhất một số chẵn.",
+    "answer": true
+   },
+   {
+    "text": "Dãy số 1; 2; 4; 8; 16; … có số tiếp theo là 32.",
+    "answer": true
+   },
+   {
+    "text": "Bớt 1 ở bất kì số tự nhiên nào cũng được số tự nhiên liền trước.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Với câu a, nhớ tính cả hai số ở hai đầu. Với câu d, em thử với số tự nhiên bé nhất.",
+  "feedback_full": "a) Sai: 75 − 25 + 1 = 51 (số). b) Đúng: số chẵn và số lẻ xen kẽ nhau. c) Đúng: mỗi số gấp đôi số đứng trước, 16 × 2 = 32. d) Sai: số 0 không có số tự nhiên liền trước."
+ }
+]

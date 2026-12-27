@@ -1,0 +1,88 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "gia-tri",
+  "prompt": "Cho biểu thức m × 6 − n. Điền số thích hợp:",
+  "template": "a) Với m = 125, n = 250 thì giá trị của biểu thức là ___.\nb) Với m = 125, muốn biểu thức có giá trị bằng 700 thì n bằng ___.",
+  "boxes": 2,
+  "answer": [
+   "500",
+   "50"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Thay chữ bằng số rồi tính. Ở câu b, em tìm số trừ khi biết số bị trừ và hiệu.",
+  "feedback_full": "a) 125 × 6 − 250 = 750 − 250 = 500. b) 125 × 6 = 750. 750 − n = 700 nên n = 750 − 700 = 50."
+ },
+ {
+  "type": "mcq",
+  "skill": "gia-tri",
+  "stem": "Cho biểu thức 900 : (6 − a), a là số tự nhiên bé hơn 6. Với a bằng bao nhiêu thì biểu thức có giá trị lớn nhất?",
+  "options": [
+   {
+    "id": "A",
+    "text": "a = 0"
+   },
+   {
+    "id": "B",
+    "text": "a = 1"
+   },
+   {
+    "id": "C",
+    "text": "a = 3"
+   },
+   {
+    "id": "D",
+    "text": "a = 5"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Số bị chia không đổi. Muốn thương lớn nhất thì số chia phải thế nào?",
+  "feedback_full": "Muốn thương lớn nhất thì số chia 6 − a phải bé nhất và khác 0, tức là 6 − a = 1. Vậy a = 5, biểu thức có giá trị 900 : 1 = 900."
+ },
+ {
+  "type": "number-fill",
+  "skill": "chu-vi",
+  "prompt": "Một hình chữ nhật có chiều dài a, chiều rộng b (cùng đơn vị đo xăng-ti-mét). Điền số thích hợp:",
+  "template": "a) Với a = 35, b = 18 thì chu vi là ___ cm.\nb) Nếu chu vi là 106 cm và b = 20 thì a = ___.\nc) Nếu chu vi là 96 cm và a gấp 3 lần b thì b = ___.",
+  "boxes": 3,
+  "answer": [
+   "106",
+   "33",
+   "12"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tổng của chiều dài và chiều rộng bằng chu vi chia cho 2. Ở câu c, tổng đó gồm mấy lần chiều rộng?",
+  "feedback_full": "a) (35 + 18) × 2 = 106 (cm). b) a + b = 106 : 2 = 53 nên a = 53 − 20 = 33. c) a + b = 96 : 2 = 48. a gấp 3 lần b nên a + b bằng 4 lần b, b = 48 : 4 = 12."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "gia-tri",
+  "stem": "Với a = 12, b = 4, c = 3, các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "a + b × c = 24.",
+    "answer": true
+   },
+   {
+    "text": "(a + b) × c = 24.",
+    "answer": false
+   },
+   {
+    "text": "a : b + c bằng a : (b − c) − 6.",
+    "answer": true
+   },
+   {
+    "text": "a − b − c bằng a − (b + c).",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Thay số vào từng biểu thức. Chú ý thứ tự thực hiện các phép tính.",
+  "feedback_full": "a) Đúng: 12 + 4 × 3 = 24. b) Sai: (12 + 4) × 3 = 48. c) Đúng: 12 : 4 + 3 = 6 và 12 : (4 − 3) − 6 = 6. d) Đúng: 12 − 4 − 3 = 5 và 12 − (4 + 3) = 5."
+ }
+]

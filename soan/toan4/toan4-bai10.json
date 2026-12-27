@@ -1,0 +1,88 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "cau-tao",
+  "prompt": "Điền số thích hợp:",
+  "template": "a) Số chẵn lớn nhất có sáu chữ số khác nhau là ___.\nb) Số lẻ bé nhất có sáu chữ số khác nhau là ___.",
+  "boxes": 2,
+  "answer": [
+   "987654",
+   "102345"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Chọn chữ số cho từng hàng, bắt đầu từ hàng trăm nghìn. Kiểm tra chữ số hàng đơn vị là chẵn hay lẻ.",
+  "feedback_full": "a) Chọn lần lượt 9, 8, 7, 6, 5, 4 được 987 654, là số chẵn. b) Hàng trăm nghìn là 1, tiếp theo là 0, 2, 3, 4, 5 được 102 345, là số lẻ."
+ },
+ {
+  "type": "mcq",
+  "skill": "van-dung",
+  "stem": "Bạn Minh viết số 350 207. Bạn Hà đổi chỗ chữ số hàng chục nghìn và chữ số hàng trăm của số đó. Số mới bé hơn số ban đầu bao nhiêu đơn vị?",
+  "options": [
+   {
+    "id": "A",
+    "text": "29 700"
+   },
+   {
+    "id": "B",
+    "text": "30 000"
+   },
+   {
+    "id": "C",
+    "text": "27 000"
+   },
+   {
+    "id": "D",
+    "text": "49 500"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Viết số mới sau khi đổi chỗ, rồi lấy số ban đầu trừ đi số mới.",
+  "feedback_full": "Chữ số hàng chục nghìn là 5, chữ số hàng trăm là 2. Đổi chỗ được số 320 507. Bé hơn: 350 207 − 320 507 = 29 700."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Bác Tư rút 1 000 000 đồng, ngân hàng đưa 5 tờ loại 100 000 đồng, còn lại là loại 50 000 đồng. Điền số thích hợp:",
+  "template": "a) Số tiền gồm các tờ 50 000 đồng là ___ đồng.\nb) Bác Tư nhận được ___ tờ loại 50 000 đồng.\nc) Bác Tư nhận được tất cả ___ tờ tiền.",
+  "boxes": 3,
+  "answer": [
+   "500000",
+   "10",
+   "15"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính số tiền gồm các tờ 100 000 đồng trước.",
+  "feedback_full": "5 tờ 100 000 đồng là 500 000 đồng. Còn lại: 1 000 000 − 500 000 = 500 000 (đồng). Hai tờ 50 000 đồng được 100 000 đồng nên 500 000 đồng gồm 2 × 5 = 10 (tờ). Tất cả: 5 + 10 = 15 (tờ)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "thu-tu",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Số lớn nhất có sáu chữ số hơn số lớn nhất có năm chữ số 900 000 đơn vị.",
+    "answer": true
+   },
+   {
+    "text": "Số 700 070 có hai chữ số 7, một chữ số có giá trị gấp 10 000 lần chữ số kia.",
+    "answer": true
+   },
+   {
+    "text": "Có tất cả 9 số tròn trăm nghìn có sáu chữ số.",
+    "answer": true
+   },
+   {
+    "text": "Số liền trước của 600 000 là 599 000.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Viết từng số ra nháp. Với câu b, viết giá trị của mỗi chữ số 7.",
+  "feedback_full": "a) Đúng: 999 999 − 99 999 = 900 000. b) Đúng: 700 000 và 70, 70 × 10 000 = 700 000. c) Đúng: 100 000; 200 000; …; 900 000. d) Sai: số liền trước là 599 999."
+ }
+]

@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "do-goc",
+  "prompt": "Góc đỉnh O; cạnh OA, OB bằng 120°. Tia OC nằm bên trong góc đó và góc đỉnh O; cạnh OA, OC gấp đôi góc đỉnh O; cạnh OC, OB. Điền số thích hợp:",
+  "template": "a) Góc đỉnh O; cạnh OC, OB bằng ___°.\nb) Góc đỉnh O; cạnh OA, OC bằng ___°.",
+  "boxes": 2,
+  "answer": [
+   "40",
+   "80"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Coi góc bé là 1 phần thì góc lớn là 2 phần. Cả hai góc ghép lại bằng 120°.",
+  "feedback_full": "Tổng số phần: 1 + 2 = 3 (phần). Góc đỉnh O; cạnh OC, OB: 120 : 3 = 40 (độ). Góc đỉnh O; cạnh OA, OC: 40 × 2 = 80 (độ)."
+ },
+ {
+  "type": "mcq",
+  "skill": "dong-ho",
+  "stem": "Lúc 1 giờ, kim giờ và kim phút của đồng hồ tạo thành góc 30°. Lúc 5 giờ, hai kim tạo thành góc bao nhiêu độ?",
+  "options": [
+   {
+    "id": "A",
+    "text": "60°"
+   },
+   {
+    "id": "B",
+    "text": "50°"
+   },
+   {
+    "id": "C",
+    "text": "150°"
+   },
+   {
+    "id": "D",
+    "text": "120°"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Từ số 12 đến số 1 trên mặt đồng hồ ứng với góc 30°. Từ số 12 đến số 5 có mấy khoảng như vậy?",
+  "feedback_full": "Lúc 5 giờ, kim phút chỉ số 12, kim giờ chỉ số 5. Từ số 12 đến số 5 có 5 khoảng, mỗi khoảng 30°. Góc đó bằng: 30 × 5 = 150 (độ)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "so-sanh",
+  "prompt": "Có ba góc. Góc thứ nhất bằng 35°. Góc thứ hai lớn hơn góc thứ nhất 20°. Góc thứ ba bằng tổng của hai góc đầu. Điền số thích hợp:",
+  "template": "a) Góc thứ hai bằng ___°.\nb) Góc thứ ba bằng ___°.",
+  "boxes": 2,
+  "answer": [
+   "55",
+   "90"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm số đo góc thứ hai trước rồi mới tính góc thứ ba.",
+  "feedback_full": "Góc thứ hai: 35 + 20 = 55 (độ). Góc thứ ba: 35 + 55 = 90 (độ)."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "dong-ho",
+  "stem": "Kéo các thời điểm vào chỗ trống theo thứ tự số đo góc tạo bởi hai kim đồng hồ từ bé đến lớn (lấy góc không quá 180°).",
+  "sentences": [
+   "Bé nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Lớn nhất: ___"
+  ],
+  "cards": [
+   "Lúc 4 giờ",
+   "Lúc 11 giờ",
+   "Lúc 6 giờ",
+   "Lúc 9 giờ"
+  ],
+  "thutu": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Kim phút đều chỉ số 12. Đếm số khoảng từ số 12 đến số mà kim giờ chỉ, theo phía ngắn hơn. Mỗi khoảng ứng với 30°.",
+  "feedback_full": "Lúc 11 giờ: 1 khoảng, 30°. Lúc 9 giờ: 3 khoảng, 90°. Lúc 4 giờ: 4 khoảng, 120°. Lúc 6 giờ: 6 khoảng, 180°. Thứ tự: 11 giờ, 9 giờ, 4 giờ, 6 giờ."
+ }
+]

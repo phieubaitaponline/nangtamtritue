@@ -1,0 +1,88 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "hang-lop",
+  "prompt": "Một số có sáu chữ số, lớp nghìn gồm các chữ số 5; 0; 0 (viết theo thứ tự đó). Lớp đơn vị có chữ số hàng trăm là 3, chữ số hàng chục là 0. Tổng các chữ số của số đó là 9. Điền số thích hợp:",
+  "template": "a) Chữ số hàng đơn vị là ___.\nb) Số đó là ___.",
+  "boxes": 2,
+  "answer": [
+   "1",
+   "500301"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Cộng các chữ số đã biết, so với tổng các chữ số để tìm chữ số còn lại.",
+  "feedback_full": "Tổng các chữ số đã biết: 5 + 0 + 0 + 3 + 0 = 8. Chữ số hàng đơn vị: 9 − 8 = 1. Số đó là 500 301."
+ },
+ {
+  "type": "mcq",
+  "skill": "gia-tri",
+  "stem": "Trong số 484 048, tổng giá trị của các chữ số 4 thuộc lớp nghìn hơn giá trị của chữ số 4 thuộc lớp đơn vị là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "400 000"
+   },
+   {
+    "id": "B",
+    "text": "403 960"
+   },
+   {
+    "id": "C",
+    "text": "404 000"
+   },
+   {
+    "id": "D",
+    "text": "404 040"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Số 484 048 có hai chữ số 4 thuộc lớp nghìn. Viết giá trị của từng chữ số 4.",
+  "feedback_full": "Hai chữ số 4 thuộc lớp nghìn có giá trị 400 000 và 4 000, tổng là 404 000. Chữ số 4 thuộc lớp đơn vị có giá trị 40. Hơn: 404 000 − 40 = 403 960."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Dùng cả sáu chữ số 0; 0; 0; 2; 5; 9 để viết các số có sáu chữ số. Điền số thích hợp:",
+  "template": "a) Số lớn nhất viết được là ___.\nb) Số bé nhất viết được là ___.\nc) Số bé nhất có lớp đơn vị gồm ba chữ số 0 là ___.",
+  "boxes": 3,
+  "answer": [
+   "952000",
+   "200059",
+   "259000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Chữ số hàng trăm nghìn phải khác 0. Ở câu c, ba chữ số còn lại đều thuộc lớp nghìn.",
+  "feedback_full": "a) Xếp các chữ số từ lớn đến bé: 952 000. b) Hàng trăm nghìn là 2, tiếp theo là các chữ số 0, rồi 5 và 9: 200 059. c) Lớp nghìn gồm 2, 5, 9, số bé nhất là 259 000."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "hang-lop",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Số 40 000 000 có 7 chữ số 0.",
+    "answer": true
+   },
+   {
+    "text": "Trong số 308 219, các chữ số thuộc lớp nghìn có tổng bằng 11.",
+    "answer": true
+   },
+   {
+    "text": "Chữ số 6 ở hàng chục nghìn có giá trị gấp 10 lần chữ số 6 ở hàng trăm.",
+    "answer": false
+   },
+   {
+    "text": "Số bé nhất có tám chữ số thuộc hàng cao nhất là hàng chục triệu.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Viết các số ra nháp, tách từng lớp gồm ba chữ số từ phải sang trái.",
+  "feedback_full": "a) Đúng. b) Đúng: 3 + 0 + 8 = 11. c) Sai: 60 000 gấp 600 là 100 lần. d) Đúng: 10 000 000 có chữ số 1 ở hàng chục triệu."
+ }
+]

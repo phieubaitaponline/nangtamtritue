@@ -1,0 +1,77 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "ba-buoc",
+  "prompt": "Một cửa hàng có 5 thùng dầu, mỗi thùng 36 l và 3 can dầu, mỗi can 10 l. Người ta rót hết số dầu đó vào các chai, mỗi chai 2 l. Điền số thích hợp:",
+  "template": "a) Cửa hàng có tất cả ___ l dầu.\nb) Rót được tất cả ___ chai dầu.",
+  "boxes": 2,
+  "answer": [
+   "210",
+   "105"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính số dầu trong các thùng và trong các can, cộng lại rồi mới chia.",
+  "feedback_full": "Dầu trong thùng: 36 × 5 = 180 (l). Dầu trong can: 10 × 3 = 30 (l). Tất cả: 180 + 30 = 210 (l). Số chai: 210 : 2 = 105 (chai)."
+ },
+ {
+  "type": "mcq",
+  "skill": "ba-buoc",
+  "stem": "Ba khối lớp trồng được tất cả 540 cây. Khối Ba trồng được 120 cây. Khối Năm trồng được gấp đôi khối Bốn. Khối Năm trồng được bao nhiêu cây?",
+  "options": [
+   {
+    "id": "A",
+    "text": "140 cây"
+   },
+   {
+    "id": "B",
+    "text": "280 cây"
+   },
+   {
+    "id": "C",
+    "text": "210 cây"
+   },
+   {
+    "id": "D",
+    "text": "420 cây"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tìm tổng số cây của khối Bốn và khối Năm. Tổng đó gấp mấy lần số cây của khối Bốn?",
+  "feedback_full": "Khối Bốn và khối Năm trồng được: 540 − 120 = 420 (cây). Số đó gấp 3 lần số cây của khối Bốn. Khối Bốn: 420 : 3 = 140 (cây). Khối Năm: 140 × 2 = 280 (cây)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "ba-buoc",
+  "prompt": "Mẹ mang 200 000 đồng đi chợ. Mẹ mua 2 kg cá, mỗi ki-lô-gam giá 55 000 đồng và một số bó rau, mỗi bó giá 8 000 đồng thì còn lại 58 000 đồng. Điền số thích hợp:",
+  "template": "a) Tiền mua rau là ___ đồng.\nb) Mẹ đã mua ___ bó rau.",
+  "boxes": 2,
+  "answer": [
+   "32000",
+   "4"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm tổng số tiền mẹ đã tiêu, bớt đi tiền mua cá để được tiền mua rau.",
+  "feedback_full": "Tiền đã tiêu: 200 000 − 58 000 = 142 000 (đồng). Tiền mua cá: 55 000 × 2 = 110 000 (đồng). Tiền mua rau: 142 000 − 110 000 = 32 000 (đồng). Số bó rau: 32 000 : 8 000 = 4 (bó)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "ba-buoc",
+  "prompt": "Năm nay chị 14 tuổi, em kém chị 5 tuổi, tuổi mẹ gấp 4 lần tuổi em. Điền số thích hợp:",
+  "template": "a) Năm nay mẹ ___ tuổi.\nb) Tổng số tuổi của ba mẹ con năm nay là ___ tuổi.\nc) Tổng số tuổi của ba mẹ con sau 2 năm nữa là ___ tuổi.",
+  "boxes": 3,
+  "answer": [
+   "36",
+   "59",
+   "65"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm tuổi em trước. Sau 2 năm nữa, mỗi người đều thêm 2 tuổi.",
+  "feedback_full": "Tuổi em: 14 − 5 = 9 (tuổi). Tuổi mẹ: 9 × 4 = 36 (tuổi). Tổng số tuổi: 14 + 9 + 36 = 59 (tuổi). Sau 2 năm nữa, ba người thêm: 2 × 3 = 6 (tuổi), tổng là 59 + 6 = 65 (tuổi)."
+ }
+]

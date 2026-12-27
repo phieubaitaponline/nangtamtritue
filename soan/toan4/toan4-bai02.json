@@ -1,0 +1,77 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "bieu-thuc",
+  "prompt": "Bạn Tú nghĩ ra một số. Tú lấy số đó nhân với 5, được bao nhiêu trừ đi 1 250 thì còn 8 750. Điền số thích hợp:",
+  "template": "a) Trước khi trừ đi 1 250, Tú có kết quả là ___.\nb) Số Tú nghĩ là ___.",
+  "boxes": 2,
+  "answer": [
+   "10000",
+   "2000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính ngược từ kết quả cuối: phép trừ đổi thành phép cộng, phép nhân đổi thành phép chia.",
+  "feedback_full": "Trước khi trừ: 8 750 + 1 250 = 10 000. Số Tú nghĩ: 10 000 : 5 = 2 000."
+ },
+ {
+  "type": "number-fill",
+  "skill": "giai-toan",
+  "prompt": "Mua 4 hộp sữa và 3 gói bánh hết 97 000 đồng. Mua 4 hộp sữa và 5 gói bánh cùng loại hết 127 000 đồng. Điền số thích hợp:",
+  "template": "a) Giá tiền một gói bánh là ___ đồng.\nb) Giá tiền một hộp sữa là ___ đồng.",
+  "boxes": 2,
+  "answer": [
+   "15000",
+   "13000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Hai lần mua có số hộp sữa bằng nhau. Số tiền chênh lệch là do lần sau mua nhiều hơn mấy gói bánh?",
+  "feedback_full": "Lần sau mua nhiều hơn 2 gói bánh, trả nhiều hơn: 127 000 − 97 000 = 30 000 (đồng). Một gói bánh: 30 000 : 2 = 15 000 (đồng). Bốn hộp sữa: 97 000 − 15 000 × 3 = 52 000 (đồng). Một hộp sữa: 52 000 : 4 = 13 000 (đồng)."
+ },
+ {
+  "type": "mcq",
+  "skill": "nhan-chia",
+  "stem": "Khi nhân một số với 6, bạn Hà viết nhầm dấu nhân thành dấu cộng nên được kết quả là 8 456. Kết quả đúng của phép nhân là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "50 736"
+   },
+   {
+    "id": "B",
+    "text": "8 450"
+   },
+   {
+    "id": "C",
+    "text": "50 700"
+   },
+   {
+    "id": "D",
+    "text": "51 700"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tìm số ban đầu từ phép cộng viết nhầm, rồi thực hiện phép nhân đúng.",
+  "feedback_full": "Số ban đầu: 8 456 − 6 = 8 450. Kết quả đúng: 8 450 × 6 = 50 700."
+ },
+ {
+  "type": "number-fill",
+  "skill": "nhan-chia",
+  "prompt": "Một phép chia hết có số chia là 8, thương là 1 205. Giữ nguyên số chia và thương, thay số bị chia bằng số lớn nhất có thể để phép chia có dư. Điền số thích hợp:",
+  "template": "a) Số bị chia của phép chia hết là ___.\nb) Số dư lớn nhất có thể là ___.\nc) Số bị chia của phép chia có số dư lớn nhất là ___.",
+  "boxes": 3,
+  "answer": [
+   "9640",
+   "7",
+   "9647"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Số dư luôn bé hơn số chia. Số bị chia bằng thương nhân số chia rồi cộng số dư.",
+  "feedback_full": "Phép chia hết: 1 205 × 8 = 9 640. Số dư lớn nhất bé hơn 8 là 7. Số bị chia: 9 640 + 7 = 9 647."
+ }
+]

@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "ghep-goc",
+  "prompt": "Bạn Mai có hai miếng bìa hình góc, một miếng có góc 45° và một miếng có góc 30°. Mai ghép hai miếng cạnh nhau, hoặc đặt miếng bé chồng lên miếng lớn sao cho hai góc chung đỉnh và chung một cạnh. Điền số thích hợp:",
+  "template": "a) Góc lớn nhất Mai tạo được bằng ___°.\nb) Khi đặt chồng lên, phần góc của miếng lớn không bị che bằng ___°.",
+  "boxes": 2,
+  "answer": [
+   "75",
+   "15"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Ghép cạnh nhau thì cộng số đo. Đặt chồng lên thì phần không bị che bằng hiệu hai số đo.",
+  "feedback_full": "Ghép cạnh nhau: 45 + 30 = 75 (độ). Đặt chồng lên, phần không bị che: 45 − 30 = 15 (độ)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "dem-goc",
+  "prompt": "Từ điểm O vẽ năm tia nằm trong một góc nhọn, theo thứ tự OA, OB, OC, OD, OE (OA và OE là hai cạnh của góc nhọn đó). Điền số thích hợp:",
+  "template": "a) Có ___ góc đỉnh O có một cạnh là OA.\nb) Trên hình có tất cả ___ góc nhọn đỉnh O.",
+  "boxes": 2,
+  "answer": [
+   "4",
+   "10"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tia OA tạo với mỗi tia còn lại một góc. Đếm tiếp các góc có cạnh là OB mà chưa đếm, rồi OC, OD.",
+  "feedback_full": "Tia OA tạo với OB, OC, OD, OE được 4 góc. Tia OB tạo với OC, OD, OE được 3 góc. Tia OC tạo với OD, OE được 2 góc. Tia OD tạo với OE được 1 góc. Tất cả: 4 + 3 + 2 + 1 = 10 (góc)."
+ },
+ {
+  "type": "mcq",
+  "skill": "dong-ho",
+  "stem": "Đồng hồ đang chỉ 3 giờ. Sau ít nhất mấy giờ nữa thì hai kim đồng hồ chỉ giờ đúng và tạo thành góc bẹt?",
+  "options": [
+   {
+    "id": "A",
+    "text": "1 giờ"
+   },
+   {
+    "id": "B",
+    "text": "6 giờ"
+   },
+   {
+    "id": "C",
+    "text": "9 giờ"
+   },
+   {
+    "id": "D",
+    "text": "3 giờ"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Lúc mấy giờ đúng thì kim giờ và kim phút nằm trên một đường thẳng, về hai phía?",
+  "feedback_full": "Hai kim tạo thành góc bẹt lúc 6 giờ. Từ 3 giờ đến 6 giờ là: 6 − 3 = 3 (giờ)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "loai-goc",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Góc có số đo bằng một nửa góc bẹt là góc vuông.",
+    "answer": true
+   },
+   {
+    "text": "Góc 100° lớn hơn góc nhọn lớn nhất có số đo là số tự nhiên 11°.",
+    "answer": true
+   },
+   {
+    "text": "Ghép một góc 75° với một góc 25° (chung một cạnh, nằm về hai phía) được một góc nhọn.",
+    "answer": false
+   },
+   {
+    "text": "Ba góc 60° ghép liền nhau tạo thành một góc bẹt.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Góc nhọn lớn nhất có số đo là số tự nhiên bằng bao nhiêu độ? Khi ghép các góc, em cộng số đo.",
+  "feedback_full": "a) Đúng: 180 : 2 = 90 (độ). b) Đúng: góc nhọn đó bằng 89°, 100 − 89 = 11 (độ). c) Sai: 75 + 25 = 100 (độ) là góc tù. d) Đúng: 60 × 3 = 180 (độ)."
+ }
+]

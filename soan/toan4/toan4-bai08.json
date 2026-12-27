@@ -1,0 +1,88 @@
+[
+ {
+  "type": "truefalse-grid",
+  "skill": "loai-goc",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Hai góc vuông ghép lại (chung một cạnh, nằm về hai phía) được một góc bẹt.",
+    "answer": true
+   },
+   {
+    "text": "Bớt đi một góc nhọn ở một góc bẹt thì phần còn lại là góc tù.",
+    "answer": true
+   },
+   {
+    "text": "Gấp đôi số đo của một góc nhọn thì luôn được số đo của một góc tù.",
+    "answer": false
+   },
+   {
+    "text": "Một góc tù bớt đi 90° thì còn lại số đo của một góc nhọn.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Góc nhọn bé hơn 90°, góc tù lớn hơn 90° và bé hơn 180°. Em thử với số đo cụ thể.",
+  "feedback_full": "a) Đúng: 90 + 90 = 180 (độ). b) Đúng: 180° bớt đi số đo bé hơn 90° thì còn lớn hơn 90° và bé hơn 180°. c) Sai: ví dụ 30 × 2 = 60 (độ), vẫn là góc nhọn. d) Đúng: ví dụ 130 − 90 = 40 (độ)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Tia OC chia góc bẹt đỉnh O; cạnh OA, OB thành hai góc. Góc đỉnh O; cạnh OA, OC bé hơn góc đỉnh O; cạnh OC, OB là 40°. Điền số thích hợp:",
+  "template": "a) Góc đỉnh O; cạnh OA, OC bằng ___°.\nb) Góc đỉnh O; cạnh OC, OB bằng ___°.",
+  "boxes": 2,
+  "answer": [
+   "70",
+   "110"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Hai góc ghép lại thành góc bẹt. Nếu bớt góc lớn đi 40° thì hai góc bằng nhau.",
+  "feedback_full": "Góc bẹt bằng 180°. Nếu bớt 40° thì hai góc bằng nhau: (180 − 40) : 2 = 70 (độ). Góc bé bằng 70°, góc lớn bằng: 70 + 40 = 110 (độ)."
+ },
+ {
+  "type": "mcq",
+  "skill": "dong-ho",
+  "stem": "Từ 1 giờ đến 6 giờ, vào những lúc đồng hồ chỉ giờ đúng (1 giờ, 2 giờ, …, 6 giờ), có mấy lần kim giờ và kim phút tạo thành góc tù?",
+  "options": [
+   {
+    "id": "A",
+    "text": "2 lần"
+   },
+   {
+    "id": "B",
+    "text": "1 lần"
+   },
+   {
+    "id": "C",
+    "text": "3 lần"
+   },
+   {
+    "id": "D",
+    "text": "4 lần"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Lúc giờ đúng, kim phút chỉ số 12. Lúc 3 giờ hai kim tạo thành góc vuông, lúc 6 giờ hai kim tạo thành góc bẹt.",
+  "feedback_full": "Lúc 1 giờ và 2 giờ: góc nhọn. Lúc 3 giờ: góc vuông. Lúc 4 giờ và 5 giờ: góc tù. Lúc 6 giờ: góc bẹt. Vậy có 2 lần tạo thành góc tù."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Từ điểm O vẽ bốn tia OA, OB, OC, OD theo thứ tự sao cho OA và OD tạo thành góc bẹt, ba góc: góc đỉnh O cạnh OA, OB; góc đỉnh O cạnh OB, OC; góc đỉnh O cạnh OC, OD bằng nhau. Điền số thích hợp:",
+  "template": "a) Mỗi góc bằng nhau đó có số đo ___°.\nb) Trong hình có ___ góc nhọn.\nc) Trong hình có ___ góc tù.",
+  "boxes": 3,
+  "answer": [
+   "60",
+   "3",
+   "2"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Trong hình có tất cả 6 góc đỉnh O. Em liệt kê từng góc rồi tính số đo.",
+  "feedback_full": "Mỗi góc: 180 : 3 = 60 (độ), có 3 góc nhọn như vậy. Góc cạnh OA, OC và góc cạnh OB, OD đều bằng 60 + 60 = 120 (độ) là 2 góc tù. Góc cạnh OA, OD là góc bẹt."
+ }
+]

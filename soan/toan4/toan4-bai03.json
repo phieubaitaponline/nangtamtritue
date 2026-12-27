@@ -1,0 +1,89 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "lien-tiep",
+  "prompt": "Tổng của ba số chẵn liên tiếp là 126. Điền số thích hợp:",
+  "template": "a) Số ở giữa là ___.\nb) Số bé nhất là ___.\nc) Số lớn nhất là ___.",
+  "boxes": 3,
+  "answer": [
+   "42",
+   "40",
+   "44"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Hai số chẵn liên tiếp hơn kém nhau 2 đơn vị. So sánh tổng của số bé nhất và số lớn nhất với số ở giữa.",
+  "feedback_full": "Số bé nhất kém số ở giữa 2 đơn vị, số lớn nhất hơn số ở giữa 2 đơn vị nên tổng bằng 3 lần số ở giữa. Số ở giữa: 126 : 3 = 42. Số bé nhất: 42 − 2 = 40. Số lớn nhất: 42 + 2 = 44."
+ },
+ {
+  "type": "mcq",
+  "skill": "dem-lap",
+  "stem": "Từ bốn thẻ số 1; 2; 4; 5, lấy ra ba thẻ để ghép thành các số có ba chữ số. Số chẵn lớn nhất và số lẻ bé nhất ghép được lần lượt là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "542 và 125"
+   },
+   {
+    "id": "B",
+    "text": "542 và 145"
+   },
+   {
+    "id": "C",
+    "text": "524 và 125"
+   },
+   {
+    "id": "D",
+    "text": "541 và 124"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Số chẵn có chữ số tận cùng là 2 hoặc 4. Số lẻ có chữ số tận cùng là 1 hoặc 5.",
+  "feedback_full": "Số chẵn lớn nhất: chữ số hàng trăm là 5, hàng chục là 4, tận cùng là 2, được 542. Số lẻ bé nhất: chữ số hàng trăm là 1, hàng chục là 2, tận cùng là 5, được 125."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "nhan-biet",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Tổng của hai số lẻ là số chẵn.",
+    "answer": true
+   },
+   {
+    "text": "Tích của một số chẵn và một số lẻ là số lẻ.",
+    "answer": false
+   },
+   {
+    "text": "Hiệu của hai số tự nhiên liên tiếp là số lẻ.",
+    "answer": true
+   },
+   {
+    "text": "Tổng của ba số lẻ là số chẵn.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Em thử với các số nhỏ, ví dụ 3, 5, 7 và 4.",
+  "feedback_full": "a) Đúng: ví dụ 3 + 5 = 8. b) Sai: ví dụ 4 × 3 = 12 là số chẵn. c) Đúng: hiệu luôn bằng 1. d) Sai: ví dụ 3 + 5 + 7 = 15 là số lẻ."
+ },
+ {
+  "type": "number-fill",
+  "skill": "dem-lap",
+  "prompt": "Một dãy phố có hai bên: bên trái đánh số nhà là các số lẻ liên tiếp từ 1 đến 57, bên phải đánh số nhà là các số chẵn liên tiếp từ 2 đến 64. Điền số thích hợp:",
+  "template": "a) Bên trái có ___ ngôi nhà.\nb) Bên phải có ___ ngôi nhà.\nc) Bên phải có nhiều hơn bên trái ___ ngôi nhà.",
+  "boxes": 3,
+  "answer": [
+   "29",
+   "32",
+   "3"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Muốn đếm các số cách đều nhau 2 đơn vị: lấy số cuối trừ số đầu, chia cho 2 rồi cộng 1.",
+  "feedback_full": "Bên trái: (57 − 1) : 2 + 1 = 29 (ngôi nhà). Bên phải: (64 − 2) : 2 + 1 = 32 (ngôi nhà). Nhiều hơn: 32 − 29 = 3 (ngôi nhà)."
+ }
+]

@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "cau-tao",
+  "prompt": "Điền số thích hợp:",
+  "template": "a) Số gồm 7 triệu, 45 nghìn và 6 đơn vị là ___.\nb) Số gồm 23 triệu và 8 trăm là ___.",
+  "boxes": 2,
+  "answer": [
+   "7045006",
+   "23000800"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Mỗi lớp có ba chữ số. Hàng nào không có đơn vị nào thì viết chữ số 0.",
+  "feedback_full": "a) Lớp triệu: 7; lớp nghìn: 045; lớp đơn vị: 006. Số đó là 7 045 006. b) Lớp triệu: 23; lớp nghìn: 000; lớp đơn vị: 800. Số đó là 23 000 800."
+ },
+ {
+  "type": "mcq",
+  "skill": "van-dung",
+  "stem": "Một số có tám chữ số. Chữ số hàng chục triệu là 1, lớp nghìn gồm ba chữ số 9, tất cả các chữ số còn lại đều là 0. Thêm 1 nghìn vào số đó thì được số nào?",
+  "options": [
+   {
+    "id": "A",
+    "text": "10 999 001"
+   },
+   {
+    "id": "B",
+    "text": "11 999 000"
+   },
+   {
+    "id": "C",
+    "text": "10 100 000"
+   },
+   {
+    "id": "D",
+    "text": "11 000 000"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Viết số đó ra trước. Thêm 1 nghìn vào 999 nghìn thì được mấy triệu?",
+  "feedback_full": "Số đó là 10 999 000. Thêm 1 nghìn: 10 999 000 + 1 000 = 11 000 000."
+ },
+ {
+  "type": "number-fill",
+  "skill": "thu-tu",
+  "prompt": "Có một số chín chữ số, khi đọc từ trái sang phải hay từ phải sang trái đều giống nhau. Bốn chữ số đầu tiên lần lượt là 1; 2; 0; 5, tổng các chữ số của số đó là 23. Điền số thích hợp:",
+  "template": "a) Chữ số ở chính giữa là ___.\nb) Số đó là ___.",
+  "boxes": 2,
+  "answer": [
+   "7",
+   "120575021"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Viết bốn chữ số cuối theo thứ tự ngược lại với bốn chữ số đầu.",
+  "feedback_full": "Bốn chữ số cuối lần lượt là 5; 0; 2; 1. Tổng tám chữ số: (1 + 2 + 0 + 5) × 2 = 16. Chữ số ở giữa: 23 − 16 = 7. Số đó là 120 575 021."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "cau-tao",
+  "stem": "Các nhận định về số 306 045 200 dưới đây đúng hay sai?",
+  "rows": [
+   {
+    "text": "Lớp nghìn gồm các chữ số 0; 4; 5.",
+    "answer": true
+   },
+   {
+    "text": "Nếu xoá hai chữ số 0 ở tận cùng thì chữ số 3 có giá trị là 3 000 000.",
+    "answer": true
+   },
+   {
+    "text": "Số đó gồm 306 triệu, 45 nghìn và 2 trăm.",
+    "answer": true
+   },
+   {
+    "text": "Chữ số 6 có giá trị gấp 1 000 lần chữ số 4.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Tách số thành các lớp. Với câu b, viết số mới sau khi xoá rồi xem chữ số 3 ở hàng nào.",
+  "feedback_full": "a) Đúng. b) Đúng: số mới là 3 060 452, chữ số 3 ở hàng triệu. c) Đúng. d) Sai: 6 000 000 gấp 40 000 là 150 lần."
+ }
+]
