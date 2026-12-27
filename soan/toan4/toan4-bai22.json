@@ -1,0 +1,77 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "cong",
+  "prompt": "Khi cộng 256 748 với một số, bạn An viết nhầm chữ số 6 ở hàng nghìn của số 256 748 thành chữ số 9 nên được tổng là 600 000. Điền số thích hợp:",
+  "template": "a) Tổng đúng là ___.\nb) Số hạng còn lại là ___.",
+  "boxes": 2,
+  "answer": [
+   "597000",
+   "340252"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Viết nhầm như vậy thì số hạng thứ nhất tăng thêm bao nhiêu? Tổng cũng tăng thêm bấy nhiêu.",
+  "feedback_full": "Số hạng viết nhầm là 259 748, tăng thêm 3 000 so với số đúng. Tổng đúng: 600 000 − 3 000 = 597 000. Số hạng còn lại: 597 000 − 256 748 = 340 252."
+ },
+ {
+  "type": "mcq",
+  "skill": "van-dung",
+  "stem": "Tổng của hai số là 456 700. Nếu thêm 12 500 vào số hạng thứ nhất và thêm 7 800 vào số hạng thứ hai thì tổng mới là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "469 200"
+   },
+   {
+    "id": "B",
+    "text": "464 500"
+   },
+   {
+    "id": "C",
+    "text": "477 000"
+   },
+   {
+    "id": "D",
+    "text": "436 400"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tổng tăng thêm bằng tổng của hai số được thêm vào.",
+  "feedback_full": "Tổng tăng thêm: 12 500 + 7 800 = 20 300. Tổng mới: 456 700 + 20 300 = 477 000."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Ba xã có tất cả số dân như sau: xã A có 12 640 người, xã B có nhiều hơn xã A 1 850 người, xã C có số dân bằng tổng số dân của hai xã A và B bớt đi 9 130 người. Điền số thích hợp:",
+  "template": "a) Xã C có ___ người.\nb) Cả ba xã có ___ người.",
+  "boxes": 2,
+  "answer": [
+   "18000",
+   "45130"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính số dân xã B, rồi tính tổng số dân của xã A và xã B.",
+  "feedback_full": "Xã B: 12 640 + 1 850 = 14 490 (người). Xã A và xã B: 12 640 + 14 490 = 27 130 (người). Xã C: 27 130 − 9 130 = 18 000 (người). Cả ba xã: 27 130 + 18 000 = 45 130 (người)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Tìm các chữ số a, b, c trong phép cộng: 3a5 428 + 20b 1c4 = 562 562. Điền số thích hợp:",
+  "template": "a = ___\nb = ___\nc = ___",
+  "boxes": 3,
+  "answer": [
+   "5",
+   "7",
+   "3"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Cộng lần lượt từ phải sang trái, chú ý có nhớ.",
+  "feedback_full": "Hàng đơn vị: 8 + 4 = 12, viết 2 nhớ 1. Hàng chục: 2 + c + 1 = 6 nên c = 3. Hàng trăm: 4 + 1 = 5. Hàng nghìn: 5 + b được số tận cùng là 2 nên b = 7, nhớ 1. Hàng chục nghìn: a + 0 + 1 = 6 nên a = 5. Hàng trăm nghìn: 3 + 2 = 5."
+ }
+]

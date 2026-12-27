@@ -1,0 +1,89 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một đường chạy hình chữ nhật dài 60 m, rộng 6 m được chia thành các làn chạy bằng nhau bởi các vạch thẳng song song với chiều dài, mỗi làn rộng 120 cm. Điền số thích hợp:",
+  "template": "a) Đường chạy có ___ làn.\nb) Cần kẻ tất cả ___ vạch dọc theo chiều dài (kể cả hai vạch ngoài cùng).\nc) Tổng độ dài các vạch đó là ___ m.",
+  "boxes": 3,
+  "answer": [
+   "5",
+   "6",
+   "360"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi 6 m ra xăng-ti-mét để tìm số làn. Số vạch nhiều hơn số làn mấy vạch?",
+  "feedback_full": "6 m = 600 cm. Số làn: 600 : 120 = 5 (làn). Số vạch: 5 + 1 = 6 (vạch). Tổng độ dài: 60 × 6 = 360 (m)."
+ },
+ {
+  "type": "mcq",
+  "skill": "ve",
+  "stem": "Qua ba đỉnh của hình tam giác ABC, vẽ: đường thẳng qua A song song với BC, đường thẳng qua B song song với AC, đường thẳng qua C song song với AB. Ba đường thẳng vừa vẽ cắt nhau tạo thành hình gì?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hình chữ nhật"
+   },
+   {
+    "id": "B",
+    "text": "Hình bình hành"
+   },
+   {
+    "id": "C",
+    "text": "Hình tam giác"
+   },
+   {
+    "id": "D",
+    "text": "Hình thoi"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Vẽ hình ra nháp. Ba đường thẳng cắt nhau tại mấy điểm?",
+  "feedback_full": "Ba đường thẳng đôi một cắt nhau tại 3 điểm, 3 điểm đó là ba đỉnh của một hình tam giác lớn chứa hình tam giác ABC."
+ },
+ {
+  "type": "number-fill",
+  "skill": "nhan-biet",
+  "prompt": "Hình vuông ABCD có cạnh 8 cm. Trên cạnh AD lấy các điểm chia cạnh thành các đoạn dài 2 cm, qua mỗi điểm đó (không kể A và D) vẽ một đoạn thẳng song song với AB và cắt cạnh BC. Điền số thích hợp:",
+  "template": "a) Vẽ được ___ đoạn thẳng như vậy.\nb) Hình vuông được chia thành ___ hình chữ nhật nhỏ.\nc) Mỗi hình chữ nhật nhỏ có diện tích ___ cm².",
+  "boxes": 3,
+  "answer": [
+   "3",
+   "4",
+   "16"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Cạnh AD được chia thành mấy đoạn 2 cm? Không kẻ thêm ở A và D.",
+  "feedback_full": "Số đoạn 2 cm: 8 : 2 = 4 (đoạn), nên có 4 hình chữ nhật nhỏ. Số đoạn thẳng vẽ thêm: 4 − 1 = 3. Mỗi hình có diện tích: 8 × 2 = 16 (cm²)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "van-dung",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Qua điểm H nằm ngoài AB, vẽ đường thẳng c vuông góc với AB và đường thẳng d song song với AB thì c vuông góc với d.",
+    "answer": true
+   },
+   {
+    "text": "Có thể vẽ một tứ giác chỉ có đúng một cặp cạnh song song.",
+    "answer": true
+   },
+   {
+    "text": "Muốn vẽ đường thẳng song song với AB qua H, có thể vẽ hai lần đường thẳng vuông góc.",
+    "answer": true
+   },
+   {
+    "text": "Qua điểm H nằm ngoài AB vẽ được hai đường thẳng khác nhau cùng song song với AB.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Nhớ lại các bước vẽ đường thẳng đi qua một điểm và song song với đường thẳng cho trước.",
+  "feedback_full": "a) Đúng: c vuông góc với AB nên cũng vuông góc với đường thẳng song song với AB. b) Đúng: vẽ hai cạnh nằm ngang dài khác nhau, nối các đầu lại bằng hai cạnh xiên. c) Đúng: vẽ đường thẳng qua H vuông góc với AB, rồi vẽ đường thẳng qua H vuông góc với đường vừa vẽ. d) Sai: chỉ vẽ được một đường thẳng."
+ }
+]

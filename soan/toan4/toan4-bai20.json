@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "tien",
+  "prompt": "Vé vào khu vui chơi giá 60 000 đồng cho người lớn, vé trẻ em bằng một nửa giá vé người lớn. Một gia đình có 2 người lớn và 3 trẻ em. Điền số thích hợp:",
+  "template": "a) Gia đình đó mua vé hết ___ đồng.\nb) Nếu trả bằng tờ 500 000 đồng thì được trả lại ___ đồng.",
+  "boxes": 2,
+  "answer": [
+   "210000",
+   "290000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính giá vé trẻ em trước.",
+  "feedback_full": "Giá vé trẻ em: 60 000 : 2 = 30 000 (đồng). Tiền vé: 60 000 × 2 + 30 000 × 3 = 210 000 (đồng). Trả lại: 500 000 − 210 000 = 290 000 (đồng)."
+ },
+ {
+  "type": "mcq",
+  "skill": "khoi-luong",
+  "stem": "Thang máy chở được nhiều nhất 6 tạ 30 kg. Trong thang đã có 7 người, mỗi người nặng 65 kg. Có thể cho thêm nhiều nhất mấy thùng hàng, mỗi thùng nặng 4 yến?",
+  "options": [
+   {
+    "id": "A",
+    "text": "3 thùng"
+   },
+   {
+    "id": "B",
+    "text": "5 thùng"
+   },
+   {
+    "id": "C",
+    "text": "6 thùng"
+   },
+   {
+    "id": "D",
+    "text": "4 thùng"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính xem thang máy còn chở được bao nhiêu ki-lô-gam nữa.",
+  "feedback_full": "6 tạ 30 kg = 630 kg. 7 người nặng: 65 × 7 = 455 (kg). Còn chở được: 630 − 455 = 175 (kg). 4 yến = 40 kg, 175 : 40 = 4 (dư 15). Cho thêm được nhiều nhất 4 thùng."
+ },
+ {
+  "type": "number-fill",
+  "skill": "thoi-gian",
+  "prompt": "Buổi sinh hoạt bắt đầu lúc 8 giờ 15 phút. Phần văn nghệ kéo dài 40 phút, nghỉ 10 phút, sau đó chơi trò chơi trong 50 phút thì kết thúc. Điền số thích hợp:",
+  "template": "Buổi sinh hoạt kết thúc lúc ___ giờ ___ phút.",
+  "boxes": 2,
+  "answer": [
+   "9",
+   "55"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Cộng tất cả các khoảng thời gian, đổi ra giờ và phút.",
+  "feedback_full": "Tổng thời gian: 40 + 10 + 50 = 100 (phút) = 1 giờ 40 phút. 8 giờ 15 phút thêm 1 giờ 40 phút là 9 giờ 55 phút."
+ },
+ {
+  "type": "number-fill",
+  "skill": "dien-tich",
+  "prompt": "Một mảnh vườn hình chữ nhật dài 15 m, rộng 8 m. Người ta làm một lối đi rộng 1 m dọc theo hết chiều dài của mảnh vườn, phần còn lại trồng rau. Điền số thích hợp:",
+  "template": "a) Diện tích lối đi là ___ m².\nb) Diện tích phần trồng rau là ___ m².",
+  "boxes": 2,
+  "answer": [
+   "15",
+   "105"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Lối đi là hình chữ nhật có chiều dài bằng chiều dài mảnh vườn.",
+  "feedback_full": "Diện tích lối đi: 15 × 1 = 15 (m²). Diện tích mảnh vườn: 15 × 8 = 120 (m²). Diện tích trồng rau: 120 − 15 = 105 (m²)."
+ }
+]

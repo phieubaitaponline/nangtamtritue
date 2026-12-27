@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "dien-tich",
+  "prompt": "Một tấm bìa hình chữ nhật có chiều dài 5 dm, chiều rộng 30 cm. Bạn Hoa cắt đi một hình vuông có cạnh 2 dm. Điền số thích hợp:",
+  "template": "a) Diện tích tấm bìa lúc đầu là ___ dm².\nb) Diện tích phần còn lại là ___ cm².",
+  "boxes": 2,
+  "answer": [
+   "15",
+   "1100"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi chiều rộng ra đề-xi-mét. Nhớ 1 dm² = 100 cm².",
+  "feedback_full": "30 cm = 3 dm. Diện tích tấm bìa: 5 × 3 = 15 (dm²). Diện tích phần cắt đi: 2 × 2 = 4 (dm²). Còn lại: 15 − 4 = 11 (dm²) = 1 100 cm²."
+ },
+ {
+  "type": "mcq",
+  "skill": "van-dung",
+  "stem": "Nền một căn phòng hình chữ nhật dài 6 m, rộng 4 m được lát kín bằng các viên gạch hình vuông cạnh 40 cm (mạch vữa không đáng kể). Cần bao nhiêu viên gạch?",
+  "options": [
+   {
+    "id": "A",
+    "text": "60 viên"
+   },
+   {
+    "id": "B",
+    "text": "100 viên"
+   },
+   {
+    "id": "C",
+    "text": "150 viên"
+   },
+   {
+    "id": "D",
+    "text": "240 viên"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tìm xem mỗi hàng dọc theo chiều dài có mấy viên, và có mấy hàng như vậy.",
+  "feedback_full": "6 m = 600 cm, mỗi hàng có 600 : 40 = 15 (viên). 4 m = 400 cm, có 400 : 40 = 10 (hàng). Số viên gạch: 15 × 10 = 150 (viên)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "doi",
+  "prompt": "Điền số thích hợp:",
+  "template": "a) 3 m² 7 dm² = ___ cm²\nb) 2 dm² 5 cm² = ___ mm²",
+  "boxes": 2,
+  "answer": [
+   "30700",
+   "20500"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi từng phần ra đơn vị bé rồi cộng lại. Mỗi đơn vị diện tích liền kề ở đây gấp nhau 100 lần.",
+  "feedback_full": "a) 3 m² = 30 000 cm²; 7 dm² = 700 cm²; tất cả 30 700 cm². b) 2 dm² = 200 cm²; 200 + 5 = 205 (cm²) = 20 500 mm²."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "van-dung",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Hình vuông có chu vi 4 m thì có diện tích 1 m².",
+    "answer": true
+   },
+   {
+    "text": "Hình vuông có cạnh gấp đôi thì diện tích cũng gấp đôi.",
+    "answer": false
+   },
+   {
+    "text": "Cắt tấm bìa 1 m² thành các hình vuông 1 dm² rồi xếp thành một hàng thì hàng đó dài 10 m.",
+    "answer": true
+   },
+   {
+    "text": "50 tờ giấy, mỗi tờ có diện tích 6 dm², phủ kín được đúng 3 m² (không chồng lên nhau).",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Với mỗi câu, em vẽ hình hoặc lấy số cụ thể để tính.",
+  "feedback_full": "a) Đúng: cạnh dài 4 : 4 = 1 (m), diện tích 1 m². b) Sai: ví dụ cạnh 1 dm có diện tích 1 dm², cạnh 2 dm có diện tích 4 dm². c) Đúng: có 100 hình, 100 dm = 10 m. d) Đúng: 6 × 50 = 300 (dm²) = 3 m²."
+ }
+]

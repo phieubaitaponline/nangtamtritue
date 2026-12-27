@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Hai đường thẳng AB và CD vuông góc với nhau tại O. Vẽ thêm tia OE nằm trong góc vuông đỉnh O; cạnh OA, OC sao cho góc đỉnh O; cạnh OA, OE bằng 30°. Điền số thích hợp:",
+  "template": "a) Góc đỉnh O; cạnh OE, OC bằng ___°.\nb) Góc đỉnh O; cạnh OE, OB bằng ___°.",
+  "boxes": 2,
+  "answer": [
+   "60",
+   "150"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Hai đường thẳng vuông góc tạo thành góc 90°. OA và OB tạo thành góc bẹt.",
+  "feedback_full": "Góc đỉnh O; cạnh OA, OC bằng 90°, nên góc đỉnh O; cạnh OE, OC bằng: 90 − 30 = 60 (độ). Góc đỉnh O; cạnh OA, OB là góc bẹt 180°, nên góc đỉnh O; cạnh OE, OB bằng: 180 − 30 = 150 (độ)."
+ },
+ {
+  "type": "mcq",
+  "skill": "van-dung",
+  "stem": "Hình chữ nhật ABCD có điểm M nằm trên cạnh AB, điểm N nằm trên cạnh CD sao cho AMND là hình vuông. Có bao nhiêu đoạn thẳng trong các đoạn AB, CD, AD, BC vuông góc với đoạn thẳng MN?",
+  "options": [
+   {
+    "id": "A",
+    "text": "2 đoạn thẳng"
+   },
+   {
+    "id": "B",
+    "text": "1 đoạn thẳng"
+   },
+   {
+    "id": "C",
+    "text": "3 đoạn thẳng"
+   },
+   {
+    "id": "D",
+    "text": "4 đoạn thẳng"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "AMND là hình vuông nên MN cùng hướng với cạnh AD. Vẽ hình ra nháp để kiểm tra.",
+  "feedback_full": "Đặt AB nằm ngang thì MN và AD, BC đều thẳng đứng. MN vuông góc với AB và CD; không vuông góc với AD và BC. Vậy có 2 đoạn thẳng."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "khai-niem",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Hai đường thẳng cắt nhau tạo thành một góc 90° thì ba góc còn lại cũng bằng 90°.",
+    "answer": true
+   },
+   {
+    "text": "Hai đường thẳng cắt nhau thì luôn vuông góc với nhau.",
+    "answer": false
+   },
+   {
+    "text": "Tứ giác có ba góc vuông thì có 4 cặp cạnh vuông góc với nhau.",
+    "answer": true
+   },
+   {
+    "text": "Lúc 9 giờ, nếu kim giờ đứng yên và kim phút quay đến số 6 thì hai kim vẫn vuông góc.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Vẽ hình ra giấy, dùng ê ke để kiểm tra từng câu.",
+  "feedback_full": "a) Đúng: hai đường thẳng đó vuông góc, tạo thành bốn góc vuông. b) Sai: hai đường thẳng cắt nhau có thể tạo thành góc nhọn và góc tù. c) Đúng: tứ giác đó là hình chữ nhật, có 4 góc vuông. d) Đúng: từ số 6 đến số 9 có 3 khoảng, mỗi khoảng 30°, tạo thành góc 90°."
+ },
+ {
+  "type": "number-fill",
+  "skill": "nhan-biet",
+  "prompt": "Hình chữ nhật ABCD được chia thành 2 hình chữ nhật nhỏ bởi đoạn thẳng MN (M nằm trên AB, N nằm trên CD). Điền số thích hợp:",
+  "template": "a) Trên hình có tất cả ___ hình chữ nhật.\nb) Trên hình có tất cả ___ góc vuông có đỉnh là một trong các điểm A, B, C, D, M, N (chỉ đếm góc của hai hình chữ nhật nhỏ).",
+  "boxes": 2,
+  "answer": [
+   "3",
+   "8"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đếm cả hình chữ nhật lớn. Mỗi hình chữ nhật có 4 góc vuông.",
+  "feedback_full": "a) Có 2 hình chữ nhật nhỏ và 1 hình chữ nhật lớn, tất cả 3 hình. b) Hai hình chữ nhật nhỏ có: 4 × 2 = 8 (góc vuông)."
+ }
+]

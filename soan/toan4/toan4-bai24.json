@@ -1,0 +1,90 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "thuan-tien",
+  "prompt": "Tính bằng cách thuận tiện rồi điền kết quả:",
+  "template": "a) 10 + 20 + 30 + 40 + 50 + 60 + 70 + 80 + 90 = ___\nb) 1 999 + 2 998 + 3 997 + 6 = ___",
+  "boxes": 2,
+  "answer": [
+   "450",
+   "9000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Câu a: ghép số đầu với số cuối thành các tổng bằng nhau. Câu b: tách 6 = 1 + 2 + 3 để ghép với từng số.",
+  "feedback_full": "a) (10 + 90) + (20 + 80) + (30 + 70) + (40 + 60) + 50 = 100 × 4 + 50 = 450. b) (1 999 + 1) + (2 998 + 2) + (3 997 + 3) = 2 000 + 3 000 + 4 000 = 9 000."
+ },
+ {
+  "type": "mcq",
+  "skill": "tinh-chat",
+  "stem": "Biết a + b = 3 600 và b + c = 5 100, a + b + c = 7 000. Giá trị của b là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "1 900"
+   },
+   {
+    "id": "B",
+    "text": "3 400"
+   },
+   {
+    "id": "C",
+    "text": "1 500"
+   },
+   {
+    "id": "D",
+    "text": "1 700"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Từ tổng của ba số và tổng a + b, em tìm được c.",
+  "feedback_full": "c = 7 000 − 3 600 = 3 400. b = 5 100 − 3 400 = 1 700. Thử lại: a = 3 600 − 1 700 = 1 900; 1 900 + 1 700 + 3 400 = 7 000."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Bốn thùng dầu lần lượt chứa 187 l, 245 l, 213 l và 155 l. Người ta rót hết số dầu đó vào các can, mỗi can 8 l. Điền số thích hợp:",
+  "template": "a) Cả bốn thùng chứa ___ l dầu.\nb) Rót được ___ can dầu.",
+  "boxes": 2,
+  "answer": [
+   "800",
+   "100"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Ghép các thùng để được các tổng tròn trăm.",
+  "feedback_full": "(187 + 213) + (245 + 155) = 400 + 400 = 800 (l). Số can: 800 : 8 = 100 (can)."
+ },
+ {
+  "type": "mcq",
+  "skill": "thuan-tien",
+  "stem": "Tổng 99 + 98 + 97 + 1 + 2 + 3 bằng tổng nào dưới đây?",
+  "options": [
+   {
+    "id": "A",
+    "text": "250 + 25 + 25"
+   },
+   {
+    "id": "B",
+    "text": "125 + 75 + 150"
+   },
+   {
+    "id": "C",
+    "text": "100 + 99 + 98"
+   },
+   {
+    "id": "D",
+    "text": "198 + 100 + 12"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Ghép thành các cặp có tổng bằng 100, sau đó tính từng phương án.",
+  "feedback_full": "(99 + 1) + (98 + 2) + (97 + 3) = 300. Trong các phương án: 250 + 25 + 25 = 300; 125 + 75 + 150 = 350; 100 + 99 + 98 = 297; 198 + 100 + 12 = 310."
+ }
+]

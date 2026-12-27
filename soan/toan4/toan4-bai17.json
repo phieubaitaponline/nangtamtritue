@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một con voi nặng hơn một con trâu 3 tấn 6 tạ. Voi nặng gấp 10 lần trâu. Điền số thích hợp:",
+  "template": "a) Con trâu nặng ___ tạ.\nb) Con voi nặng ___ tạ.",
+  "boxes": 2,
+  "answer": [
+   "4",
+   "40"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi 3 tấn 6 tạ ra tạ. Voi nặng gấp 10 lần trâu nên hơn trâu mấy lần cân nặng của trâu?",
+  "feedback_full": "3 tấn 6 tạ = 36 tạ. Voi nặng hơn trâu 9 lần cân nặng của trâu. Con trâu: 36 : 9 = 4 (tạ). Con voi: 4 × 10 = 40 (tạ)."
+ },
+ {
+  "type": "mcq",
+  "skill": "van-dung",
+  "stem": "Một xe tải chở được nhiều nhất 2 tấn. Cần chở 65 bao xi măng, mỗi bao nặng 5 yến. Xe phải chở ít nhất mấy chuyến?",
+  "options": [
+   {
+    "id": "A",
+    "text": "1 chuyến"
+   },
+   {
+    "id": "B",
+    "text": "2 chuyến"
+   },
+   {
+    "id": "C",
+    "text": "3 chuyến"
+   },
+   {
+    "id": "D",
+    "text": "4 chuyến"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Đổi ra cùng đơn vị yến rồi tính tổng cân nặng của các bao xi măng.",
+  "feedback_full": "65 bao nặng: 65 × 5 = 325 (yến). Mỗi chuyến chở nhiều nhất 2 tấn = 200 yến. 1 chuyến thì chưa đủ, 2 chuyến chở được 400 yến. Mỗi chuyến chở được nhiều nhất 200 : 5 = 40 (bao), 65 bao cần 2 chuyến."
+ },
+ {
+  "type": "number-fill",
+  "skill": "doi",
+  "prompt": "Điền số thích hợp:",
+  "template": "a) 4 tạ 7 yến + 1 tấn 30 kg = ___ yến\nb) 3 tấn − 12 tạ 50 kg = ___ kg",
+  "boxes": 2,
+  "answer": [
+   "150",
+   "1750"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi các số đo ra cùng một đơn vị trước khi tính.",
+  "feedback_full": "a) 4 tạ 7 yến = 47 yến; 1 tấn 30 kg = 103 yến; 47 + 103 = 150 (yến). b) 3 tấn = 3 000 kg; 12 tạ 50 kg = 1 250 kg; 3 000 − 1 250 = 1 750 (kg)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một cửa hàng có 1 tấn 2 tạ gạo. Ngày đầu bán được 35 yến. Ngày thứ hai bán được nhiều hơn ngày đầu 1 tạ 20 kg. Điền số thích hợp:",
+  "template": "a) Ngày thứ hai bán được ___ kg gạo.\nb) Sau hai ngày, cửa hàng còn lại ___ kg gạo.",
+  "boxes": 2,
+  "answer": [
+   "470",
+   "380"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi tất cả các số đo ra ki-lô-gam.",
+  "feedback_full": "1 tấn 2 tạ = 1 200 kg; 35 yến = 350 kg; 1 tạ 20 kg = 120 kg. Ngày thứ hai: 350 + 120 = 470 (kg). Còn lại: 1 200 − 350 − 470 = 380 (kg)."
+ }
+]

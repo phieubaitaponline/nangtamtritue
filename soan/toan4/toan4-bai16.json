@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "hang-lop",
+  "prompt": "Khi viết thêm chữ số 0 vào bên phải một số tự nhiên thì được số mới hơn số cũ 405 000 đơn vị. Điền số thích hợp:",
+  "template": "a) Số cũ là ___.\nb) Số mới là ___.",
+  "boxes": 2,
+  "answer": [
+   "45000",
+   "450000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Viết thêm một chữ số 0 vào bên phải thì số mới gấp 10 lần số cũ. Phần hơn bằng mấy lần số cũ?",
+  "feedback_full": "Số mới gấp 10 lần số cũ nên hơn số cũ 9 lần số cũ. Số cũ: 405 000 : 9 = 45 000. Số mới: 45 000 × 10 = 450 000."
+ },
+ {
+  "type": "mcq",
+  "skill": "lam-tron",
+  "stem": "Có bao nhiêu số tròn chục nghìn khi làm tròn đến hàng trăm nghìn thì được 1 600 000?",
+  "options": [
+   {
+    "id": "A",
+    "text": "5 số"
+   },
+   {
+    "id": "B",
+    "text": "9 số"
+   },
+   {
+    "id": "C",
+    "text": "11 số"
+   },
+   {
+    "id": "D",
+    "text": "10 số"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Số bé nhất trong các số đó có chữ số hàng chục nghìn là 5. Liệt kê lần lượt các số tròn chục nghìn, kể cả số 1 600 000.",
+  "feedback_full": "Các số đó là 1 550 000; 1 560 000; 1 570 000; 1 580 000; 1 590 000; 1 600 000; 1 610 000; 1 620 000; 1 630 000; 1 640 000. Có 10 số."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "so-sanh",
+  "stem": "Kéo các thẻ vào chỗ trống theo thứ tự giá trị từ bé đến lớn.",
+  "sentences": [
+   "Bé nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Lớn nhất: ___"
+  ],
+  "cards": [
+   "Số gồm 3 triệu và 9 trăm nghìn",
+   "Số liền trước của 3 000 000",
+   "Số bé nhất có tám chữ số",
+   "3 000 000 + 99 000"
+  ],
+  "thutu": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Viết mỗi thẻ thành một số rồi so sánh.",
+  "feedback_full": "Giá trị của các thẻ: 2 999 999; 3 099 000; 3 900 000; 10 000 000. Đó cũng là thứ tự từ bé đến lớn."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một số có bảy chữ số. Lớp đơn vị gồm ba chữ số 0, lớp nghìn gồm các chữ số 9; 0; 9 (viết theo thứ tự đó), tổng các chữ số của số đó là 25. Điền số thích hợp:",
+  "template": "a) Số đó là ___.\nb) Làm tròn số đó đến hàng trăm nghìn được ___.",
+  "boxes": 2,
+  "answer": [
+   "7909000",
+   "7900000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Dùng tổng các chữ số để tìm chữ số hàng triệu. Khi làm tròn, xét chữ số hàng chục nghìn.",
+  "feedback_full": "Chữ số hàng triệu: 25 − 9 − 0 − 9 = 7. Số đó là 7 909 000. Chữ số hàng chục nghìn là 0 < 5 nên làm tròn xuống, được 7 900 000."
+ }
+]

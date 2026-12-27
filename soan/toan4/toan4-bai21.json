@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một thửa ruộng hình chữ nhật có chu vi 140 m, chiều rộng 30 m. Cứ 100 m² thu hoạch được 7 yến thóc. Điền số thích hợp:",
+  "template": "a) Diện tích thửa ruộng là ___ m².\nb) Cả thửa ruộng thu hoạch được ___ kg thóc.",
+  "boxes": 2,
+  "answer": [
+   "1200",
+   "840"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm chiều dài thửa ruộng trước. Sau đó xem diện tích gồm mấy lần 100 m².",
+  "feedback_full": "Chiều dài: 140 : 2 − 30 = 40 (m). Diện tích: 40 × 30 = 1 200 (m²). 1 200 : 100 = 12 (lần). Số thóc: 7 × 12 = 84 (yến) = 840 kg."
+ },
+ {
+  "type": "mcq",
+  "skill": "dien-tich",
+  "stem": "Một hình chữ nhật có diện tích 2 dm², chiều rộng 8 cm. Chiều dài của hình chữ nhật đó là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "4 cm"
+   },
+   {
+    "id": "B",
+    "text": "25 cm"
+   },
+   {
+    "id": "C",
+    "text": "25 dm"
+   },
+   {
+    "id": "D",
+    "text": "16 cm"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Đổi diện tích ra xăng-ti-mét vuông rồi tìm chiều dài.",
+  "feedback_full": "2 dm² = 200 cm². Chiều dài: 200 : 8 = 25 (cm)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "khoi-luong",
+  "prompt": "Ba xe chở tất cả 9 tấn hàng. Xe thứ nhất chở 2 tấn 8 tạ. Xe thứ hai chở nhiều hơn xe thứ nhất 5 tạ. Điền số thích hợp:",
+  "template": "a) Xe thứ hai chở ___ tạ hàng.\nb) Xe thứ ba chở ___ tạ hàng.",
+  "boxes": 2,
+  "answer": [
+   "33",
+   "29"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi các số đo ra tạ.",
+  "feedback_full": "2 tấn 8 tạ = 28 tạ; 9 tấn = 90 tạ. Xe thứ hai: 28 + 5 = 33 (tạ). Xe thứ ba: 90 − 28 − 33 = 29 (tạ)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "thoi-gian",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Một người sinh năm 1995 thì đến năm 2005 đã sống ở hai thế kỉ.",
+    "answer": true
+   },
+   {
+    "text": "Đồng hồ chạy nhanh mỗi giờ 5 giây thì sau một ngày nhanh 2 phút.",
+    "answer": true
+   },
+   {
+    "text": "Hai năm liên tiếp luôn thuộc cùng một thế kỉ.",
+    "answer": false
+   },
+   {
+    "text": "Một phần tư thế kỉ dài hơn 30 năm.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Với câu b, 1 ngày có 24 giờ. Với câu c, em xét các năm ở cuối thế kỉ.",
+  "feedback_full": "a) Đúng: năm 1995 thuộc thế kỉ XX, năm 2005 thuộc thế kỉ XXI. b) Đúng: 5 × 24 = 120 (giây) = 2 phút. c) Sai: năm 2000 thuộc thế kỉ XX, năm 2001 thuộc thế kỉ XXI. d) Sai: 100 : 4 = 25 (năm)."
+ }
+]

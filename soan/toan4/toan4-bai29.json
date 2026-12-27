@@ -1,0 +1,88 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Kẻ 5 đường thẳng song song với nhau và cách đều nhau, mỗi khoảng cách giữa hai đường thẳng cạnh nhau là 3 cm. Điền số thích hợp:",
+  "template": "a) Khoảng cách giữa đường thẳng đầu tiên và đường thẳng cuối cùng là ___ cm.\nb) Có ___ cặp đường thẳng song song với nhau.",
+  "boxes": 2,
+  "answer": [
+   "12",
+   "10"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Giữa 5 đường thẳng có mấy khoảng cách? Đường thẳng thứ nhất tạo cặp với mấy đường thẳng còn lại?",
+  "feedback_full": "a) Có 4 khoảng cách: 3 × 4 = 12 (cm). b) Số cặp: 4 + 3 + 2 + 1 = 10 (cặp)."
+ },
+ {
+  "type": "mcq",
+  "skill": "nhan-biet",
+  "stem": "Hình chữ nhật ABCD có điểm M nằm giữa A và B, điểm N nằm giữa D và C sao cho MN song song với AD. Trên hình có bao nhiêu đoạn thẳng song song với đoạn thẳng AM? (Kể cả các đoạn dài, không kể các đoạn nằm trên cạnh AB.)",
+  "options": [
+   {
+    "id": "A",
+    "text": "1 đoạn thẳng"
+   },
+   {
+    "id": "B",
+    "text": "3 đoạn thẳng"
+   },
+   {
+    "id": "C",
+    "text": "2 đoạn thẳng"
+   },
+   {
+    "id": "D",
+    "text": "4 đoạn thẳng"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "AM nằm trên cạnh AB. Cạnh nào song song với AB? Trên cạnh đó có những đoạn thẳng nào?",
+  "feedback_full": "AB song song với DC. Trên cạnh DC có các đoạn thẳng DN, NC và DC. Vậy có 3 đoạn thẳng song song với AM."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "khai-niem",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Đường thẳng a song song với b, b song song với c (ba đường thẳng khác nhau) thì a song song với c.",
+    "answer": true
+   },
+   {
+    "text": "Đường thẳng a song song với b, c vuông góc với a thì c vuông góc với b.",
+    "answer": true
+   },
+   {
+    "text": "Hai đoạn thẳng không cắt nhau thì luôn song song với nhau.",
+    "answer": false
+   },
+   {
+    "text": "Trong hình vuông, mỗi cạnh song song với một cạnh và vuông góc với hai cạnh.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Vẽ hình ra giấy kẻ ô. Với câu c, thử kéo dài hai đoạn thẳng về hai phía.",
+  "feedback_full": "a) Đúng. b) Đúng: ví dụ hai cạnh dài của hình chữ nhật song song với nhau, cạnh ngắn vuông góc với cả hai. c) Sai: kéo dài ra thì chúng có thể cắt nhau. d) Đúng."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Có 3 đường thẳng nằm ngang song song với nhau và 4 đường thẳng thẳng đứng song song với nhau cắt chúng. Điền số thích hợp:",
+  "template": "a) Có ___ điểm cắt nhau.\nb) Có ___ cặp đường thẳng vuông góc với nhau.\nc) Có ___ cặp đường thẳng song song với nhau.",
+  "boxes": 3,
+  "answer": [
+   "12",
+   "12",
+   "9"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Mỗi đường nằm ngang cắt mấy đường thẳng đứng? Cặp song song gồm hai đường cùng nằm ngang hoặc cùng thẳng đứng.",
+  "feedback_full": "a) và b) Mỗi đường nằm ngang vuông góc và cắt 4 đường thẳng đứng: 4 × 3 = 12. c) Ba đường nằm ngang có 2 + 1 = 3 (cặp), bốn đường thẳng đứng có 3 + 2 + 1 = 6 (cặp). Tất cả: 3 + 6 = 9 (cặp)."
+ }
+]

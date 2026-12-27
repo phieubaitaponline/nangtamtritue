@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Bạn Nam vẽ đoạn thẳng AB dài 12 cm. Qua trung điểm M của AB, Nam vẽ đường thẳng vuông góc với AB và lấy trên đó hai điểm C, D nằm về hai phía của AB sao cho MC = MD = 6 cm. Điền số thích hợp:",
+  "template": "a) Đoạn thẳng CD dài ___ cm.\nb) Hai đoạn thẳng AB và CD tạo thành ___ góc vuông đỉnh M.",
+  "boxes": 2,
+  "answer": [
+   "12",
+   "4"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Điểm M nằm giữa C và D. Hai đường thẳng vuông góc tạo thành mấy góc vuông?",
+  "feedback_full": "CD = MC + MD = 6 + 6 = 12 (cm). AB và CD vuông góc với nhau tại M nên tạo thành 4 góc vuông đỉnh M."
+ },
+ {
+  "type": "mcq",
+  "skill": "ve",
+  "stem": "Cho hình vuông ABCD. Qua đỉnh A, vẽ đường thẳng vuông góc với đường chéo AC. Đường thẳng đó tạo với cạnh AB góc bao nhiêu độ, biết đường chéo AC chia góc vuông đỉnh A thành hai góc bằng nhau?",
+  "options": [
+   {
+    "id": "A",
+    "text": "30°"
+   },
+   {
+    "id": "B",
+    "text": "90°"
+   },
+   {
+    "id": "C",
+    "text": "60°"
+   },
+   {
+    "id": "D",
+    "text": "45°"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính góc tạo bởi AC và AB trước. Góc vuông tại A tạo bởi AC và đường thẳng vừa vẽ gồm hai phần.",
+  "feedback_full": "AC chia góc vuông đỉnh A thành hai góc: 90 : 2 = 45 (độ). Đường thẳng vừa vẽ tạo với AC góc 90°, nên tạo với AB góc: 90 − 45 = 45 (độ)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Vẽ đoạn thẳng AB dài 9 cm. Qua A và qua B, vẽ hai đoạn thẳng AD và BC cùng vuông góc với AB, cùng dài 9 cm và nằm cùng một phía của AB. Nối C với D. Điền số thích hợp:",
+  "template": "a) Chu vi hình ABCD là ___ cm.\nb) Diện tích hình ABCD là ___ cm².",
+  "boxes": 2,
+  "answer": [
+   "36",
+   "81"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Hình ABCD có bốn góc vuông và các cạnh bằng nhau thì đó là hình gì?",
+  "feedback_full": "ABCD là hình vuông cạnh 9 cm. Chu vi: 9 × 4 = 36 (cm). Diện tích: 9 × 9 = 81 (cm²)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "ve",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Qua 3 điểm khác nhau trên đường thẳng AB, vẽ 3 đường thẳng vuông góc với AB thì 3 đường thẳng đó không cắt nhau.",
+    "answer": true
+   },
+   {
+    "text": "Có thể vẽ một hình tam giác có hai cạnh vuông góc với nhau.",
+    "answer": true
+   },
+   {
+    "text": "Đường thẳng vuông góc với AB luôn đi qua trung điểm của đoạn thẳng AB.",
+    "answer": false
+   },
+   {
+    "text": "Vẽ hai đường thẳng vuông góc, rồi vẽ thêm một đường thẳng chia đôi một góc vuông thì có góc 45°.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Vẽ từng trường hợp ra giấy kẻ ô để kiểm tra.",
+  "feedback_full": "a) Đúng: chúng cùng vuông góc với AB nên không cắt nhau. b) Đúng: hình tam giác có một góc vuông. c) Sai: có thể vẽ đường thẳng vuông góc với AB qua bất kì điểm nào. d) Đúng: 90 : 2 = 45 (độ)."
+ }
+]

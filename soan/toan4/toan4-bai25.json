@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Hai kho chứa tất cả 86 tấn thóc. Nếu chuyển 5 tấn thóc từ kho thứ nhất sang kho thứ hai thì hai kho có số thóc bằng nhau. Điền số thích hợp:",
+  "template": "a) Lúc đầu, kho thứ nhất có ___ tấn thóc.\nb) Lúc đầu, kho thứ hai có ___ tấn thóc.",
+  "boxes": 2,
+  "answer": [
+   "48",
+   "38"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Chuyển đi 5 tấn thì bằng nhau, vậy lúc đầu hai kho hơn kém nhau mấy lần 5 tấn?",
+  "feedback_full": "Lúc đầu, kho thứ nhất nhiều hơn kho thứ hai: 5 × 2 = 10 (tấn). Kho thứ nhất: (86 + 10) : 2 = 48 (tấn). Kho thứ hai: 86 − 48 = 38 (tấn)."
+ },
+ {
+  "type": "mcq",
+  "skill": "giai-toan",
+  "stem": "Hiện nay tổng số tuổi của hai mẹ con là 46 tuổi. Mẹ sinh con năm mẹ 28 tuổi. Hiện nay con mấy tuổi?",
+  "options": [
+   {
+    "id": "A",
+    "text": "37 tuổi"
+   },
+   {
+    "id": "B",
+    "text": "9 tuổi"
+   },
+   {
+    "id": "C",
+    "text": "18 tuổi"
+   },
+   {
+    "id": "D",
+    "text": "14 tuổi"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Mẹ sinh con năm mẹ 28 tuổi cho biết mẹ hơn con bao nhiêu tuổi?",
+  "feedback_full": "Mẹ hơn con 28 tuổi. Tuổi con hiện nay: (46 − 28) : 2 = 9 (tuổi)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Tìm hai số có tổng là số lớn nhất có ba chữ số và hiệu là số lẻ bé nhất có hai chữ số. Điền số thích hợp:",
+  "template": "a) Số lớn là ___.\nb) Số bé là ___.",
+  "boxes": 2,
+  "answer": [
+   "505",
+   "494"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Viết tổng và hiệu của hai số ra trước.",
+  "feedback_full": "Tổng là 999, hiệu là 11. Số lớn: (999 + 11) : 2 = 505. Số bé: 505 − 11 = 494."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Ba bạn An, Bình, Chi có tất cả 90 nhãn vở. An có nhiều hơn Bình 6 nhãn vở. Chi có 28 nhãn vở. Điền số thích hợp:",
+  "template": "a) An có ___ nhãn vở.\nb) Bình có ___ nhãn vở.",
+  "boxes": 2,
+  "answer": [
+   "34",
+   "28"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm tổng số nhãn vở của An và Bình trước.",
+  "feedback_full": "An và Bình có: 90 − 28 = 62 (nhãn vở). An: (62 + 6) : 2 = 34 (nhãn vở). Bình: 34 − 6 = 28 (nhãn vở)."
+ }
+]

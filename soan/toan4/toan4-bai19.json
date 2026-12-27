@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Một vòi nước chảy đều, cứ 15 giây thì được 2 l nước. Điền số thích hợp:",
+  "template": "a) Trong 1 phút, vòi chảy được ___ l nước.\nb) Để chảy đầy một thùng 40 l, vòi cần ___ phút.",
+  "boxes": 2,
+  "answer": [
+   "8",
+   "5"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "1 phút gồm mấy lần 15 giây?",
+  "feedback_full": "1 phút = 60 giây, 60 : 15 = 4 (lần). Trong 1 phút chảy được: 2 × 4 = 8 (l). Chảy đầy 40 l cần: 40 : 8 = 5 (phút)."
+ },
+ {
+  "type": "mcq",
+  "skill": "the-ki",
+  "stem": "Một ngôi đình được xây xong năm 1698. Lễ kỉ niệm 325 năm ngày xây xong ngôi đình được tổ chức vào thế kỉ nào?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Thế kỉ XXI"
+   },
+   {
+    "id": "B",
+    "text": "Thế kỉ XX"
+   },
+   {
+    "id": "C",
+    "text": "Thế kỉ XIX"
+   },
+   {
+    "id": "D",
+    "text": "Thế kỉ XXII"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính năm tổ chức lễ kỉ niệm trước.",
+  "feedback_full": "Năm tổ chức lễ kỉ niệm: 1698 + 325 = 2023. Năm 2023 thuộc thế kỉ XXI (từ năm 2001 đến năm 2100)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "the-ki",
+  "prompt": "Điền số thích hợp:",
+  "template": "a) Năm cuối cùng của thế kỉ XVIII là năm ___.\nb) Từ năm đầu tiên của thế kỉ XV đến hết năm cuối cùng của thế kỉ XVIII có ___ năm.",
+  "boxes": 2,
+  "answer": [
+   "1800",
+   "400"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Mỗi thế kỉ có 100 năm. Đếm số thế kỉ từ thế kỉ XV đến thế kỉ XVIII.",
+  "feedback_full": "Thế kỉ XVIII từ năm 1701 đến năm 1800. Từ thế kỉ XV đến thế kỉ XVIII có 4 thế kỉ, tức là 100 × 4 = 400 (năm)."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "so-sanh",
+  "stem": "Bốn bạn chạy cùng một quãng đường. Kéo thời gian chạy vào chỗ trống theo thứ tự từ bạn chạy nhanh nhất đến bạn chạy chậm nhất.",
+  "sentences": [
+   "Nhanh nhất: ___",
+   "Thứ hai: ___",
+   "Thứ ba: ___",
+   "Chậm nhất: ___"
+  ],
+  "cards": [
+   "1 phút 25 giây",
+   "78 giây",
+   "Một phần ba của 4 phút",
+   "2 phút bớt đi 28 giây"
+  ],
+  "thutu": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Đổi tất cả ra giây. Chạy càng nhanh thì thời gian càng ít.",
+  "feedback_full": "1 phút 25 giây = 85 giây. Một phần ba của 4 phút: 240 : 3 = 80 (giây). 2 phút bớt đi 28 giây: 120 − 28 = 92 (giây). Ta có 78 < 80 < 85 < 92."
+ }
+]

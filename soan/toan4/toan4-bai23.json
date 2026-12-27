@@ -1,0 +1,87 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "thanh-phan",
+  "prompt": "Trong một phép trừ, tổng của số bị trừ, số trừ và hiệu là 960 000. Số trừ hơn hiệu 100 000. Điền số thích hợp:",
+  "template": "a) Số bị trừ là ___.\nb) Số trừ là ___.",
+  "boxes": 2,
+  "answer": [
+   "480000",
+   "290000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Số trừ cộng hiệu bằng số bị trừ. Vậy tổng của ba số gấp mấy lần số bị trừ?",
+  "feedback_full": "Số trừ + hiệu = số bị trừ nên tổng ba số gấp 2 lần số bị trừ. Số bị trừ: 960 000 : 2 = 480 000. Hai lần số trừ: 480 000 + 100 000 = 580 000. Số trừ: 580 000 : 2 = 290 000 (hiệu là 190 000)."
+ },
+ {
+  "type": "mcq",
+  "skill": "tru",
+  "stem": "Hiệu của hai số là 245 000. Nếu bớt số bị trừ đi 15 000 và thêm 5 000 vào số trừ thì hiệu mới là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "225 000"
+   },
+   {
+    "id": "B",
+    "text": "235 000"
+   },
+   {
+    "id": "C",
+    "text": "255 000"
+   },
+   {
+    "id": "D",
+    "text": "265 000"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Bớt ở số bị trừ thì hiệu giảm. Thêm vào số trừ thì hiệu tăng hay giảm?",
+  "feedback_full": "Bớt số bị trừ 15 000 thì hiệu giảm 15 000. Thêm vào số trừ 5 000 thì hiệu giảm tiếp 5 000. Hiệu mới: 245 000 − 15 000 − 5 000 = 225 000."
+ },
+ {
+  "type": "number-fill",
+  "skill": "van-dung",
+  "prompt": "Kho thứ nhất có 350 600 kg gạo, kho thứ hai có 285 400 kg gạo. Sau khi chuyển một số gạo từ kho thứ nhất sang kho thứ hai thì hai kho có số gạo bằng nhau. Điền số thích hợp:",
+  "template": "a) Lúc đầu, kho thứ nhất nhiều hơn kho thứ hai ___ kg gạo.\nb) Số gạo đã chuyển là ___ kg.",
+  "boxes": 2,
+  "answer": [
+   "65200",
+   "32600"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Muốn hai kho bằng nhau, kho nhiều hơn phải chuyển đi một nửa phần hơn.",
+  "feedback_full": "Kho thứ nhất nhiều hơn: 350 600 − 285 400 = 65 200 (kg). Số gạo đã chuyển: 65 200 : 2 = 32 600 (kg)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "van-dung",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Hiệu của số bé nhất có bảy chữ số và số lớn nhất có năm chữ số là 900 001.",
+    "answer": true
+   },
+   {
+    "text": "Hiệu của hai số có thể lớn hơn số trừ.",
+    "answer": true
+   },
+   {
+    "text": "Nếu cùng thêm 25 000 vào số bị trừ và số trừ thì hiệu tăng thêm 50 000.",
+    "answer": false
+   },
+   {
+    "text": "Lấy số lớn nhất có sáu chữ số khác nhau trừ số bé nhất có sáu chữ số được 887 654.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Viết các số ra nháp rồi tính, hoặc thử với một ví dụ.",
+  "feedback_full": "a) Đúng: 1 000 000 − 99 999 = 900 001. b) Đúng: ví dụ 500 − 100 = 400. c) Sai: cùng thêm một số như nhau thì hiệu không đổi. d) Đúng: 987 654 − 100 000 = 887 654."
+ }
+]
