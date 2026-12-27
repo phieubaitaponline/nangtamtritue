@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "phan-so-nhan-chia",
+  "prompt": "Bạn Lan đọc một quyển truyện. Ngày thứ nhất Lan đọc ⟦f:1|3⟧ số trang, ngày thứ hai đọc ⟦f:1|2⟧ số trang còn lại thì còn 40 trang chưa đọc. Điền số thích hợp:",
+  "template": "a) Sau ngày thứ nhất, quyển truyện còn ___ trang chưa đọc.\nb) Quyển truyện có tất cả ___ trang.",
+  "boxes": 2,
+  "answer": [
+   "80",
+   "120"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Em tính ngược từ cuối: 40 trang ứng với mấy phần của số trang còn lại sau ngày thứ nhất?",
+  "feedback_full": "Sau ngày thứ hai còn 1 − ⟦f:1|2⟧ = ⟦f:1|2⟧ số trang còn lại, ứng với 40 trang. Số trang còn lại sau ngày thứ nhất: 40 : ⟦f:1|2⟧ = 80 (trang). 80 trang ứng với 1 − ⟦f:1|3⟧ = ⟦f:2|3⟧ quyển truyện. Số trang của quyển truyện: 80 : ⟦f:2|3⟧ = 120 (trang)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "tinh-thuan-tien",
+  "prompt": "Tính bằng cách thuận tiện rồi điền kết quả là số tự nhiên:",
+  "template": "a) ⟦f:5|9⟧ × ⟦f:7|13⟧ + ⟦f:5|9⟧ × ⟦f:6|13⟧ + ⟦f:4|9⟧ = ___\nb) ⟦f:1|2⟧ × ⟦f:2|3⟧ × ⟦f:3|4⟧ × ⟦f:4|5⟧ × 20 = ___",
+  "boxes": 2,
+  "answer": [
+   "1",
+   "4"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Câu a: hai tích đầu có thừa số chung. Câu b: rút gọn các tử số và mẫu số giống nhau trước khi nhân.",
+  "feedback_full": "a) ⟦f:5|9⟧ × (⟦f:7|13⟧ + ⟦f:6|13⟧) + ⟦f:4|9⟧ = ⟦f:5|9⟧ × 1 + ⟦f:4|9⟧ = ⟦f:9|9⟧ = 1. b) Rút gọn 2, 3, 4 ở tử số và mẫu số, tích bốn phân số bằng ⟦f:1|5⟧. Vậy ⟦f:1|5⟧ × 20 = 4."
+ },
+ {
+  "type": "mcq",
+  "skill": "phan-so-nhan-chia",
+  "stem": "Một can có ⟦f:5|2⟧ l nước mắm. Mẹ đã dùng ⟦f:1|4⟧ l, số nước mắm còn lại rót đầy vào các chai nhỏ, mỗi chai ⟦f:3|8⟧ l. Rót được bao nhiêu chai?",
+  "options": [
+   {
+    "id": "A",
+    "text": "5 chai"
+   },
+   {
+    "id": "B",
+    "text": "6 chai"
+   },
+   {
+    "id": "C",
+    "text": "9 chai"
+   },
+   {
+    "id": "D",
+    "text": "10 chai"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Trước hết em tìm lượng nước mắm còn lại, sau đó xem lượng đó gấp mấy lần một chai nhỏ.",
+  "feedback_full": "Số nước mắm còn lại: ⟦f:5|2⟧ − ⟦f:1|4⟧ = ⟦f:9|4⟧ (l). Số chai rót được: ⟦f:9|4⟧ : ⟦f:3|8⟧ = ⟦f:9|4⟧ × ⟦f:8|3⟧ = 6 (chai)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "phan-so-nhan-chia",
+  "prompt": "Vòi thứ nhất chảy một mình 3 giờ thì đầy bể. Vòi thứ hai chảy một mình 6 giờ thì đầy bể. Điền số thích hợp:",
+  "template": "a) Nếu mở cả hai vòi cùng lúc khi bể chưa có nước thì sau ___ giờ bể đầy.\nb) Nếu mở vòi thứ hai chảy một mình 2 giờ rồi mở thêm vòi thứ nhất thì cần thêm ___ phút nữa bể mới đầy.",
+  "boxes": 2,
+  "answer": [
+   "2",
+   "80"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Mỗi giờ từng vòi chảy được mấy phần bể? Cộng lại để biết mỗi giờ cả hai vòi chảy được mấy phần bể.",
+  "feedback_full": "Mỗi giờ vòi thứ nhất chảy được ⟦f:1|3⟧ bể, vòi thứ hai chảy được ⟦f:1|6⟧ bể, cả hai vòi chảy được ⟦f:1|3⟧ + ⟦f:1|6⟧ = ⟦f:1|2⟧ (bể). a) 1 : ⟦f:1|2⟧ = 2 (giờ). b) Vòi thứ hai chảy 2 giờ được ⟦f:1|6⟧ × 2 = ⟦f:1|3⟧ (bể), còn ⟦f:2|3⟧ bể. Thời gian cả hai vòi chảy tiếp: ⟦f:2|3⟧ : ⟦f:1|2⟧ = ⟦f:4|3⟧ (giờ) = 80 (phút)."
+ }
+]

@@ -1,0 +1,84 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "don-vi-do",
+  "prompt": "Sợi dây thứ nhất dài 3 m 5 cm, sợi dây thứ hai ngắn hơn sợi dây thứ nhất 48 cm. Điền số thập phân thích hợp:",
+  "template": "a) Sợi dây thứ hai dài ___ m.\nb) Cả hai sợi dây dài ___ m.",
+  "boxes": 2,
+  "answer": [
+   "2,57",
+   "5,62"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi các số đo ra xăng-ti-mét để tính, sau đó mới đổi kết quả ra mét.",
+  "feedback_full": "Đổi 3 m 5 cm = 305 cm. Sợi dây thứ hai: 305 − 48 = 257 (cm) = 2,57 (m). Cả hai sợi: 305 + 257 = 562 (cm) = 5,62 (m)."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "don-vi-do",
+  "stem": "Kéo các số đo khối lượng vào chỗ trống theo thứ tự từ nhẹ đến nặng.",
+  "sentences": [
+   "___  <  ___  <  ___  <  ___"
+  ],
+  "cards": [
+   "0,27 tấn",
+   "2,07 tạ",
+   "26,5 yến",
+   "2 tạ 17 kg"
+  ],
+  "thutu": [
+   1,
+   3,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Đổi tất cả ra ki-lô-gam: 1 tấn = 1 000 kg, 1 tạ = 100 kg, 1 yến = 10 kg.",
+  "feedback_full": "Đổi ra ki-lô-gam: 2,07 tạ = 207 kg; 2 tạ 17 kg = 217 kg; 26,5 yến = 265 kg; 0,27 tấn = 270 kg. Thứ tự từ nhẹ đến nặng: 2,07 tạ; 2 tạ 17 kg; 26,5 yến; 0,27 tấn."
+ },
+ {
+  "type": "mcq",
+  "skill": "don-vi-do",
+  "stem": "Một can có 5 l sữa. Người ta rót đầy 12 chai nhỏ, mỗi chai 350 ml. Trong can còn lại bao nhiêu lít sữa?",
+  "options": [
+   {
+    "id": "A",
+    "text": "0,8 l"
+   },
+   {
+    "id": "B",
+    "text": "0,08 l"
+   },
+   {
+    "id": "C",
+    "text": "8 l"
+   },
+   {
+    "id": "D",
+    "text": "1,2 l"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Đổi 5 l ra mi-li-lít, tính lượng sữa đã rót rồi tìm phần còn lại.",
+  "feedback_full": "Đổi 5 l = 5 000 ml. Đã rót: 350 × 12 = 4 200 (ml). Còn lại: 5 000 − 4 200 = 800 (ml) = 0,8 (l)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "don-vi-do",
+  "prompt": "Quãng đường từ nhà bạn Bình đến bảo tàng dài 4 km 50 m. Bạn Bình viết nhầm thành 4,5 km. Điền số thích hợp:",
+  "template": "a) Cách viết đúng là ___ km.\nb) Số bạn Bình viết lớn hơn độ dài đúng ___ m.",
+  "boxes": 2,
+  "answer": [
+   "4,05",
+   "450"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "50 m bằng bao nhiêu phần nghìn của 1 km? Đổi cả hai số đo ra mét để tìm phần chênh lệch.",
+  "feedback_full": "4 km 50 m = 4⟦f:50|1000⟧ km = 4,05 km. Bạn Bình viết 4,5 km = 4 500 m, độ dài đúng là 4 050 m. Chênh lệch: 4 500 − 4 050 = 450 (m)."
+ }
+]

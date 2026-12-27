@@ -1,0 +1,89 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "lam-tron",
+  "prompt": "Một số tự nhiên khi làm tròn đến hàng nghìn thì được 57 000. Điền số thích hợp:",
+  "template": "a) Số bé nhất có thể là ___.\nb) Số lớn nhất có thể là ___.\nc) Có tất cả ___ số tự nhiên như vậy.",
+  "boxes": 3,
+  "answer": [
+   "56500",
+   "57499",
+   "1000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Khi làm tròn đến hàng nghìn, em xét chữ số hàng trăm: từ 5 trở lên thì làm tròn lên, bé hơn 5 thì làm tròn xuống.",
+  "feedback_full": "Các số làm tròn lên thành 57 000 bắt đầu từ 56 500. Các số làm tròn xuống thành 57 000 kết thúc ở 57 499. Số các số: 57 499 − 56 500 + 1 = 1 000 (số)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "stn-hang-lop",
+  "prompt": "Có năm thẻ ghi các chữ số 0, 3, 5, 8, 2. Bạn Minh dùng cả năm thẻ, mỗi thẻ một lần, để ghép thành số có năm chữ số. Điền số thích hợp:",
+  "template": "a) Số lớn nhất ghép được là ___.\nb) Số bé nhất ghép được là ___.\nc) Số lẻ lớn nhất ghép được là ___.",
+  "boxes": 3,
+  "answer": [
+   "85320",
+   "20358",
+   "85203"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Chữ số 0 không đứng đầu. Với câu c, em chọn chữ số tận cùng là chữ số lẻ trước, sao cho các hàng cao vẫn lớn nhất.",
+  "feedback_full": "Số lớn nhất: xếp chữ số từ lớn đến bé được 85 320. Số bé nhất: chữ số đầu bé nhất khác 0 là 2, rồi đến 0, 3, 5, 8, được 20 358. Số lẻ lớn nhất: tận cùng là 3 hoặc 5. Nếu tận cùng là 3 được 85 203, nếu tận cùng là 5 được 83 205. Vậy số cần tìm là 85 203."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "stn-hang-lop",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Viết thêm chữ số 0 vào bên phải một số tự nhiên khác 0 thì số đó gấp lên 10 lần.",
+    "answer": true
+   },
+   {
+    "text": "Số liền trước của số bé nhất có bảy chữ số là 999 999.",
+    "answer": true
+   },
+   {
+    "text": "Có tất cả 899 số có ba chữ số.",
+    "answer": false
+   },
+   {
+    "text": "Đổi chỗ chữ số hàng trăm nghìn và chữ số hàng nghìn của số 352 648 thì được một số lớn hơn.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Em lấy ví dụ cụ thể để thử. Muốn đếm các số liên tiếp, lấy số cuối trừ số đầu rồi cộng 1.",
+  "feedback_full": "a) Đúng: ví dụ 25 thành 250 = 25 × 10. b) Đúng: 1 000 000 − 1 = 999 999. c) Sai: 999 − 100 + 1 = 900 (số). d) Sai: đổi chỗ được 253 648, bé hơn 352 648."
+ },
+ {
+  "type": "mcq",
+  "skill": "stn-hang-lop",
+  "stem": "Viết thêm chữ số 6 vào bên trái một số có ba chữ số thì được số mới gấp 13 lần số đó. Số có ba chữ số đó là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "462"
+   },
+   {
+    "id": "B",
+    "text": "500"
+   },
+   {
+    "id": "C",
+    "text": "600"
+   },
+   {
+    "id": "D",
+    "text": "750"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Viết thêm chữ số 6 vào bên trái một số có ba chữ số thì số đó tăng thêm 6 000 đơn vị. Phần tăng thêm gấp mấy lần số ban đầu?",
+  "feedback_full": "Khi viết thêm chữ số 6 vào bên trái, số đó tăng thêm 6 000 đơn vị. Số mới gấp 13 lần số cũ nên phần tăng thêm gấp 13 − 1 = 12 (lần) số cũ. Số cần tìm: 6 000 : 12 = 500."
+ }
+]

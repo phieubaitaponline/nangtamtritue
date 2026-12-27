@@ -1,0 +1,77 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "stn-phep-tinh",
+  "prompt": "Bạn Tú nghĩ ra một số. Tú lấy số đó chia cho 6, được bao nhiêu cộng với 45, rồi nhân kết quả với 3 thì được 435. Điền số thích hợp:",
+  "template": "a) Trước khi nhân với 3, Tú có kết quả là ___.\nb) Số Tú nghĩ là ___.",
+  "boxes": 2,
+  "answer": [
+   "145",
+   "600"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Em đi ngược từ kết quả cuối: phép nhân đổi thành phép chia, phép cộng đổi thành phép trừ.",
+  "feedback_full": "Trước khi nhân với 3: 435 : 3 = 145. Trước khi cộng với 45: 145 − 45 = 100. Số Tú nghĩ: 100 × 6 = 600."
+ },
+ {
+  "type": "number-fill",
+  "skill": "hinh-chu-nhat-vuong",
+  "prompt": "Một sân chơi hình chữ nhật có chu vi 120 m, chiều rộng bằng ⟦f:2|3⟧ chiều dài. Điền số thích hợp:",
+  "template": "a) Chiều dài sân chơi là ___ m.\nb) Chiều rộng sân chơi là ___ m.\nc) Diện tích sân chơi là ___ m².",
+  "boxes": 3,
+  "answer": [
+   "36",
+   "24",
+   "864"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm tổng của chiều dài và chiều rộng, rồi dùng cách tìm hai số khi biết tổng và tỉ số.",
+  "feedback_full": "Nửa chu vi: 120 : 2 = 60 (m). Tổng số phần bằng nhau: 2 + 3 = 5 (phần). Chiều rộng: 60 : 5 × 2 = 24 (m). Chiều dài: 60 − 24 = 36 (m). Diện tích: 36 × 24 = 864 (m²)."
+ },
+ {
+  "type": "mcq",
+  "skill": "phan-so-so-sanh",
+  "stem": "Phân số nào lớn hơn ⟦f:3|5⟧ và bé hơn ⟦f:2|3⟧?",
+  "options": [
+   {
+    "id": "A",
+    "text": "⟦f:5|9⟧"
+   },
+   {
+    "id": "B",
+    "text": "⟦f:7|10⟧"
+   },
+   {
+    "id": "C",
+    "text": "⟦f:7|11⟧"
+   },
+   {
+    "id": "D",
+    "text": "⟦f:1|2⟧"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em so sánh từng phân số với ⟦f:3|5⟧ trước để loại bớt, rồi so sánh các phân số còn lại với ⟦f:2|3⟧.",
+  "feedback_full": "⟦f:7|11⟧ = ⟦f:35|55⟧ lớn hơn ⟦f:3|5⟧ = ⟦f:33|55⟧; ⟦f:7|11⟧ = ⟦f:21|33⟧ bé hơn ⟦f:2|3⟧ = ⟦f:22|33⟧. Các phân số ⟦f:5|9⟧ và ⟦f:1|2⟧ đều bé hơn ⟦f:3|5⟧; ⟦f:7|10⟧ = ⟦f:21|30⟧ lớn hơn ⟦f:2|3⟧ = ⟦f:20|30⟧."
+ },
+ {
+  "type": "number-fill",
+  "skill": "phan-so-cong-tru",
+  "prompt": "Cô Hoa có 5⟦f:1|2⟧ kg đường. Lần thứ nhất cô dùng 1⟦f:3|4⟧ kg, lần thứ hai cô dùng gấp đôi lần thứ nhất. Điền số thích hợp:",
+  "template": "a) Lần thứ hai cô Hoa dùng ___ g đường.\nb) Cô Hoa còn lại ___ g đường.",
+  "boxes": 2,
+  "answer": [
+   "3500",
+   "250"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi hỗn số thành phân số để tính, sau đó đổi ki-lô-gam ra gam.",
+  "feedback_full": "Lần thứ hai dùng: 1⟦f:3|4⟧ × 2 = ⟦f:7|4⟧ × 2 = ⟦f:7|2⟧ (kg) = 3 500 (g). Cả hai lần dùng: ⟦f:7|4⟧ + ⟦f:7|2⟧ = ⟦f:21|4⟧ (kg). Còn lại: ⟦f:11|2⟧ − ⟦f:21|4⟧ = ⟦f:1|4⟧ (kg) = 250 (g)."
+ }
+]

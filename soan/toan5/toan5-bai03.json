@@ -1,0 +1,91 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "phan-so",
+  "prompt": "Cộng thêm cùng một số tự nhiên vào cả tử số và mẫu số của ⟦f:3|8⟧ thì được một phân số mới bằng ⟦f:2|3⟧. Điền số thích hợp:",
+  "template": "a) Hiệu giữa mẫu số và tử số của phân số mới là ___.\nb) Tử số của phân số mới là ___.\nc) Số tự nhiên đã cộng thêm là ___.",
+  "boxes": 3,
+  "answer": [
+   "5",
+   "10",
+   "7"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Khi cộng cùng một số vào tử số và mẫu số thì hiệu giữa mẫu số và tử số không đổi. Em dùng cách tìm hai số khi biết hiệu và tỉ số.",
+  "feedback_full": "Hiệu của mẫu số và tử số không đổi: 8 − 3 = 5. Tử số mới là 2 phần, mẫu số mới là 3 phần, hiệu 1 phần là 5. Tử số mới: 5 × 2 = 10. Số cộng thêm: 10 − 3 = 7. Thử lại: (3 + 7)/(8 + 7) = ⟦f:10|15⟧ = ⟦f:2|3⟧."
+ },
+ {
+  "type": "multi-select",
+  "skill": "phan-so",
+  "stem": "Chọn tất cả các phân số lớn hơn ⟦f:1|2⟧ và bé hơn ⟦f:3|4⟧.",
+  "options": [
+   {
+    "id": "A",
+    "text": "⟦f:5|8⟧"
+   },
+   {
+    "id": "B",
+    "text": "⟦f:2|5⟧"
+   },
+   {
+    "id": "C",
+    "text": "⟦f:7|12⟧"
+   },
+   {
+    "id": "D",
+    "text": "⟦f:4|5⟧"
+   },
+   {
+    "id": "E",
+    "text": "⟦f:13|20⟧"
+   }
+  ],
+  "answer": [
+   "A",
+   "C",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "So sánh với ⟦f:1|2⟧: xem tử số có lớn hơn một nửa mẫu số không. Sau đó quy đồng để so sánh với ⟦f:3|4⟧.",
+  "feedback_full": "⟦f:5|8⟧: lớn hơn ⟦f:4|8⟧ và bé hơn ⟦f:6|8⟧. ⟦f:7|12⟧: lớn hơn ⟦f:6|12⟧ và bé hơn ⟦f:9|12⟧. ⟦f:13|20⟧: lớn hơn ⟦f:10|20⟧ và bé hơn ⟦f:15|20⟧. Còn ⟦f:2|5⟧ bé hơn ⟦f:1|2⟧; ⟦f:4|5⟧ = ⟦f:16|20⟧ lớn hơn ⟦f:15|20⟧."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "phan-so",
+  "stem": "Không quy đồng mẫu số, hãy so sánh phần còn thiếu để bằng 1 rồi kéo các phân số vào thứ tự từ bé đến lớn.",
+  "sentences": [
+   "___  <  ___  <  ___  <  ___"
+  ],
+  "cards": [
+   "⟦f:14|15⟧",
+   "⟦f:3|4⟧",
+   "⟦f:99|100⟧",
+   "⟦f:7|8⟧"
+  ],
+  "thutu": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Mỗi phân số đều kém 1 đúng một phần. Phần còn thiếu càng lớn thì phân số càng bé.",
+  "feedback_full": "Phần còn thiếu để bằng 1 lần lượt là: ⟦f:3|4⟧ thiếu ⟦f:1|4⟧; ⟦f:7|8⟧ thiếu ⟦f:1|8⟧; ⟦f:14|15⟧ thiếu ⟦f:1|15⟧; ⟦f:99|100⟧ thiếu ⟦f:1|100⟧. Vì ⟦f:1|4⟧ > ⟦f:1|8⟧ > ⟦f:1|15⟧ > ⟦f:1|100⟧ nên ⟦f:3|4⟧ < ⟦f:7|8⟧ < ⟦f:14|15⟧ < ⟦f:99|100⟧."
+ },
+ {
+  "type": "number-fill",
+  "skill": "phan-so",
+  "prompt": "Một phân số có tổng của tử số và mẫu số là 84. Rút gọn phân số đó thì được ⟦f:5|7⟧. Điền số thích hợp:",
+  "template": "a) Tử số của phân số đó là ___.\nb) Mẫu số của phân số đó là ___.",
+  "boxes": 2,
+  "answer": [
+   "35",
+   "49"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Coi tử số gồm 5 phần bằng nhau thì mẫu số gồm 7 phần như thế. Em tìm giá trị một phần.",
+  "feedback_full": "Tổng số phần bằng nhau: 5 + 7 = 12 (phần). Giá trị một phần: 84 : 12 = 7. Tử số: 7 × 5 = 35. Mẫu số: 7 × 7 = 49. Phân số cần tìm là ⟦f:35|49⟧."
+ }
+]

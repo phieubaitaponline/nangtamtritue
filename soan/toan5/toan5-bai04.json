@@ -1,0 +1,89 @@
+[
+ {
+  "type": "mcq",
+  "skill": "phan-so-thap-phan",
+  "stem": "Phân số nào dưới đây KHÔNG viết được thành phân số thập phân?",
+  "options": [
+   {
+    "id": "A",
+    "text": "⟦f:7|28⟧"
+   },
+   {
+    "id": "B",
+    "text": "⟦f:9|30⟧"
+   },
+   {
+    "id": "C",
+    "text": "⟦f:8|12⟧"
+   },
+   {
+    "id": "D",
+    "text": "⟦f:21|35⟧"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em rút gọn từng phân số về tối giản, rồi xem có thể nhân mẫu số với một số để được 10, 100 hoặc 1 000 không.",
+  "feedback_full": "⟦f:7|28⟧ = ⟦f:1|4⟧ = ⟦f:25|100⟧; ⟦f:9|30⟧ = ⟦f:3|10⟧; ⟦f:21|35⟧ = ⟦f:3|5⟧ = ⟦f:6|10⟧. Còn ⟦f:8|12⟧ = ⟦f:2|3⟧, không có số tự nhiên nào nhân với 3 để được 10, 100, 1 000,… nên không viết được thành phân số thập phân."
+ },
+ {
+  "type": "number-fill",
+  "skill": "phan-so-thap-phan",
+  "prompt": "Để viết ⟦f:27|45⟧ thành phân số thập phân, bạn Hoa rút gọn trước rồi mới nhân. Điền số thích hợp:",
+  "template": "a) Rút gọn ⟦f:27|45⟧ được phân số tối giản có tử số là ___ và mẫu số là ___.\nb) Phân số thập phân bằng ⟦f:27|45⟧ và có mẫu số 100 có tử số là ___.",
+  "boxes": 3,
+  "answer": [
+   "3",
+   "5",
+   "60"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Chia cả tử số và mẫu số cho cùng số lớn nhất có thể, rồi tìm số nhân với mẫu số mới để được 100.",
+  "feedback_full": "Chia cả tử số và mẫu số cho 9: ⟦f:27|45⟧ = ⟦f:3|5⟧. Vì 100 : 5 = 20 nên ⟦f:3|5⟧ = ⟦f:60|100⟧ (3 × 20 = 60)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "phan-so-thap-phan",
+  "prompt": "Tìm các phân số thập phân có mẫu số 100, lớn hơn ⟦f:3|25⟧ và bé hơn ⟦f:3|20⟧. Điền số thích hợp:",
+  "template": "a) Viết ⟦f:3|25⟧ thành phân số có mẫu số 100 thì tử số là ___.\nb) Viết ⟦f:3|20⟧ thành phân số có mẫu số 100 thì tử số là ___.\nc) Có tất cả ___ phân số thoả mãn.",
+  "boxes": 3,
+  "answer": [
+   "12",
+   "15",
+   "2"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Sau khi đưa hai phân số về mẫu số 100, em đếm các tử số nằm giữa, không tính hai đầu.",
+  "feedback_full": "⟦f:3|25⟧ = ⟦f:12|100⟧; ⟦f:3|20⟧ = ⟦f:15|100⟧. Các phân số nằm giữa là ⟦f:13|100⟧ và ⟦f:14|100⟧, có 2 phân số."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "phan-so-thap-phan",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Có thể viết ⟦f:3|8⟧ thành phân số thập phân có mẫu số 1 000.",
+    "answer": true
+   },
+   {
+    "text": "Có thể viết ⟦f:5|6⟧ thành phân số thập phân có mẫu số 1 000.",
+    "answer": false
+   },
+   {
+    "text": "⟦f:12|25⟧ lớn hơn ⟦f:47|100⟧.",
+    "answer": true
+   },
+   {
+    "text": "⟦f:18|24⟧ bằng ⟦f:75|100⟧.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Với câu a và b, em thử lấy 1 000 chia cho mẫu số xem có chia hết không. Với câu d, em rút gọn trước.",
+  "feedback_full": "a) Đúng: 1 000 : 8 = 125 nên ⟦f:3|8⟧ = ⟦f:375|1000⟧. b) Sai: 1 000 không chia hết cho 6 và ⟦f:5|6⟧ đã tối giản. c) Đúng: ⟦f:12|25⟧ = ⟦f:48|100⟧ > ⟦f:47|100⟧. d) Đúng: ⟦f:18|24⟧ = ⟦f:3|4⟧ = ⟦f:75|100⟧."
+ }
+]

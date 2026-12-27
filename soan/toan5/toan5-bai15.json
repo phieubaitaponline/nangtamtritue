@@ -1,0 +1,85 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "don-vi-dien-tich",
+  "prompt": "Một khu đất hình chữ nhật dài 2,5 km, rộng 800 m. Người ta trồng rừng trên ⟦f:3|4⟧ diện tích khu đất, phần còn lại làm hồ nước. Điền số thích hợp:",
+  "template": "a) Diện tích khu đất là ___ ha.\nb) Diện tích trồng rừng là ___ ha.\nc) Diện tích hồ nước là ___ m².",
+  "boxes": 3,
+  "answer": [
+   "200",
+   "150",
+   "500000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi chiều dài ra mét, tính diện tích theo mét vuông rồi đổi ra héc-ta.",
+  "feedback_full": "Đổi 2,5 km = 2 500 m. Diện tích khu đất: 2 500 × 800 = 2 000 000 (m²) = 200 (ha). Diện tích trồng rừng: 200 × ⟦f:3|4⟧ = 150 (ha). Diện tích hồ nước: 200 − 150 = 50 (ha) = 500 000 (m²)."
+ },
+ {
+  "type": "mcq",
+  "skill": "don-vi-dien-tich",
+  "stem": "Một khu rừng rộng 3 km² được chia đều cho 12 hộ gia đình chăm sóc. Mỗi hộ chăm sóc bao nhiêu héc-ta rừng?",
+  "options": [
+   {
+    "id": "A",
+    "text": "25 ha"
+   },
+   {
+    "id": "B",
+    "text": "2,5 ha"
+   },
+   {
+    "id": "C",
+    "text": "250 ha"
+   },
+   {
+    "id": "D",
+    "text": "36 ha"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Đổi 3 km² ra héc-ta rồi mới chia đều.",
+  "feedback_full": "Đổi 3 km² = 300 ha. Mỗi hộ chăm sóc: 300 : 12 = 25 (ha)."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "don-vi-dien-tich",
+  "stem": "Bốn thẻ ghi diện tích bốn hồ nước. Kéo thẻ vào chỗ trống theo thứ tự từ lớn đến bé.",
+  "sentences": [
+   "___  >  ___  >  ___  >  ___"
+  ],
+  "cards": [
+   "5 km² 3 ha",
+   "5,3 km²",
+   "5 130 000 m²",
+   "535 ha"
+  ],
+  "thutu": [
+   3,
+   1,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Đổi tất cả ra héc-ta: 1 km² = 100 ha, 1 ha = 10 000 m².",
+  "feedback_full": "Đổi ra héc-ta: 535 ha; 5,3 km² = 530 ha; 5 130 000 m² = 513 ha; 5 km² 3 ha = 503 ha. Thứ tự từ lớn đến bé: 535 ha; 5,3 km²; 5 130 000 m²; 5 km² 3 ha."
+ },
+ {
+  "type": "number-fill",
+  "skill": "don-vi-dien-tich",
+  "prompt": "Một cánh đồng lúa rộng 0,45 km². Trung bình mỗi héc-ta thu được 6 tấn thóc. Người ta đã gặt xong ⟦f:2|5⟧ diện tích cánh đồng. Điền số thích hợp:",
+  "template": "a) Diện tích đã gặt là ___ ha.\nb) Phần lúa chưa gặt sẽ cho thu hoạch ___ tấn thóc.",
+  "boxes": 2,
+  "answer": [
+   "18",
+   "162"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi diện tích cánh đồng ra héc-ta. Tìm diện tích chưa gặt rồi mới tính số thóc.",
+  "feedback_full": "Đổi 0,45 km² = 45 ha. Đã gặt: 45 × ⟦f:2|5⟧ = 18 (ha). Chưa gặt: 45 − 18 = 27 (ha). Số thóc sẽ thu hoạch thêm: 6 × 27 = 162 (tấn)."
+ }
+]

@@ -1,0 +1,78 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "hinh-chu-nhat-vuong",
+  "prompt": "Một mảnh vườn hình chữ nhật có chu vi 84 m. Nếu giảm chiều dài 4 m và tăng chiều rộng 4 m thì mảnh vườn trở thành hình vuông. Điền số thích hợp:",
+  "template": "a) Chiều dài mảnh vườn là ___ m.\nb) Chiều rộng mảnh vườn là ___ m.\nc) Diện tích mảnh vườn là ___ m².",
+  "boxes": 3,
+  "answer": [
+   "25",
+   "17",
+   "425"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Giảm chiều dài và tăng chiều rộng cùng 4 m thì chu vi không đổi. Em tìm cạnh hình vuông trước.",
+  "feedback_full": "Chu vi không đổi nên cạnh hình vuông: 84 : 4 = 21 (m). Chiều dài: 21 + 4 = 25 (m). Chiều rộng: 21 − 4 = 17 (m). Diện tích: 25 × 17 = 425 (m²)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "don-vi-thoi-gian",
+  "prompt": "Một chiếc đồng hồ cứ mỗi giờ lại chạy nhanh 2 phút. Lúc 7 giờ sáng, người ta chỉnh cho đồng hồ chỉ đúng giờ. Điền số thích hợp:",
+  "template": "a) Khi giờ đúng là 13 giờ thì đồng hồ đó chỉ 13 giờ ___ phút.\nb) Khi đồng hồ đó chỉ 17 giờ 20 phút thì giờ đúng là ___ giờ.",
+  "boxes": 2,
+  "answer": [
+   "12",
+   "17"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tính từ 7 giờ sáng đã trôi qua bao nhiêu giờ, mỗi giờ đồng hồ nhanh thêm 2 phút.",
+  "feedback_full": "a) Từ 7 giờ đến 13 giờ là 6 giờ, đồng hồ nhanh 2 × 6 = 12 (phút). b) Từ 7 giờ đến 17 giờ là 10 giờ, đồng hồ nhanh 2 × 10 = 20 (phút) nên chỉ 17 giờ 20 phút. Vậy giờ đúng là 17 giờ."
+ },
+ {
+  "type": "mcq",
+  "skill": "hinh-chu-nhat-vuong",
+  "stem": "Người ta lát kín nền một căn phòng hình chữ nhật dài 6 m, rộng 4 m bằng các viên gạch hình vuông cạnh 40 cm (phần mạch vữa không đáng kể). Cần bao nhiêu viên gạch?",
+  "options": [
+   {
+    "id": "A",
+    "text": "60 viên"
+   },
+   {
+    "id": "B",
+    "text": "240 viên"
+   },
+   {
+    "id": "C",
+    "text": "1 500 viên"
+   },
+   {
+    "id": "D",
+    "text": "150 viên"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Đổi các kích thước về cùng một đơn vị đo. Em cũng có thể đếm số viên gạch xếp theo chiều dài và theo chiều rộng.",
+  "feedback_full": "Đổi 6 m = 600 cm, 4 m = 400 cm. Theo chiều dài xếp được 600 : 40 = 15 (viên), theo chiều rộng xếp được 400 : 40 = 10 (viên). Số gạch cần dùng: 15 × 10 = 150 (viên)."
+ },
+ {
+  "type": "number-fill",
+  "skill": "don-vi-do",
+  "prompt": "Ba xe chở tất cả 9 tấn 6 tạ hàng. Xe thứ nhất chở 3 tấn 5 yến. Xe thứ hai chở nhiều hơn xe thứ ba 3 tạ 50 kg. Điền số thích hợp:",
+  "template": "a) Xe thứ hai và xe thứ ba chở tất cả ___ kg.\nb) Xe thứ hai chở ___ kg.\nc) Xe thứ ba chở ___ kg.",
+  "boxes": 3,
+  "answer": [
+   "6550",
+   "3450",
+   "3100"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Đổi tất cả ra ki-lô-gam, tìm tổng của hai xe sau rồi dùng cách tìm hai số khi biết tổng và hiệu.",
+  "feedback_full": "Đổi: 9 tấn 6 tạ = 9 600 kg; 3 tấn 5 yến = 3 050 kg; 3 tạ 50 kg = 350 kg. Hai xe sau chở: 9 600 − 3 050 = 6 550 (kg). Xe thứ hai: (6 550 + 350) : 2 = 3 450 (kg). Xe thứ ba: 3 450 − 350 = 3 100 (kg)."
+ }
+]

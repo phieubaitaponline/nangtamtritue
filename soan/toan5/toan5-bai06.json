@@ -1,0 +1,88 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "phan-so-cong-tru",
+  "prompt": "Biết ⟦f:1|6⟧ = ⟦f:1|2⟧ − ⟦f:1|3⟧; ⟦f:1|12⟧ = ⟦f:1|3⟧ − ⟦f:1|4⟧; ⟦f:1|20⟧ = ⟦f:1|4⟧ − ⟦f:1|5⟧. Tính tổng ⟦f:1|2⟧ + ⟦f:1|6⟧ + ⟦f:1|12⟧ + ⟦f:1|20⟧ rồi viết kết quả dưới dạng phân số tối giản:",
+  "template": "Tử số là ___, mẫu số là ___.",
+  "boxes": 2,
+  "answer": [
+   "4",
+   "5"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Em thay mỗi phân số bằng hiệu đã cho, rồi tìm những phân số vừa được trừ đi vừa được cộng vào.",
+  "feedback_full": "⟦f:1|2⟧ + ⟦f:1|6⟧ + ⟦f:1|12⟧ + ⟦f:1|20⟧ = ⟦f:1|2⟧ + ⟦f:1|2⟧ − ⟦f:1|3⟧ + ⟦f:1|3⟧ − ⟦f:1|4⟧ + ⟦f:1|4⟧ − ⟦f:1|5⟧ = 1 − ⟦f:1|5⟧ = ⟦f:4|5⟧."
+ },
+ {
+  "type": "mcq",
+  "skill": "phan-so-cong-tru",
+  "stem": "Tìm số thích hợp thay cho dấu ? biết: ? + ⟦f:1|4⟧ = ⟦f:5|6⟧ − ⟦f:1|3⟧.",
+  "options": [
+   {
+    "id": "A",
+    "text": "⟦f:1|4⟧"
+   },
+   {
+    "id": "B",
+    "text": "⟦f:3|4⟧"
+   },
+   {
+    "id": "C",
+    "text": "⟦f:1|3⟧"
+   },
+   {
+    "id": "D",
+    "text": "⟦f:7|12⟧"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính vế bên phải trước, sau đó lấy kết quả trừ đi số hạng đã biết.",
+  "feedback_full": "Vế phải: ⟦f:5|6⟧ − ⟦f:1|3⟧ = ⟦f:5|6⟧ − ⟦f:2|6⟧ = ⟦f:3|6⟧ = ⟦f:1|2⟧. Số cần tìm: ⟦f:1|2⟧ − ⟦f:1|4⟧ = ⟦f:1|4⟧."
+ },
+ {
+  "type": "number-fill",
+  "skill": "phan-so-cong-tru",
+  "prompt": "Ba đội cùng sửa một đoạn đường. Đội Một sửa ⟦f:1|4⟧ đoạn đường, đội Hai sửa ⟦f:2|5⟧ đoạn đường, đội Ba sửa 140 m còn lại. Điền số thích hợp (viết phân số tối giản):",
+  "template": "a) Phân số chỉ phần đường đội Ba sửa có tử số là ___ và mẫu số là ___.\nb) Cả đoạn đường dài ___ m.",
+  "boxes": 3,
+  "answer": [
+   "7",
+   "20",
+   "400"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Coi cả đoạn đường là 1. Trừ đi phần của đội Một và đội Hai để biết 140 m ứng với mấy phần.",
+  "feedback_full": "Hai đội đầu sửa: ⟦f:1|4⟧ + ⟦f:2|5⟧ = ⟦f:13|20⟧ (đoạn đường). Đội Ba sửa: 1 − ⟦f:13|20⟧ = ⟦f:7|20⟧ (đoạn đường), ứng với 140 m. Cả đoạn đường: 140 : 7 × 20 = 400 (m)."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "phan-so-cong-tru",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "⟦f:1|3⟧ + ⟦f:1|4⟧ lớn hơn ⟦f:1|2⟧.",
+    "answer": true
+   },
+   {
+    "text": "Trong một phép trừ, thêm ⟦f:1|5⟧ vào số bị trừ và bớt ⟦f:1|5⟧ ở số trừ thì hiệu không đổi.",
+    "answer": false
+   },
+   {
+    "text": "⟦f:3|4⟧ − ⟦f:1|6⟧ bé hơn ⟦f:1|2⟧.",
+    "answer": false
+   },
+   {
+    "text": "⟦f:1|2⟧ + ⟦f:1|3⟧ + ⟦f:1|6⟧ = 1.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Em quy đồng rồi tính từng kết quả. Với câu b, em thử với một phép trừ cụ thể, ví dụ 1 − ⟦f:1|2⟧.",
+  "feedback_full": "a) Đúng: ⟦f:7|12⟧ > ⟦f:6|12⟧. b) Sai: hiệu tăng thêm ⟦f:1|5⟧ + ⟦f:1|5⟧ = ⟦f:2|5⟧. c) Sai: ⟦f:9|12⟧ − ⟦f:2|12⟧ = ⟦f:7|12⟧, lớn hơn ⟦f:1|2⟧. d) Đúng: ⟦f:3|6⟧ + ⟦f:2|6⟧ + ⟦f:1|6⟧ = ⟦f:6|6⟧ = 1."
+ }
+]

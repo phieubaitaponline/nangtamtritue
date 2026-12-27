@@ -1,0 +1,76 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "stn-phep-tinh",
+  "prompt": "Một phép chia có số chia là 24, thương là 135 và số dư là số lớn nhất có thể. Điền số thích hợp:",
+  "template": "a) Số dư là ___.\nb) Số bị chia là ___.",
+  "boxes": 2,
+  "answer": [
+   "23",
+   "3263"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Số dư luôn bé hơn số chia. Số bị chia bằng thương nhân số chia rồi cộng số dư.",
+  "feedback_full": "Số dư lớn nhất bé hơn 24 là 23. Số bị chia: 135 × 24 + 23 = 3 240 + 23 = 3 263."
+ },
+ {
+  "type": "number-fill",
+  "skill": "tinh-thuan-tien",
+  "prompt": "Tính bằng cách thuận tiện rồi điền kết quả:",
+  "template": "a) 125 × 37 × 8 + 63 × 1 000 = ___\nb) 48 × 75 + 48 × 26 − 48 = ___",
+  "boxes": 2,
+  "answer": [
+   "100000",
+   "4800"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Câu a: nhân 125 với 8 trước. Câu b: coi 48 là 48 × 1 rồi đặt thừa số chung.",
+  "feedback_full": "a) 125 × 8 × 37 + 63 × 1 000 = 1 000 × 37 + 1 000 × 63 = 1 000 × 100 = 100 000. b) 48 × (75 + 26 − 1) = 48 × 100 = 4 800."
+ },
+ {
+  "type": "mcq",
+  "skill": "stn-phep-tinh",
+  "stem": "Khi nhân một số với 45, bạn Nam viết hai tích riêng thẳng cột với nhau như phép cộng nên được kết quả là 1 152. Tích đúng là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "5 184"
+   },
+   {
+    "id": "B",
+    "text": "10 368"
+   },
+   {
+    "id": "C",
+    "text": "5 670"
+   },
+   {
+    "id": "D",
+    "text": "5 760"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Viết hai tích riêng thẳng cột nghĩa là Nam đã lấy số đó nhân với 4, nhân với 5 rồi cộng lại. Như vậy Nam đã nhân số đó với mấy?",
+  "feedback_full": "Nam đã lấy số đó nhân với 4 + 5 = 9. Số đó là: 1 152 : 9 = 128. Tích đúng: 128 × 45 = 5 760."
+ },
+ {
+  "type": "number-fill",
+  "skill": "stn-phep-tinh",
+  "prompt": "Mua 5 quyển vở và 3 cái bút hết 61 000 đồng. Mua 5 quyển vở và 7 cái bút cùng loại hết 89 000 đồng. Điền số thích hợp:",
+  "template": "a) Giá tiền một cái bút là ___ đồng.\nb) Giá tiền một quyển vở là ___ đồng.",
+  "boxes": 2,
+  "answer": [
+   "7000",
+   "8000"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Hai lần mua có số vở bằng nhau. Số tiền chênh lệch là do lần sau mua nhiều hơn mấy cái bút?",
+  "feedback_full": "Lần sau mua nhiều hơn 7 − 3 = 4 (cái bút) và trả nhiều hơn 89 000 − 61 000 = 28 000 (đồng). Một cái bút: 28 000 : 4 = 7 000 (đồng). Năm quyển vở: 61 000 − 7 000 × 3 = 40 000 (đồng). Một quyển vở: 40 000 : 5 = 8 000 (đồng)."
+ }
+]

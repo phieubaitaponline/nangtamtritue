@@ -1,0 +1,89 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "lam-tron",
+  "prompt": "Một số thập phân có hai chữ số ở phần thập phân, khi làm tròn đến hàng phần mười thì được 6,4. Điền số thích hợp (tính cả các số có chữ số hàng phần trăm là 0):",
+  "template": "a) Số bé nhất có thể là ___.\nb) Số lớn nhất có thể là ___.\nc) Có tất cả ___ số như vậy.",
+  "boxes": 3,
+  "answer": [
+   "6,35",
+   "6,44",
+   "10"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Khi làm tròn đến hàng phần mười, em xét chữ số hàng phần trăm. Có những số được làm tròn lên và những số được làm tròn xuống.",
+  "feedback_full": "Các số làm tròn lên thành 6,4 là 6,35; 6,36; 6,37; 6,38; 6,39. Các số làm tròn xuống thành 6,4 là 6,40; 6,41; 6,42; 6,43; 6,44. Có tất cả 10 số."
+ },
+ {
+  "type": "mcq",
+  "skill": "lam-tron",
+  "stem": "Số nào khi làm tròn đến hàng phần mười được 4,7 và khi làm tròn đến hàng phần trăm được 4,68?",
+  "options": [
+   {
+    "id": "A",
+    "text": "4,674"
+   },
+   {
+    "id": "B",
+    "text": "4,682"
+   },
+   {
+    "id": "C",
+    "text": "4,687"
+   },
+   {
+    "id": "D",
+    "text": "4,728"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em làm tròn từng số đến hàng phần trăm trước để loại bớt.",
+  "feedback_full": "Làm tròn đến hàng phần trăm: 4,674 được 4,67; 4,682 được 4,68; 4,687 được 4,69; 4,728 được 4,73. Chỉ có 4,682 được 4,68, và 4,682 làm tròn đến hàng phần mười được 4,7."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "lam-tron",
+  "stem": "Các nhận định sau đúng hay sai?",
+  "rows": [
+   {
+    "text": "Làm tròn 7,996 đến hàng phần trăm thì được 8,00.",
+    "answer": true
+   },
+   {
+    "text": "Làm tròn 2,449 đến hàng phần mười thì được 2,5.",
+    "answer": false
+   },
+   {
+    "text": "Làm tròn 2,449 đến hàng phần trăm thì được 2,45.",
+    "answer": true
+   },
+   {
+    "text": "Làm tròn một số thập phân thì luôn được số lớn hơn số ban đầu.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Khi làm tròn, em chỉ xét chữ số đứng ngay sau hàng cần làm tròn của số ban đầu.",
+  "feedback_full": "a) Đúng: chữ số hàng phần nghìn là 6 nên làm tròn lên, 7,99 thêm 0,01 thành 8,00. b) Sai: chữ số hàng phần trăm là 4 nên làm tròn xuống được 2,4. c) Đúng: chữ số hàng phần nghìn là 9 nên làm tròn lên được 2,45. d) Sai: ví dụ 3,2 làm tròn đến số tự nhiên gần nhất được 3, bé hơn 3,2."
+ },
+ {
+  "type": "number-fill",
+  "skill": "lam-tron",
+  "prompt": "Mẹ mua một con gà nặng 2,48 kg, một túi khoai nặng 1,53 kg và một túi cà chua nặng 0,97 kg. Điền số thích hợp:",
+  "template": "a) Làm tròn mỗi số đo đến số tự nhiên gần nhất rồi cộng lại thì được ___ kg.\nb) Khối lượng thật của cả ba thứ là ___ g.\nc) Kết quả ước lượng nhiều hơn khối lượng thật ___ g.",
+  "boxes": 3,
+  "answer": [
+   "5",
+   "4980",
+   "20"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Làm tròn từng số đo riêng rồi mới cộng. Với câu b, em đổi mỗi số đo ra gam.",
+  "feedback_full": "a) 2,48 ≈ 2; 1,53 ≈ 2; 0,97 ≈ 1; tổng ước lượng: 2 + 2 + 1 = 5 (kg). b) 2 480 + 1 530 + 970 = 4 980 (g). c) 5 kg = 5 000 g; 5 000 − 4 980 = 20 (g)."
+ }
+]

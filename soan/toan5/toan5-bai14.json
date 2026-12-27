@@ -1,0 +1,85 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "stp-so-sanh",
+  "prompt": "Biết 3,▢5 > 3,64 và khi làm tròn 3,▢5 đến số tự nhiên gần nhất thì được 4 (▢ là một chữ số). Điền số thích hợp:",
+  "template": "a) Chữ số bé nhất có thể viết vào ▢ là ___.\nb) Có tất cả ___ chữ số có thể viết vào ▢.",
+  "boxes": 2,
+  "answer": [
+   "6",
+   "4"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm các chữ số để 3,▢5 lớn hơn 3,64 trước, rồi kiểm tra điều kiện làm tròn.",
+  "feedback_full": "3,65 > 3,64 nên ▢ có thể là 6, 7, 8, 9 (còn 3,55 < 3,64). Các số 3,65; 3,75; 3,85; 3,95 làm tròn đến số tự nhiên gần nhất đều được 4. Vậy chữ số bé nhất là 6 và có 4 chữ số."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "don-vi-do",
+  "stem": "Bốn thẻ ghi quãng đường từ nhà đến trường của bốn bạn. Kéo thẻ vào chỗ trống theo thứ tự từ ngắn đến dài.",
+  "sentences": [
+   "___  <  ___  <  ___  <  ___"
+  ],
+  "cards": [
+   "1,25 km",
+   "1 205 m",
+   "1,502 km",
+   "1 km 52 m"
+  ],
+  "thutu": [
+   3,
+   1,
+   0,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Đổi tất cả ra mét rồi so sánh. Chú ý 1 km 52 m khác 1,52 km.",
+  "feedback_full": "Đổi ra mét: 1 km 52 m = 1 052 m; 1 205 m; 1,25 km = 1 250 m; 1,502 km = 1 502 m. Thứ tự: 1 km 52 m; 1 205 m; 1,25 km; 1,502 km."
+ },
+ {
+  "type": "mcq",
+  "skill": "lam-tron",
+  "stem": "Chiều cao của bạn An tính theo mét, làm tròn đến hàng phần mười thì được 1,4 m. Biết số đo chiều cao của An theo xăng-ti-mét là một số tự nhiên. Chiều cao lớn nhất có thể của An là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "140 cm"
+   },
+   {
+    "id": "B",
+    "text": "149 cm"
+   },
+   {
+    "id": "C",
+    "text": "144 cm"
+   },
+   {
+    "id": "D",
+    "text": "145 cm"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Chiều cao theo mét có hai chữ số ở phần thập phân. Chữ số hàng phần trăm lớn nhất là mấy để vẫn làm tròn xuống?",
+  "feedback_full": "Các số có hai chữ số ở phần thập phân làm tròn đến hàng phần mười được 1,4 là từ 1,35 đến 1,44. Số lớn nhất là 1,44 m = 144 cm. Nếu cao 1,45 m thì làm tròn được 1,5 m."
+ },
+ {
+  "type": "number-fill",
+  "skill": "stp-cau-tao",
+  "prompt": "Điền số thích hợp:",
+  "template": "a) 4,35 gồm tất cả ___ phần trăm.\nb) Số gồm 12 phần mười và 35 phần nghìn viết dưới dạng số thập phân là ___.\nc) Số bé nhất có hai chữ số ở phần thập phân, được viết bằng ba chữ số khác nhau là ___.",
+  "boxes": 3,
+  "answer": [
+   "435",
+   "1,235",
+   "0,12"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Câu b: 12 phần mười gồm 1 đơn vị và mấy phần mười? Câu c: phần nguyên phải là chữ số bé nhất.",
+  "feedback_full": "a) 4,35 = ⟦f:435|100⟧ nên gồm 435 phần trăm. b) 12 phần mười = 1,2 và 35 phần nghìn = 0,035, số đó là 1,235. c) Phần nguyên bé nhất là 0, chữ số hàng phần mười bé nhất khác 0 là 1, chữ số hàng phần trăm bé nhất còn lại là 2. Số đó là 0,12."
+ }
+]

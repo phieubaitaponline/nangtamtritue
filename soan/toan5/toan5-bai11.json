@@ -1,0 +1,108 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "stp-so-sanh",
+  "prompt": "Điền số thích hợp:",
+  "template": "a) Biết 4,5 < 4,▢6 < 4,83. Chữ số bé nhất có thể viết vào ▢ là ___, chữ số lớn nhất là ___.\nb) Có tất cả ___ số tự nhiên lớn hơn 7,9 và bé hơn 10,01.",
+  "boxes": 3,
+  "answer": [
+   "5",
+   "7",
+   "3"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Câu a: em thử lần lượt từng chữ số vào ▢ rồi so sánh với cả hai số. Câu b: chú ý số 10 so với 10,01.",
+  "feedback_full": "a) 4,56; 4,66; 4,76 đều lớn hơn 4,5 và bé hơn 4,83; còn 4,46 < 4,5 và 4,86 > 4,83. Vậy ▢ nhận các chữ số 5, 6, 7. b) Các số tự nhiên lớn hơn 7,9 và bé hơn 10,01 là 8, 9, 10: có 3 số."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "stp-so-sanh",
+  "stem": "Bốn bạn chạy 60 m có thời gian ghi trên các thẻ. Kéo thẻ vào chỗ trống theo thứ tự về đích từ nhất đến tư.",
+  "sentences": [
+   "Nhất: ___",
+   "Nhì: ___",
+   "Ba: ___",
+   "Tư: ___"
+  ],
+  "cards": [
+   "13,45 giây",
+   "13,054 giây",
+   "13,5 giây",
+   "13,405 giây"
+  ],
+  "thutu": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Bạn chạy nhanh hơn thì thời gian chạy ít hơn hay nhiều hơn? So sánh từ hàng phần mười.",
+  "feedback_full": "Bạn về nhất có thời gian ít nhất. Phần nguyên đều là 13, so sánh các hàng tiếp theo: 13,054 < 13,405 < 13,450 < 13,500. Thứ tự: 13,054 giây; 13,405 giây; 13,45 giây; 13,5 giây."
+ },
+ {
+  "type": "mcq",
+  "skill": "stp-so-sanh",
+  "stem": "Có bao nhiêu số thập phân có đúng hai chữ số ở phần thập phân, chữ số hàng phần trăm khác 0, lớn hơn 3,6 và bé hơn 3,7?",
+  "options": [
+   {
+    "id": "A",
+    "text": "10 số"
+   },
+   {
+    "id": "B",
+    "text": "1 số"
+   },
+   {
+    "id": "C",
+    "text": "8 số"
+   },
+   {
+    "id": "D",
+    "text": "9 số"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Viết 3,6 thành 3,60 và 3,7 thành 3,70 rồi đếm các số nằm giữa.",
+  "feedback_full": "Viết 3,6 = 3,60 và 3,7 = 3,70. Các số nằm giữa là 3,61; 3,62; 3,63; 3,64; 3,65; 3,66; 3,67; 3,68; 3,69. Có 9 số."
+ },
+ {
+  "type": "multi-select",
+  "skill": "stp-so-sanh",
+  "stem": "Chọn tất cả các số lớn hơn 2,8 và bé hơn 2,85.",
+  "options": [
+   {
+    "id": "A",
+    "text": "2,805"
+   },
+   {
+    "id": "B",
+    "text": "2,84"
+   },
+   {
+    "id": "C",
+    "text": "2,9"
+   },
+   {
+    "id": "D",
+    "text": "2,849"
+   },
+   {
+    "id": "E",
+    "text": "2,8500"
+   }
+  ],
+  "answer": [
+   "A",
+   "B",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Viết thêm chữ số 0 vào bên phải phần thập phân để các số đều có ba chữ số ở phần thập phân rồi so sánh.",
+  "feedback_full": "Viết 2,8 = 2,800 và 2,85 = 2,850. Ta có 2,805; 2,840; 2,849 đều nằm giữa 2,800 và 2,850. Còn 2,900 lớn hơn 2,850 và 2,8500 bằng 2,85."
+ }
+]

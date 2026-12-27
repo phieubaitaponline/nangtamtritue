@@ -1,0 +1,89 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "stp-cau-tao",
+  "prompt": "Dùng cả ba chữ số 2, 5, 9, mỗi chữ số một lần, cùng với một dấu phẩy để viết các số thập phân (phần nguyên và phần thập phân đều có chữ số). Điền số thích hợp:",
+  "template": "a) Số lớn nhất viết được là ___.\nb) Số bé nhất viết được là ___.\nc) Viết được tất cả ___ số thập phân.",
+  "boxes": 3,
+  "answer": [
+   "95,2",
+   "2,59",
+   "12"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Dấu phẩy có thể đặt sau chữ số thứ nhất hoặc sau chữ số thứ hai. Em xem đặt ở đâu thì số lớn hơn.",
+  "feedback_full": "Số lớn nhất có phần nguyên hai chữ số: 95,2. Số bé nhất có phần nguyên một chữ số: 2,59. Có 6 cách xếp ba chữ số, mỗi cách có 2 chỗ đặt dấu phẩy nên viết được 6 × 2 = 12 (số)."
+ },
+ {
+  "type": "mcq",
+  "skill": "stp-cau-tao",
+  "stem": "Số gồm 5 đơn vị, 23 phần mười và 4 phần nghìn được viết là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "5,234"
+   },
+   {
+    "id": "B",
+    "text": "7,304"
+   },
+   {
+    "id": "C",
+    "text": "7,34"
+   },
+   {
+    "id": "D",
+    "text": "5,2304"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "23 phần mười lớn hơn 1. Em tách 23 phần mười thành mấy đơn vị và mấy phần mười?",
+  "feedback_full": "23 phần mười = 2 đơn vị và 3 phần mười. Số đó gồm 5 + 2 = 7 (đơn vị), 3 phần mười, 0 phần trăm và 4 phần nghìn, viết là 7,304."
+ },
+ {
+  "type": "number-fill",
+  "skill": "stp-cau-tao",
+  "prompt": "Một số thập phân có một chữ số ở phần nguyên và hai chữ số ở phần thập phân. Chữ số hàng phần trăm là 8 và gấp đôi chữ số hàng đơn vị. Chữ số hàng phần mười kém chữ số hàng đơn vị 3 đơn vị. Điền số thích hợp:",
+  "template": "a) Chữ số hàng đơn vị là ___.\nb) Chữ số hàng phần mười là ___.\nc) Số thập phân đó là ___.",
+  "boxes": 3,
+  "answer": [
+   "4",
+   "1",
+   "4,18"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm chữ số hàng đơn vị từ chữ số hàng phần trăm trước, rồi mới tìm chữ số hàng phần mười.",
+  "feedback_full": "Chữ số hàng đơn vị: 8 : 2 = 4. Chữ số hàng phần mười: 4 − 3 = 1. Số thập phân đó là 4,18."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "stp-cau-tao",
+  "stem": "Các nhận định về số 6,606 dưới đây đúng hay sai?",
+  "rows": [
+   {
+    "text": "Chữ số 6 ở hàng phần mười có giá trị gấp 100 lần chữ số 6 ở hàng phần nghìn.",
+    "answer": true
+   },
+   {
+    "text": "Chữ số 6 ở hàng đơn vị có giá trị gấp 100 lần chữ số 6 ở hàng phần mười.",
+    "answer": false
+   },
+   {
+    "text": "Số 6,606 gồm 6 đơn vị và 606 phần nghìn.",
+    "answer": true
+   },
+   {
+    "text": "Số 6,606 gồm 66 phần mười và 6 phần trăm.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi nhận định.",
+  "hint": "Em viết giá trị của mỗi chữ số 6 dưới dạng phân số thập phân rồi so sánh.",
+  "feedback_full": "a) Đúng: ⟦f:6|10⟧ = ⟦f:600|1000⟧, gấp 100 lần ⟦f:6|1000⟧. b) Sai: 6 = ⟦f:60|10⟧, chỉ gấp 10 lần ⟦f:6|10⟧. c) Đúng: 6,606 = 6⟦f:606|1000⟧. d) Sai: 6,606 gồm 66 phần mười và 6 phần nghìn."
+ }
+]

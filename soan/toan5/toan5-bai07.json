@@ -1,0 +1,85 @@
+[
+ {
+  "type": "number-fill",
+  "skill": "hon-so",
+  "prompt": "Tìm các số tự nhiên lớn hơn ⟦f:17|5⟧ và bé hơn ⟦f:29|4⟧. Điền số thích hợp:",
+  "template": "a) Số bé nhất là ___.\nb) Số lớn nhất là ___.\nc) Có tất cả ___ số.",
+  "boxes": 3,
+  "answer": [
+   "4",
+   "7",
+   "4"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Viết mỗi phân số thành hỗn số để biết nó nằm giữa hai số tự nhiên nào.",
+  "feedback_full": "⟦f:17|5⟧ = 3⟦f:2|5⟧ và ⟦f:29|4⟧ = 7⟦f:1|4⟧. Các số tự nhiên lớn hơn 3⟦f:2|5⟧ và bé hơn 7⟦f:1|4⟧ là 4, 5, 6, 7. Có 4 số."
+ },
+ {
+  "type": "mcq",
+  "skill": "hon-so",
+  "stem": "Có ba thẻ ghi số 2, 5, 7. Dùng cả ba thẻ, mỗi thẻ một lần, để lập một hỗn số. Hỗn số lớn nhất lập được là:",
+  "options": [
+   {
+    "id": "A",
+    "text": "2⟦f:5|7⟧"
+   },
+   {
+    "id": "B",
+    "text": "5⟦f:2|7⟧"
+   },
+   {
+    "id": "C",
+    "text": "7⟦f:2|5⟧"
+   },
+   {
+    "id": "D",
+    "text": "7⟦f:5|2⟧"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Nhớ rằng phần phân số của hỗn số phải bé hơn 1. Muốn hỗn số lớn nhất thì phần nguyên phải thế nào?",
+  "feedback_full": "Muốn hỗn số lớn nhất, phần nguyên phải lớn nhất là 7. Hai thẻ còn lại 2 và 5 lập phân số bé hơn 1 là ⟦f:2|5⟧. Hỗn số lớn nhất là 7⟦f:2|5⟧. Cách viết 7⟦f:5|2⟧ không phải hỗn số vì ⟦f:5|2⟧ lớn hơn 1."
+ },
+ {
+  "type": "number-fill",
+  "skill": "hon-so",
+  "prompt": "Một cuộn dây dài 9⟦f:1|2⟧ m. Người ta đã dùng 2 m, phần còn lại cắt thành các đoạn, mỗi đoạn dài 1⟦f:1|4⟧ m. Điền số thích hợp:",
+  "template": "a) Viết số mét dây còn lại thành phân số có mẫu số 2 thì tử số là ___.\nb) Cắt được tất cả ___ đoạn.",
+  "boxes": 2,
+  "answer": [
+   "15",
+   "6"
+  ],
+  "inputmode": "decimal",
+  "instruction": "Điền số thích hợp vào các ô trống.",
+  "hint": "Tìm số mét dây còn lại trước. Đổi các hỗn số thành phân số rồi mới chia.",
+  "feedback_full": "Dây còn lại: 9⟦f:1|2⟧ − 2 = 7⟦f:1|2⟧ = ⟦f:15|2⟧ (m). Mỗi đoạn: 1⟦f:1|4⟧ = ⟦f:5|4⟧ (m). Số đoạn: ⟦f:15|2⟧ : ⟦f:5|4⟧ = ⟦f:15|2⟧ × ⟦f:4|5⟧ = 6 (đoạn)."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "hon-so",
+  "stem": "Kéo các số vào chỗ trống theo thứ tự từ bé đến lớn.",
+  "sentences": [
+   "___  <  ___  <  ___  <  ___"
+  ],
+  "cards": [
+   "3⟦f:1|3⟧",
+   "⟦f:19|6⟧",
+   "3⟦f:2|5⟧",
+   "⟦f:13|4⟧"
+  ],
+  "thutu": [
+   1,
+   3,
+   0,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống theo đúng thứ tự.",
+  "hint": "Viết tất cả thành hỗn số. Khi phần nguyên bằng nhau, em so sánh phần phân số.",
+  "feedback_full": "⟦f:19|6⟧ = 3⟦f:1|6⟧ và ⟦f:13|4⟧ = 3⟦f:1|4⟧. Phần nguyên đều là 3, so sánh phần phân số: ⟦f:1|6⟧ < ⟦f:1|4⟧ < ⟦f:1|3⟧ < ⟦f:2|5⟧ (vì ⟦f:1|3⟧ = ⟦f:5|15⟧ và ⟦f:2|5⟧ = ⟦f:6|15⟧). Thứ tự: ⟦f:19|6⟧, ⟦f:13|4⟧, 3⟦f:1|3⟧, 3⟦f:2|5⟧."
+ }
+]
