@@ -1,0 +1,122 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Dòng Sông viết thư cho các bạn nhỏ để làm gì?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Để khoe mình có nhiều cá tôm."
+   },
+   {
+    "id": "B",
+    "text": "Để báo tin sắp có mưa lũ."
+   },
+   {
+    "id": "C",
+    "text": "Để mời các bạn đi thuyền."
+   },
+   {
+    "id": "D",
+    "text": "Để nhờ các bạn cùng giữ sạch dòng sông."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc đoạn 3, câu bắt đầu bằng “Tớ mong các bạn…”.",
+  "feedback_full": "Dòng Sông kể mình bị ô nhiễm rồi nhờ các bạn bỏ rác đúng chỗ, trồng cây, nhắc người lớn giữ nguồn nước. Cá tôm giờ đã thưa dần nên không phải để khoe."
+ },
+ {
+  "type": "multi-select",
+  "skill": "chinh-ta",
+  "stem": "Những từ ngữ nào viết đúng chính tả?",
+  "options": [
+   {
+    "id": "A",
+    "text": "rọt nước"
+   },
+   {
+    "id": "B",
+    "text": "giữ gìn"
+   },
+   {
+    "id": "C",
+    "text": "rác thải"
+   },
+   {
+    "id": "D",
+    "text": "dừng cây"
+   },
+   {
+    "id": "E",
+    "text": "gòng sông"
+   },
+   {
+    "id": "F",
+    "text": "dòng nước"
+   }
+  ],
+  "answer": [
+   "B",
+   "C",
+   "F"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em kiểm tra tiếng bắt đầu bằng r, d, gi trong từng từ.",
+  "feedback_full": "Viết đúng: rác thải, giữ gìn, dòng nước. Phải sửa: rừng cây, giọt nước, dòng sông."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Kéo từ ngữ chỉ đặc điểm phù hợp với từng cảnh. Có một thẻ thừa.",
+  "sentences": [
+   "Ngày xưa, nước sông ___, nhìn thấy cả đáy.",
+   "Bị đổ rác, nước sông trở nên ___, bốc mùi.",
+   "Khi được trồng cây, hai bờ sông sẽ ___."
+  ],
+  "cards": [
+   "xanh mát",
+   "khô cằn",
+   "trong veo",
+   "đục ngầu"
+  ],
+  "thutu": [
+   2,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em nghĩ xem lúc sạch, lúc bẩn và lúc có nhiều cây, dòng sông trông thế nào.",
+  "feedback_full": "Nhìn thấy đáy là trong veo; có rác, bốc mùi là đục ngầu; nhiều cây thì xanh mát. “Khô cằn” không hợp với cảnh nào ở trên."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "thu",
+  "stem": "Kéo câu vào đúng phần của bức thư gửi bạn Cây Xanh. Có một thẻ thừa.",
+  "sentences": [
+   "Lời xưng hô: ___",
+   "Lời cảm ơn: ___",
+   "Lời hứa: ___",
+   "Người viết: ___"
+  ],
+  "cards": [
+   "Tớ hứa sẽ tưới nước cho cậu mỗi chiều.",
+   "Cây Xanh thân mến!",
+   "Bạn của cậu, Gia Huy.",
+   "Cái bàn của tớ làm bằng nhựa.",
+   "Cảm ơn cậu đã cho chúng tớ bóng mát."
+  ],
+  "thutu": [
+   1,
+   4,
+   0,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Bức thư mở đầu bằng lời gọi, kết thúc bằng tên người viết.",
+  "feedback_full": "“Thân mến!” là lời xưng hô; “Cảm ơn” là lời cảm ơn; “Tớ hứa” là lời hứa; cuối thư ghi tên người viết. Cái bàn nhựa không phù hợp với bức thư."
+ }
+]

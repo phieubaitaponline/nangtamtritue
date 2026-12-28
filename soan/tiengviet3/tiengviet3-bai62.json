@@ -1,0 +1,114 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài thơ. Vì sao Trái Đất được gọi là “ngôi nhà chung”?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì Trái Đất chỉ dành cho các bạn nhỏ."
+   },
+   {
+    "id": "B",
+    "text": "Vì Trái Đất tròn như viên ngọc."
+   },
+   {
+    "id": "C",
+    "text": "Vì Trái Đất có mái ngói đỏ."
+   },
+   {
+    "id": "D",
+    "text": "Vì mọi người và muôn loài cùng sống trên đó."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc khổ 2, khổ 3 và tìm những dòng có từ “chung”.",
+  "feedback_full": "“Muôn loài cùng chung sống”, các bạn da vàng, da trắng, da đen “cùng chung một mái nhà”. Tròn như viên ngọc chỉ là hình dáng."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-vung",
+  "stem": "Kéo từ ngữ về Trái Đất phù hợp với lời giải nghĩa. Có một thẻ thừa.",
+  "sentences": [
+   "Vùng đất rộng lớn, khô cằn, phủ đầy cát: ___",
+   "Vùng đất có rất nhiều cây cối mọc lâu năm: ___",
+   "Phần đất nổi lên giữa biển, có nước bao quanh: ___"
+  ],
+  "cards": [
+   "thung lũng",
+   "đảo",
+   "rừng",
+   "sa mạc"
+  ],
+  "thutu": [
+   3,
+   2,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem lời giải nghĩa nhắc đến cát, cây cối hay nước biển.",
+  "feedback_full": "Phủ đầy cát là sa mạc; nhiều cây lâu năm là rừng; nước bao quanh là đảo. Thung lũng là vùng đất thấp nằm giữa các dãy núi."
+ },
+ {
+  "type": "multi-select",
+  "skill": "kieu-cau",
+  "stem": "Những câu nào là câu khiến kêu gọi bảo vệ Trái Đất?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Chúng ta hãy trồng thêm nhiều cây xanh!"
+   },
+   {
+    "id": "B",
+    "text": "Đừng săn bắt thú rừng!"
+   },
+   {
+    "id": "C",
+    "text": "Bạn có yêu Trái Đất không?"
+   },
+   {
+    "id": "D",
+    "text": "Trái Đất đẹp biết bao!"
+   },
+   {
+    "id": "E",
+    "text": "Trái Đất có nhiều núi cao."
+   }
+  ],
+  "answer": [
+   "A",
+   "B"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Câu khiến thường có từ “hãy”, “đừng”, “chớ”.",
+  "feedback_full": "“Hãy trồng”, “Đừng săn bắt” là lời kêu gọi, yêu cầu. Ba câu còn lại là câu cảm, câu hỏi, câu kể."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "ta-buc-tranh",
+  "stem": "Kéo câu vào đúng phần của đoạn văn tả bức tranh hành tinh xanh. Có một thẻ thừa.",
+  "sentences": [
+   "Giới thiệu: ___",
+   "Tả chi tiết: ___",
+   "Tình cảm: ___"
+  ],
+  "cards": [
+   "Các bạn mặc trang phục nhiều màu, ai cũng tươi cười.",
+   "Bút màu của em để trong ngăn bàn.",
+   "Em vừa tô xong bức tranh các bạn nhỏ nắm tay quanh Trái Đất.",
+   "Em rất thích bức tranh vì nó nói về tình bạn khắp thế giới."
+  ],
+  "thutu": [
+   2,
+   0,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm câu nói bức tranh vẽ gì, câu tả hình ảnh và câu có từ “thích”.",
+  "feedback_full": "Câu đầu cho biết tranh vẽ gì; trang phục, nụ cười là chi tiết; “rất thích” là tình cảm. Chỗ để bút màu không tả bức tranh."
+ }
+]

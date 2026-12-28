@@ -1,0 +1,114 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao thuyền cứ quay vòng tròn?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì nước sông chảy quá mạnh."
+   },
+   {
+    "id": "B",
+    "text": "Vì bác lái đò ngủ quên."
+   },
+   {
+    "id": "C",
+    "text": "Vì thuyền chở quá nhiều khách."
+   },
+   {
+    "id": "D",
+    "text": "Vì chỉ có một mái chèo làm việc."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc đoạn 3, xem lúc ấy có mấy mái chèo đang chèo.",
+  "feedback_full": "Mái chèo bên phải “chỉ một mình nó chèo” nên thuyền quay tròn; mái chèo bên trái chèo một mình, thuyền lại quay hướng ngược lại. Phải cùng chèo thì thuyền mới đi thẳng."
+ },
+ {
+  "type": "multi-select",
+  "skill": "bang-gi",
+  "stem": "Những câu nào có từ ngữ trả lời câu hỏi “Bằng gì?”",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hai chị em cao bằng nhau."
+   },
+   {
+    "id": "B",
+    "text": "Con thuyền được làm bằng gỗ tốt."
+   },
+   {
+    "id": "C",
+    "text": "Bác lái đò chở khách qua sông."
+   },
+   {
+    "id": "D",
+    "text": "Con thuyền lướt nhanh trên mặt nước."
+   },
+   {
+    "id": "E",
+    "text": "Bà quạt cho cháu bằng chiếc quạt nan."
+   }
+  ],
+  "answer": [
+   "B",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Không phải câu nào có từ “bằng” cũng nói về vật dùng để làm hay chất liệu.",
+  "feedback_full": "“Bằng chiếc quạt nan” cho biết đồ dùng; “bằng gỗ tốt” cho biết chất liệu. “Cao bằng nhau” là so chiều cao; hai câu còn lại không có từ ngữ trả lời “Bằng gì?”."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "bang-gi",
+  "stem": "Kéo câu trả lời phù hợp với mỗi câu hỏi. Có một thẻ thừa.",
+  "sentences": [
+   "Mẹ cắt vải bằng gì? ___",
+   "Chiếc nón được làm bằng gì? ___",
+   "Bố đi làm bằng gì? ___"
+  ],
+  "cards": [
+   "Bố đi làm lúc bảy giờ.",
+   "Mẹ cắt vải bằng kéo.",
+   "Chiếc nón được làm bằng lá.",
+   "Bố đi làm bằng xe máy."
+  ],
+  "thutu": [
+   1,
+   2,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem câu hỏi nói về việc gì, rồi tìm câu có từ “bằng” phù hợp.",
+  "feedback_full": "Cắt vải bằng kéo (đồ dùng); nón bằng lá (chất liệu); đi làm bằng xe máy (phương tiện). “Lúc bảy giờ” trả lời câu hỏi “Khi nào?”."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "doan-nhan-vat",
+  "stem": "Kéo câu vào đúng phần của đoạn văn nêu lí do không thích mẹ con Cám. Có một thẻ thừa.",
+  "sentences": [
+   "Giới thiệu nhân vật: ___",
+   "Việc làm chưa tốt: ___",
+   "Điều em rút ra: ___"
+  ],
+  "cards": [
+   "Cám lừa chị để lấy hết giỏ tép.",
+   "Tép là con vật sống dưới nước.",
+   "Trong truyện «Tấm Cám», em không thích nhân vật Cám.",
+   "Em tự nhủ phải luôn thật thà với người thân."
+  ],
+  "thutu": [
+   2,
+   0,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Lí do phải là việc nhân vật đã làm; điều rút ra thường có từ “em tự nhủ”, “em sẽ”.",
+  "feedback_full": "Câu nêu tên truyện, tên nhân vật là giới thiệu; lừa lấy giỏ tép là việc làm chưa tốt; “phải thật thà” là điều rút ra. Câu về con tép không nói về nhân vật."
+ }
+]

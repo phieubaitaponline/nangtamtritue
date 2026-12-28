@@ -1,0 +1,123 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài thơ. Hai câu thơ nào nói rõ nhất bài học của câu chuyện?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Kiến con gọi bạn ơi / Ra đây giúp tớ với."
+   },
+   {
+    "id": "B",
+    "text": "Đứa khiêng, đứa đẩy sau / Hạt cơm lăn dần đi."
+   },
+   {
+    "id": "C",
+    "text": "Một mình thì khó khăn / Cùng nhau thì dễ cả."
+   },
+   {
+    "id": "D",
+    "text": "Kiến con đi kiếm mồi / Gặp hạt cơm bên ngõ."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em tìm hai câu không kể việc mà nêu một lời khuyên, một điều rút ra.",
+  "feedback_full": "Khổ cuối nêu bài học: làm một mình thì khó, cùng nhau làm thì dễ. Ba cặp câu còn lại kể các việc xảy ra trong chuyện."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "chinh-ta",
+  "stem": "Kéo tiếng viết đúng chính tả vào mỗi câu. Có một thẻ thừa.",
+  "sentences": [
+   "Mèo con ngồi bên ___ ao chờ cá cắn câu.",
+   "Kiến ___ mồi về tổ trước cơn mưa.",
+   "Bầy kiến đi thành một hàng ___."
+  ],
+  "cards": [
+   "xếp",
+   "dài",
+   "bờ",
+   "sếp"
+  ],
+  "thutu": [
+   2,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em phân biệt s và x: từ chỉ việc đặt đồ vào chỗ gọn gàng viết thế nào?",
+  "feedback_full": "“Bờ ao”; “xếp mồi” viết x, viết “sếp” là sai; “hàng dài” viết d."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-ngu",
+  "stem": "Mỗi nhóm có một từ khác nghĩa. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "ỷ lại",
+     "cần cù",
+     "siêng năng",
+     "chăm chỉ"
+    ],
+    "reasons": [
+     "Từ này chỉ tính hay dựa vào người khác, các từ còn lại chỉ tính chịu khó.",
+     "Từ này chỉ hình dáng, các từ còn lại chỉ tính nết.",
+     "Từ này chỉ tính chịu khó, các từ còn lại chỉ tính hay dựa vào người khác."
+    ],
+    "odd": 0,
+    "reason": 0
+   },
+   {
+    "cards": [
+     "hăm hở",
+     "hăng hái",
+     "nản lòng",
+     "nhiệt tình"
+    ],
+    "reasons": [
+     "Từ này chỉ con vật, các từ còn lại chỉ thái độ.",
+     "Từ này chỉ thái độ tích cực, các từ còn lại chỉ thái độ muốn bỏ cuộc.",
+     "Từ này chỉ thái độ muốn bỏ cuộc, các từ còn lại chỉ thái độ tích cực."
+    ],
+    "odd": 2,
+    "reason": 2
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em xem từ nào không dùng để khen đàn kiến.",
+  "feedback_full": "Chăm chỉ, siêng năng, cần cù đều là chịu khó; “ỷ lại” là dựa vào người khác. Hăm hở, hăng hái, nhiệt tình là tích cực; “nản lòng” là muốn bỏ cuộc."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Sắp xếp các câu thành đoạn văn kể việc nhóm em làm báo tường. Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Rồi bạn viết chữ đẹp chép bài, bạn khéo tay vẽ hoa xung quanh.",
+   "Tờ báo hoàn thành, cả nhóm nhìn nhau cười thật tươi.",
+   "Báo tường của lớp khác có màu tím.",
+   "Tuần trước, cả nhóm em cùng làm báo tường cho lớp.",
+   "Đầu tiên, chúng em bàn nhau chọn tên cho tờ báo."
+  ],
+  "thutu": [
+   3,
+   4,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em chú ý các từ “Đầu tiên”, “Rồi”, “hoàn thành”.",
+  "feedback_full": "Giới thiệu việc; đầu tiên bàn tên báo; rồi chia việc; hoàn thành thì cùng vui. Màu tờ báo của lớp khác không thuộc việc nhóm em làm."
+ }
+]

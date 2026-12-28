@@ -1,0 +1,130 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Những việc nào cho thấy Mai biết nói chuyện điện thoại lịch sự?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Mai hỏi thăm sức khoẻ của bà."
+   },
+   {
+    "id": "B",
+    "text": "Mai dặn bà giữ gìn sức khoẻ trước khi tạm biệt."
+   },
+   {
+    "id": "C",
+    "text": "Chuông đổ mấy hồi mới có người nghe."
+   },
+   {
+    "id": "D",
+    "text": "Mai chào bà và nói rõ mình là ai."
+   },
+   {
+    "id": "E",
+    "text": "Bà để dành cho Mai chùm nhãn to nhất."
+   }
+  ],
+  "answer": [
+   "A",
+   "B",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em tìm việc Mai làm lúc mở đầu, giữa và cuối cuộc gọi.",
+  "feedback_full": "Chào, giới thiệu tên, hỏi thăm, dặn dò trước khi đặt máy là lịch sự và quan tâm. Để dành nhãn là việc của bà; chuông đổ không phải việc Mai làm."
+ },
+ {
+  "type": "dropdown",
+  "skill": "tu-vung",
+  "stem": "Chọn lời nói lịch sự phù hợp với mỗi tình huống.",
+  "lines": [
+   "Gọi nhầm số, em nói: “___”",
+   " Muốn gặp bạn, em nói với mẹ của bạn: “___”",
+   " Bà đang nghỉ, em nghe máy hộ và nói: “___”"
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "Sao lại là bác thế?",
+    "Thôi, tắt máy đây.",
+    "Cháu xin lỗi, cháu gọi nhầm số ạ."
+   ],
+   [
+    "Gọi Lan ra đây!",
+    "Cháu chào cô, cô cho cháu gặp bạn Lan ạ.",
+    "Lan đâu rồi?"
+   ],
+   [
+    "Bà cháu đang nghỉ, bác có nhắn gì không ạ?",
+    "Không có ai đâu!",
+    "Bác gọi làm gì?"
+   ]
+  ],
+  "dung": [
+   2,
+   1,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Lời nói lịch sự có xưng hô đúng, có từ “ạ”, “xin lỗi” hoặc lời chào.",
+  "feedback_full": "Gọi nhầm thì xin lỗi; muốn gặp bạn thì chào và xin phép; nghe hộ thì hỏi lời nhắn. Các câu khác cộc lốc, thiếu lễ phép hoặc nói không đúng sự thật."
+ },
+ {
+  "type": "mcq",
+  "skill": "cau",
+  "stem": "Câu nào dùng để hỏi nhưng vẫn lễ phép với bà?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bà ăn cơm chưa ạ?"
+   },
+   {
+    "id": "B",
+    "text": "Bà ăn cơm rồi ạ."
+   },
+   {
+    "id": "C",
+    "text": "Bà ăn cơm đi ạ!"
+   },
+   {
+    "id": "D",
+    "text": "Ăn cơm chưa?"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Câu cần tìm phải là câu hỏi, có từ xưng hô “bà” và từ “ạ”.",
+  "feedback_full": "“Bà ăn cơm chưa ạ?” vừa là câu hỏi vừa lễ phép. “Ăn cơm chưa?” thiếu xưng hô; hai câu còn lại là câu kể và câu khiến."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "thu-dien-tu",
+  "stem": "Kéo nội dung vào đúng phần của bức thư điện tử gửi cô giáo cũ. Có một thẻ thừa.",
+  "sentences": [
+   "Người nhận: ___",
+   "Chủ đề: ___",
+   "Lời chào: ___",
+   "Lời chúc: ___"
+  ],
+  "cards": [
+   "mật khẩu hộp thư của em",
+   "Em chúc cô luôn mạnh khoẻ, vui vẻ ạ.",
+   "địa chỉ thư điện tử của cô Hạnh",
+   "Cô Hạnh kính mến!",
+   "Thư thăm cô giáo cũ"
+  ],
+  "thutu": [
+   2,
+   4,
+   3,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Người nhận là nơi ghi địa chỉ thư; chủ đề là vài từ cho biết thư viết về việc gì.",
+  "feedback_full": "Mục người nhận ghi địa chỉ của cô; chủ đề nêu nội dung chính; lời chào kính trọng; cuối thư có lời chúc. Mật khẩu phải giữ kín, không ghi vào thư."
+ }
+]

@@ -1,0 +1,115 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao ông bảo Bin quay lại kê hòn đá?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì ông muốn Bin tập bơi."
+   },
+   {
+    "id": "B",
+    "text": "Vì ông muốn phạt Bin."
+   },
+   {
+    "id": "C",
+    "text": "Vì ông muốn người đi sau không bị ngã."
+   },
+   {
+    "id": "D",
+    "text": "Vì ông đánh rơi nón ở suối."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc lời ông: “Cháu qua rồi, nhưng…”.",
+  "feedback_full": "Ông nói “người đi sau thì chưa. Ai đến đây cũng có thể bị ngã như cháu.” Ông dạy Bin biết nghĩ đến người khác, không phải phạt Bin."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-vung",
+  "stem": "Kéo tên hoạt động lễ hội phù hợp với từng lời tả. Có một thẻ thừa.",
+  "sentences": [
+   "Hai người khoẻ mạnh ôm nhau, cố vật ngã đối phương: ___",
+   "Nhiều người cầm mái chèo, cùng đưa thuyền lao về đích: ___",
+   "Mọi người kính cẩn thắp nén hương trước bàn thờ: ___"
+  ],
+  "cards": [
+   "đua thuyền",
+   "dâng hương",
+   "đấu vật",
+   "thổi cơm thi"
+  ],
+  "thutu": [
+   2,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem lời tả nhắc đến hai người đấu sức, mái chèo hay nén hương.",
+  "feedback_full": "Vật ngã đối phương là đấu vật; dùng mái chèo là đua thuyền; thắp hương là dâng hương. Không có lời tả nào nói đến việc nấu cơm."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-hoi",
+  "stem": "Kéo từ để hỏi thích hợp vào mỗi câu hỏi. Có một thẻ thừa.",
+  "sentences": [
+   "___ Bin suýt ngã? – Vì Bin giẫm phải hòn đá kênh.",
+   "___ đỡ kịp Bin? – Ông đỡ kịp Bin.",
+   "Ba ông cháu vào rừng ___? – Vào sáng Chủ nhật."
+  ],
+  "cards": [
+   "khi nào",
+   "Vì sao",
+   "Ai",
+   "ở đâu"
+  ],
+  "thutu": [
+   1,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em đọc câu trả lời phía sau để biết câu hỏi hỏi về lí do, về người hay về thời gian.",
+  "feedback_full": "“Vì Bin giẫm…” trả lời cho “Vì sao”; “Ông” trả lời cho “Ai”; “sáng Chủ nhật” trả lời cho “khi nào”. Không có câu trả lời nào chỉ nơi chốn."
+ },
+ {
+  "type": "multi-select",
+  "skill": "doan-nhan-vat",
+  "stem": "Bạn Khôi viết về người ông trong bài đọc. Những câu nào nên có trong đoạn văn?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ông nhanh tay đỡ Bin khi cậu suýt ngã."
+   },
+   {
+    "id": "B",
+    "text": "Suối thường chảy ra sông."
+   },
+   {
+    "id": "C",
+    "text": "Ông nhẹ nhàng chỉ cho cháu biết nghĩ đến người đi sau."
+   },
+   {
+    "id": "D",
+    "text": "Khôi mua một cây nấm nhựa."
+   },
+   {
+    "id": "E",
+    "text": "Em kính yêu ông vì ông vừa hiền vừa sâu sắc."
+   }
+  ],
+  "answer": [
+   "A",
+   "C",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em chọn câu kể việc làm, tính nết của ông hoặc tình cảm với ông.",
+  "feedback_full": "Đỡ Bin, dạy cháu nghĩ đến người khác là việc làm của ông; “kính yêu” là tình cảm. Cây nấm nhựa và dòng suối chảy ra sông không nói về ông."
+ }
+]

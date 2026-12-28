@@ -1,0 +1,126 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Nhờ ngồi bên cửa sổ cùng ông, Khang có thêm điều gì?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Khang bán được nhiều bức tranh."
+   },
+   {
+    "id": "B",
+    "text": "Khang thấy chán vì ngày nào cũng ngồi một chỗ."
+   },
+   {
+    "id": "C",
+    "text": "Khang thấy con phố quen thuộc đáng yêu hơn."
+   },
+   {
+    "id": "D",
+    "text": "Khang biết quý những người tốt và vẽ tranh về họ."
+   },
+   {
+    "id": "E",
+    "text": "Khang được ông cho đi chơi xa."
+   }
+  ],
+  "answer": [
+   "C",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em đọc đoạn 3 và đoạn 4.",
+  "feedback_full": "Khang “thấy con phố quen thuộc bỗng thật đáng yêu” và vẽ lại những người tốt tặng ông. Khang không chán, không đi chơi xa, không bán tranh."
+ },
+ {
+  "type": "dropdown",
+  "skill": "chinh-ta",
+  "stem": "Chọn tiếng viết đúng chính tả cho mỗi chỗ trống.",
+  "lines": [
+   "Đàn chim sẻ ___ trên dây điện.",
+   " Bà ngồi khâu bằng chiếc ___ nhỏ xíu.",
+   " Khang tiết ___ tiền để mua hộp màu."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "ríu rít",
+    "réo rích",
+    "ríu rích"
+   ],
+   [
+    "cim",
+    "kiêm",
+    "kim"
+   ],
+   [
+    "kịm",
+    "kiệm",
+    "kiện"
+   ]
+  ],
+  "dung": [
+   0,
+   2,
+   1
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em phân biệt vần im và iêm, nhớ âm “cờ” trước i viết là k.",
+  "feedback_full": "Ríu rít là tiếng chim; cái kim có vần im; tiết kiệm có vần iêm."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Kéo việc làm phù hợp với từng người trên phố. Có một thẻ thừa.",
+  "sentences": [
+   "Chú thợ điện ___",
+   "Cô bán hoa ___",
+   "Bác lái xe buýt ___"
+  ],
+  "cards": [
+   "bơi quanh bể cá.",
+   "dừng xe đón khách ở bến.",
+   "trèo thang sửa đường dây.",
+   "tưới nước cho những bó hồng tươi."
+  ],
+  "thutu": [
+   2,
+   3,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem mỗi người cần dùng thang, bó hoa hay chiếc xe.",
+  "feedback_full": "Thợ điện sửa dây điện; người bán hoa tưới hoa; lái xe buýt đón khách. “Bơi quanh bể cá” là việc của con cá."
+ },
+ {
+  "type": "mcq",
+  "skill": "viet-doan",
+  "stem": "Bạn Lâm kể việc nhìn thấy bạn nhỏ nhường ghế trên xe buýt. Câu kết nào hay nhất?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Vé xe buýt có hình chữ nhật."
+   },
+   {
+    "id": "B",
+    "text": "Việc làm nhỏ ấy khiến em thấy chuyến xe ấm áp hẳn lên."
+   },
+   {
+    "id": "C",
+    "text": "Em xuống xe ở bến thứ ba."
+   },
+   {
+    "id": "D",
+    "text": "Xe buýt có màu đỏ và vàng."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Câu kết nên nêu cảm nghĩ của em về việc tốt đã thấy.",
+  "feedback_full": "“Chuyến xe ấm áp hẳn lên” là cảm nghĩ về việc nhường ghế. Các câu khác tả xe, kể chỗ xuống, tả vé, không nêu cảm nghĩ."
+ }
+]

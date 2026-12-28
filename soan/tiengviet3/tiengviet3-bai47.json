@@ -1,0 +1,130 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao trời mưa mà cuối cùng Ngân vẫn thấy ngày hôm ấy “thật đẹp”?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì Ngân được nghỉ học cả ngày."
+   },
+   {
+    "id": "B",
+    "text": "Vì Ngân làm được nhiều việc tốt, mang niềm vui đến cho mọi người."
+   },
+   {
+    "id": "C",
+    "text": "Vì Ngân được mẹ mua đồ chơi mới."
+   },
+   {
+    "id": "D",
+    "text": "Vì buổi chiều trời nắng to."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc câu cuối bài và kể lại các việc Ngân đã làm.",
+  "feedback_full": "Ngân giúp mẹ, dỗ em, đọc báo cho bà Hai, nhặt vỏ chai. Ngân hiểu “ngày đẹp nhất là ngày ta làm được nhiều việc tốt”. Buổi chiều chỉ tạnh mưa, bài không nói nắng to."
+ },
+ {
+  "type": "multi-select",
+  "skill": "chinh-ta",
+  "stem": "Những từ ngữ nào viết đúng chính tả?",
+  "options": [
+   {
+    "id": "A",
+    "text": "rọn dẹp"
+   },
+   {
+    "id": "B",
+    "text": "rửa bát"
+   },
+   {
+    "id": "C",
+    "text": "dỗ dành"
+   },
+   {
+    "id": "D",
+    "text": "giúp đỡ"
+   },
+   {
+    "id": "E",
+    "text": "dặt giũ"
+   },
+   {
+    "id": "F",
+    "text": "giữ dìn"
+   }
+  ],
+  "answer": [
+   "B",
+   "C",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em đọc kĩ tiếng bắt đầu bằng r, d, gi trong từng từ.",
+  "feedback_full": "Viết đúng: giúp đỡ, rửa bát, dỗ dành. Phải sửa: giặt giũ, dọn dẹp, giữ gìn."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Kéo từ ngữ chỉ cảm xúc phù hợp với từng lúc trong câu chuyện. Có một thẻ thừa.",
+  "sentences": [
+   "Sáng ra thấy mưa, Ngân ___.",
+   "Được chị kể chuyện, bé Bống ___.",
+   "Tối đến, kể lại một ngày của mình, Ngân ___."
+  ],
+  "cards": [
+   "vui sướng",
+   "hoảng sợ",
+   "cười khanh khách",
+   "phụng phịu"
+  ],
+  "thutu": [
+   3,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em nhớ lại nét mặt của Ngân lúc sáng, của bé Bống khi nín khóc và của Ngân lúc tối.",
+  "feedback_full": "Ngân phụng phịu vì trời mưa; bé Bống cười khanh khách; tối đến Ngân reo lên vui sướng. Không có lúc nào nhân vật hoảng sợ."
+ },
+ {
+  "type": "multi-select",
+  "skill": "viet-doan",
+  "stem": "Bạn Hà kể việc giúp bố rửa xe. Những câu nào nên có trong đoạn văn?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Chiếc xe sạch bong, sáng loáng như mới."
+   },
+   {
+    "id": "B",
+    "text": "Bố khen em biết giúp đỡ gia đình."
+   },
+   {
+    "id": "C",
+    "text": "Xe buýt chạy qua nhà em mỗi giờ một chuyến."
+   },
+   {
+    "id": "D",
+    "text": "Em xách nước, còn bố lấy khăn cọ từng chỗ bẩn."
+   },
+   {
+    "id": "E",
+    "text": "Bạn cùng bàn của em tên là Phúc."
+   }
+  ],
+  "answer": [
+   "A",
+   "B",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em chọn câu kể việc hai bố con làm, kết quả và lời khen.",
+  "feedback_full": "Xách nước, cọ xe là việc làm; xe sạch bong là kết quả; bố khen là lời nhận xét. Xe buýt và bạn cùng bàn không liên quan."
+ }
+]

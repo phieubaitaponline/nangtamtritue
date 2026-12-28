@@ -1,0 +1,125 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Điều gì giúp Tuấn đóng được chiếc ghế vững chãi?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Tuấn đóng được ghế đẹp ngay từ lần đầu."
+   },
+   {
+    "id": "B",
+    "text": "Ông đóng ghế thay cho Tuấn."
+   },
+   {
+    "id": "C",
+    "text": "Tuấn kiên nhẫn tập đo, tập cưa mỗi ngày."
+   },
+   {
+    "id": "D",
+    "text": "Tuấn được ông chỉ dạy và động viên."
+   },
+   {
+    "id": "E",
+    "text": "Tuấn mua ghế ở cửa hàng."
+   }
+  ],
+  "answer": [
+   "C",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em đọc lại đoạn 3 và đoạn 4: ông khuyên gì, Tuấn làm gì sau đó?",
+  "feedback_full": "Ông dạy cách làm và khuyên kiên nhẫn; Tuấn tập đo, tập cưa hằng ngày suốt một tháng. Chiếc ghế đầu tiên còn lắc lư; Tuấn tự đóng chứ không nhờ ai làm thay hay đi mua."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "dau",
+  "stem": "Kéo lời nói đúng dấu câu vào sau mỗi lời giới thiệu. Có một thẻ thừa.",
+  "sentences": [
+   "Tuấn hỏi: ___",
+   "Ông dặn: ___",
+   "Bà kể: ___"
+  ],
+  "cards": [
+   "“Ngày xưa ông cũng vụng lắm.”",
+   "Ông gật đầu, mỉm cười.",
+   "“Cưa thế này đúng chưa ông?”",
+   "“Cháu phải cẩn thận kẻo đứt tay!”"
+  ],
+  "thutu": [
+   2,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Lời hỏi có dấu chấm hỏi, lời dặn thường có dấu chấm than, lời kể có dấu chấm.",
+  "feedback_full": "Ba lời nói đều đặt trong dấu ngoặc kép, sau dấu hai chấm, có dấu kết thúc hợp với hỏi, dặn, kể. “Ông gật đầu, mỉm cười.” không phải lời nói."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-vung",
+  "stem": "Mỗi nhóm có một từ ngữ khác loại. Bấm vào từ ngữ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "cưa gỗ",
+     "bào gỗ",
+     "đóng đinh",
+     "đinh"
+    ],
+    "reasons": [
+     "Từ này chỉ người, các từ ngữ còn lại chỉ việc làm.",
+     "Từ ngữ này chỉ việc làm của thợ mộc, các từ còn lại chỉ đồ vật.",
+     "Từ này chỉ đồ vật, các từ ngữ còn lại chỉ việc làm của thợ mộc."
+    ],
+    "odd": 3,
+    "reason": 2
+   },
+   {
+    "cards": [
+     "thành thạo",
+     "khéo léo",
+     "cẩu thả",
+     "kiên nhẫn"
+    ],
+    "reasons": [
+     "Từ này chỉ điều người học nghề nên tránh, các từ còn lại chỉ điều nên có.",
+     "Từ này chỉ đồ dùng, các từ còn lại chỉ tính nết.",
+     "Từ này chỉ điều nên có, các từ còn lại chỉ điều nên tránh."
+    ],
+    "odd": 2,
+    "reason": 0
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Nhóm 1: từ ngữ nào không nói về việc làm? Nhóm 2: từ nào sẽ khiến chiếc ghế bị hỏng?",
+  "feedback_full": "Cưa gỗ, bào gỗ, đóng đinh là việc làm; “đinh” là đồ vật. Khéo léo, kiên nhẫn, thành thạo giúp làm nghề tốt; “cẩu thả” là làm qua loa, dễ hỏng."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "doan-uoc-mo",
+  "stem": "Kéo việc cần làm phù hợp với từng ước mơ. Có một thẻ thừa.",
+  "sentences": [
+   "Em mơ làm hoạ sĩ nên ___",
+   "Em mơ làm cầu thủ bóng đá nên ___",
+   "Em mơ làm đầu bếp nên ___"
+  ],
+  "cards": [
+   "chiều nào em cũng ra sân luyện chạy, luyện sút.",
+   "em hay vào bếp học mẹ nêm nếm món ăn.",
+   "mỗi ngày em đều tập vẽ và ngắm cảnh vật thật kĩ.",
+   "em để quên áo mưa ở lớp."
+  ],
+  "thutu": [
+   2,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Muốn đạt ước mơ nào thì phải luyện tập đúng việc của nghề ấy.",
+  "feedback_full": "Hoạ sĩ cần tập vẽ; cầu thủ cần luyện chạy, sút; đầu bếp cần học nấu ăn. Quên áo mưa không giúp thực hiện ước mơ."
+ }
+]

@@ -1,0 +1,129 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài thơ. Hai câu “Em chăm ngoan học giỏi / Cho đất nước nở hoa” có ý gì?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Đất nước chỉ đẹp khi có nhiều hoa."
+   },
+   {
+    "id": "B",
+    "text": "Em muốn trồng thật nhiều hoa ở sân trường."
+   },
+   {
+    "id": "C",
+    "text": "Em học giỏi để được tặng hoa."
+   },
+   {
+    "id": "D",
+    "text": "Em học tốt là góp phần làm đất nước tươi đẹp hơn."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em nghĩ xem “đất nước nở hoa” có phải là hoa thật không.",
+  "feedback_full": "“Nở hoa” ở đây ý nói đất nước ngày càng giàu đẹp. Bạn nhỏ muốn chăm ngoan, học giỏi để góp phần làm nên điều đó."
+ },
+ {
+  "type": "dropdown",
+  "skill": "chinh-ta",
+  "stem": "Chọn tiếng viết đúng chính tả cho mỗi chỗ trống.",
+  "lines": [
+   "Dòng sông quê em trong xanh, hiền hoà ___ qua làng.",
+   " Cánh đồng lúa xanh ___ đến tận chân trời.",
+   " Mỗi ___ sáng thứ Hai, chúng em chào cờ."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "chẩy",
+    "trảy",
+    "chảy"
+   ],
+   [
+    "mước",
+    "mướt",
+    "mượt mước"
+   ],
+   [
+    "buổi",
+    "bủi",
+    "buỗi"
+   ]
+  ],
+  "dung": [
+   2,
+   1,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em chú ý ch và tr, vần ươt và ươc, dấu hỏi và dấu ngã.",
+  "feedback_full": "“Chảy” viết ch; “xanh mướt” có vần ươt; “buổi” có dấu hỏi, vần uôi."
+ },
+ {
+  "type": "multi-select",
+  "skill": "tu-ngu",
+  "stem": "Những từ ngữ nào có thể thay cho “đất nước” trong câu “Em yêu đất nước Việt Nam”?",
+  "options": [
+   {
+    "id": "A",
+    "text": "cánh đồng"
+   },
+   {
+    "id": "B",
+    "text": "sân trường"
+   },
+   {
+    "id": "C",
+    "text": "Tổ quốc"
+   },
+   {
+    "id": "D",
+    "text": "non sông"
+   },
+   {
+    "id": "E",
+    "text": "làng xóm"
+   }
+  ],
+  "answer": [
+   "C",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em tìm từ ngữ cũng chỉ cả nước chứ không chỉ một nơi nhỏ.",
+  "feedback_full": "“Tổ quốc”, “non sông” đều có nghĩa giống “đất nước”. Làng xóm, cánh đồng, sân trường chỉ là những nơi nhỏ trong đất nước."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Sắp xếp các câu thành đoạn văn nêu cảm xúc về con đường làng. Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Xe đạp của em vừa thay lốp mới.",
+   "Mai sau dù đi đâu, em cũng không quên con đường tuổi thơ này.",
+   "Quê em có con đường làng rợp bóng tre.",
+   "Sáng sớm, nắng lọt qua kẽ lá, rải những đốm vàng trên mặt đường.",
+   "Đi trên con đường ấy, em thấy lòng nhẹ nhõm, bình yên."
+  ],
+  "thutu": [
+   2,
+   3,
+   4,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xếp: giới thiệu cảnh, tả cảnh, cảm xúc, tình cảm lâu dài.",
+  "feedback_full": "Giới thiệu con đường; tả nắng trên đường; cảm xúc khi đi trên đường; “mai sau” nói về tình cảm lâu dài. Chuyện thay lốp xe không liên quan."
+ }
+]

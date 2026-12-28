@@ -1,0 +1,107 @@
+[
+ {
+  "type": "drag-fill",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Kéo sự vật đúng với từng lời tả. Có một thẻ thừa.",
+  "tho": true,
+  "sentences": [
+   "Phẳng lặng như mặt gương: ___",
+   "Có nhiều nhịp cong cong: ___",
+   "Nằm yên bình bên bờ sông: ___"
+  ],
+  "cards": [
+   "thuyền rồng",
+   "chùa Thiên Mụ",
+   "cầu Tràng Tiền",
+   "nước sông Hương buổi sớm"
+  ],
+  "thutu": [
+   3,
+   2,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm từng lời tả trong đoạn 1 và đoạn 3.",
+  "feedback_full": "Đoạn 1: nước sông xanh trong, phẳng lặng như gương. Đoạn 3: cầu Tràng Tiền có nhiều nhịp cong; chùa Thiên Mụ nằm yên bình bên sông. Thuyền rồng là phương tiện hai bố con đi dạo sông."
+ },
+ {
+  "type": "mcq",
+  "skill": "ten-rieng",
+  "stem": "Câu nào viết đúng tất cả các tên riêng?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Chợ Đông ba nằm bên sông Hương."
+   },
+   {
+    "id": "B",
+    "text": "Núi ngự Bình là cảnh đẹp của Huế."
+   },
+   {
+    "id": "C",
+    "text": "Em được đi thăm Lăng cô."
+   },
+   {
+    "id": "D",
+    "text": "Cầu Trường Tiền bắc qua sông Hương ở thành phố Huế."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tên riêng địa lí Việt Nam: viết hoa chữ cái đầu của mỗi tiếng.",
+  "feedback_full": "Câu đúng viết hoa đủ: Trường Tiền, Hương, Huế. Các câu khác phải sửa: Ngự Bình, Đông Ba, Lăng Cô."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Kéo từ ngữ chỉ đặc điểm phù hợp để tả dòng sông. Có một thẻ thừa.",
+  "sentences": [
+   "Buổi trưa lặng gió, mặt sông ___.",
+   "Đêm hội, mặt sông ___ ánh hoa đăng.",
+   "Mùa lũ, nước sông ___ phù sa."
+  ],
+  "cards": [
+   "khô khốc",
+   "đỏ ngầu",
+   "lung linh",
+   "phẳng lặng"
+  ],
+  "thutu": [
+   3,
+   2,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem lúc lặng gió, lúc có nhiều đèn và lúc nước nhiều phù sa, sông trông thế nào.",
+  "feedback_full": "Không có gió thì phẳng lặng; có đèn thì lung linh; nhiều phù sa thì đỏ ngầu. “Khô khốc” trái với dòng sông đầy nước."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "doan-dien-bien",
+  "stem": "Kéo các sự việc của câu chuyện «Sự tích hồ Gươm» theo đúng thứ tự. Có một thẻ thừa.",
+  "sentences": [
+   "Sự việc 1: ___",
+   "Sự việc 2: ___",
+   "Sự việc 3: ___",
+   "Sự việc 4: ___"
+  ],
+  "cards": [
+   "Đất nước yên bình, Rùa Vàng nổi lên đòi lại gươm.",
+   "Lê Lợi được Đức Long Quân cho mượn gươm thần đánh giặc.",
+   "Có gươm thần, nghĩa quân đánh đâu thắng đó.",
+   "Sơn Tinh dâng núi cao để chặn nước lũ.",
+   "Từ đó, hồ có tên là hồ Gươm hay hồ Hoàn Kiếm."
+  ],
+  "thutu": [
+   1,
+   2,
+   0,
+   4
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Phải mượn gươm rồi mới đánh giặc, thắng giặc rồi mới trả gươm.",
+  "feedback_full": "Mượn gươm, đánh thắng, trả gươm, hồ mang tên mới. Sơn Tinh là nhân vật của câu chuyện khác."
+ }
+]

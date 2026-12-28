@@ -1,0 +1,135 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao nhà rông được gọi là ngôi nhà chung của cả buôn?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì mái nhà cao và nhọn."
+   },
+   {
+    "id": "B",
+    "text": "Vì nhà được làm bằng gỗ, tre, nứa."
+   },
+   {
+    "id": "C",
+    "text": "Vì mọi người cùng họp bàn, đón khách, vui hội ở đó."
+   },
+   {
+    "id": "D",
+    "text": "Vì cả buôn đều ngủ ở đó mỗi đêm."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc đoạn 3 và đoạn 4, xem dân làng làm gì ở nhà rông.",
+  "feedback_full": "Nhà rông là nơi họp việc chung, đón khách quý, kể chuyện, mở hội cho cả buôn. Vật liệu và mái cao chỉ nói về hình dáng; bài không nói cả buôn ngủ ở đó."
+ },
+ {
+  "type": "dropdown",
+  "skill": "chinh-ta",
+  "stem": "Chọn tiếng viết đúng chính tả cho mỗi chỗ trống.",
+  "lines": [
+   "Mái nhà rông lợp ___ tranh rất dày.",
+   " Dân làng ___ gìn bộ chiêng quý của ông cha.",
+   " Bậc thang lên nhà ___ được đẽo từ một cây gỗ."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "cõ",
+    "kỏ",
+    "cỏ"
+   ],
+   [
+    "giử",
+    "giữ",
+    "dữ"
+   ],
+   [
+    "xàn",
+    "sàng",
+    "sàn"
+   ]
+  ],
+  "dung": [
+   2,
+   1,
+   2
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em chú ý dấu hỏi, dấu ngã; gi và d; s và x.",
+  "feedback_full": "“Cỏ” có dấu hỏi, viết c; “giữ gìn” viết gi, dấu ngã; “nhà sàn” viết s, vần an."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-ngu",
+  "stem": "Mỗi nhóm có một từ khác với các từ còn lại. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "trống",
+     "đàn đá",
+     "chiêng",
+     "mái nhà"
+    ],
+    "reasons": [
+     "Từ này chỉ người, các từ còn lại chỉ đồ vật.",
+     "Từ này chỉ nhạc cụ, các từ còn lại chỉ một phần của ngôi nhà.",
+     "Từ này chỉ một phần của ngôi nhà, các từ còn lại chỉ nhạc cụ."
+    ],
+    "odd": 3,
+    "reason": 2
+   },
+   {
+    "cards": [
+     "nứa",
+     "tre",
+     "rộn rã",
+     "gỗ"
+    ],
+    "reasons": [
+     "Từ này chỉ vật liệu làm nhà, các từ còn lại chỉ đặc điểm.",
+     "Từ này chỉ hoạt động, các từ còn lại chỉ con vật.",
+     "Từ này chỉ đặc điểm, các từ còn lại chỉ vật liệu làm nhà."
+    ],
+    "odd": 2,
+    "reason": 2
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Nhóm 1: vật nào không phát ra tiếng nhạc? Nhóm 2: từ nào không phải là thứ dùng để làm nhà?",
+  "feedback_full": "Trống, chiêng, đàn đá là nhạc cụ; mái nhà là một phần của ngôi nhà. Gỗ, tre, nứa là vật liệu; “rộn rã” chỉ đặc điểm của âm thanh."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Kéo câu trả lời đúng với từng gợi ý để giới thiệu quê hương. Có một thẻ thừa.",
+  "sentences": [
+   "Quê em ở đâu? ___",
+   "Cảnh vật có gì đẹp? ___",
+   "Con người thế nào? ___",
+   "Tình cảm của em ra sao? ___"
+  ],
+  "cards": [
+   "Mùa cà phê nở hoa, cả vùng trắng xoá, thơm ngát.",
+   "Em có một hộp bút hình ngôi nhà.",
+   "Em luôn tự hào khi kể về buôn làng mình.",
+   "Quê em ở một buôn nhỏ giữa cao nguyên.",
+   "Bà con thật thà, quý khách như người nhà."
+  ],
+  "thutu": [
+   3,
+   0,
+   4,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm từ chỉ nơi chốn, từ tả cảnh, từ nói về tính nết và từ chỉ tình cảm.",
+  "feedback_full": "“Ở một buôn nhỏ” chỉ nơi chốn; hoa cà phê là cảnh vật; “thật thà, quý khách” nói về con người; “tự hào” là tình cảm. Hộp bút không giới thiệu quê hương."
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Câu nói nào cho thấy chàng Đá vui khi giúp người khác?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "“Từ nay, mọi người cứ đi trên tảng đá này mà sang suối nhé!”"
+   },
+   {
+    "id": "B",
+    "text": "“Chàng có mệt không ạ?”"
+   },
+   {
+    "id": "C",
+    "text": "“Cầu Đá”"
+   },
+   {
+    "id": "D",
+    "text": "“Được giúp mọi người, ta thấy vui lắm!”"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em tìm lời của chàng Đá có từ nói về niềm vui.",
+  "feedback_full": "Chàng nói “ta thấy vui lắm” vì đã giúp được dân làng. Câu bảo mọi người đi trên tảng đá là lời dặn; câu hỏi mệt không là lời em bé; “cầu Đá” là tên dân làng đặt."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "dau-tac-dung",
+  "stem": "Kéo tác dụng đúng của dấu câu trong mỗi trường hợp. Có một thẻ thừa.",
+  "sentences": [
+   "Dấu ngoặc kép trong câu: Dân làng gọi chàng là “ông khổng lồ”. ___",
+   "Dấu ngoặc kép trong câu: Chàng bảo: “Ta giúp cho!” ___",
+   "Dấu hai chấm trong câu: Suối có nhiều loài cá: cá bống, cá chép, cá trôi. ___"
+  ],
+  "cards": [
+   "Đánh dấu lời nói của nhân vật.",
+   "Báo hiệu phần liệt kê.",
+   "Kết thúc câu hỏi.",
+   "Đánh dấu tên gọi được nói tới."
+  ],
+  "thutu": [
+   3,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem phần nằm trong ngoặc kép là tên gọi hay lời nói; phần sau dấu hai chấm kể ra những gì.",
+  "feedback_full": "“Ông khổng lồ” là tên gọi; “Ta giúp cho!” là lời nói; sau dấu hai chấm là các loài cá được liệt kê. Dấu dùng để kết thúc câu hỏi là dấu chấm hỏi."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Kéo từ ngữ phù hợp để nói về chàng Đá và dân làng. Có một thẻ thừa.",
+  "sentences": [
+   "Vóc dáng chàng Đá thật ___.",
+   "Thấy nước cuốn trôi cầu, dân làng vô cùng ___.",
+   "Chàng Đá là người ___, thấy ai khó khăn cũng giúp."
+  ],
+  "cards": [
+   "lo lắng",
+   "tốt bụng",
+   "to lớn",
+   "bé nhỏ"
+  ],
+  "thutu": [
+   2,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm từ chỉ vóc dáng, từ chỉ tâm trạng và từ chỉ tính nết.",
+  "feedback_full": "Chàng Đá to lớn, cao bằng mấy ngọn cây; mất cầu nên dân làng lo lắng; hay giúp người là tốt bụng. “Bé nhỏ” trái với vóc dáng khổng lồ."
+ },
+ {
+  "type": "multi-select",
+  "skill": "doan-nhan-vat",
+  "stem": "Bạn Vy viết về nhân vật chàng Đá. Những câu nào nêu được lí do yêu thích?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Chàng đã vác đá làm cầu để trẻ con được đến lớp."
+   },
+   {
+    "id": "B",
+    "text": "Chàng giúp mọi người mà không đòi trả ơn."
+   },
+   {
+    "id": "C",
+    "text": "Vy ngồi đọc truyện dưới gốc bàng."
+   },
+   {
+    "id": "D",
+    "text": "Đá có nhiều loại, nhiều màu sắc."
+   },
+   {
+    "id": "E",
+    "text": "Câu chuyện này được in ở trang giữa."
+   }
+  ],
+  "answer": [
+   "A",
+   "B"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Lí do yêu thích phải là việc làm hoặc tính tốt của nhân vật.",
+  "feedback_full": "Vác đá làm cầu và giúp người không đòi trả ơn là việc tốt của chàng Đá. Trang sách, chỗ ngồi đọc, các loại đá không nói về nhân vật."
+ }
+]

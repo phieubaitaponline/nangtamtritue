@@ -1,0 +1,114 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao người trong bản gọi ngọn núi là “núi Mẹ”?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì các bà mẹ hay lên núi hái củi."
+   },
+   {
+    "id": "B",
+    "text": "Vì ngọn núi thấp và nhỏ."
+   },
+   {
+    "id": "C",
+    "text": "Vì núi che chở và cho bản nhiều thứ, như người mẹ hiền."
+   },
+   {
+    "id": "D",
+    "text": "Vì trên núi có một ngôi nhà của mẹ."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc câu có hình ảnh so sánh ở đoạn 1 và xem núi cho bản những gì ở đoạn 4.",
+  "feedback_full": "Núi “như người mẹ hiền dang tay ôm lấy bản nhỏ”, cho gỗ, nước mát, cỏ non. Bài nói núi cao, không nói về ngôi nhà hay việc hái củi."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-giong-nhau",
+  "stem": "Kéo từ có nghĩa giống với từ trong ngoặc. Có một thẻ thừa.",
+  "sentences": [
+   "Nương ngô ___ (xanh rì) bên sườn núi.",
+   "Từ trên cao, em ___ (ngắm) bản làng.",
+   "Dòng suối chảy ___ (quanh co) giữa hai triền đồi."
+  ],
+  "cards": [
+   "đỏ thắm",
+   "uốn lượn",
+   "nhìn",
+   "xanh um"
+  ],
+  "thutu": [
+   3,
+   2,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm từ cùng chỉ màu xanh, cùng chỉ hoạt động của mắt, cùng chỉ đường không thẳng.",
+  "feedback_full": "Xanh um gần nghĩa với xanh rì; nhìn gần nghĩa với ngắm; uốn lượn gần nghĩa với quanh co. “Đỏ thắm” chỉ màu khác hẳn."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "so-sanh",
+  "stem": "Kéo sự vật phù hợp để hoàn thành câu so sánh về núi rừng. Có một thẻ thừa.",
+  "sentences": [
+   "Ruộng bậc thang uốn quanh sườn núi như ___",
+   "Tiếng thác đổ ầm ầm như ___",
+   "Hạt sương trên lá long lanh như ___"
+  ],
+  "cards": [
+   "chiếc áo len.",
+   "viên ngọc nhỏ.",
+   "tiếng trống hội.",
+   "những bậc cầu thang khổng lồ."
+  ],
+  "thutu": [
+   3,
+   2,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem câu nào so hình dáng, câu nào so âm thanh, câu nào so vẻ sáng đẹp.",
+  "feedback_full": "Ruộng bậc thang giống cầu thang; tiếng thác vang như trống; hạt sương long lanh như ngọc. Áo len không giống sự vật nào ở đây."
+ },
+ {
+  "type": "multi-select",
+  "skill": "doan-canh-vat",
+  "stem": "Bạn Páo viết về ngọn núi quê mình. Những câu nào vừa tả cảnh vừa thể hiện tình cảm?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nhìn hoa ban nở trắng sườn núi, lòng em xốn xang."
+   },
+   {
+    "id": "B",
+    "text": "Em yêu biết mấy những sáng núi quàng khăn mây trắng."
+   },
+   {
+    "id": "C",
+    "text": "Trên núi có đàn dê."
+   },
+   {
+    "id": "D",
+    "text": "Bản em có ba mươi nóc nhà."
+   },
+   {
+    "id": "E",
+    "text": "Ngọn núi ở phía bắc của bản."
+   }
+  ],
+  "answer": [
+   "A",
+   "B"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Câu cần tìm phải có cả hình ảnh của cảnh và từ ngữ chỉ tình cảm.",
+  "feedback_full": "“Yêu biết mấy” đi với núi quàng mây; “lòng em xốn xang” đi với hoa ban nở. Các câu còn lại chỉ nêu thông tin."
+ }
+]

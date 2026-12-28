@@ -1,0 +1,120 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Những bạn nào làm đúng theo lời khuyên trong bài?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Lan dùng nước rửa rau để tưới chậu cúc."
+   },
+   {
+    "id": "B",
+    "text": "Mai xin thêm một chiếc túi ni lông đựng bút."
+   },
+   {
+    "id": "C",
+    "text": "Hoa mở vòi nước chảy suốt lúc đánh răng."
+   },
+   {
+    "id": "D",
+    "text": "Nam tắt quạt trước khi ra khỏi phòng."
+   },
+   {
+    "id": "E",
+    "text": "Tú bỏ lẫn chai nhựa với vỏ trái cây."
+   }
+  ],
+  "answer": [
+   "A",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em so từng việc với các lời khuyên về điện, nước, rác trong bài.",
+  "feedback_full": "Tưới cây bằng nước rửa rau và tắt quạt là tiết kiệm nước, điện. Bài khuyên khoá vòi khi đánh răng, phân loại rác và dùng túi vải thay túi ni lông."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "kieu-cau",
+  "stem": "Kéo câu có cùng nội dung vào đúng kiểu câu. Có một thẻ thừa.",
+  "sentences": [
+   "Câu kể: ___",
+   "Câu hỏi: ___",
+   "Câu khiến: ___",
+   "Câu cảm: ___"
+  ],
+  "cards": [
+   "đèn trong lớp học",
+   "Lan có ý thức tiết kiệm điện quá!",
+   "Lan tắt đèn trước khi ra khỏi lớp.",
+   "Lan hãy tắt đèn đi!",
+   "Lan đã tắt đèn chưa?"
+  ],
+  "thutu": [
+   2,
+   4,
+   3,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em chú ý các từ “chưa”, “hãy… đi”, “quá” và dấu ở cuối câu.",
+  "feedback_full": "Câu kể nêu sự việc; câu hỏi có “chưa?”; câu khiến có “hãy… đi!”; câu cảm có “quá!”. “Đèn trong lớp học” chưa thành câu."
+ },
+ {
+  "type": "mcq",
+  "skill": "kieu-cau",
+  "stem": "Câu nào nhắc bạn giữ sạch sân trường lịch sự nhất?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Sao bạn bẩn thế?"
+   },
+   {
+    "id": "B",
+    "text": "Nhặt ngay!"
+   },
+   {
+    "id": "C",
+    "text": "Bạn nhặt giúp tớ vỏ kẹo này nhé!"
+   },
+   {
+    "id": "D",
+    "text": "Sân trường có nhiều cây."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em tìm câu vừa nêu điều mong muốn vừa có lời lẽ nhẹ nhàng.",
+  "feedback_full": "“Bạn nhặt giúp tớ… nhé!” nêu rõ việc cần làm và lời lẽ nhẹ nhàng. “Sao bạn bẩn thế?” là chê bạn; “Nhặt ngay!” cộc lốc; câu cuối chỉ kể về sân trường."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "doan-ke-hoat-dong",
+  "stem": "Sắp xếp các câu thành đoạn văn kể việc làm chậu cây từ chai nhựa. Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Tiếp đó, mỗi bạn đổ đất và gieo vài hạt rau vào chậu.",
+   "Chai nước ngọt ở cửa hàng bán khá đắt.",
+   "Trước hết, chúng em rửa sạch chai rồi nhờ cô cắt đôi.",
+   "Giờ Hoạt động trải nghiệm, lớp em làm chậu cây từ chai nhựa cũ.",
+   "Nhìn dãy chậu xinh xắn, ai cũng vui vì đã bớt được rác thải."
+  ],
+  "thutu": [
+   3,
+   2,
+   0,
+   4
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em chú ý các từ “Trước hết”, “Tiếp đó” và câu nêu cảm xúc.",
+  "feedback_full": "Giới thiệu việc; trước hết rửa, cắt chai; tiếp đó đổ đất, gieo hạt; cuối cùng là cảm xúc. Giá chai nước ngọt không thuộc việc đã làm."
+ }
+]

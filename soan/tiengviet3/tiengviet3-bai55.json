@@ -1,0 +1,117 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao cuối bài, lòng Su “tràn đầy tự hào”?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì Su hiểu công lao đánh giặc cứu nước của Hai Bà Trưng."
+   },
+   {
+    "id": "B",
+    "text": "Vì Su được mặc áo mới đi hội."
+   },
+   {
+    "id": "C",
+    "text": "Vì Su đánh trống giỏi nhất hội."
+   },
+   {
+    "id": "D",
+    "text": "Vì Su được ngồi trên kiệu."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em nhớ lại ông đã kể cho Su nghe chuyện gì.",
+  "feedback_full": "Nghe ông kể Hai Bà đánh đuổi quân Tô Định, Su hiểu Hai Bà là nữ anh hùng nên tự hào. Bài không nói Su ngồi kiệu, mặc áo mới hay đánh trống."
+ },
+ {
+  "type": "multi-select",
+  "skill": "chinh-ta",
+  "stem": "Những câu nào viết đúng chính tả tất cả các tiếng?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Quân giặc khiếp sợ bỏ trạy."
+   },
+   {
+    "id": "B",
+    "text": "Các cô gái máy áo mới để đi hội."
+   },
+   {
+    "id": "C",
+    "text": "Đoàn người khiêng kiệu đi chậm rãi."
+   },
+   {
+    "id": "D",
+    "text": "Tiếng chống hội vang lên rộn rã."
+   },
+   {
+    "id": "E",
+    "text": "Hai Bà Trưng cưỡi voi ra trận."
+   }
+  ],
+  "answer": [
+   "C",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em chú ý ch và tr, vần ai, ay.",
+  "feedback_full": "Viết đúng: ra trận, chậm rãi. Phải sửa: tiếng trống, bỏ chạy, may áo."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Kéo từ ngữ phù hợp để nói về Hai Bà Trưng và cuộc khởi nghĩa. Có một thẻ thừa.",
+  "sentences": [
+   "Hai Bà rất ___, không sợ quân giặc đông.",
+   "Quân giặc ___, bắt dân ta làm việc cực khổ.",
+   "Nhân dân đời đời ___ công lao của Hai Bà."
+  ],
+  "cards": [
+   "ghi nhớ",
+   "dũng cảm",
+   "lãng quên",
+   "độc ác"
+  ],
+  "thutu": [
+   1,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm từ khen người anh hùng, từ nói về giặc và từ nói về lòng biết ơn.",
+  "feedback_full": "Không sợ giặc là dũng cảm; bắt dân cực khổ là độc ác; nhân dân ghi nhớ công lao. “Lãng quên” trái với lòng biết ơn."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Sắp xếp các câu thành đoạn văn kể về hội thả diều. Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Khi hiệu lệnh vang lên, hàng chục cánh diều cùng bay vút lên trời.",
+   "Em có thói quen dậy sớm học bài.",
+   "Hội tan, em vẫn ngoái nhìn mãi những cánh diều.",
+   "Mở đầu, các đội mang diều ra bày thành một hàng dài.",
+   "Tháng trước, làng em mở hội thả diều trên triền đê."
+  ],
+  "thutu": [
+   4,
+   3,
+   0,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em chú ý các từ “Mở đầu”, “Khi hiệu lệnh vang lên”, “Hội tan”.",
+  "feedback_full": "Giới thiệu hội; mở đầu bày diều; thả diều; hội tan và cảm xúc. Thói quen dậy sớm không thuộc hội thả diều."
+ }
+]

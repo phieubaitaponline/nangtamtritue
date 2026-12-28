@@ -1,0 +1,132 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao người dân Nha Trang gọi bác sĩ Y-éc-xanh thân mật là “ông Năm”?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì họ quý mến ông như người thân."
+   },
+   {
+    "id": "B",
+    "text": "Vì ông có năm phòng thí nghiệm."
+   },
+   {
+    "id": "C",
+    "text": "Vì ông không cho ai biết tên thật."
+   },
+   {
+    "id": "D",
+    "text": "Vì ông đến Nha Trang năm lần."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em xem ông đối xử với người dân thế nào trong đoạn 3.",
+  "feedback_full": "Ông giản dị, hiền hậu, tận tình khám chữa nên người dân “quý mến, gọi ông thân mật”. Bài không nói ông đến năm lần hay có năm phòng thí nghiệm, cũng nêu rõ tên thật của ông."
+ },
+ {
+  "type": "dropdown",
+  "skill": "ten-nuoc-ngoai",
+  "stem": "Chọn cách viết đúng tên riêng nước ngoài cho mỗi chỗ trống.",
+  "lines": [
+   "Nhà bác học ___ tìm ra nhiều điều kì diệu.",
+   " Thủ đô của nước Đức là ___.",
+   " Bà ___ là nhà khoa học nữ nổi tiếng."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "Anh-xtanh",
+    "Anh-Xtanh",
+    "anh-xtanh"
+   ],
+   [
+    "béc-lin",
+    "Béc-lin",
+    "Béc-Lin"
+   ],
+   [
+    "Ma-ri Quy-ri",
+    "Ma-Ri Quy-Ri",
+    "ma-ri quy-ri"
+   ]
+  ],
+  "dung": [
+   0,
+   1,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Mỗi bộ phận của tên chỉ viết hoa chữ cái đầu; giữa các tiếng có gạch nối.",
+  "feedback_full": "Anh-xtanh, Béc-lin có một bộ phận nên chỉ viết hoa chữ cái đầu; Ma-ri Quy-ri có hai bộ phận nên viết hoa chữ M và chữ Q."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-ngu",
+  "stem": "Mỗi nhóm có một từ ngữ khác với các từ ngữ còn lại. Bấm vào từ ngữ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "ống nghe",
+     "ống nghiệm",
+     "ca sĩ",
+     "kính hiển vi"
+    ],
+    "reasons": [
+     "Từ này chỉ người, các từ ngữ còn lại chỉ đồ dùng.",
+     "Từ này chỉ đồ dùng, các từ ngữ còn lại chỉ người.",
+     "Từ này chỉ nơi chốn, các từ ngữ còn lại chỉ đồ dùng."
+    ],
+    "odd": 2,
+    "reason": 0
+   },
+   {
+    "cards": [
+     "lạnh lùng",
+     "tận tâm",
+     "nhân hậu",
+     "ân cần"
+    ],
+    "reasons": [
+     "Từ này chỉ phẩm chất tốt, các từ còn lại chỉ thái độ thiếu quan tâm.",
+     "Từ này chỉ đồ dùng, các từ còn lại chỉ tính nết.",
+     "Từ này chỉ thái độ thiếu quan tâm, các từ còn lại chỉ phẩm chất tốt của thầy thuốc."
+    ],
+    "odd": 0,
+    "reason": 2
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Nhóm 1: từ nào chỉ một nghề? Nhóm 2: từ nào không dùng để khen bác sĩ?",
+  "feedback_full": "“Ca sĩ” chỉ người; ống nghiệm, kính hiển vi, ống nghe là đồ dùng. Tận tâm, nhân hậu, ân cần là phẩm chất tốt; “lạnh lùng” là thiếu quan tâm."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Kéo câu trả lời đúng với từng gợi ý để giới thiệu nhạc sĩ Văn Cao. Có một thẻ thừa.",
+  "sentences": [
+   "Ông là ai? ___",
+   "Ông có đóng góp gì? ___",
+   "Tình cảm của em thế nào? ___"
+  ],
+  "cards": [
+   "Đàn pi-a-nô có phím trắng và phím đen.",
+   "Mỗi lần chào cờ, em lại thầm biết ơn ông.",
+   "Văn Cao là một nhạc sĩ nổi tiếng của Việt Nam.",
+   "Ông sáng tác bài «Tiến quân ca», nay là Quốc ca của nước ta."
+  ],
+  "thutu": [
+   2,
+   3,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm câu nêu nghề nghiệp, câu nêu việc ông đã làm, câu có từ chỉ tình cảm.",
+  "feedback_full": "“Nhạc sĩ nổi tiếng” cho biết ông là ai; sáng tác Quốc ca là đóng góp; “thầm biết ơn” là tình cảm. Câu về đàn pi-a-nô không giới thiệu người."
+ }
+]

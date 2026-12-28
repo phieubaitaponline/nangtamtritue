@@ -1,0 +1,117 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Năm vòng tròn đan vào nhau trên lá cờ Ô-lim-pích nhắc mọi người điều gì?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Các châu lục đoàn kết với nhau."
+   },
+   {
+    "id": "B",
+    "text": "Mỗi kì thi đấu kéo dài năm ngày."
+   },
+   {
+    "id": "C",
+    "text": "Có năm loại huy chương."
+   },
+   {
+    "id": "D",
+    "text": "Mỗi đội chỉ có năm vận động viên."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em chú ý các vòng tròn không đứng rời nhau mà “đan vào nhau”.",
+  "feedback_full": "Bài nói năm vòng tròn “tượng trưng cho năm châu lục cùng đoàn kết”. Bài không nói thi đấu năm ngày; huy chương có ba loại: vàng, bạc, đồng."
+ },
+ {
+  "type": "multi-select",
+  "skill": "ten-nuoc-ngoai",
+  "stem": "Những câu nào viết đúng tên riêng nước ngoài?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bạn An-Na sống ở nước Nga."
+   },
+   {
+    "id": "B",
+    "text": "Thủ đô của nước Anh là Luân Đôn."
+   },
+   {
+    "id": "C",
+    "text": "Tháp Ép-phen nằm ở pa-ri."
+   },
+   {
+    "id": "D",
+    "text": "Nhà bác học Niu-tơn rất say mê nghiên cứu."
+   },
+   {
+    "id": "E",
+    "text": "Đất nước Bra-Xin nổi tiếng về bóng đá."
+   }
+  ],
+  "answer": [
+   "B",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Tên có gạch nối: chỉ viết hoa chữ cái đầu của mỗi bộ phận tạo thành tên.",
+  "feedback_full": "Viết đúng: Luân Đôn, Niu-tơn. Phải sửa: An-na, Pa-ri, Bra-xin."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Kéo từ ngữ phù hợp để hoàn thành câu nói về thể thao. Có một thẻ thừa.",
+  "sentences": [
+   "Các ___ khởi động trước giờ thi đấu.",
+   "Khán giả ___ vang dội trên khán đài.",
+   "Người về nhất được trao ___."
+  ],
+  "cards": [
+   "trọng tài",
+   "huy chương vàng",
+   "vận động viên",
+   "cổ vũ"
+  ],
+  "thutu": [
+   2,
+   3,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem câu nào thiếu từ chỉ người thi đấu, câu nào thiếu hoạt động, câu nào thiếu phần thưởng.",
+  "feedback_full": "Người thi đấu là vận động viên; khán giả cổ vũ; người về nhất nhận huy chương vàng. Trọng tài là người điều khiển trận đấu, không phải hoạt động hay phần thưởng."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "doan-dien-bien",
+  "stem": "Kéo các sự việc về ngọn lửa Ô-lim-pích theo đúng thứ tự trong bài. Có một thẻ thừa.",
+  "sentences": [
+   "Đầu tiên: ___",
+   "Tiếp theo: ___",
+   "Đến ngày khai mạc: ___",
+   "Suốt những ngày thi đấu: ___"
+  ],
+  "cards": [
+   "Nhiều người nối tiếp nhau rước đuốc qua nhiều nơi.",
+   "Ngọn lửa được thắp lên ở sân vận động.",
+   "Ngọn lửa cháy sáng không tắt.",
+   "Các vận động viên đem đuốc về nhà.",
+   "Ngọn lửa được thắp bằng ánh nắng ở Hy Lạp."
+  ],
+  "thutu": [
+   4,
+   0,
+   1,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em đọc đoạn 2 rồi đoạn 3 của bài.",
+  "feedback_full": "Thắp lửa ở Hy Lạp, rước đuốc, thắp ở sân vận động trong ngày khai mạc, cháy suốt những ngày thi đấu. Bài không nói vận động viên đem đuốc về nhà."
+ }
+]

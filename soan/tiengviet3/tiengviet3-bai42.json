@@ -1,0 +1,112 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao mùa sau Cáo xin được góp sức?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì Cáo nhận ra mình chỉ xin quả mà không giúp, thấy xấu hổ."
+   },
+   {
+    "id": "B",
+    "text": "Vì bác Gấu bắt Cáo phải làm việc."
+   },
+   {
+    "id": "C",
+    "text": "Vì Cáo muốn được chia nhiều quả hơn các bạn."
+   },
+   {
+    "id": "D",
+    "text": "Vì Thỏ Trắng mắng Cáo trước mọi người."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em so sánh việc làm của Cáo với việc làm của Thỏ, Sóc, Khỉ và đọc câu cuối bài.",
+  "feedback_full": "Cáo xin quả to, không giúp, không cảm ơn; các bạn khác giúp mà lại nhường quả to cho bác. Cáo “thấy xấu hổ” nên mùa sau góp sức. Không ai bắt hay mắng Cáo."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-giong-nhau",
+  "stem": "Kéo từ có nghĩa giống với từ trong ngoặc. Có một thẻ thừa.",
+  "sentences": [
+   "Các bạn nhỏ ___ (giúp) bác Gấu hái hồng.",
+   "Chùm hồng chín ___ (căng mọng) trên cành.",
+   "Bác Gấu ___ (cảm động) trước tấm lòng của Thỏ."
+  ],
+  "cards": [
+   "mọng nước",
+   "đỡ đần",
+   "bực bội",
+   "xúc động"
+  ],
+  "thutu": [
+   1,
+   0,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em thử thay từng thẻ vào chỗ từ trong ngoặc, nghĩa của câu phải gần như giữ nguyên.",
+  "feedback_full": "Đỡ đần gần nghĩa với giúp; mọng nước gần nghĩa với căng mọng; xúc động gần nghĩa với cảm động. “Bực bội” có nghĩa khác hẳn."
+ },
+ {
+  "type": "mcq",
+  "skill": "dau",
+  "stem": "Lời đối thoại nào được viết đúng dấu câu?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Thỏ hỏi – Bác có cần cháu giúp không ạ:"
+   },
+   {
+    "id": "B",
+    "text": "Thỏ – hỏi: Bác có cần cháu giúp không ạ."
+   },
+   {
+    "id": "C",
+    "text": "Thỏ hỏi: – Bác có cần cháu giúp không ạ?"
+   },
+   {
+    "id": "D",
+    "text": "Thỏ hỏi. : Bác có cần cháu giúp không ạ?"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Sau lời giới thiệu “Thỏ hỏi” dùng dấu gì? Trước lời nói dùng dấu gì? Cuối câu hỏi dùng dấu gì?",
+  "feedback_full": "Sau “Thỏ hỏi” là dấu hai chấm, trước lời nói là dấu gạch ngang, cuối câu hỏi là dấu chấm hỏi. Các cách viết khác đặt sai vị trí hoặc sai dấu."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "doan-nhan-vat",
+  "stem": "Sắp xếp các câu thành đoạn văn nêu lí do em thích Thỏ Trắng. Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Em sẽ học Thỏ tính tốt bụng và biết nhường nhịn.",
+   "Thỏ là con vật có đôi tai dài.",
+   "Thấy bác Gấu không hái được quả, Thỏ liền gọi các bạn đến giúp.",
+   "Trong câu chuyện về cây hồng, em thích nhất Thỏ Trắng.",
+   "Lúc chia quà, Thỏ lại chọn quả nhỏ, nhường quả to cho bác."
+  ],
+  "thutu": [
+   3,
+   2,
+   4,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xếp: tên nhân vật, việc làm trước, việc làm sau, điều em học được.",
+  "feedback_full": "Giới thiệu nhân vật; gọi bạn đến giúp; nhường quả to lúc chia quà; điều em học được. Đôi tai dài không phải lí do nói về tính tốt của Thỏ."
+ }
+]

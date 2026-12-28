@@ -1,0 +1,117 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Những ý nào cho thấy rô-bốt vẫn cần đến con người?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Rô-bốt làm việc theo cách con người đã cài đặt."
+   },
+   {
+    "id": "B",
+    "text": "Rô-bốt làm việc suốt ngày đêm không mệt."
+   },
+   {
+    "id": "C",
+    "text": "Rô-bốt được đưa lên sao Hoả."
+   },
+   {
+    "id": "D",
+    "text": "Rô-bốt hút bụi tự tìm về chỗ sạc."
+   },
+   {
+    "id": "E",
+    "text": "Rô-bốt không tự nghĩ ra mọi thứ."
+   }
+  ],
+  "answer": [
+   "A",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em đọc câu đầu của đoạn 1 và đoạn 4.",
+  "feedback_full": "Con người phải sáng chế, cài đặt, điều khiển vì rô-bốt không tự nghĩ ra mọi thứ. Ba ý còn lại kể khả năng của rô-bốt."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "de-lam-gi",
+  "stem": "Kéo bộ phận trả lời câu hỏi “Để làm gì?” phù hợp vào mỗi câu. Có một thẻ thừa.",
+  "sentences": [
+   "Bác sĩ dùng rô-bốt ___.",
+   "Bác nông dân dùng máy bơm ___.",
+   "Em cài báo thức ___."
+  ],
+  "cards": [
+   "vì trời đã sáng",
+   "để dậy đúng giờ",
+   "để mổ những ca khó",
+   "để đưa nước vào ruộng"
+  ],
+  "thutu": [
+   2,
+   3,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em nghĩ xem mỗi người làm việc ấy nhằm mục đích gì.",
+  "feedback_full": "Bác sĩ dùng rô-bốt để mổ; máy bơm để đưa nước; báo thức để dậy đúng giờ. “Vì trời đã sáng” chỉ lí do, trả lời câu hỏi “Vì sao?”."
+ },
+ {
+  "type": "mcq",
+  "skill": "dau",
+  "stem": "Câu nào dùng dấu hai chấm để báo hiệu phần liệt kê?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cô giáo hỏi: “Ai từng thấy rô-bốt?”"
+   },
+   {
+    "id": "B",
+    "text": "Rô-bốt làm được nhiều việc: hút bụi, lau nhà, xếp hàng."
+   },
+   {
+    "id": "C",
+    "text": "Bố bảo: “Con sạc pin cho rô-bốt nhé!”"
+   },
+   {
+    "id": "D",
+    "text": "Bin reo lên: “Rô-bốt biết hát!”"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em xem sau dấu hai chấm là lời nói hay là nhiều sự việc được kể ra.",
+  "feedback_full": "Sau dấu hai chấm ở câu về việc của rô-bốt là “hút bụi, lau nhà, xếp hàng”, đó là phần liệt kê. Ba câu còn lại dùng dấu hai chấm để báo hiệu lời nói."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "ban-tin",
+  "stem": "Kéo thông tin vào đúng phần của bản tin. Có một thẻ thừa.",
+  "sentences": [
+   "Việc gì? ___",
+   "Khi nào? ___",
+   "Ở đâu? ___",
+   "Kết quả ra sao? ___"
+  ],
+  "cards": [
+   "ngày xửa ngày xưa",
+   "Hội thi vẽ tranh về rô-bốt",
+   "bạn Thu Hà lớp 3B giành giải Nhất",
+   "sáng thứ Bảy, ngày 6 tháng 4",
+   "tại nhà đa năng của trường"
+  ],
+  "thutu": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Bản tin phải nêu rõ việc, thời gian cụ thể, địa điểm, kết quả.",
+  "feedback_full": "Tên hội thi là việc; “sáng thứ Bảy, ngày 6 tháng 4” là thời gian; nhà đa năng là địa điểm; giải Nhất là kết quả. “Ngày xửa ngày xưa” dùng trong truyện cổ tích, không phải thời gian của bản tin."
+ }
+]

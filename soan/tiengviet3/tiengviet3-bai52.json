@@ -1,0 +1,117 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Những chi tiết nào cho thấy tiếng Việt giàu và đẹp?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Có bạn nhỏ người Việt sống ở nước ngoài."
+   },
+   {
+    "id": "B",
+    "text": "Có nhiều từ khác nhau để tả màu xanh."
+   },
+   {
+    "id": "C",
+    "text": "Các thanh cao thấp khiến tiếng nói nghe như có nhạc."
+   },
+   {
+    "id": "D",
+    "text": "Lớn lên, ta học đọc, học viết."
+   },
+   {
+    "id": "E",
+    "text": "Chữ viết hiện nay gọi là chữ Quốc ngữ."
+   }
+  ],
+  "answer": [
+   "B",
+   "C"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "“Giàu” là có nhiều từ ngữ, “đẹp” là nghe hay. Em xem chi tiết nào nói đúng hai điều ấy.",
+  "feedback_full": "Nhiều từ tả màu xanh cho thấy tiếng Việt giàu; các thanh nghe như có nhạc cho thấy tiếng Việt đẹp. Ba chi tiết còn lại chỉ nêu tên chữ viết, việc học và nơi ở."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-vung",
+  "stem": "Kéo từ ngữ thích hợp vào mỗi câu. Có một thẻ thừa.",
+  "sentences": [
+   "Bà con Việt Nam ở nước ngoài gặp nhau, mừng như gặp ___ ruột thịt.",
+   "Sau nhiều năm đi xa, bác Tư trở về ___ thăm mái nhà xưa.",
+   "Lớp em thi đọc thơ bằng ___ của mình."
+  ],
+  "cards": [
+   "quê cũ",
+   "tiếng mẹ đẻ",
+   "ngoại ngữ",
+   "đồng bào"
+  ],
+  "thutu": [
+   3,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm từ chỉ người cùng một nước, từ chỉ nơi đã sinh ra và từ chỉ tiếng nói học từ nhỏ.",
+  "feedback_full": "Đồng bào là người cùng một nước; quê cũ là nơi từng sinh sống; tiếng mẹ đẻ là tiếng nói học từ khi còn nhỏ. “Ngoại ngữ” là tiếng nước ngoài, không phải tiếng “của mình”."
+ },
+ {
+  "type": "mcq",
+  "skill": "cau",
+  "stem": "Muốn khuyên em nhỏ nói lời hay, câu nào là câu khiến phù hợp nhất?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Em nói hay quá!"
+   },
+   {
+    "id": "B",
+    "text": "Em hãy nói lời hay, ý đẹp nhé!"
+   },
+   {
+    "id": "C",
+    "text": "Em bé nói lời hay."
+   },
+   {
+    "id": "D",
+    "text": "Em có thích nói lời hay không?"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Câu khiến dùng để khuyên, đề nghị, thường có từ “hãy”, “đừng”, “nhé”.",
+  "feedback_full": "Câu có “hãy… nhé!” dùng để khuyên. “Em nói hay quá!” là câu cảm; câu có “có… không?” là câu hỏi; “Em bé nói lời hay.” là câu kể."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "doan-canh-vat",
+  "stem": "Sắp xếp các câu thành đoạn văn nêu cảm xúc về Hồ Gươm. Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Đứng bên hồ, em thấy vừa thích thú vừa tự hào.",
+   "Em mong lần sau lại được dạo quanh hồ cùng bố mẹ.",
+   "Chiếc vali của em có hai bánh xe.",
+   "Hè vừa qua, em được ra Hà Nội thăm Hồ Gươm.",
+   "Mặt hồ xanh trong, soi bóng Tháp Rùa cổ kính."
+  ],
+  "thutu": [
+   3,
+   4,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xếp: giới thiệu cảnh, tả cảnh, cảm xúc, mong muốn.",
+  "feedback_full": "Giới thiệu chuyến thăm; tả mặt hồ; “thích thú, tự hào” là cảm xúc; “mong lần sau” kết đoạn. Chiếc vali không liên quan đến cảnh đẹp."
+ }
+]
