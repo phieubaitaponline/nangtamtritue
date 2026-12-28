@@ -1,0 +1,362 @@
+[
+{
+"so": 1,
+"t": "Chữ i",
+"s": "tientieuhoc2-bai01",
+"lid": "TienTieuHoc_Bai69",
+"n": 7,
+"cd": "Âm đơn và dấu thanh"
+},
+{
+"so": 2,
+"t": "Chữ t",
+"s": "tientieuhoc2-bai02",
+"lid": "TienTieuHoc_Bai70",
+"n": 8,
+"cd": "Âm đơn và dấu thanh"
+},
+{
+"so": 3,
+"t": "Dấu huyền, dấu sắc",
+"s": "tientieuhoc2-bai03",
+"lid": "TienTieuHoc_Bai71",
+"n": 7,
+"cd": "Âm đơn và dấu thanh"
+},
+{
+"so": 4,
+"t": "Dấu hỏi, dấu ngã, dấu nặng",
+"s": "tientieuhoc2-bai04",
+"lid": "TienTieuHoc_Bai72",
+"n": 7,
+"cd": "Âm đơn và dấu thanh"
+},
+{
+"so": 5,
+"t": "Ôn tập i, t và dấu thanh",
+"s": "tientieuhoc2-bai05",
+"lid": "TienTieuHoc_Bai73",
+"n": 8,
+"cd": "Âm đơn và dấu thanh"
+},
+{
+"so": 6,
+"t": "Chữ u, ư",
+"s": "tientieuhoc2-bai06",
+"lid": "TienTieuHoc_Bai74",
+"n": 9,
+"cd": "Âm đơn và dấu thanh"
+},
+{
+"so": 7,
+"t": "Chữ p",
+"s": "tientieuhoc2-bai07",
+"lid": "TienTieuHoc_Bai75",
+"n": 8,
+"cd": "Âm đơn và dấu thanh"
+},
+{
+"so": 8,
+"t": "Chữ n",
+"s": "tientieuhoc2-bai08",
+"lid": "TienTieuHoc_Bai76",
+"n": 9,
+"cd": "Âm đơn và dấu thanh"
+},
+{
+"so": 9,
+"t": "Chữ m",
+"s": "tientieuhoc2-bai09",
+"lid": "TienTieuHoc_Bai77",
+"n": 9,
+"cd": "Âm đơn và dấu thanh"
+},
+{
+"so": 10,
+"t": "Ôn tập t, p, n, m với i, u, ư",
+"s": "tientieuhoc2-bai10",
+"lid": "TienTieuHoc_Bai78",
+"n": 8,
+"cd": "Âm đơn và dấu thanh"
+},
+{
+"so": 11,
+"t": "Chữ v",
+"s": "tientieuhoc2-bai11",
+"lid": "TienTieuHoc_Bai79",
+"n": 9,
+"cd": "Âm đơn và dấu thanh"
+},
+{
+"so": 12,
+"t": "Chữ r",
+"s": "tientieuhoc2-bai12",
+"lid": "TienTieuHoc_Bai80",
+"n": 9,
+"cd": "Âm đơn và dấu thanh"
+},
+{
+"so": 13,
+"t": "Chữ tr",
+"s": "tientieuhoc2-bai13",
+"lid": "TienTieuHoc_Bai81",
+"n": 9,
+"cd": "Âm đơn và dấu thanh"
+},
+{
+"so": 14,
+"t": "Chữ s",
+"s": "tientieuhoc2-bai14",
+"lid": "TienTieuHoc_Bai82",
+"n": 9,
+"cd": "Âm đơn và dấu thanh"
+},
+{
+"so": 15,
+"t": "Ôn tập v, r, tr, s",
+"s": "tientieuhoc2-bai15",
+"lid": "TienTieuHoc_Bai83",
+"n": 8,
+"cd": "Âm đơn và dấu thanh"
+},
+{
+"so": 16,
+"t": "Chữ o, ô, ơ",
+"s": "tientieuhoc2-bai16",
+"lid": "TienTieuHoc_Bai84",
+"n": 9,
+"cd": "Ghép tiếng"
+},
+{
+"so": 17,
+"t": "Chữ c",
+"s": "tientieuhoc2-bai17",
+"lid": "TienTieuHoc_Bai85",
+"n": 9,
+"cd": "Ghép tiếng"
+},
+{
+"so": 18,
+"t": "Chữ x",
+"s": "tientieuhoc2-bai18",
+"lid": "TienTieuHoc_Bai86",
+"n": 9,
+"cd": "Ghép tiếng"
+},
+{
+"so": 19,
+"t": "Chữ e, ê",
+"s": "tientieuhoc2-bai19",
+"lid": "TienTieuHoc_Bai87",
+"n": 9,
+"cd": "Ghép tiếng"
+},
+{
+"so": 20,
+"t": "Chữ a, ă, â",
+"s": "tientieuhoc2-bai20",
+"lid": "TienTieuHoc_Bai88",
+"n": 9,
+"cd": "Ghép tiếng"
+},
+{
+"so": 21,
+"t": "Chữ d",
+"s": "tientieuhoc2-bai21",
+"lid": "TienTieuHoc_Bai89",
+"n": 9,
+"cd": "Ghép tiếng"
+},
+{
+"so": 22,
+"t": "Chữ đ",
+"s": "tientieuhoc2-bai22",
+"lid": "TienTieuHoc_Bai90",
+"n": 9,
+"cd": "Ghép tiếng"
+},
+{
+"so": 23,
+"t": "Chữ qu",
+"s": "tientieuhoc2-bai23",
+"lid": "TienTieuHoc_Bai91",
+"n": 9,
+"cd": "Ghép tiếng"
+},
+{
+"so": 24,
+"t": "Ôn tập c, x, d, đ, qu",
+"s": "tientieuhoc2-bai24",
+"lid": "TienTieuHoc_Bai92",
+"n": 8,
+"cd": "Ghép tiếng"
+},
+{
+"so": 25,
+"t": "Chữ l",
+"s": "tientieuhoc2-bai25",
+"lid": "TienTieuHoc_Bai93",
+"n": 9,
+"cd": "Ghép tiếng"
+},
+{
+"so": 26,
+"t": "Chữ b",
+"s": "tientieuhoc2-bai26",
+"lid": "TienTieuHoc_Bai94",
+"n": 9,
+"cd": "Ghép tiếng"
+},
+{
+"so": 27,
+"t": "Chữ h",
+"s": "tientieuhoc2-bai27",
+"lid": "TienTieuHoc_Bai95",
+"n": 9,
+"cd": "Ghép tiếng"
+},
+{
+"so": 28,
+"t": "Chữ k",
+"s": "tientieuhoc2-bai28",
+"lid": "TienTieuHoc_Bai96",
+"n": 9,
+"cd": "Ghép tiếng"
+},
+{
+"so": 29,
+"t": "Ôn tập l, b, h, k",
+"s": "tientieuhoc2-bai29",
+"lid": "TienTieuHoc_Bai97",
+"n": 8,
+"cd": "Ghép tiếng"
+},
+{
+"so": 30,
+"t": "Chữ y",
+"s": "tientieuhoc2-bai30",
+"lid": "TienTieuHoc_Bai98",
+"n": 8,
+"cd": "Âm ghép"
+},
+{
+"so": 31,
+"t": "Chữ g, gh",
+"s": "tientieuhoc2-bai31",
+"lid": "TienTieuHoc_Bai99",
+"n": 9,
+"cd": "Âm ghép"
+},
+{
+"so": 32,
+"t": "Chữ gi",
+"s": "tientieuhoc2-bai32",
+"lid": "TienTieuHoc_Bai100",
+"n": 9,
+"cd": "Âm ghép"
+},
+{
+"so": 33,
+"t": "Chữ ng, ngh",
+"s": "tientieuhoc2-bai33",
+"lid": "TienTieuHoc_Bai101",
+"n": 9,
+"cd": "Âm ghép"
+},
+{
+"so": 34,
+"t": "Chữ th",
+"s": "tientieuhoc2-bai34",
+"lid": "TienTieuHoc_Bai102",
+"n": 9,
+"cd": "Âm ghép"
+},
+{
+"so": 35,
+"t": "Chữ nh",
+"s": "tientieuhoc2-bai35",
+"lid": "TienTieuHoc_Bai103",
+"n": 9,
+"cd": "Âm ghép"
+},
+{
+"so": 36,
+"t": "Chữ ch",
+"s": "tientieuhoc2-bai36",
+"lid": "TienTieuHoc_Bai104",
+"n": 9,
+"cd": "Âm ghép"
+},
+{
+"so": 37,
+"t": "Chữ ph",
+"s": "tientieuhoc2-bai37",
+"lid": "TienTieuHoc_Bai105",
+"n": 9,
+"cd": "Âm ghép"
+},
+{
+"so": 38,
+"t": "Chữ kh",
+"s": "tientieuhoc2-bai38",
+"lid": "TienTieuHoc_Bai106",
+"n": 9,
+"cd": "Âm ghép"
+},
+{
+"so": 39,
+"t": "Ôn tập các chữ ghép",
+"s": "tientieuhoc2-bai39",
+"lid": "TienTieuHoc_Bai107",
+"n": 8,
+"cd": "Âm ghép"
+},
+{
+"so": 40,
+"t": "Vần ia",
+"s": "tientieuhoc2-bai40",
+"lid": "TienTieuHoc_Bai108",
+"n": 9,
+"cd": "Vần ia, ua, ưa và luyện đọc"
+},
+{
+"so": 41,
+"t": "Vần ua",
+"s": "tientieuhoc2-bai41",
+"lid": "TienTieuHoc_Bai109",
+"n": 9,
+"cd": "Vần ia, ua, ưa và luyện đọc"
+},
+{
+"so": 42,
+"t": "Vần ưa",
+"s": "tientieuhoc2-bai42",
+"lid": "TienTieuHoc_Bai110",
+"n": 9,
+"cd": "Vần ia, ua, ưa và luyện đọc"
+},
+{
+"so": 43,
+"t": "Luyện đọc: Mưa ở phố",
+"s": "tientieuhoc2-bai43",
+"lid": "TienTieuHoc_Bai111",
+"n": 8,
+"cd": "Vần ia, ua, ưa và luyện đọc"
+},
+{
+"so": 44,
+"t": "Luyện đọc: Nhà bà",
+"s": "tientieuhoc2-bai44",
+"lid": "TienTieuHoc_Bai112",
+"n": 8,
+"cd": "Vần ia, ua, ưa và luyện đọc"
+},
+{
+"so": 45,
+"t": "Luyện đọc: Thỏ đi chợ",
+"s": "tientieuhoc2-bai45",
+"lid": "TienTieuHoc_Bai113",
+"n": 8,
+"cd": "Vần ia, ua, ưa và luyện đọc"
+}
+]
