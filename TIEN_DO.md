@@ -2,8 +2,8 @@
 Cập nhật 28/12/2026. ĐANG THU tiếp trên Vimix.
 
 ## Đã xong
-- Có 759/1137 tệp trong `am/` (gồm đủ 65 lời chào và 75 câu mẫu `loi_doc_1.json`).
-- `loi_doc_2.json`: đang thu tiếp, đã xong đến cụm `bd_b057`.
+- Có 826/1137 tệp trong `am/` (gồm đủ 65 lời chào và 75 câu mẫu `loi_doc_1.json`).
+- `loi_doc_2.json`: đang thu tiếp, đã xong đến cụm `bk_032`.
 
 ## Chưa đẩy, phải thu lại (đọc sai thanh hoặc cắt hỏng)
 bả a_4ad89d4554, ợ a_a8b9f11f58, bi a_aab9b7bd17, ị a_5612b46b00, gấu a_244c6be766, ự a_471bfabdea, ẻ a_cee5551686, rổ, rủ, ỵ, gu, ki, un, bạn bè, con tôm
