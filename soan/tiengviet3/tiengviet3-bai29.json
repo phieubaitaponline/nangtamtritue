@@ -1,0 +1,119 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Bài đọc muốn nói với em điều gì?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Chỉ bạn thân mới cần giúp đỡ nhau."
+   },
+   {
+    "id": "B",
+    "text": "Không nên làm nhà dưới gốc cây sả."
+   },
+   {
+    "id": "C",
+    "text": "Hàng xóm cần giúp đỡ nhau khi gặp khó khăn."
+   },
+   {
+    "id": "D",
+    "text": "Trời mưa thì ai cũng nên ở trong nhà mình."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em nhớ lại khi nhà Kiến bị ngập, các bạn trong xóm đã làm gì và Kiến Đen nói gì.",
+  "feedback_full": "Chuồn Chuồn báo tin, Châu Chấu che lá, Bọ Rùa mang rơm: “chẳng ai đứng ngoài”. Nhờ vậy nhà Kiến vượt qua cơn mưa và xóm càng gắn bó."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "chinh-ta",
+  "stem": "Kéo tiếng viết đúng chính tả vào mỗi câu. Có một thẻ thừa.",
+  "sentences": [
+   "Đêm hè, bầu trời đầy ___.",
+   "Bướm vàng bay lượn quanh luống ___ cải.",
+   "Chuồn Chuồn ___ xuống đậu trên ngọn cỏ."
+  ],
+  "cards": [
+   "sà",
+   "xao",
+   "rau",
+   "sao"
+  ],
+  "thutu": [
+   3,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em phân biệt s, x và vần ao, au.",
+  "feedback_full": "“Sao” trên trời viết s, vần ao; “rau cải” có vần au; “sà xuống” viết s. “Xao” chỉ có trong từ như “xao xuyến”."
+ },
+ {
+  "type": "multi-select",
+  "skill": "tu-ngu",
+  "stem": "Những từ ngữ nào chỉ sự giúp đỡ, gắn bó giữa hàng xóm với nhau?",
+  "options": [
+   {
+    "id": "A",
+    "text": "xa lánh"
+   },
+   {
+    "id": "B",
+    "text": "ganh tị"
+   },
+   {
+    "id": "C",
+    "text": "tương trợ"
+   },
+   {
+    "id": "D",
+    "text": "bàng quan"
+   },
+   {
+    "id": "E",
+    "text": "quan tâm"
+   },
+   {
+    "id": "F",
+    "text": "đùm bọc"
+   }
+  ],
+  "answer": [
+   "C",
+   "E",
+   "F"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em bỏ những từ chỉ thái độ không tốt hoặc thờ ơ với người khác.",
+  "feedback_full": "Đùm bọc, tương trợ, quan tâm đều là giúp đỡ, để ý đến nhau. Ganh tị là khó chịu khi người khác hơn mình; xa lánh là tránh xa; bàng quan là thờ ơ."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Kéo câu phù hợp để làm rõ từng ý về bác Lân hàng xóm. Có một thẻ thừa.",
+  "sentences": [
+   "Bác Lân rất vui tính: ___",
+   "Bác Lân tốt bụng: ___",
+   "Bác Lân khéo tay: ___"
+  ],
+  "cards": [
+   "nhà ai có việc, bác cũng sang làm giúp.",
+   "bác hay kể chuyện cười làm lũ trẻ cười vang.",
+   "nhà bác có cổng màu xanh.",
+   "từ mảnh tre vụn, bác làm được chiếc lồng chim xinh xắn."
+  ],
+  "thutu": [
+   1,
+   0,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Mỗi câu làm rõ phải là việc bác làm cho thấy đúng tính cách ở trước dấu hai chấm.",
+  "feedback_full": "Kể chuyện cười là vui tính; sang làm giúp là tốt bụng; làm lồng chim đẹp là khéo tay. Màu cổng nhà không cho biết tính cách của bác."
+ }
+]

@@ -40,7 +40,7 @@
   "stem": "Chọn trạng ngữ phù hợp với mỗi câu.",
   "lines": [
    "___, mẹ đã dậy nhóm bếp nấu cơm.",
-   " ___, mẹ gieo mấy luống rau xanh non.",
+   " ___, mẹ tưới mấy luống rau xanh non.",
    " ___, tiếng ru của mẹ đưa em vào giấc ngủ."
   ],
   "flow": true,
@@ -67,8 +67,8 @@
    1
   ],
   "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
-  "hint": "Em chọn trạng ngữ hợp với việc mẹ làm ở mỗi câu: nhóm bếp sáng sớm, gieo rau, ru con ngủ.",
-  "feedback_full": "Mẹ nhóm bếp từ lúc gà gáy; rau được gieo ngoài vườn; tiếng ru đưa em ngủ vào những trưa hè. Các trạng ngữ khác không hợp nghĩa."
+  "hint": "Em chọn trạng ngữ hợp với việc mẹ làm ở mỗi câu: nhóm bếp sáng sớm, tưới rau, ru con ngủ.",
+  "feedback_full": "Mẹ nhóm bếp từ lúc gà gáy; luống rau ở ngoài vườn; tiếng ru đưa em ngủ vào những trưa hè. Các trạng ngữ khác không hợp nghĩa."
  },
  {
   "type": "mcq",

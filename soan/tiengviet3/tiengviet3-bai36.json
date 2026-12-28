@@ -1,0 +1,129 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao Nam đặt tên cho mèo là “Bọt”?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì mèo chạy lũn cũn trên sân."
+   },
+   {
+    "id": "B",
+    "text": "Vì lúc tắm, mèo phủ đầy bọt xà phòng trắng xoá."
+   },
+   {
+    "id": "C",
+    "text": "Vì mèo thích uống nước có bọt."
+   },
+   {
+    "id": "D",
+    "text": "Vì mẹ bảo đặt tên như vậy."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc đoạn 2, xem lúc nghĩ ra tên, Nam đang làm gì cho mèo.",
+  "feedback_full": "Nam đang tắm cho mèo, thấy bọt phủ kín, mèo “như một đám bọt biết đi”. Mẹ muốn gọi là “Tuyết”; chạy lũn cũn là chú chó Tũn."
+ },
+ {
+  "type": "dropdown",
+  "skill": "tu-giong-nhau",
+  "stem": "Chọn từ có nghĩa giống với từ in trong ngoặc.",
+  "lines": [
+   "Bọt có bộ lông trắng ___ (trắng muốt).",
+   " Chú Tũn ___ (mập mạp) nhất đàn.",
+   " Nam ___ (tặng) mèo một quả bóng len."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "bệch",
+    "đục",
+    "tinh"
+   ],
+   [
+    "cao kều",
+    "béo tròn",
+    "gầy nhom"
+   ],
+   [
+    "cho",
+    "đòi",
+    "mượn"
+   ]
+  ],
+  "dung": [
+   2,
+   1,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em chọn từ thay vào mà nghĩa của câu gần như không đổi.",
+  "feedback_full": "Trắng tinh giống trắng muốt, đều là trắng sạch, đẹp; béo tròn giống mập mạp; cho giống tặng. Các từ còn lại có nghĩa khác hẳn hoặc trái ngược."
+ },
+ {
+  "type": "multi-select",
+  "skill": "khi-nao",
+  "stem": "Những câu nào có từ ngữ trả lời cho câu hỏi “Khi nào?”",
+  "options": [
+   {
+    "id": "A",
+    "text": "Tối tối, Bọt nằm cuộn tròn bên chân Nam."
+   },
+   {
+    "id": "B",
+    "text": "Nam tắm cho mèo bằng xà phòng thơm."
+   },
+   {
+    "id": "C",
+    "text": "Tũn chạy lũn cũn ra cổng."
+   },
+   {
+    "id": "D",
+    "text": "Hôm qua, bà ngoại cho Nam chú chó con."
+   },
+   {
+    "id": "E",
+    "text": "Bọt nằm ngủ trên ghế."
+   }
+  ],
+  "answer": [
+   "A",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em tìm từ ngữ chỉ thời gian trong từng câu.",
+  "feedback_full": "“Tối tối”, “Hôm qua” chỉ thời gian. “Trên ghế”, “ra cổng” chỉ nơi chốn; “bằng xà phòng thơm” cho biết dùng vật gì."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "doan-ke",
+  "stem": "Sắp xếp các câu thành đoạn văn kể lại hoạt động trong tranh: các bạn chơi trốn tìm. Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Một bạn úp mặt vào gốc cây, miệng đếm từng số.",
+   "Đếm xong, bạn đi tìm mở mắt, chạy khắp nơi tìm bạn.",
+   "Khung tranh làm bằng gỗ màu nâu.",
+   "Bức tranh vẽ các bạn nhỏ chơi trốn tìm ở sân đình.",
+   "Trong lúc ấy, các bạn khác chạy đi tìm chỗ nấp."
+  ],
+  "thutu": [
+   3,
+   0,
+   4,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Trò trốn tìm bắt đầu bằng việc gì, sau đó các bạn làm gì?",
+  "feedback_full": "Giới thiệu bức tranh; một bạn đếm; “trong lúc ấy” các bạn nấp; “đếm xong” mới đi tìm. Khung tranh không phải hoạt động trong tranh."
+ }
+]

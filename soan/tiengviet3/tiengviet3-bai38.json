@@ -1,0 +1,130 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Cây gạo thay đổi thế nào từ mùa đông sang tháng Ba?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Từ đầy hoa đỏ thành đầy quả chín."
+   },
+   {
+    "id": "B",
+    "text": "Từ xanh um lá thành rụng hết hoa."
+   },
+   {
+    "id": "C",
+    "text": "Từ cây non thành cây già."
+   },
+   {
+    "id": "D",
+    "text": "Từ cành trơ trụi lá thành cả cây đỏ thắm hoa."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc hai câu đầu của đoạn 2.",
+  "feedback_full": "Mùa đông cây trút hết lá, cành khẳng khiu; tháng Ba, hàng nghìn bông hoa đỏ thắm bừng lên. Lá mới xanh um là khi hết mùa hoa."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "so-sanh",
+  "stem": "Mỗi nhóm có một câu khác với các câu còn lại. Bấm vào câu đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "Hoa gạo to như chiếc chén.",
+     "Bầy sáo ríu rít trên cành.",
+     "Cây gạo như ngọn đuốc.",
+     "Rễ cây như những con trăn."
+    ],
+    "reasons": [
+     "Câu này không có hình ảnh so sánh, các câu còn lại có.",
+     "Câu này có hình ảnh so sánh, các câu còn lại không có.",
+     "Câu này là câu hỏi, các câu còn lại là câu kể."
+    ],
+    "odd": 1,
+    "reason": 0
+   },
+   {
+    "cards": [
+     "Tiếng chim như tiếng đàn.",
+     "Cánh hoa đỏ như son.",
+     "Thân cây to như cột đình.",
+     "Nụ hoa tròn như viên bi."
+    ],
+    "reasons": [
+     "Câu này không có hình ảnh so sánh, các câu còn lại có.",
+     "Câu này so sánh màu sắc, các câu còn lại so sánh âm thanh.",
+     "Câu này so sánh âm thanh, các câu còn lại so sánh hình dáng, màu sắc."
+    ],
+    "odd": 0,
+    "reason": 2
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Nhóm 1: em tìm câu không có từ “như”. Nhóm 2: em xem câu nào nói về điều nghe được bằng tai.",
+  "feedback_full": "“Bầy sáo ríu rít trên cành.” chỉ kể, tả. “Tiếng chim như tiếng đàn” so sánh hai âm thanh; ba câu kia so sánh màu đỏ, hình tròn, độ to."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "o-dau",
+  "stem": "Kéo từ ngữ trả lời câu hỏi “Ở đâu?” phù hợp vào mỗi câu. Có một thẻ thừa.",
+  "sentences": [
+   "Lũ trẻ nhặt hoa gạo ___.",
+   "Đàn cá lội tung tăng ___.",
+   "Các cụ già đánh cờ ___."
+  ],
+  "cards": [
+   "vào sáng Chủ nhật",
+   "ở sân đình",
+   "dưới gốc cây",
+   "trong hồ nước"
+  ],
+  "thutu": [
+   2,
+   3,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em chọn nơi phù hợp với từng việc; thẻ thừa là từ ngữ chỉ thời gian.",
+  "feedback_full": "Hoa rơi xuống nên nhặt dưới gốc cây; cá bơi trong hồ; các cụ chơi cờ ở sân đình. “Vào sáng Chủ nhật” trả lời câu hỏi “Khi nào?”."
+ },
+ {
+  "type": "multi-select",
+  "skill": "doan-canh",
+  "stem": "Bạn Hoa nêu cảm xúc về bức tranh vẽ biển. Những câu nào thể hiện cảm xúc?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bức tranh có hai chiếc thuyền."
+   },
+   {
+    "id": "B",
+    "text": "Phía xa là một hòn đảo."
+   },
+   {
+    "id": "C",
+    "text": "Em mê nhất màu xanh ngọc của nước biển."
+   },
+   {
+    "id": "D",
+    "text": "Bức tranh treo ở phòng khách."
+   },
+   {
+    "id": "E",
+    "text": "Ngắm tranh, em như nghe thấy tiếng sóng và thấy lòng thật dễ chịu."
+   }
+  ],
+  "answer": [
+   "C",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em tìm những từ cho biết người viết thích, vui, dễ chịu…",
+  "feedback_full": "“Thấy lòng thật dễ chịu”, “mê nhất” thể hiện cảm xúc. Các câu khác chỉ cho biết trong tranh có gì, tranh treo ở đâu."
+ }
+]

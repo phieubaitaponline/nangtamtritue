@@ -2,7 +2,7 @@
  {
   "type": "mcq",
   "skill": "doc-doan",
-  "stem": "Đọc lại đoạn văn. Chi tiết nào cho thấy A Páo chăm lo cho Hồng chu đáo, biết tính trước?",
+  "stem": "Đọc lại đoạn văn. Chi tiết nào cho thấy A Páo chăm lo cái ăn cho Hồng rất chu đáo?",
   "tho": true,
   "options": [
    {
@@ -26,8 +26,8 @@
    "C"
   ],
   "instruction": "Chọn đáp án đúng.",
-  "hint": "Em tìm chi tiết kể việc A Páo làm để chuẩn bị cho lúc khó tìm thức ăn.",
-  "feedback_full": "Mùa đông cỏ khan hiếm nên A Páo phơi cỏ để dành, đó là biết lo xa cho Hồng. Ba chi tiết còn lại tả bộ lông, dáng đi và lúc ăn của ngựa."
+  "hint": "Em tìm chi tiết kể việc A Páo làm cho Hồng vào mùa khó tìm thức ăn.",
+  "feedback_full": "Mùa đông cỏ khan hiếm nên A Páo phơi cỏ khô để dành cho Hồng, đó là sự chăm lo chu đáo. Ba chi tiết còn lại tả bộ lông, dáng đi và lúc ăn của ngựa."
  },
  {
   "type": "odd-one-out",
@@ -51,7 +51,7 @@
    },
    {
     "cards": [
-     "Thuyền lướt nhanh như bay.",
+     "Thuyền lướt như bay.",
      "Gió rít như thổi còi.",
      "Trăng tròn như quả bóng.",
      "Bé nhảy như sóc."

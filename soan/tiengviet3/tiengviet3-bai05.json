@@ -1,0 +1,126 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Nhờ đâu bạn nhỏ đi được xe đạp?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Nhờ có chiếc xe đạp mới rất đẹp."
+   },
+   {
+    "id": "B",
+    "text": "Nhờ bạn nhỏ chưa bị ngã lần nào."
+   },
+   {
+    "id": "C",
+    "text": "Nhờ bố giữ yên xe suốt ba ngày không buông."
+   },
+   {
+    "id": "D",
+    "text": "Nhờ lời động viên của bố và sự kiên trì tập lại sau khi ngã."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em so sánh ngày 6, ngày 7 và ngày 10 tháng 7: bạn nhỏ gặp chuyện gì, nghĩ gì, làm gì.",
+  "feedback_full": "Bạn nhỏ ngã, định bỏ cuộc nhưng nhớ lời bố “Ai tập cũng ngã vài lần” nên tập tiếp. Ngày 10, bố đã buông tay mà bạn vẫn đi được."
+ },
+ {
+  "type": "dropdown",
+  "skill": "chinh-ta",
+  "stem": "Chọn tiếng viết đúng chính tả cho mỗi chỗ trống.",
+  "lines": [
+   "Đàn ___ con chạy tung tăng trên bãi cỏ.",
+   " Bé ___ lời bố, bám chắc tay lái.",
+   " Chú gà trống đứng ___ trên đống rơm."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "ngế",
+    "nghé",
+    "ngé"
+   ],
+   [
+    "nghe",
+    "nge",
+    "ghe"
+   ],
+   [
+    "nhắm trời",
+    "ngắm trời",
+    "nghắm trời"
+   ]
+  ],
+  "dung": [
+   1,
+   0,
+   1
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em nhớ: ngh chỉ đứng trước ba chữ cái nào? Dòng cuối, em xem việc gì hợp với chú gà.",
+  "feedback_full": "Ngh đứng trước e, ê, i: nghé, nghe. Ng đứng trước các chữ còn lại: ngắm. “Nhắm trời” không có nghĩa."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "dau-cau",
+  "stem": "Kéo câu có dấu câu đúng vào lời thoại phù hợp. Có một thẻ thừa.",
+  "sentences": [
+   "Bố hỏi: ___",
+   "Em reo lên: ___",
+   "Em kể với bà: ___"
+  ],
+  "cards": [
+   "“Hôm nay cháu tập xe với bố ạ.”",
+   "“Con có mệt không?”",
+   "“Con mệt chưa hả.”",
+   "“A, con đi được rồi!”"
+  ],
+  "thutu": [
+   1,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Lời hỏi kết thúc bằng dấu chấm hỏi, lời reo bằng dấu chấm than, lời kể bằng dấu chấm.",
+  "feedback_full": "Bố hỏi nên dùng dấu chấm hỏi; em reo vui nên dùng dấu chấm than; em kể nên dùng dấu chấm. “Con mệt chưa hả.” là câu hỏi nhưng dùng sai dấu."
+ },
+ {
+  "type": "multi-select",
+  "skill": "viet-doan",
+  "stem": "Bạn Thu viết: “Tối qua, em tập đàn. Em rất vui.” Cô khuyên Thu viết thêm vài câu ở giữa. Những câu nào phù hợp?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Sáng nay, trời mưa rất to."
+   },
+   {
+    "id": "B",
+    "text": "Em trai của Thu học mẫu giáo."
+   },
+   {
+    "id": "C",
+    "text": "Lúc đầu, tay em còn cứng, đàn sai mấy nốt."
+   },
+   {
+    "id": "D",
+    "text": "Đàn được bán ở cửa hàng gần chợ."
+   },
+   {
+    "id": "E",
+    "text": "Em kiên trì tập lại từng đoạn cho đến khi đàn đúng cả bài."
+   }
+  ],
+  "answer": [
+   "C",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Câu thêm vào phải kể buổi tập đàn tối qua diễn ra thế nào.",
+  "feedback_full": "Hai câu đúng kể diễn biến buổi tập: lúc đầu còn sai, sau đó kiên trì tập lại, vì thế Thu vui. Các câu khác nói sang chuyện khác."
+ }
+]

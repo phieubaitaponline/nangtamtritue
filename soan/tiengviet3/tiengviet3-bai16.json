@@ -1,0 +1,129 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài thơ. Vì sao mắt bà “rưng rưng”?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì bà lo khăn quàng bị bẩn."
+   },
+   {
+    "id": "B",
+    "text": "Vì bà buồn do cháu chạy nhanh."
+   },
+   {
+    "id": "C",
+    "text": "Vì bà xúc động, vui khi thấy cháu đã khôn lớn."
+   },
+   {
+    "id": "D",
+    "text": "Vì bà bị bụi bay vào mắt."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc lại câu bà nói và chú ý bà đang cười.",
+  "feedback_full": "Bà cười và nói: “Cháu bà lớn thật rồi!”. Mắt rưng rưng vì vui, vì cảm động chứ không phải vì buồn hay lo."
+ },
+ {
+  "type": "dropdown",
+  "skill": "cau-cam",
+  "stem": "Chọn từ ngữ để mỗi câu trở thành câu cảm phù hợp.",
+  "lines": [
+   "Chiếc khăn quàng đẹp ___!",
+   " ___, mình được vào Đội rồi!",
+   " Bạn Hoa đọc lời hứa mới ___ làm sao!"
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "quá",
+    "chưa",
+    "à"
+   ],
+   [
+    "Nếu",
+    "A",
+    "Mấy"
+   ],
+   [
+    "dõng dạc",
+    "cái loa",
+    "ai"
+   ]
+  ],
+  "dung": [
+   0,
+   1,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Câu cảm thường có các từ “ôi, a, chà, quá, làm sao” để bộc lộ cảm xúc.",
+  "feedback_full": "“Đẹp quá!” và “A, …!” bộc lộ niềm vui, khen ngợi; “dõng dạc làm sao!” khen giọng đọc. Các từ khác dùng để hỏi hoặc không hợp nghĩa."
+ },
+ {
+  "type": "multi-select",
+  "skill": "cau-cam",
+  "stem": "Những câu nào là câu cảm?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Thư viện có rất nhiều sách."
+   },
+   {
+    "id": "B",
+    "text": "Chà, quyển sách này hay thật!"
+   },
+   {
+    "id": "C",
+    "text": "Ôi, thư viện trường mình đẹp quá!"
+   },
+   {
+    "id": "D",
+    "text": "Hãy giữ trật tự trong thư viện nhé!"
+   },
+   {
+    "id": "E",
+    "text": "Thư viện mở cửa lúc mấy giờ?"
+   }
+  ],
+  "answer": [
+   "B",
+   "C"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Câu cảm bộc lộ cảm xúc vui, buồn, ngạc nhiên, khen ngợi. Có dấu chấm than chưa chắc đã là câu cảm.",
+  "feedback_full": "Hai câu có “Ôi”, “Chà” bộc lộ sự khen ngợi, thích thú. Câu cuối tuy có dấu chấm than nhưng dùng để đề nghị nên là câu khiến; hai câu còn lại là câu hỏi, câu kể."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "thong-bao",
+  "stem": "Bản thông báo thi vẽ của lớp 3A còn thiếu. Kéo thông tin vào đúng chỗ. Có một thẻ thừa.",
+  "sentences": [
+   "Nội dung: ___",
+   "Thời gian: ___",
+   "Địa điểm: ___",
+   "Người thông báo: ___"
+  ],
+  "cards": [
+   "Lớp trưởng Vũ Hải Yến",
+   "Phòng học Mĩ thuật",
+   "3 giờ chiều thứ Tư",
+   "Bút màu của bạn Nam bị gãy",
+   "Thi vẽ tranh về ngày vào Đội"
+  ],
+  "thutu": [
+   4,
+   2,
+   1,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Nội dung là việc gì, thời gian là lúc nào, địa điểm là ở đâu.",
+  "feedback_full": "Thi vẽ là việc; 3 giờ chiều là thời gian; phòng Mĩ thuật là nơi thi; lớp trưởng là người báo. Chuyện bút màu của Nam không cần ghi vào thông báo."
+ }
+]

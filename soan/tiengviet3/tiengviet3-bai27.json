@@ -1,0 +1,122 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao việc Khôi tặng chiếc áo khoác xanh rất đáng quý?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì mẹ hứa mua cho Khôi chiếc áo khác đẹp hơn."
+   },
+   {
+    "id": "B",
+    "text": "Vì chiếc áo đã cũ, Khôi không mặc nữa."
+   },
+   {
+    "id": "C",
+    "text": "Vì cô giáo bắt mỗi bạn nộp một chiếc áo."
+   },
+   {
+    "id": "D",
+    "text": "Vì Khôi rất thích chiếc áo mới ấy nhưng vẫn tặng bạn."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc đoạn 3: chiếc áo mới hay cũ, lúc đầu Khôi có nỡ bỏ vào thùng không?",
+  "feedback_full": "Áo mẹ mới mua, Khôi “rất thích”, “chưa nỡ bỏ vào thùng” nhưng nghĩ đến các bạn đang rét, Khôi vẫn tặng. Cô không bắt buộc và bài không kể mẹ hứa mua áo khác."
+ },
+ {
+  "type": "multi-select",
+  "skill": "chinh-ta",
+  "stem": "Những từ ngữ nào viết đúng chính tả?",
+  "options": [
+   {
+    "id": "A",
+    "text": "nức nở"
+   },
+   {
+    "id": "B",
+    "text": "áo nen"
+   },
+   {
+    "id": "C",
+    "text": "nấp ló"
+   },
+   {
+    "id": "D",
+    "text": "lo lắng"
+   },
+   {
+    "id": "E",
+    "text": "lớp học"
+   },
+   {
+    "id": "F",
+    "text": "quả la"
+   }
+  ],
+  "answer": [
+   "A",
+   "D",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em đọc kĩ các tiếng bắt đầu bằng l, n.",
+  "feedback_full": "Viết đúng: lớp học, nức nở, lo lắng. Phải sửa: áo len, lấp ló, quả na."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Kéo từ ngữ chỉ hành động đẹp phù hợp vào mỗi câu. Có một thẻ thừa.",
+  "sentences": [
+   "Lớp em ___ sách vở cho các bạn vùng lũ.",
+   "Bạn Lan ___ chiếc bánh làm đôi để mời bạn.",
+   "Cả lớp ___ bạn Bình khi bạn bị ngã đau."
+  ],
+  "cards": [
+   "chế giễu",
+   "quyên góp",
+   "chia sẻ",
+   "động viên"
+  ],
+  "thutu": [
+   1,
+   2,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem việc nào làm với sách vở, việc nào làm với chiếc bánh, việc nào làm khi bạn đau.",
+  "feedback_full": "Góp sách vở là quyên góp; chia bánh là chia sẻ; nói lời an ủi bạn là động viên. “Chế giễu” là việc không nên làm."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Sắp xếp các câu thành đoạn văn kể việc lớp em giúp bạn. Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Vân cười rất tươi, hứa sẽ mau khoẻ để đi học.",
+   "Bệnh viện có nhiều cửa sổ.",
+   "Tháng trước, bạn Vân lớp em bị ốm phải nằm viện.",
+   "Chiều thứ Sáu, cả tổ mang vở và hoa đến thăm bạn.",
+   "Chúng em phân công nhau chép bài hộ bạn mỗi ngày."
+  ],
+  "thutu": [
+   2,
+   4,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Phải biết bạn ốm rồi mới chép bài và mang vở đến thăm.",
+  "feedback_full": "Bạn ốm, cả lớp chép bài, mang vở đến thăm, bạn vui. Câu tả cửa sổ bệnh viện không kể việc giúp bạn."
+ }
+]

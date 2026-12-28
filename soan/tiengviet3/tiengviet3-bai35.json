@@ -1,0 +1,117 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao Lan hứa không trêu cóc nữa?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì chú cóc đã bỏ đi mất."
+   },
+   {
+    "id": "B",
+    "text": "Vì Lan sợ da cóc sần sùi."
+   },
+   {
+    "id": "C",
+    "text": "Vì Lan hiểu cóc có ích và thấy biết ơn, quý mến cóc."
+   },
+   {
+    "id": "D",
+    "text": "Vì ông mắng Lan rất nặng lời."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em nhớ ông kể cóc giúp gì cho vườn rau và Lan thì thầm điều gì với cóc.",
+  "feedback_full": "Ông bảo cóc bắt sâu bọ giúp vườn rau; sau cơn mưa, Lan nói “Cảm ơn cóc nhé!”. Ông chỉ nhắc nhẹ nhàng; chú cóc vẫn ngồi bên bể nước."
+ },
+ {
+  "type": "multi-select",
+  "skill": "chinh-ta",
+  "stem": "Những câu nào viết đúng chính tả tất cả các tiếng?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mưa rơi sối xả suốt đêm."
+   },
+   {
+    "id": "B",
+    "text": "Cóc bắc sâu cho vườn rau."
+   },
+   {
+    "id": "C",
+    "text": "Lan nhìn chú cóc bằng ánh mắt tò mò."
+   },
+   {
+    "id": "D",
+    "text": "Em mặt áo mưa màu vàng."
+   },
+   {
+    "id": "E",
+    "text": "Ánh nắng gay gắt chiếu xuống ruộng."
+   }
+  ],
+  "answer": [
+   "C",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em chú ý vần ăt, ăc và s, x.",
+  "feedback_full": "Viết đúng: gay gắt, ánh mắt. Phải sửa: bắt sâu, xối xả, mặc áo mưa."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Kéo từ ngữ tả âm thanh thích hợp vào câu. Có một thẻ thừa.",
+  "sentences": [
+   "Gió thổi ___ qua rặng tre.",
+   "Chú cóc kêu ___ ở góc sân.",
+   "Sấm nổ ___ trên bầu trời đen kịt."
+  ],
+  "cards": [
+   "đùng đoàng",
+   "ào ào",
+   "líu lo",
+   "ộp ộp"
+  ],
+  "thutu": [
+   1,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em nhớ tiếng gió mạnh, tiếng cóc và tiếng sấm nghe thế nào.",
+  "feedback_full": "Gió ào ào, cóc kêu ộp ộp, sấm đùng đoàng. “Líu lo” là tiếng chim hót."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Kéo câu vào đúng phần của đoạn văn kể về chú kiến. Có một thẻ thừa.",
+  "sentences": [
+   "Giới thiệu: ___",
+   "Hình dáng: ___",
+   "Hoạt động: ___",
+   "Suy nghĩ của em: ___"
+  ],
+  "cards": [
+   "Chú kéo mẩu bánh to gấp mấy lần mình, đi giật lùi từng bước.",
+   "Nhỏ bé mà kiên trì, chú kiến khiến em rất khâm phục.",
+   "Bậc thềm nhà em lát gạch hoa.",
+   "Mình chú đen nhánh, nhỏ như hạt vừng.",
+   "Chiều nay, em gặp một chú kiến đang tha mồi trên bậc thềm."
+  ],
+  "thutu": [
+   4,
+   3,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Hình dáng nói về màu, cỡ; hoạt động nói về việc chú kiến làm.",
+  "feedback_full": "Gặp chú kiến là giới thiệu; “đen nhánh, nhỏ như hạt vừng” là hình dáng; kéo mẩu bánh là hoạt động; “khâm phục” là suy nghĩ. Gạch hoa không kể về kiến."
+ }
+]

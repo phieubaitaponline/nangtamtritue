@@ -1,0 +1,130 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Những việc làm nào cho thấy bác Ba yêu thương học sinh?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Hoa mười giờ nở đỏ rực vào mùa hè."
+   },
+   {
+    "id": "B",
+    "text": "Bác làm bảo vệ gần hai mươi năm."
+   },
+   {
+    "id": "C",
+    "text": "Lớp 3B làm tấm thiệp tặng bác."
+   },
+   {
+    "id": "D",
+    "text": "Bác để mình bị ướt nhưng vẫn vui vì các cháu không ướt."
+   },
+   {
+    "id": "E",
+    "text": "Bác cầm ô đưa từng bạn nhỏ ra cổng khi trời mưa."
+   }
+  ],
+  "answer": [
+   "D",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em tìm việc bác làm vì các bạn học sinh trong chiều mưa.",
+  "feedback_full": "Bác che ô cho các bạn, chịu ướt mà vẫn cười vui: đó là yêu thương. Làm thiệp là việc của lớp 3B; hai ý còn lại không kể việc bác làm cho học sinh."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-vung",
+  "stem": "Mỗi nhóm có một từ ngữ khác loại. Bấm vào từ ngữ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "sân bóng",
+     "phòng đọc sách",
+     "vườn trường",
+     "bác bảo vệ"
+    ],
+    "reasons": [
+     "Từ ngữ này chỉ đồ dùng, các từ ngữ còn lại chỉ nơi trong trường.",
+     "Từ ngữ này chỉ người, các từ ngữ còn lại chỉ nơi trong trường.",
+     "Từ ngữ này chỉ nơi trong trường, các từ ngữ còn lại chỉ người."
+    ],
+    "odd": 3,
+    "reason": 1
+   },
+   {
+    "cards": [
+     "bảng con",
+     "quyển vở",
+     "phát biểu",
+     "hộp màu"
+    ],
+    "reasons": [
+     "Từ ngữ này chỉ người, các từ ngữ còn lại chỉ đồ dùng học tập.",
+     "Từ ngữ này chỉ đồ dùng học tập, các từ ngữ còn lại chỉ hoạt động.",
+     "Từ ngữ này chỉ hoạt động, các từ ngữ còn lại chỉ đồ dùng học tập."
+    ],
+    "odd": 2,
+    "reason": 2
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Nhóm 1: từ nào gọi tên một người? Nhóm 2: từ nào không cất được vào cặp sách?",
+  "feedback_full": "Bác bảo vệ là người; phòng đọc sách, sân bóng, vườn trường là nơi chốn. “Phát biểu” là việc làm; bảng con, hộp màu, vở là đồ dùng."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "cau-hoi",
+  "stem": "Kéo câu hỏi phù hợp với mỗi câu trả lời. Có một thẻ thừa.",
+  "sentences": [
+   "___ – Bác Ba quét sân lúc trời mờ sương.",
+   "___ – Bác Ba trồng hoa ở lối vào thư viện.",
+   "___ – Bác Ba sửa ghế và cánh cửa."
+  ],
+  "cards": [
+   "Bác Ba sửa những gì?",
+   "Bác Ba quét sân lúc nào?",
+   "Bác Ba trồng hoa ở đâu?",
+   "Ai tặng thiệp cho bác Ba?"
+  ],
+  "thutu": [
+   1,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem câu trả lời cho biết thời gian, nơi chốn hay đồ vật.",
+  "feedback_full": "“Lúc trời mờ sương” trả lời “lúc nào?”; “ở lối vào thư viện” trả lời “ở đâu?”; “ghế và cánh cửa” trả lời “những gì?”. Không có câu trả lời nào nói về người tặng thiệp."
+ },
+ {
+  "type": "mcq",
+  "skill": "don",
+  "stem": "Câu nào phù hợp để viết lời hứa trong đơn xin vào Đội?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Em xin hứa thực hiện tốt Điều lệ Đội và chăm chỉ học tập."
+   },
+   {
+    "id": "B",
+    "text": "Tớ hứa đấy, thật mà!"
+   },
+   {
+    "id": "C",
+    "text": "Em hứa sẽ ăn hết bát cơm."
+   },
+   {
+    "id": "D",
+    "text": "Em mong được bố mua khăn quàng."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Lời hứa trong đơn cần trang trọng và nói về việc học tập, rèn luyện của đội viên.",
+  "feedback_full": "Lời hứa thực hiện Điều lệ Đội, chăm học đúng nội dung và trang trọng. Các câu khác không liên quan đến Đội hoặc dùng cách nói đùa với bạn."
+ }
+]

@@ -1,0 +1,119 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao chưa quyển sách nào ở nhà Hà bị thất lạc?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì nhà Hà chỉ có truyện tranh."
+   },
+   {
+    "id": "B",
+    "text": "Vì Hà ghi sổ mượn trả và mọi người giữ gìn sách cẩn thận."
+   },
+   {
+    "id": "C",
+    "text": "Vì anh Tuấn khoá giá sách lại."
+   },
+   {
+    "id": "D",
+    "text": "Vì Hà không cho ai mượn sách."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc đoạn 4, tìm việc Hà làm khi các bạn đến mượn sách.",
+  "feedback_full": "Hà ghi tên người mượn, tên sách, ngày trả; ai mượn cũng giữ gìn và trả đúng hẹn. Hà vẫn cho bạn mượn; giá sách có cả truyện cổ tích, sách khoa học."
+ },
+ {
+  "type": "dropdown",
+  "skill": "chinh-ta",
+  "stem": "Chọn tiếng viết đúng chính tả cho mỗi chỗ trống.",
+  "lines": [
+   "Bé Bông thích nghe đọc ___ cổ tích.",
+   " Bác thợ mộc xây thêm một ___ nhà.",
+   " Cả nhà quây quần ___ nhau đọc sách."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "chuyện",
+    "truyện",
+    "chuyệnh"
+   ],
+   [
+    "tần",
+    "tầm",
+    "tầng"
+   ],
+   [
+    "pên",
+    "bên",
+    "bênh"
+   ]
+  ],
+  "dung": [
+   1,
+   2,
+   1
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "“Truyện” là tác phẩm được viết ra để đọc. Em chú ý thêm vần ân, âng.",
+  "feedback_full": "“Đọc truyện cổ tích” viết tr vì chỉ tác phẩm in trong sách; “tầng nhà” có vần âng; “bên nhau” là ở cạnh nhau, có vần ên."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Kéo từ ngữ thích hợp để tả việc đọc sách. Có một thẻ thừa.",
+  "sentences": [
+   "Hà đọc sách ___, không để ý trời đã tối.",
+   "Bé lật từng trang ___ để sách khỏi rách.",
+   "Sách xếp trên giá ___, rất dễ tìm."
+  ],
+  "cards": [
+   "ngay ngắn",
+   "bừa bộn",
+   "nhẹ nhàng",
+   "say sưa"
+  ],
+  "thutu": [
+   3,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem mỗi câu cho biết điều gì tiếp theo: quên trời tối, sách không rách, sách dễ tìm.",
+  "feedback_full": "Say sưa đến mức quên trời tối; nhẹ nhàng thì sách không rách; ngay ngắn thì dễ tìm. Bừa bộn thì khó tìm sách."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Sắp xếp các câu thành đoạn văn kể về một buổi đọc sách ở nhà. Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Đọc đến đoạn hay, em kể lại cho cả nhà nghe, ai cũng bật cười.",
+   "Tối thứ Bảy, cả nhà em tắt ti vi để đọc sách.",
+   "Bố đọc báo, mẹ xem sách nấu ăn, còn em đọc truyện cười.",
+   "Ti vi nhà em có màn hình rất rộng.",
+   "Em mong tối thứ Bảy nào cũng vui như thế."
+  ],
+  "thutu": [
+   1,
+   2,
+   0,
+   4
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Mở đầu nêu thời gian, tiếp theo là việc từng người làm, cuối cùng là mong muốn của em.",
+  "feedback_full": "Tối thứ Bảy cả nhà đọc sách, mỗi người đọc một loại, em kể chuyện cười, em mong muốn. Màn hình ti vi không liên quan đến buổi đọc sách."
+ }
+]

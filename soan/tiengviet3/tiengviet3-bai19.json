@@ -1,0 +1,129 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài thơ. Nhờ xem ảnh và nghe bà kể, bạn nhỏ biết được điều gì?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Ông bà, bố mẹ cũng từng có một thời trẻ thơ, trẻ trung."
+   },
+   {
+    "id": "B",
+    "text": "Ông bà, bố mẹ sinh ra đã là người lớn."
+   },
+   {
+    "id": "C",
+    "text": "Bố ngày nhỏ rất hiền, không nghịch bao giờ."
+   },
+   {
+    "id": "D",
+    "text": "Mẹ ngày nhỏ cắt tóc ngắn như con trai."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em xem trong ảnh mẹ, ông, bố ở tuổi nào và bà kể gì về bố.",
+  "feedback_full": "Trong ảnh có mẹ hồi còn bé, ông ngày trẻ, bố thuở bé: ai cũng từng nhỏ tuổi, trẻ trung. Bà nói bố “nghịch chẳng kém cháu nào”; mẹ buộc tóc nơ đỏ."
+ },
+ {
+  "type": "multi-select",
+  "skill": "chinh-ta",
+  "stem": "Những từ ngữ nào viết đúng chính tả?",
+  "options": [
+   {
+    "id": "A",
+    "text": "quả lịu"
+   },
+   {
+    "id": "B",
+    "text": "cô tiên"
+   },
+   {
+    "id": "C",
+    "text": "bưu thiếp"
+   },
+   {
+    "id": "D",
+    "text": "khiêng bàn"
+   },
+   {
+    "id": "E",
+    "text": "con hiêu"
+   },
+   {
+    "id": "F",
+    "text": "tiến hát"
+   }
+  ],
+  "answer": [
+   "B",
+   "C",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em đọc to các vần iu, ưu, iên, iêng, iêu, ươu.",
+  "feedback_full": "Viết đúng: bưu thiếp, cô tiên, khiêng bàn. Phải sửa: quả lựu, tiếng hát, con hươu."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Kéo từ ngữ chỉ người phù hợp với lời giải thích. Có một thẻ thừa.",
+  "sentences": [
+   "Em gái của mẹ là ___ em.",
+   "Anh trai của bố là ___ em.",
+   "Con trai của chú là ___ em."
+  ],
+  "cards": [
+   "em họ",
+   "ông nội",
+   "bác",
+   "dì"
+  ],
+  "thutu": [
+   3,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em nghĩ đến họ hàng nhà mình: em gái mẹ, anh trai bố, con của chú.",
+  "feedback_full": "Em gái của mẹ là dì; anh trai của bố là bác; con của chú là em họ. Ông nội là bố của bố, không hợp với lời giải thích nào."
+ },
+ {
+  "type": "multi-select",
+  "skill": "viet-doan",
+  "stem": "Bạn Hải viết câu đầu: “Người em yêu quý nhất là chị Mai.” Những câu nào nên viết tiếp để kể về chị?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hôm nay lớp em học Toán."
+   },
+   {
+    "id": "B",
+    "text": "Hoa mai nở vàng rực vào dịp Tết."
+   },
+   {
+    "id": "C",
+    "text": "Mỗi khi em buồn, chị lại pha trò cho em cười."
+   },
+   {
+    "id": "D",
+    "text": "Chị Mai hay chải tóc và kể chuyện cho em nghe."
+   },
+   {
+    "id": "E",
+    "text": "Nhà em có hai chiếc quạt điện."
+   }
+  ],
+  "answer": [
+   "C",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Câu viết tiếp phải kể việc chị làm hoặc tình cảm giữa hai chị em.",
+  "feedback_full": "Chải tóc, kể chuyện, pha trò là việc chị làm cho em, giúp người đọc hiểu vì sao Hải quý chị. Các câu khác không nói về chị Mai."
+ }
+]

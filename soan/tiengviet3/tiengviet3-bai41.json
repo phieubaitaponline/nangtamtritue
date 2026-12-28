@@ -1,0 +1,119 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Bài đọc này được viết để làm gì?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Hướng dẫn cách làm một cây cầu lông."
+   },
+   {
+    "id": "B",
+    "text": "Khuyên các bạn học sinh chăm tập thể dục."
+   },
+   {
+    "id": "C",
+    "text": "Kể chuyện một cuộc thi chạy."
+   },
+   {
+    "id": "D",
+    "text": "Tả cảnh sân trường giờ ra chơi."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc lại đoạn 4: Liên đội kêu gọi các bạn điều gì?",
+  "feedback_full": "Bài nêu ích lợi, cách tập rồi kêu gọi: “Hãy tập thể dục mỗi ngày!”. Bài không kể cuộc thi, không tả sân trường."
+ },
+ {
+  "type": "multi-select",
+  "skill": "chinh-ta",
+  "stem": "Những câu nào viết đúng chính tả tất cả các tiếng?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bạn Minh chạy nhanh nhất nớp."
+   },
+   {
+    "id": "B",
+    "text": "Em cố gắng giữ thăng bằng."
+   },
+   {
+    "id": "C",
+    "text": "Lan nhảy dây rất dẻo."
+   },
+   {
+    "id": "D",
+    "text": "Tập xong, em nghĩ một lát."
+   },
+   {
+    "id": "E",
+    "text": "Cả tổ củng nhau đá cầu."
+   }
+  ],
+  "answer": [
+   "B",
+   "C"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em chú ý l, n và dấu hỏi, dấu ngã.",
+  "feedback_full": "Viết đúng: nhảy, dẻo, giữ. Phải sửa: nhất lớp, nghỉ một lát (nghỉ ngơi), cùng nhau."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Kéo tên hoạt động phù hợp với cách tập. Có một thẻ thừa.",
+  "sentences": [
+   "Quay dây đều tay, bật hai chân qua dây: ___",
+   "Hai đội nắm một sợi thừng, ra sức kéo: ___",
+   "Dùng chân tâng quả cầu lên cao: ___"
+  ],
+  "cards": [
+   "bơi lội",
+   "nhảy dây",
+   "kéo co",
+   "đá cầu"
+  ],
+  "thutu": [
+   1,
+   2,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em hình dung mỗi động tác rồi gọi tên trò chơi, môn thể thao.",
+  "feedback_full": "Bật qua dây là nhảy dây; hai đội kéo thừng là kéo co; tâng cầu bằng chân là đá cầu. Bơi lội cần có nước, không có trong các cách tập trên."
+ },
+ {
+  "type": "mcq",
+  "skill": "viet-doan",
+  "stem": "Bạn Nga viết: “Em học được ở Tú tính kiên trì.” Câu nào viết tiếp phù hợp nhất?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Tú có chiếc dây nhảy màu tím."
+   },
+   {
+    "id": "B",
+    "text": "Tú thích ăn dưa hấu."
+   },
+   {
+    "id": "C",
+    "text": "Tú tập nhảy dây cả tháng, vấp bao nhiêu lần vẫn không bỏ cuộc."
+   },
+   {
+    "id": "D",
+    "text": "Tú ngồi ở bàn cuối lớp."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Câu viết tiếp phải kể một việc cho thấy Tú kiên trì.",
+  "feedback_full": "“Vấp bao nhiêu lần vẫn không bỏ cuộc” cho thấy tính kiên trì. Màu dây nhảy, chỗ ngồi, món ăn không nói lên tính kiên trì."
+ }
+]

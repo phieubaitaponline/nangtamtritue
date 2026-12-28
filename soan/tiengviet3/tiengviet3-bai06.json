@@ -1,0 +1,130 @@
+[
+ {
+  "type": "drag-fill",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Kéo tên phần thích hợp cho từng đoạn. Có một thẻ thừa.",
+  "tho": true,
+  "sentences": [
+   "Đoạn 1: ___",
+   "Đoạn 2: ___",
+   "Đoạn 4: ___"
+  ],
+  "cards": [
+   "Trộn và hoàn thành món ăn",
+   "Cách trồng cây ăn quả",
+   "Rửa và bóc vỏ hoa quả",
+   "Những thứ cần chuẩn bị"
+  ],
+  "thutu": [
+   3,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em đọc lướt từng đoạn: đoạn nào kể tên đồ dùng, đoạn nào có từ “rửa”, đoạn nào có từ “trộn”?",
+  "feedback_full": "Đoạn 1 kể nguyên liệu, dụng cụ; đoạn 2 nói việc rửa, gọt, bóc vỏ; đoạn 4 nói việc đổ sữa chua, trộn đều. Bài không dạy trồng cây."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-ngu",
+  "stem": "Mỗi nhóm có một từ khác loại. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "luộc khoai",
+     "rán trứng",
+     "kho cá",
+     "nhặt rau"
+    ],
+    "reasons": [
+     "Việc này là chuẩn bị trước khi nấu, các việc còn lại là nấu chín thức ăn.",
+     "Việc này là dọn dẹp sau bữa ăn, các việc còn lại là chuẩn bị trước khi nấu.",
+     "Việc này là nấu chín thức ăn, các việc còn lại là chuẩn bị trước khi nấu."
+    ],
+    "odd": 3,
+    "reason": 0
+   },
+   {
+    "cards": [
+     "cái thớt",
+     "con dao",
+     "rửa bát",
+     "chiếc rổ"
+    ],
+    "reasons": [
+     "Từ ngữ này chỉ hoạt động, các từ ngữ còn lại chỉ đồ dùng.",
+     "Từ ngữ này chỉ món ăn, các từ ngữ còn lại chỉ đồ dùng.",
+     "Từ ngữ này chỉ đồ dùng, các từ ngữ còn lại chỉ hoạt động."
+    ],
+    "odd": 2,
+    "reason": 0
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Nhóm 1: việc nào không cần dùng đến lửa? Nhóm 2: từ ngữ nào không gọi tên một vật?",
+  "feedback_full": "Kho, rán, luộc đều cần lửa để làm chín; nhặt rau làm trước khi nấu. Cái thớt, con dao, chiếc rổ là đồ dùng; “rửa bát” là việc làm."
+ },
+ {
+  "type": "dropdown",
+  "skill": "cau",
+  "stem": "Chọn từ ngữ để có câu nêu hoạt động trong bếp.",
+  "lines": [
+   "Bố ___ cho thật sắc.",
+   " Chị ___ vào nồi canh.",
+   " Bà ___ để gói bánh."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "con dao",
+    "sắc bén",
+    "mài dao"
+   ],
+   [
+    "nêm muối",
+    "mặn mà",
+    "lọ muối"
+   ],
+   [
+    "trắng tinh",
+    "ngâm gạo",
+    "thúng gạo"
+   ]
+  ],
+  "dung": [
+   2,
+   0,
+   1
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Câu nêu hoạt động phải có từ cho biết người đó làm gì.",
+  "feedback_full": "Mài dao, nêm muối, ngâm gạo là việc làm. Con dao, lọ muối, thúng gạo là đồ vật; sắc bén, mặn mà, trắng tinh là đặc điểm."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Sắp xếp các bước làm bánh mì kẹp trứng. Có một thẻ thừa.",
+  "sentences": [
+   "Đầu tiên, ___",
+   "Tiếp theo, ___",
+   "Sau đó, ___",
+   "Cuối cùng, ___"
+  ],
+  "cards": [
+   "em kẹp trứng và rau vào giữa ổ bánh.",
+   "em rửa sạch tay và rau xà lách.",
+   "em nhờ mẹ rán trứng cho chín vàng.",
+   "em bỏ vỏ trứng vào bánh.",
+   "em bày bánh ra đĩa mời cả nhà."
+  ],
+  "thutu": [
+   1,
+   2,
+   0,
+   4
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Phải chuẩn bị sạch sẽ, có trứng chín rồi mới kẹp bánh.",
+  "feedback_full": "Rửa tay, rửa rau; rán trứng; kẹp trứng và rau; bày ra đĩa. Vỏ trứng không ăn được nên phải bỏ vào thùng rác."
+ }
+]

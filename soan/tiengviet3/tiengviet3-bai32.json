@@ -1,0 +1,117 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao Ngân mang theo bức tranh vẽ bà về thành phố?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì Ngân yêu bà, muốn ngắm tranh mỗi khi nhớ bà."
+   },
+   {
+    "id": "B",
+    "text": "Vì Ngân chưa vẽ xong bức tranh."
+   },
+   {
+    "id": "C",
+    "text": "Vì Ngân muốn đem tranh đi bán."
+   },
+   {
+    "id": "D",
+    "text": "Vì bà không thích bức tranh ấy."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc lại lời Ngân nói ở cuối bài.",
+  "feedback_full": "Ngân nói: “Nhớ bà, cháu sẽ ngắm tranh này.” Bức tranh vẽ bà ngồi dưới gốc đa giúp Ngân đỡ nhớ. Bài không nói bà chê tranh hay Ngân bán tranh."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "so-sanh",
+  "stem": "Kéo vế so sánh phù hợp để tả cảnh thành phố và làng quê. Có một thẻ thừa.",
+  "sentences": [
+   "Buổi tối, đèn phố lấp lánh như ___",
+   "Cây rơm vàng tròn như ___ khổng lồ.",
+   "Tiếng sáo diều ngân nga như ___"
+  ],
+  "cards": [
+   "chiếc nấm",
+   "muôn vàn vì sao.",
+   "chiếc bút chì.",
+   "khúc nhạc đồng quê."
+  ],
+  "thutu": [
+   1,
+   0,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm điểm giống nhau: cùng lấp lánh, cùng hình dáng, cùng là âm thanh.",
+  "feedback_full": "Đèn phố lấp lánh như sao; cây rơm có hình như chiếc nấm; tiếng sáo diều như khúc nhạc. Bút chì không giống vật nào trong ba câu."
+ },
+ {
+  "type": "multi-select",
+  "skill": "so-sanh",
+  "stem": "Những câu nào có hình ảnh so sánh?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ngân thích vẽ như thế nào?"
+   },
+   {
+    "id": "B",
+    "text": "Con đê dài như con trăn khổng lồ nằm ngủ."
+   },
+   {
+    "id": "C",
+    "text": "Tiếng cười của lũ trẻ giòn tan như bắp rang."
+   },
+   {
+    "id": "D",
+    "text": "Bà ngồi dưới gốc đa xem cháu vẽ."
+   },
+   {
+    "id": "E",
+    "text": "Cánh đồng lúa rộng mênh mông."
+   }
+  ],
+  "answer": [
+   "B",
+   "C"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Có từ “như” chưa chắc đã là so sánh. Em kiểm tra xem câu có đối chiếu hai sự vật giống nhau không.",
+  "feedback_full": "Con đê được so với con trăn, tiếng cười được so với tiếng bắp rang. “Như thế nào” là cụm từ để hỏi, không so sánh; hai câu còn lại chỉ kể, tả."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-thu",
+  "stem": "Kéo mỗi câu vào đúng phần của bức thư gửi bạn ở quê. Có một thẻ thừa.",
+  "sentences": [
+   "Lời xưng hô: ___",
+   "Lời hỏi thăm: ___",
+   "Kể chuyện mình: ___",
+   "Lời hẹn: ___"
+  ],
+  "cards": [
+   "Hè sang năm tớ lại về thả diều với cậu nhé!",
+   "Tí thân mến!",
+   "Kính gửi cô hiệu trưởng.",
+   "Tớ vừa dán tranh cánh diều của bọn mình lên góc học tập.",
+   "Dạo này cậu và chú trâu mộng có khoẻ không?"
+  ],
+  "thutu": [
+   1,
+   4,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Thư gửi bạn nên lời lẽ thân mật. Em tìm câu gọi, câu hỏi, câu kể và câu hẹn.",
+  "feedback_full": "“Tí thân mến!” là lời xưng hô; hỏi “có khoẻ không” là hỏi thăm; dán tranh là chuyện của mình; “hè sang năm” là lời hẹn. “Kính gửi cô hiệu trưởng” dùng cho đơn từ."
+ }
+]

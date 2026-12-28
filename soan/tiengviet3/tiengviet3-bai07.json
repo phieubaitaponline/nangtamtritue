@@ -1,0 +1,122 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài thơ. Hai câu cuối “Mùa hè ơi ở lại / Cùng em và trời xanh” nói lên điều gì?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Bạn nhỏ mong mùa đông đến thật nhanh."
+   },
+   {
+    "id": "B",
+    "text": "Bạn nhỏ muốn trời đừng nắng nữa."
+   },
+   {
+    "id": "C",
+    "text": "Bạn nhỏ yêu mùa hè, không muốn mùa hè qua đi."
+   },
+   {
+    "id": "D",
+    "text": "Bạn nhỏ rủ các bạn về nhà ngủ."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em chú ý từ “ở lại”: ta nói với ai câu đó khi trong lòng nghĩ thế nào?",
+  "feedback_full": "Bạn nhỏ gọi mùa hè như gọi một người bạn và mong mùa hè “ở lại”, nghĩa là rất yêu mùa hè. Bài thơ không nhắc đến mùa đông."
+ },
+ {
+  "type": "multi-select",
+  "skill": "chinh-ta",
+  "stem": "Những từ ngữ nào viết đúng chính tả?",
+  "options": [
+   {
+    "id": "A",
+    "text": "vội vàng"
+   },
+   {
+    "id": "B",
+    "text": "chời nắng"
+   },
+   {
+    "id": "C",
+    "text": "cây che"
+   },
+   {
+    "id": "D",
+    "text": "trong trẻo"
+   },
+   {
+    "id": "E",
+    "text": "dui vẻ"
+   },
+   {
+    "id": "F",
+    "text": "chăm chỉ"
+   }
+  ],
+  "answer": [
+   "A",
+   "D",
+   "F"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em đọc chậm từng từ, chú ý các tiếng bắt đầu bằng ch, tr, d, v.",
+  "feedback_full": "Viết đúng: trong trẻo, chăm chỉ, vội vàng. Ba từ còn lại phải sửa thành: trời nắng, vui vẻ, cây tre."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Kéo từ ngữ tả âm thanh, màu sắc mùa hè vào câu phù hợp. Có một thẻ thừa.",
+  "sentences": [
+   "Tiếng ve kêu ___ trên vòm cây.",
+   "Hoa phượng nở ___ một góc trời.",
+   "Cơn mưa rào rơi ___ trên mái tôn."
+  ],
+  "cards": [
+   "rét buốt",
+   "ào ào",
+   "râm ran",
+   "đỏ rực"
+  ],
+  "thutu": [
+   2,
+   3,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem câu nào cần từ chỉ tiếng kêu, câu nào cần màu hoa, câu nào cần tiếng mưa.",
+  "feedback_full": "Ve kêu râm ran; phượng đỏ rực; mưa rào rơi ào ào. “Rét buốt” là thời tiết mùa đông."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Sắp xếp các câu thành câu chuyện về chú ve và đàn kiến. Có một câu không thuộc câu chuyện.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Kiến chia cho ve hạt gạo và khuyên bạn từ nay chăm làm hơn.",
+   "Cây bàng có nhiều lá to.",
+   "Dưới gốc cây, đàn kiến chăm chỉ tha mồi về tổ.",
+   "Một ngày hè, ve sầu mải ca hát trên cành cây.",
+   "Đến mùa đông, ve đói lả, đành sang nhà kiến xin ăn."
+  ],
+  "thutu": [
+   3,
+   2,
+   4,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Chuyện bắt đầu vào mùa hè và kết thúc vào mùa đông.",
+  "feedback_full": "Mùa hè ve ca hát, kiến tha mồi; mùa đông ve đói phải xin ăn; kiến giúp và khuyên ve. Câu tả lá bàng không thuộc chuyện này."
+ }
+]

@@ -1,0 +1,127 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài thơ. Những người nào được nhắc đến và công việc của họ là gì? Chọn các ý đúng.",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Cô giáo dạy các bạn hát."
+   },
+   {
+    "id": "B",
+    "text": "Chú công an ra hiệu lệnh cho xe qua."
+   },
+   {
+    "id": "C",
+    "text": "Cô lao công quét sạch con đường."
+   },
+   {
+    "id": "D",
+    "text": "Bác nông dân cày ruộng từ sớm."
+   },
+   {
+    "id": "E",
+    "text": "Bác đưa thư mang thư mới đến mọi nhà."
+   }
+  ],
+  "answer": [
+   "B",
+   "C",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Mỗi khổ thơ 1, 2, 3 nhắc đến một người. Em tìm lần lượt.",
+  "feedback_full": "Khổ 1: cô lao công quét lá; khổ 2: chú công an điều khiển xe; khổ 3: bác đưa thư. Bài thơ không nhắc đến bác nông dân hay cô giáo."
+ },
+ {
+  "type": "dropdown",
+  "skill": "tu-vung",
+  "stem": "Chọn từ ngữ chỉ người làm nghề phù hợp.",
+  "lines": [
+   "___ giữ cho đường phố luôn sạch đẹp.",
+   " ___ chữa răng cho em không đau chút nào.",
+   " ___ đánh bắt cá ngoài khơi xa."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "Cô ca sĩ",
+    "Cô lao công",
+    "Chú thợ điện"
+   ],
+   [
+    "Bác nha sĩ",
+    "Bác thợ mộc",
+    "Bác lái xe"
+   ],
+   [
+    "Các chú phi công",
+    "Các chú ngư dân",
+    "Các chú thợ xây"
+   ]
+  ],
+  "dung": [
+   1,
+   0,
+   1
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em nghĩ xem công việc trong câu là của ai: giữ sạch đường phố, chữa răng, đánh cá.",
+  "feedback_full": "Lao công quét dọn đường phố; nha sĩ là bác sĩ chữa răng; ngư dân đánh bắt cá trên biển."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "cau-hoi",
+  "stem": "Kéo câu hỏi phù hợp với phần in trong ngoặc vuông của mỗi câu. Có một thẻ thừa.",
+  "sentences": [
+   "“[Chú công an] đứng ở ngã tư.” → ___",
+   "“Bác đưa thư đi [bằng xe đạp].” → ___",
+   "“Cô lao công [quét lá].” → ___"
+  ],
+  "cards": [
+   "Ngã tư ở đâu?",
+   "Cô lao công làm gì?",
+   "Ai đứng ở ngã tư?",
+   "Bác đưa thư đi bằng gì?"
+  ],
+  "thutu": [
+   2,
+   3,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Phần trong ngoặc chỉ người thì hỏi “Ai?”, chỉ phương tiện thì hỏi “bằng gì?”, chỉ việc thì hỏi “làm gì?”.",
+  "feedback_full": "Chú công an là người nên hỏi “Ai”; xe đạp là phương tiện nên hỏi “bằng gì”; quét lá là hoạt động nên hỏi “làm gì”. Không câu nào cần hỏi ngã tư ở đâu."
+ },
+ {
+  "type": "mcq",
+  "skill": "doan-nhan-vat",
+  "stem": "Bạn Bin viết: “Em không thích Cáo vì Cáo màu cam.” Cô bảo nên nêu lí do về tính cách. Câu nào sửa đúng?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Em không thích Cáo vì tên Cáo ngắn."
+   },
+   {
+    "id": "B",
+    "text": "Em không thích Cáo vì Cáo hay lừa bạn để cướp mồi."
+   },
+   {
+    "id": "C",
+    "text": "Em không thích Cáo vì đuôi Cáo quá dài."
+   },
+   {
+    "id": "D",
+    "text": "Em không thích Cáo vì Cáo sống trong hang."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính cách thể hiện qua lời nói, việc làm của nhân vật.",
+  "feedback_full": "“Hay lừa bạn để cướp mồi” là việc làm cho thấy Cáo gian xảo. Màu lông, chiếc đuôi, tên gọi, chỗ ở không phải tính cách."
+ }
+]

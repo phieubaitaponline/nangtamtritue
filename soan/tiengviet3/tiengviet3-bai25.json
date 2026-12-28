@@ -1,0 +1,135 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Câu nào nêu đúng điều Lan rút ra từ việc làm đường?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Chỉ người trẻ mới làm được đường."
+   },
+   {
+    "id": "B",
+    "text": "Trẻ em không giúp gì được cho xóm."
+   },
+   {
+    "id": "C",
+    "text": "Nhiều người cùng góp sức thì việc khó cũng làm được."
+   },
+   {
+    "id": "D",
+    "text": "Có tiền thì việc gì cũng xong."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc lại ý nghĩ của Lan ở cuối bài và xem những ai đã tham gia làm đường.",
+  "feedback_full": "Lan nghĩ: “Nhờ mọi người cùng chung tay, việc khó mấy cũng làm được.” Ông Tư tuổi cao vẫn góp việc, các bạn nhỏ cũng xách nước, mời trà."
+ },
+ {
+  "type": "dropdown",
+  "skill": "chinh-ta",
+  "stem": "Chọn tiếng viết đúng chính tả cho mỗi chỗ trống.",
+  "lines": [
+   "Con đường mới ___ tắp dẫn ra trường.",
+   " Các bạn nhỏ ___ nhau đến lớp thật vui.",
+   " Bác Tư ___ nụ cười tươi rói."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "thẳng",
+    "thẳn",
+    "thảng"
+   ],
+   [
+    "trò",
+    "trờ",
+    "chờ"
+   ],
+   [
+    "lở",
+    "nở",
+    "nỡ"
+   ]
+  ],
+  "dung": [
+   0,
+   2,
+   1
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em phân biệt ăn và ăng, ch và tr, l và n, dấu hỏi và dấu ngã.",
+  "feedback_full": "Thẳng tắp có vần ăng; chờ nhau viết ch; nở nụ cười viết n, dấu hỏi."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-ngu",
+  "stem": "Mỗi nhóm có một từ ngữ khác loại. Bấm vào từ ngữ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "chung sức",
+     "đồng lòng",
+     "chia rẽ",
+     "đoàn kết"
+    ],
+    "reasons": [
+     "Từ này chỉ đồ vật, các từ còn lại chỉ việc làm.",
+     "Từ này chỉ sự gắn bó cùng làm, các từ còn lại chỉ việc không gắn bó.",
+     "Từ này chỉ việc không gắn bó, các từ còn lại chỉ sự gắn bó cùng làm."
+    ],
+    "odd": 2,
+    "reason": 2
+   },
+   {
+    "cards": [
+     "cát",
+     "phẳng phiu",
+     "đá",
+     "xi măng"
+    ],
+    "reasons": [
+     "Từ này chỉ đặc điểm, các từ còn lại chỉ vật dùng để làm đường.",
+     "Từ này chỉ hoạt động, các từ còn lại chỉ vật dùng để làm đường.",
+     "Từ này chỉ vật dùng để làm đường, các từ còn lại chỉ đặc điểm."
+    ],
+    "odd": 1,
+    "reason": 0
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Nhóm 1: từ nào trái với tinh thần của cả xóm? Nhóm 2: từ nào không phải là một vật?",
+  "feedback_full": "Đồng lòng, chung sức, đoàn kết đều nói về cùng nhau làm; “chia rẽ” thì ngược lại. Xi măng, cát, đá là vật liệu; “phẳng phiu” là đặc điểm của mặt đường."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Kéo câu vào đúng phần của đoạn văn kể buổi dọn vệ sinh ngõ xóm. Có một thẻ thừa.",
+  "sentences": [
+   "Mở đầu: ___",
+   "Việc người lớn làm: ___",
+   "Việc trẻ em làm: ___",
+   "Cảm nghĩ: ___"
+  ],
+  "cards": [
+   "Trưa nay, nhà em ăn bún.",
+   "Chúng em nhặt rác, tưới hoa.",
+   "Các bác khơi cống, phát quang bụi rậm.",
+   "Sáng Chủ nhật, cả ngõ em cùng tổng vệ sinh.",
+   "Em thấy ngõ nhỏ như vừa thay áo mới."
+  ],
+  "thutu": [
+   3,
+   2,
+   1,
+   4
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem việc nào nặng, việc nào vừa sức các bạn nhỏ.",
+  "feedback_full": "Mở đầu nêu thời gian, sự việc; khơi cống, phát bụi rậm là việc nặng của người lớn; nhặt rác, tưới hoa vừa sức trẻ em; cuối cùng là cảm nghĩ. Bữa trưa không liên quan."
+ }
+]

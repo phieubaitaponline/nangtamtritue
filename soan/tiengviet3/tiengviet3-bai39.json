@@ -1,0 +1,126 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài thơ. Từ “Nhớ” được nhắc lại nhiều lần ở khổ cuối cho em biết điều gì?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Bạn nhỏ gắn bó và rất yêu quê hương có rừng cọ."
+   },
+   {
+    "id": "B",
+    "text": "Bạn nhỏ không muốn đi học xa vì lười."
+   },
+   {
+    "id": "C",
+    "text": "Bạn nhỏ sợ quên đường về nhà."
+   },
+   {
+    "id": "D",
+    "text": "Bạn nhỏ chỉ nhớ mỗi tiếng chim."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đếm xem từ “Nhớ” được nhắc mấy lần và bạn nhỏ nhớ những gì.",
+  "feedback_full": "Bạn nhỏ nhớ rừng cọ, nhớ nắng vàng, nhớ tiếng chim. Từ “Nhớ” lặp lại nhiều lần cho thấy tình yêu quê tha thiết."
+ },
+ {
+  "type": "dropdown",
+  "skill": "chinh-ta",
+  "stem": "Chọn tiếng viết đúng chính tả cho mỗi chỗ trống.",
+  "lines": [
+   "Mưa ___ rả rích suốt mấy ngày liền.",
+   " Bố đan chiếc nón thật ___ xắn.",
+   " Mái nhà lợp lá cọ rất ___ đáo."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "rơi",
+    "dơi",
+    "giơi"
+   ],
+   [
+    "xin",
+    "xinh",
+    "sinh"
+   ],
+   [
+    "kín",
+    "kính",
+    "cín"
+   ]
+  ],
+  "dung": [
+   0,
+   1,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em phân biệt r, d, gi và vần in, inh.",
+  "feedback_full": "Mưa rơi viết r; xinh xắn viết x, vần inh; kín đáo có vần in, viết k trước i."
+ },
+ {
+  "type": "multi-select",
+  "skill": "tu-ngu",
+  "stem": "Đọc câu: “Tàu lá cọ xanh mát xoè ra che nắng cho em.” Những từ nào chỉ hoạt động?",
+  "options": [
+   {
+    "id": "A",
+    "text": "che"
+   },
+   {
+    "id": "B",
+    "text": "tàu lá cọ"
+   },
+   {
+    "id": "C",
+    "text": "nắng"
+   },
+   {
+    "id": "D",
+    "text": "xoè"
+   },
+   {
+    "id": "E",
+    "text": "xanh mát"
+   }
+  ],
+  "answer": [
+   "A",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em tìm từ cho biết tàu lá “làm gì”.",
+  "feedback_full": "Xoè, che là hoạt động của tàu lá. Tàu lá cọ, nắng là sự vật; xanh mát là đặc điểm."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Kéo hình ảnh tả đúng từng bộ phận của cây chuối. Có một thẻ thừa.",
+  "sentences": [
+   "Thân chuối ___",
+   "Tàu lá chuối ___",
+   "Buồng chuối ___"
+  ],
+  "cards": [
+   "có vị mặn và nhiều vảy.",
+   "tròn, nhẵn bóng, có nhiều bẹ ốp vào nhau.",
+   "to bản, dài như tấm phản xanh.",
+   "trĩu xuống, có nhiều nải xếp tầng."
+  ],
+  "thutu": [
+   1,
+   2,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em nhớ lại cây chuối: phần nào có bẹ, phần nào to bản, phần nào có nải.",
+  "feedback_full": "Thân có nhiều bẹ; tàu lá to, dài; buồng chuối có nhiều nải. “Có vị mặn và nhiều vảy” không phải đặc điểm của cây chuối."
+ }
+]

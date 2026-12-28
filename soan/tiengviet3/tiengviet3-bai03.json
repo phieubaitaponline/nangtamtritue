@@ -1,0 +1,117 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao mẹ dặn hai chị em đứng yên, nói khẽ?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì hai chị em đang mệt."
+   },
+   {
+    "id": "B",
+    "text": "Để nghe tiếng gió thổi qua rừng thông."
+   },
+   {
+    "id": "C",
+    "text": "Để chú chim gõ kiến không sợ mà bay mất."
+   },
+   {
+    "id": "D",
+    "text": "Để tìm quả thông rơi trên cỏ."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc đoạn 3, xem lúc ấy ba mẹ con đang nhìn thấy con vật nào.",
+  "feedback_full": "Mẹ dặn “đứng yên, nói khẽ cho chim khỏi sợ”. Lúc ấy chim gõ kiến đang tìm sâu trên thân cây."
+ },
+ {
+  "type": "multi-select",
+  "skill": "chinh-ta",
+  "stem": "Những câu nào viết đúng chính tả tất cả các tiếng?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bố ghõ nhẹ vào thân cây."
+   },
+   {
+    "id": "B",
+    "text": "Em gi tên các loài cây vào sổ."
+   },
+   {
+    "id": "C",
+    "text": "Bé ghé tai nghe tiếng suối."
+   },
+   {
+    "id": "D",
+    "text": "Chiếc gế gỗ đặt dưới gốc thông."
+   },
+   {
+    "id": "E",
+    "text": "Gà rừng gọi nhau trong nắng sớm."
+   }
+  ],
+  "answer": [
+   "C",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em kiểm tra tiếng bắt đầu bằng g, gh: gh chỉ đứng trước e, ê, i.",
+  "feedback_full": "“Ghé” viết gh vì đứng trước e; “gà”, “gọi” viết g. Ba câu còn lại phải sửa thành: ghi tên, chiếc ghế, gõ nhẹ."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Kéo từ chỉ đặc điểm phù hợp vào mỗi câu tả rừng thông. Có một thẻ thừa.",
+  "sentences": [
+   "Sương sớm ___ như tấm khăn voan.",
+   "Lá thông ___ như những chiếc kim.",
+   "Không khí trong rừng ___, hít thở thật dễ chịu."
+  ],
+  "cards": [
+   "nhọn hoắt",
+   "mát lành",
+   "ồn ã",
+   "mỏng manh"
+  ],
+  "thutu": [
+   3,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem sương, lá thông, không khí trong rừng có điểm gì riêng.",
+  "feedback_full": "Sương mỏng manh như khăn voan; lá thông nhọn như kim; không khí mát lành nên dễ chịu. “Ồn ã” là nhiều tiếng động, không hợp với câu nào."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Sắp xếp các câu thành đoạn văn kể về buổi đi sở thú. Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Bố em làm việc ở nhà máy điện.",
+   "Sau đó, hai bố con sang chuồng khỉ xem chúng chuyền cành.",
+   "Vừa vào cổng, em đã thấy bác voi to lớn đang vẫy tai.",
+   "Chủ nhật vừa qua, bố đưa em đi sở thú.",
+   "Trời gần trưa, em ra về mà lòng còn tiếc nuối."
+  ],
+  "thutu": [
+   3,
+   2,
+   1,
+   4
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Câu đầu nêu ngày đi; rồi đến lúc vào cổng, xem tiếp và ra về.",
+  "feedback_full": "Đi vào Chủ nhật, vào cổng gặp voi, “sau đó” sang chuồng khỉ, cuối cùng ra về. Nơi bố làm việc không liên quan đến buổi đi chơi."
+ }
+]

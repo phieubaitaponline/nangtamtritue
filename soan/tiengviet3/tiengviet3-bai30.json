@@ -1,0 +1,130 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao hải đăng được gọi là “người bạn thầm lặng” của tàu thuyền?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì hải đăng kéo tàu thuyền vào bờ."
+   },
+   {
+    "id": "B",
+    "text": "Vì hải đăng chỉ có ở Trường Sa."
+   },
+   {
+    "id": "C",
+    "text": "Vì đêm đêm hải đăng soi đường cho tàu thuyền."
+   },
+   {
+    "id": "D",
+    "text": "Vì hải đăng được sơn màu trắng, đỏ."
+   },
+   {
+    "id": "E",
+    "text": "Vì hải đăng giúp tàu thuyền tránh bãi đá ngầm."
+   }
+  ],
+  "answer": [
+   "C",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Bạn là người giúp đỡ mình. Em tìm xem hải đăng giúp gì cho người đi biển vào ban đêm.",
+  "feedback_full": "Ánh đèn giúp người đi biển biết mình ở đâu, tránh đá ngầm, về bến an toàn. Hải đăng không kéo tàu; màu sơn chỉ là hình dáng; hải đăng có ở cả đất liền và các đảo."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-ngu",
+  "stem": "Mỗi nhóm có một từ khác loại. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "ngọn đèn",
+     "hòn đảo",
+     "bờ biển",
+     "chiếu sáng"
+    ],
+    "reasons": [
+     "Từ này chỉ hoạt động, các từ còn lại chỉ sự vật.",
+     "Từ này chỉ đặc điểm, các từ còn lại chỉ sự vật.",
+     "Từ này chỉ sự vật, các từ còn lại chỉ hoạt động."
+    ],
+    "odd": 3,
+    "reason": 0
+   },
+   {
+    "cards": [
+     "canh gác",
+     "kiểm tra",
+     "sóng gió",
+     "sửa chữa"
+    ],
+    "reasons": [
+     "Từ này chỉ sự vật, các từ còn lại chỉ hoạt động.",
+     "Từ này chỉ hoạt động, các từ còn lại chỉ sự vật.",
+     "Từ này chỉ đặc điểm, các từ còn lại chỉ hoạt động."
+    ],
+    "odd": 2,
+    "reason": 0
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em thử đặt chữ “đang” trước từng từ xem có hợp không.",
+  "feedback_full": "Ngọn đèn, bờ biển, hòn đảo là sự vật; “chiếu sáng” là hoạt động. Sửa chữa, kiểm tra, canh gác là việc của người gác đèn; “sóng gió” là sự vật ngoài biển."
+ },
+ {
+  "type": "mcq",
+  "skill": "hoi-dap",
+  "stem": "Câu trả lời là: “Người gác đèn làm việc trên đảo xa.” Câu hỏi nào phù hợp?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Người gác đèn làm việc ở đâu?"
+   },
+   {
+    "id": "B",
+    "text": "Người gác đèn làm việc khi nào?"
+   },
+   {
+    "id": "C",
+    "text": "Người gác đèn thích làm gì?"
+   },
+   {
+    "id": "D",
+    "text": "Ai làm việc trên tàu?"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Câu trả lời cho biết thời gian, nơi chốn hay sở thích?",
+  "feedback_full": "“Trên đảo xa” là nơi làm việc nên câu hỏi phải dùng “ở đâu”. Các câu khác hỏi về thời gian, về người trên tàu, về sở thích."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-thu",
+  "stem": "Bạn Khoa viết thư cho chú gác hải đăng nhưng còn vài chỗ chưa phù hợp. Kéo câu sửa vào đúng chỗ. Có một thẻ thừa.",
+  "sentences": [
+   "“Chào chú!” (lời chào chưa thân thiết) → ___",
+   "“Chú có khoẻ không, trả lời đi.” (chưa lễ phép) → ___",
+   "“Thế thôi nhé.” (kết thư chưa hay) → ___"
+  ],
+  "cards": [
+   "Cháu học lớp 3, cân nặng 27 cân.",
+   "Cháu chúc chú luôn vui khoẻ, đèn biển luôn toả sáng!",
+   "Chú Tâm kính mến!",
+   "Dạo này chú có khoẻ không ạ?"
+  ],
+  "thutu": [
+   2,
+   3,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Thư gửi người lớn cần lời xưng hô kính trọng, câu hỏi có “ạ” và lời chúc ở cuối.",
+  "feedback_full": "“Chú Tâm kính mến!” là lời xưng hô phù hợp; thêm “ạ” cho lễ phép; cuối thư là lời chúc. Câu nói cân nặng không sửa được chỗ nào."
+ }
+]

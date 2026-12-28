@@ -1,0 +1,118 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Những chi tiết nào cho thấy Mun và bạn nhỏ rất quấn quýt?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Lũ chuột không dám bén mảng đến kho thóc."
+   },
+   {
+    "id": "B",
+    "text": "Mun chạy ra tận cổng đón khi bạn nhỏ đi học về."
+   },
+   {
+    "id": "C",
+    "text": "Mun nằm cạnh bàn học, chờ bạn nhỏ làm bài xong."
+   },
+   {
+    "id": "D",
+    "text": "Mun có đôi mắt xanh biếc."
+   },
+   {
+    "id": "E",
+    "text": "Mun ốm, bạn nhỏ lo lắng ngồi bên mãi."
+   }
+  ],
+  "answer": [
+   "B",
+   "C",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em chọn việc Mun làm cho bạn nhỏ và việc bạn nhỏ làm cho Mun.",
+  "feedback_full": "Đón ở cổng, chờ bên bàn học, ngồi bên khi ốm đều cho thấy hai bạn thương nhau. Bắt chuột là ích lợi của Mun; đôi mắt là hình dáng."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "so-sanh",
+  "stem": "Kéo từ ngữ thích hợp để hoàn thành câu so sánh. Có một thẻ thừa.",
+  "sentences": [
+   "Chú gà con như ___ lăn trên sân.",
+   "Cái lưỡi mèo ráp như ___",
+   "Đôi tai thỏ dài như ___"
+  ],
+  "cards": [
+   "chiếc mũ bảo hiểm.",
+   "hai chiếc lá cải non.",
+   "tờ giấy nhám.",
+   "cuộn tơ vàng"
+  ],
+  "thutu": [
+   3,
+   2,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm vật giống gà con về màu và hình, giống lưỡi mèo về độ ráp, giống tai thỏ về hình dáng.",
+  "feedback_full": "Gà con vàng, tròn như cuộn tơ; lưỡi mèo ráp như giấy nhám; tai thỏ dài như lá cải. Mũ bảo hiểm không giống vật nào ở đây."
+ },
+ {
+  "type": "mcq",
+  "skill": "so-sanh",
+  "stem": "Trong câu “Tiếng Mun rừ rừ êm như tiếng ru của bà”, hai sự vật nào được so sánh?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Tiếng của Mun và tiếng ru của bà"
+   },
+   {
+    "id": "B",
+    "text": "Mun và bà"
+   },
+   {
+    "id": "C",
+    "text": "Mun và tiếng ru"
+   },
+   {
+    "id": "D",
+    "text": "Tiếng ru và giấc ngủ"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em tìm phần đứng trước và phần đứng sau từ “êm như”.",
+  "feedback_full": "Trước từ so sánh là “tiếng Mun rừ rừ”, sau là “tiếng ru của bà”: hai âm thanh được so với nhau vì cùng êm. Câu không so con mèo với bà."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "ta-do-vat",
+  "stem": "Sắp xếp các câu thành đoạn văn tả chiếc quạt bàn. Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Nhờ có quạt, em ngồi học không còn thấy nóng.",
+   "Khi bật nút, cánh quạt quay tít, gió mát ùa ra.",
+   "Mùa đông năm nay đến sớm.",
+   "Quạt có ba cánh mỏng, bên ngoài là lồng quạt hình tròn.",
+   "Trên bàn học của em có một chiếc quạt nhỏ màu trắng."
+  ],
+  "thutu": [
+   4,
+   3,
+   1,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xếp: giới thiệu, hình dáng, khi hoạt động, ích lợi.",
+  "feedback_full": "Giới thiệu chiếc quạt; tả cánh, lồng quạt; tả lúc quay; nêu ích lợi. Câu nói về mùa đông không tả quạt."
+ }
+]

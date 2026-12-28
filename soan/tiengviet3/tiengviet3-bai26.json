@@ -1,0 +1,119 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Qua việc chia hạt cho Sóc, em thấy Nhím Con là bạn như thế nào?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Lười biếng, chỉ thích đi chơi."
+   },
+   {
+    "id": "B",
+    "text": "Rộng lượng, sẵn lòng giúp bạn dù từng bị bạn trêu."
+   },
+   {
+    "id": "C",
+    "text": "Hay giận dỗi và để bụng chuyện cũ."
+   },
+   {
+    "id": "D",
+    "text": "Nhút nhát, không dám nói chuyện với bạn."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em nhớ trước đây Sóc trêu Nhím điều gì và Nhím đối xử với Sóc lúc đói ra sao.",
+  "feedback_full": "Sóc từng trêu “chậm như rùa”, không nghe lời khuyên, vậy mà Nhím vẫn mời vào hang, chia một nửa số hạt. Đó là rộng lượng, tốt bụng."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-trai-nguoc",
+  "stem": "Kéo từ có nghĩa trái ngược với từ trong ngoặc vào câu. Có một thẻ thừa.",
+  "sentences": [
+   "Mùa hè ngày dài, còn mùa đông ngày ___ (dài).",
+   "Trong hang ấm áp, ngoài trời ___ (ấm áp).",
+   "Lúc đầu Sóc kiêu căng, sau bạn ___ (kiêu căng) hơn."
+  ],
+  "cards": [
+   "chăm chỉ",
+   "ngắn",
+   "lạnh giá",
+   "khiêm tốn"
+  ],
+  "thutu": [
+   1,
+   2,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm từ trái ngược hẳn với từ trong ngoặc.",
+  "feedback_full": "Dài – ngắn; ấm áp – lạnh giá; kiêu căng – khiêm tốn. “Chăm chỉ” trái ngược với “lười biếng”, không có trong các câu này."
+ },
+ {
+  "type": "mcq",
+  "skill": "cau-khien",
+  "stem": "Trời lạnh, Nhím muốn mời Sóc vào hang. Câu khiến nào lịch sự, phù hợp nhất?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Vào ngay!"
+   },
+   {
+    "id": "B",
+    "text": "Hang của tớ ấm lắm."
+   },
+   {
+    "id": "C",
+    "text": "Cậu có lạnh không?"
+   },
+   {
+    "id": "D",
+    "text": "Cậu vào hang tớ sưởi ấm nhé!"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Câu cần tìm phải là lời mời, có từ xưng hô và từ thể hiện sự thân mật.",
+  "feedback_full": "“Cậu vào hang tớ sưởi ấm nhé!” là câu khiến dùng để mời, thân mật. “Vào ngay!” cũng là câu khiến nhưng cộc lốc; hai câu còn lại là câu hỏi và câu kể."
+ },
+ {
+  "type": "multi-select",
+  "skill": "doan-nhan-vat",
+  "stem": "Bạn Hà thích nhân vật Sóc Nâu vì “Sóc biết sửa lỗi”. Những câu nào làm rõ lí do đó?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Sóc hứa từ nay sẽ chăm chỉ như bạn."
+   },
+   {
+    "id": "B",
+    "text": "Sóc leo cây thoăn thoắt."
+   },
+   {
+    "id": "C",
+    "text": "Sóc thấy xấu hổ và xin lỗi Nhím Con."
+   },
+   {
+    "id": "D",
+    "text": "Sóc sống trong khu rừng nọ."
+   },
+   {
+    "id": "E",
+    "text": "Sóc thường trêu Nhím chậm như rùa."
+   }
+  ],
+  "answer": [
+   "A",
+   "C"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Biết sửa lỗi nghĩa là nhận ra mình sai và quyết tâm thay đổi.",
+  "feedback_full": "Xin lỗi và hứa chăm chỉ là nhận lỗi, sửa lỗi. Leo cây giỏi là tài của Sóc; trêu bạn là lỗi; câu cuối chỉ nêu nơi sống."
+ }
+]

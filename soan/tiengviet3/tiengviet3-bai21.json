@@ -1,0 +1,117 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao bà khen Mai chu đáo?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì Mai cuộn len tròn như quả bóng."
+   },
+   {
+    "id": "B",
+    "text": "Vì Mai mua cho bà chiếc đèn mới."
+   },
+   {
+    "id": "C",
+    "text": "Vì Mai biết đan khăn len giống bà."
+   },
+   {
+    "id": "D",
+    "text": "Vì Mai để ý thấy bà khó nhìn và tự làm cho phòng sáng hơn."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc đoạn 2: Mai thấy bà làm gì và Mai đã làm gì ngay sau đó, có ai nhờ không?",
+  "feedback_full": "Thấy bà đưa sát khăn lên mắt, Mai tự kéo rèm, bật đèn. Biết quan tâm đến điều nhỏ của người khác là chu đáo. Mai không đan khăn; chuyện cuộn len xảy ra sau lời khen."
+ },
+ {
+  "type": "multi-select",
+  "skill": "chinh-ta",
+  "stem": "Những câu nào viết đúng chính tả tất cả các tiếng?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mai mặc chiếc áo sinh xắn."
+   },
+   {
+    "id": "B",
+    "text": "Bà mong muống cháu ngoan."
+   },
+   {
+    "id": "C",
+    "text": "Cuộn len sanh nằm trong giỏ mây."
+   },
+   {
+    "id": "D",
+    "text": "Bà ngồi sưởi nắng bên hiên."
+   },
+   {
+    "id": "E",
+    "text": "Bé xâu kim giúp bà."
+   }
+  ],
+  "answer": [
+   "D",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em chú ý s, x và vần uôn, uông.",
+  "feedback_full": "Viết đúng: sưởi, xâu kim. Phải sửa: “len sanh” thành “len xanh”, “mong muống” thành “mong muốn”, “sinh xắn” thành “xinh xắn”."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Kéo từ ngữ chỉ tình cảm, thái độ phù hợp vào câu. Có một thẻ thừa.",
+  "sentences": [
+   "Mai ___ ngồi xem bà đan len.",
+   "Bà ___ nhìn cháu, ánh mắt đầy yêu thương.",
+   "Mai ___ bà mỗi khi đi học xa."
+  ],
+  "cards": [
+   "giận dỗi",
+   "nhớ",
+   "trìu mến",
+   "thích thú"
+  ],
+  "thutu": [
+   3,
+   2,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem mỗi câu nói về lúc xem đan len, lúc nhìn cháu hay lúc ở xa bà.",
+  "feedback_full": "Xem bà đan thì thích thú; ánh mắt yêu thương là trìu mến; đi xa thì nhớ bà. “Giận dỗi” trái với tình cảm hai bà cháu."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Sắp xếp các câu thành đoạn văn kể về việc em giúp mẹ. Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Cơm được nấu từ gạo tẻ.",
+   "Chiều qua, mẹ đi làm về rất mệt.",
+   "Mẹ ôm em, bảo rằng bao mệt nhọc đã tan biến.",
+   "Nhặt xong, em vo gạo và cắm nồi cơm điện.",
+   "Em rót cho mẹ cốc nước mát rồi xuống bếp nhặt rau."
+  ],
+  "thutu": [
+   1,
+   4,
+   3,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xếp: vì sao cần giúp, việc làm trước, việc làm tiếp, mẹ nói gì.",
+  "feedback_full": "Mẹ mệt nên em rót nước, nhặt rau; “nhặt xong” mới vo gạo; cuối cùng mẹ khen. Câu nói về gạo tẻ không kể việc giúp mẹ."
+ }
+]

@@ -1,0 +1,127 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài thơ. Những điều nào khiến bạn nhỏ đi xa vẫn nhớ nhà?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Ông bà, bố mẹ luôn ngóng chờ em."
+   },
+   {
+    "id": "B",
+    "text": "Trường học có sân rộng."
+   },
+   {
+    "id": "C",
+    "text": "Bữa cơm quây quần và chuyện bố kể."
+   },
+   {
+    "id": "D",
+    "text": "Đường phố đông xe cộ."
+   },
+   {
+    "id": "E",
+    "text": "Mái ngói đỏ êm đềm."
+   }
+  ],
+  "answer": [
+   "A",
+   "C",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em đọc lại khổ thơ 3 và khổ thơ 4.",
+  "feedback_full": "Khổ 3 kể bữa cơm quây quần, bố kể chuyện; khổ 4 nhắc mái ngói đỏ và người thân ngóng chờ. Bài thơ không nói đến phố xá hay trường học."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "chinh-ta",
+  "stem": "Kéo tiếng đúng chính tả để hoàn thành mỗi câu. Có một thẻ thừa.",
+  "sentences": [
+   "Ông thắp ngọn ___ dầu trên bàn thờ.",
+   "Tiếng ___ báo thức vang khắp xóm.",
+   "Đàn vịt bơi ___ nhau trên ao."
+  ],
+  "cards": [
+   "theo",
+   "đèn",
+   "đèng",
+   "kẻng"
+  ],
+  "thutu": [
+   1,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em đọc kĩ vần en, eng, eo trong từng tiếng.",
+  "feedback_full": "“Ngọn đèn” có vần en, viết “đèng” là sai; “tiếng kẻng” có vần eng; “bơi theo nhau” có vần eo."
+ },
+ {
+  "type": "mcq",
+  "skill": "tu-ngu",
+  "stem": "Từ nào có thể thay cho từ “quây quần” trong câu “Tối cả nhà quây quần bên mâm cơm”?",
+  "options": [
+   {
+    "id": "A",
+    "text": "im lặng"
+   },
+   {
+    "id": "B",
+    "text": "sum họp"
+   },
+   {
+    "id": "C",
+    "text": "chia tay"
+   },
+   {
+    "id": "D",
+    "text": "chạy nhảy"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "“Quây quần” là ở bên nhau hay xa nhau?",
+  "feedback_full": "“Quây quần” và “sum họp” đều chỉ mọi người ở bên nhau đầm ấm. “Chia tay” có nghĩa ngược lại; hai từ còn lại không hợp nghĩa."
+ },
+ {
+  "type": "dropdown",
+  "skill": "viet-doan",
+  "stem": "Chọn câu phù hợp để hoàn thành đoạn kể việc em chăm em bé.",
+  "lines": [
+   "Chiều qua, mẹ bận nấu cơm nên ___.",
+   " Em Bi khóc, ___.",
+   " Một lúc sau, bé cười khanh khách, ___."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "em đi ngủ từ sáng",
+    "em không ở nhà",
+    "em trông em Bi giúp mẹ"
+   ],
+   [
+    "em bật ti vi thật to rồi bỏ đi",
+    "em lấy đồ chơi ra dỗ bé",
+    "em học toán xong rồi"
+   ],
+   [
+    "em thấy thật vui",
+    "em thấy đau răng",
+    "em thấy bực mình"
+   ]
+  ],
+  "dung": [
+   2,
+   1,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em chọn việc làm hợp với ý phía trước và cho thấy người anh, người chị yêu em bé.",
+  "feedback_full": "Mẹ bận nên em trông bé; bé khóc thì dỗ; bé cười thì em vui. Các ý khác không hợp hoặc cho thấy chưa quan tâm đến bé."
+ }
+]

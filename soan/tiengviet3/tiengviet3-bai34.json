@@ -1,0 +1,131 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài thơ. Hình ảnh nào cho thấy cây cối vui mừng khi có mưa?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Lá rơi rụng tơi bời."
+   },
+   {
+    "id": "B",
+    "text": "Hàng cây xanh uống nước, rì rào hát."
+   },
+   {
+    "id": "C",
+    "text": "Đàn gà con lạc mẹ rúc dưới bụi tre."
+   },
+   {
+    "id": "D",
+    "text": "Mây đen ùn ùn kéo kín góc trời."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc khổ 3, tìm từ chỉ hoạt động của người được dùng cho cây.",
+  "feedback_full": "“Hàng cây xanh uống nước / Rì rào hát em nghe”: cây được tả như người đang uống nước, ca hát nên rất vui. Lá rụng, mây đen là cảnh trước mưa."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-vung",
+  "stem": "Kéo từ chỉ hiện tượng tự nhiên phù hợp với mỗi câu. Có một thẻ thừa.",
+  "sentences": [
+   "___ loé lên sáng rực rồi vụt tắt trên bầu trời.",
+   "___ trắng xoá phủ kín, đi gần mới nhìn thấy nhau.",
+   "___ cuốn đổ cả cây to và làm tốc mái nhà."
+  ],
+  "cards": [
+   "Cầu vồng",
+   "Tia chớp",
+   "Sương mù",
+   "Cơn bão"
+  ],
+  "thutu": [
+   1,
+   2,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem hiện tượng nào sáng loé, hiện tượng nào che mắt, hiện tượng nào có gió rất mạnh.",
+  "feedback_full": "Tia chớp loé sáng; sương mù làm khó nhìn; bão có gió rất mạnh. Cầu vồng là dải nhiều màu, thường hiện sau mưa."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "cau",
+  "stem": "Mỗi nhóm có một câu khác kiểu. Bấm vào câu đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "Mưa đã tạnh rồi.",
+     "Con vào nhà đi!",
+     "Đừng nghịch nước mưa!",
+     "Mang áo mưa vào nhé!"
+    ],
+    "reasons": [
+     "Câu này là câu khiến, các câu còn lại là câu kể.",
+     "Câu này là câu kể, các câu còn lại là câu khiến.",
+     "Câu này là câu hỏi, các câu còn lại là câu khiến."
+    ],
+    "odd": 0,
+    "reason": 1
+   },
+   {
+    "cards": [
+     "Chà, mưa to thật!",
+     "Trời ơi, sấm to thế!",
+     "Bao giờ trời tạnh?",
+     "Ôi, gió mát quá!"
+    ],
+    "reasons": [
+     "Câu này là câu cảm, các câu còn lại là câu hỏi.",
+     "Câu này là câu khiến, các câu còn lại là câu cảm.",
+     "Câu này là câu hỏi, các câu còn lại là câu cảm."
+    ],
+    "odd": 2,
+    "reason": 2
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em xem câu dùng để kể, để hỏi, để yêu cầu hay để bộc lộ cảm xúc.",
+  "feedback_full": "“Mưa đã tạnh rồi.” kể một việc; ba câu kia nhờ, khuyên, yêu cầu. “Bao giờ trời tạnh?” dùng để hỏi; ba câu kia bộc lộ cảm xúc."
+ },
+ {
+  "type": "multi-select",
+  "skill": "doan-ke",
+  "stem": "Bạn Nam kể lại buổi chiều chạy mưa. Những câu nào nên có trong đoạn văn?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Đang đá bóng thì mây đen kéo đến."
+   },
+   {
+    "id": "B",
+    "text": "Quả bóng đá được phát minh từ rất lâu."
+   },
+   {
+    "id": "C",
+    "text": "Chúng em ôm bóng chạy vào hiên nhà văn hoá."
+   },
+   {
+    "id": "D",
+    "text": "Đứng nhìn mưa, cả bọn cười vang vì đứa nào cũng ướt."
+   },
+   {
+    "id": "E",
+    "text": "Mẹ Nam nấu món canh chua rất ngon."
+   }
+  ],
+  "answer": [
+   "A",
+   "C",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em chọn câu kể việc xảy ra trong buổi chiều hôm ấy.",
+  "feedback_full": "Mây đen kéo đến, chạy vào hiên, đứng nhìn mưa là diễn biến của buổi chạy mưa. Món canh chua và nguồn gốc quả bóng không thuộc câu chuyện."
+ }
+]

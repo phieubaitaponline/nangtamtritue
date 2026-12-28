@@ -74,7 +74,7 @@
    "Trời mưa to nhưng ___"
   ],
   "cards": [
-   "rất nhiều loại thuốc",
+   "rất chăm chỉ và",
    "ân cần khám bệnh cho mọi người.",
    "Những cây thuốc quý",
    "ông vẫn đi chữa bệnh."
@@ -86,7 +86,7 @@
   ],
   "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
   "hint": "Ở mỗi dòng, em tìm phần còn thiếu: ai/cái gì, hay làm gì/thế nào.",
-  "feedback_full": "Dòng 1 thiếu phần cho biết thầy thuốc làm gì. Dòng 2 thiếu phần cho biết cái gì mọc. Dòng 3 cần một ý trọn vẹn sau “nhưng”. “Rất nhiều loại thuốc” không ghép được thành câu ở chỗ trống nào."
+  "feedback_full": "Dòng 1 thiếu phần cho biết thầy thuốc làm gì. Dòng 2 thiếu phần cho biết cái gì mọc. Dòng 3 cần một ý trọn vẹn sau “nhưng”. “Rất chăm chỉ và” không ghép được thành câu ở chỗ trống nào."
  },
  {
   "type": "drag-fill",

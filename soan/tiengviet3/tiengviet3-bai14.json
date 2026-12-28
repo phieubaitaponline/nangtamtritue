@@ -1,0 +1,115 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Những việc làm nào cho thấy Huy biết nhận lỗi và sửa lỗi?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Huy dậy muộn, đến sát giờ vào học."
+   },
+   {
+    "id": "B",
+    "text": "Huy xin lỗi cả tổ."
+   },
+   {
+    "id": "C",
+    "text": "Huy mải xem đá bóng tối hôm trước."
+   },
+   {
+    "id": "D",
+    "text": "Huy nhận quét nốt khu sân dưới gốc bàng."
+   },
+   {
+    "id": "E",
+    "text": "Huy hứa từ mai sẽ đi ngủ sớm."
+   }
+  ],
+  "answer": [
+   "B",
+   "D",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em tách việc làm sai của Huy với việc Huy làm sau khi biết mình sai.",
+  "feedback_full": "Xin lỗi, nhận việc còn lại, hứa ngủ sớm là nhận lỗi và sửa lỗi. Xem đá bóng khuya, dậy muộn là điều Huy làm chưa đúng."
+ },
+ {
+  "type": "mcq",
+  "skill": "cau-ke",
+  "stem": "Câu nào là câu kể?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ôi, cuộc họp vui quá!"
+   },
+   {
+    "id": "B",
+    "text": "Các bạn hãy họp tổ đi!"
+   },
+   {
+    "id": "C",
+    "text": "Cuộc họp của tổ em diễn ra rất vui."
+   },
+   {
+    "id": "D",
+    "text": "Cuộc họp của tổ mình bắt đầu lúc mấy giờ?"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Câu kể dùng để kể, tả, giới thiệu và kết thúc bằng dấu chấm.",
+  "feedback_full": "Câu kể cho biết cuộc họp thế nào, kết thúc bằng dấu chấm. Các câu khác dùng để hỏi, để bộc lộ cảm xúc, để đề nghị."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "dau-cau",
+  "stem": "Đoạn văn sau viết liền, chưa có dấu chấm. Kéo cách tách câu đúng vào chỗ trống. Có một thẻ thừa.",
+  "sentences": [
+   "“Trời đã sáng các bạn đến lớp” → ___",
+   "“Minh lau bảng Ngân tưới hoa” → ___",
+   "“Lá rụng đầy sân Huy cầm chổi quét” → ___"
+  ],
+  "cards": [
+   "Minh lau bảng. Ngân tưới hoa.",
+   "Lá rụng đầy sân. Huy cầm chổi quét.",
+   "Lá rụng đầy. Sân Huy cầm chổi quét.",
+   "Trời đã sáng. Các bạn đến lớp."
+  ],
+  "thutu": [
+   3,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Mỗi câu phải nói trọn một ý. Sau dấu chấm, chữ đầu câu viết hoa.",
+  "feedback_full": "Mỗi cặp câu nói về hai sự việc. Tách “Lá rụng đầy. Sân Huy…” làm sai nghĩa vì “sân” thuộc về ý “lá rụng đầy sân”."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "doan-gioi-thieu",
+  "stem": "Kéo câu giới thiệu phù hợp với từng điều muốn nói về bản thân. Có một thẻ thừa.",
+  "sentences": [
+   "Tên và tuổi: ___",
+   "Sở thích: ___",
+   "Ước mơ: ___"
+  ],
+  "cards": [
+   "Lớn lên, mình muốn trở thành bác sĩ thú y.",
+   "Mình là Trần Minh Thư, tám tuổi.",
+   "Lúc rảnh, mình hay gấp giấy và nuôi cá cảnh.",
+   "Hôm qua, bác hàng xóm mua xe mới."
+  ],
+  "thutu": [
+   1,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Sở thích là điều em hay làm khi rảnh; ước mơ là điều em mong khi lớn lên.",
+  "feedback_full": "Tên và tuổi: Trần Minh Thư, tám tuổi; sở thích: gấp giấy, nuôi cá; ước mơ: bác sĩ thú y. Chuyện của bác hàng xóm không giới thiệu về mình."
+ }
+]

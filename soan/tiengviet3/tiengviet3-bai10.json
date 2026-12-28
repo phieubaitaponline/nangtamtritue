@@ -1,0 +1,127 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao con đường được so sánh với “một người bạn”?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì con đường chạy dọc bờ đê."
+   },
+   {
+    "id": "B",
+    "text": "Vì con đường biết nói chuyện với bạn nhỏ."
+   },
+   {
+    "id": "C",
+    "text": "Vì bạn cùng lớp sống ở bên đường."
+   },
+   {
+    "id": "D",
+    "text": "Vì ngày nào con đường cũng gần gũi, đưa bạn nhỏ đến trường."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc lại câu cuối của bài, chú ý hai từ “hiền lành”, “quen thuộc”.",
+  "feedback_full": "Con đường “hiền lành, quen thuộc”, ngày ngày đưa em đến trường, nắng hay mưa cũng vậy, nên thân thiết như bạn. Con đường không thật sự biết nói."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Kéo từ ngữ có nghĩa trái ngược với từ in trong ngoặc vào chỗ trống. Có một thẻ thừa.",
+  "sentences": [
+   "Mùa khô, đường làng ___ (lầy lội), dễ đi.",
+   "Mặt đường mới làm ___ (gồ ghề), xe chạy êm ru.",
+   "Phố nhỏ ban đêm ___ (đông đúc), chỉ còn vài người qua lại."
+  ],
+  "cards": [
+   "phẳng lì",
+   "vắng vẻ",
+   "mấp mô",
+   "khô ráo"
+  ],
+  "thutu": [
+   3,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm từ trái ngược với từ trong ngoặc và làm cho câu hợp nghĩa.",
+  "feedback_full": "Khô ráo trái ngược với lầy lội; phẳng lì trái ngược với gồ ghề; vắng vẻ trái ngược với đông đúc. “Mấp mô” giống nghĩa với “gồ ghề”."
+ },
+ {
+  "type": "multi-select",
+  "skill": "cau",
+  "stem": "Những câu nào là câu nêu đặc điểm?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hai bên đường, cỏ xanh mướt."
+   },
+   {
+    "id": "B",
+    "text": "Con đường làng nhỏ và quanh co."
+   },
+   {
+    "id": "C",
+    "text": "Mặt sông buổi sáng rất phẳng lặng."
+   },
+   {
+    "id": "D",
+    "text": "Em đạp xe đến trường."
+   },
+   {
+    "id": "E",
+    "text": "Cây cầu này là cây cầu gỗ duy nhất của làng."
+   }
+  ],
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em đặt câu hỏi “thế nào?” cho từng câu.",
+  "feedback_full": "Nhỏ và quanh co, xanh mướt, rất phẳng lặng đều trả lời “thế nào?”. “Đạp xe đến trường” trả lời “làm gì?”; câu có “là” dùng để giới thiệu."
+ },
+ {
+  "type": "dropdown",
+  "skill": "viet-doan",
+  "stem": "Chọn từ ngữ thích hợp để đoạn văn nêu tình cảm với ông được trọn vẹn.",
+  "lines": [
+   "Trong nhà, em ___ ông nội nhất.",
+   " Ông thường ___ cho em những con vật bằng lá dừa.",
+   " Em mong ông luôn ___ để vui cùng con cháu."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "yêu quý",
+    "quên",
+    "trách móc"
+   ],
+   [
+    "nấu",
+    "hỏi",
+    "tết"
+   ],
+   [
+    "bận rộn",
+    "mạnh khoẻ",
+    "im lặng"
+   ]
+  ],
+  "dung": [
+   0,
+   2,
+   1
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em chọn từ chỉ tình cảm tốt đẹp, từ hợp với con vật bằng lá dừa và một lời chúc.",
+  "feedback_full": "Yêu quý là tình cảm; con vật bằng lá dừa thì tết; mạnh khoẻ là lời mong tốt đẹp dành cho ông."
+ }
+]

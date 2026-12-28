@@ -1,0 +1,130 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài thơ. Những hình ảnh nào cho thấy cảnh vật và mọi người chào đón bạn nhỏ?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Hàng cây xanh vẫy gió như đón em lại gần."
+   },
+   {
+    "id": "B",
+    "text": "Trống trường giục ra chơi."
+   },
+   {
+    "id": "C",
+    "text": "Em chăm chú nghe cô giảng."
+   },
+   {
+    "id": "D",
+    "text": "Bạn bè chào nhau ríu rít."
+   },
+   {
+    "id": "E",
+    "text": "Cô giáo đón ở cửa lớp với nụ cười tươi như hoa."
+   }
+  ],
+  "answer": [
+   "A",
+   "D",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em tìm những từ “đón”, “chào” ở khổ thơ 1 và 2.",
+  "feedback_full": "Hàng cây “như đón em”, cô “đón cửa lớp”, bạn bè “chào ríu rít”. Trống giục ra chơi là lúc sau; nghe giảng là việc của bạn nhỏ."
+ },
+ {
+  "type": "dropdown",
+  "skill": "chinh-ta",
+  "stem": "Chọn tiếng viết đúng chính tả cho mỗi chỗ trống.",
+  "lines": [
+   "Hôm nay em dậy ___ để đi học.",
+   " Em ___ làm bài nên quên cả giờ chơi.",
+   " Cô giáo ___ hiền như mẹ."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "sớm",
+    "xớm",
+    "sởm"
+   ],
+   [
+    "mái",
+    "mải",
+    "mãi"
+   ],
+   [
+    "diụ",
+    "giịu",
+    "dịu"
+   ]
+  ],
+  "dung": [
+   0,
+   1,
+   2
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em phân biệt s và x, dấu hỏi và dấu ngã, d và gi.",
+  "feedback_full": "“Dậy sớm” viết s; “mải làm bài” là chăm chú vào việc, dùng dấu hỏi; “dịu hiền” viết d, dấu nặng đặt dưới chữ i."
+ },
+ {
+  "type": "mcq",
+  "skill": "dau-cau",
+  "stem": "Đoạn nào dùng đúng cả hai dấu câu?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hôm nay lớp mình học gì! Lớp mình học bài thơ mới?"
+   },
+   {
+    "id": "B",
+    "text": "Hôm nay lớp mình học gì? Lớp mình học bài thơ mới?"
+   },
+   {
+    "id": "C",
+    "text": "Hôm nay lớp mình học gì? Lớp mình học bài thơ mới."
+   },
+   {
+    "id": "D",
+    "text": "Hôm nay lớp mình học gì. Lớp mình học bài thơ mới?"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Câu thứ nhất dùng để hỏi hay để kể? Câu thứ hai thì sao?",
+  "feedback_full": "Câu thứ nhất có từ “gì” để hỏi nên dùng dấu chấm hỏi. Câu thứ hai trả lời, kể lại nên dùng dấu chấm."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Sắp xếp các câu thành đoạn văn kể về giờ ra chơi. Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Từ các lớp, học sinh ùa ra sân như đàn chim vỡ tổ.",
+   "Chỗ này các bạn đá cầu, chỗ kia các bạn nhảy dây.",
+   "Khi trống vào lớp, sân trường lại trở về yên tĩnh.",
+   "Tối nào em cũng đánh răng trước khi ngủ.",
+   "Tùng! Tùng! Tùng! Trống báo giờ ra chơi vang lên."
+  ],
+  "thutu": [
+   4,
+   0,
+   1,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Mở đầu và kết thúc đều có tiếng trống; em phân biệt trống ra chơi và trống vào lớp.",
+  "feedback_full": "Trống ra chơi, học sinh ùa ra, các trò chơi, trống vào lớp. Đánh răng buổi tối không liên quan đến giờ ra chơi."
+ }
+]

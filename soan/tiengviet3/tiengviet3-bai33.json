@@ -1,0 +1,119 @@
+[
+ {
+  "type": "drag-fill",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Kéo cảnh bầu trời đúng với từng buổi. Có một thẻ thừa.",
+  "tho": true,
+  "sentences": [
+   "Buổi sáng: ___",
+   "Buổi chiều: ___",
+   "Ban đêm: ___"
+  ],
+  "cards": [
+   "Bầu trời như tấm áo nhung đính đầy sao.",
+   "Mưa rơi trắng xoá, sấm chớp ầm ầm.",
+   "Chân trời phía tây đỏ rực, mây màu cam, màu tím.",
+   "Mây trắng xốp trôi chầm chậm, chim sáo hót líu lo."
+  ],
+  "thutu": [
+   3,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm trong bài các từ “Buổi sáng”, “Chiều về”, “Khi màn đêm buông xuống”.",
+  "feedback_full": "Đoạn 2 tả buổi sáng, đoạn 4 tả buổi chiều và ban đêm. Trong bài không có cảnh mưa, sấm chớp."
+ },
+ {
+  "type": "dropdown",
+  "skill": "chinh-ta",
+  "stem": "Chọn tiếng viết đúng chính tả cho mỗi chỗ trống.",
+  "lines": [
+   "Nắng trải trên bãi ___ vàng ven sông.",
+   " Diều bay cao, dây diều căng ___ trong gió.",
+   " Đêm rằm, ___ sáng vằng vặc."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "cát",
+    "các",
+    "cáp"
+   ],
+   [
+    "chắt",
+    "trắc",
+    "chắc"
+   ],
+   [
+    "trăng",
+    "trăn",
+    "chăng"
+   ]
+  ],
+  "dung": [
+   0,
+   2,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em phân biệt at và ac, ăt và ăc, tr và ch.",
+  "feedback_full": "Bãi cát có vần at; căng chắc có vần ăc; trăng viết tr, vần ăng."
+ },
+ {
+  "type": "mcq",
+  "skill": "tu-ngu",
+  "stem": "Từ nào KHÔNG dùng để tả bầu trời?",
+  "options": [
+   {
+    "id": "A",
+    "text": "trong xanh"
+   },
+   {
+    "id": "B",
+    "text": "cao vút"
+   },
+   {
+    "id": "C",
+    "text": "âm u"
+   },
+   {
+    "id": "D",
+    "text": "bầu bĩnh"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em thử ghép từng từ sau “bầu trời”, từ nào nghe không hợp?",
+  "feedback_full": "Bầu trời có thể trong xanh, âm u, cao vút. “Bầu bĩnh” dùng để tả khuôn mặt em bé."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Sắp xếp các câu thành đoạn văn tả bầu trời lúc bình minh. Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Em cất ô vào tủ vì trời hết mưa.",
+   "Mặt trời đỏ ối từ từ nhô lên, mây xung quanh cũng sáng rực.",
+   "Chẳng mấy chốc, nắng vàng tràn ngập khắp nơi.",
+   "Mới năm giờ sáng, bầu trời còn mờ tối.",
+   "Rồi phía đông bắt đầu ửng lên một vệt hồng."
+  ],
+  "thutu": [
+   3,
+   4,
+   1,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xếp từ lúc tối nhất đến lúc sáng nhất.",
+  "feedback_full": "Trời mờ tối, ửng hồng, mặt trời nhô lên, nắng tràn ngập. Chuyện cất ô không tả cảnh bình minh."
+ }
+]

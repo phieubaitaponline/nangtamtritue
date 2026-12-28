@@ -1,0 +1,142 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Những chi tiết nào cho thấy Lan rất mong được ra biển?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Gió biển thổi tung mái tóc của Lan."
+   },
+   {
+    "id": "B",
+    "text": "Bác Hai nướng mực cho Lan ăn."
+   },
+   {
+    "id": "C",
+    "text": "Lan thức dậy từ khi trời còn tối."
+   },
+   {
+    "id": "D",
+    "text": "Lan khẽ gọi bố dậy để cùng đi ngắm mặt trời mọc."
+   },
+   {
+    "id": "E",
+    "text": "Những chiếc thuyền lần lượt cập bến."
+   }
+  ],
+  "answer": [
+   "C",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em đọc đoạn 1 và tìm việc Lan làm trước khi ra bãi biển.",
+  "feedback_full": "Lan háo hức đến mức dậy khi trời còn tối và gọi bố đi. Các chi tiết còn lại xảy ra sau khi Lan đã ra biển."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-ngu",
+  "stem": "Mỗi nhóm có một từ chỉ đặc điểm khác loại. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "xanh thẳm",
+     "xám bạc",
+     "ửng hồng",
+     "mằn mặn"
+    ],
+    "reasons": [
+     "Từ này chỉ màu sắc, các từ còn lại chỉ vị.",
+     "Từ này chỉ vị, các từ còn lại chỉ màu sắc.",
+     "Từ này chỉ hình dáng, các từ còn lại chỉ màu sắc."
+    ],
+    "odd": 3,
+    "reason": 1
+   },
+   {
+    "cards": [
+     "rì rào",
+     "vuông vức",
+     "dài ngoằng",
+     "tròn trịa"
+    ],
+    "reasons": [
+     "Từ này chỉ âm thanh, các từ còn lại chỉ hình dáng.",
+     "Từ này chỉ mùi, các từ còn lại chỉ hình dáng.",
+     "Từ này chỉ hình dáng, các từ còn lại chỉ âm thanh."
+    ],
+    "odd": 0,
+    "reason": 0
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em nghĩ xem mỗi đặc điểm được nhận biết bằng mắt, bằng tai hay bằng lưỡi.",
+  "feedback_full": "“Mằn mặn” là vị, nếm mới biết; ba từ kia chỉ màu. “Rì rào” là tiếng nghe được; ba từ kia chỉ hình dáng nhìn thấy."
+ },
+ {
+  "type": "mcq",
+  "skill": "cau",
+  "stem": "Câu nào là câu nêu đặc điểm?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Biển buổi sớm rất hiền hoà."
+   },
+   {
+    "id": "B",
+    "text": "Biển là quê hương của các loài cá."
+   },
+   {
+    "id": "C",
+    "text": "Lan và bố đi dọc bãi cát."
+   },
+   {
+    "id": "D",
+    "text": "Các chú ngư dân kéo lưới lên bờ."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Câu nêu đặc điểm trả lời cho câu hỏi “thế nào?”.",
+  "feedback_full": "“Biển buổi sớm thế nào?” – rất hiền hoà. Câu có “là” dùng để giới thiệu; hai câu còn lại kể việc làm của ngư dân, của Lan và bố."
+ },
+ {
+  "type": "dropdown",
+  "skill": "viet-doan",
+  "stem": "Chọn từ ngữ để đoạn văn kể việc em cùng mẹ dọn nhà được hợp lí.",
+  "lines": [
+   "___, em cùng mẹ dọn phòng khách.",
+   " Em ___ bàn ghế, còn mẹ quét nhà.",
+   " Nhìn căn phòng sạch bong, em thấy ___."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "Tối mai",
+    "Ngày xửa ngày xưa",
+    "Sáng thứ Bảy"
+   ],
+   [
+    "hát",
+    "lau",
+    "nấu"
+   ],
+   [
+    "rất vui",
+    "rất sợ",
+    "rất giận"
+   ]
+  ],
+  "dung": [
+   2,
+   1,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Đoạn văn kể việc đã làm. Em xem việc nào làm được với bàn ghế và cảm xúc khi phòng sạch.",
+  "feedback_full": "“Sáng thứ Bảy” phù hợp để kể việc thật đã làm; bàn ghế thì lau; phòng sạch bong nên em vui. “Tối mai” là lúc chưa xảy ra, “Ngày xửa ngày xưa” dùng cho truyện cổ tích."
+ }
+]

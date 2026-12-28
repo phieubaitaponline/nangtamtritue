@@ -1,0 +1,121 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao cuối bài “mắt ông sáng lên”?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì ông vừa nặn xong chú gà con."
+   },
+   {
+    "id": "B",
+    "text": "Vì ông vui khi thấy có bạn nhỏ yêu thích và muốn học nặn tò he."
+   },
+   {
+    "id": "C",
+    "text": "Vì ông sắp được nghỉ, không phải nặn nữa."
+   },
+   {
+    "id": "D",
+    "text": "Vì ông bán được nhiều tiền hơn trước."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc lại lời Hưng hứa lúc chia tay và nhớ điều ông Tư kể về trẻ con bây giờ.",
+  "feedback_full": "Bây giờ nhiều bạn nhỏ thích đồ chơi ở cửa hàng hơn. Hưng hứa rủ bạn chơi tò he và về học nặn tiếp nên ông rất vui vì nghề của ông có người yêu thích."
+ },
+ {
+  "type": "dropdown",
+  "skill": "chinh-ta",
+  "stem": "Chọn tiếng viết đúng chính tả cho mỗi chỗ trống.",
+  "lines": [
+   "Bé Na đòi mẹ mua chong ___.",
+   " Ông ___ tay nặn từng cánh hoa.",
+   " Chú trâu bằng bột có hai cái sừng ___ vút."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "chóng",
+    "tróng",
+    "chống"
+   ],
+   [
+    "khẽo",
+    "khéo",
+    "kéo"
+   ],
+   [
+    "cong",
+    "con",
+    "kong"
+   ]
+  ],
+  "dung": [
+   0,
+   1,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em đọc cả câu để chọn tiếng vừa đúng chính tả vừa đúng nghĩa.",
+  "feedback_full": "Chong chóng viết ch; khéo tay viết kh; sừng cong vút viết c, vần ong. Các cách viết khác sai hoặc không hợp nghĩa."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Kéo từ ngữ chỉ hoạt động của người nặn tò he vào câu. Có một thẻ thừa.",
+  "sentences": [
+   "Ông ___ một miếng bột vừa đủ.",
+   "Ông ___ cho miếng bột thành viên tròn.",
+   "Ông ___ chú gà vào bó rơm cho mọi người xem."
+  ],
+  "cards": [
+   "cắm",
+   "véo",
+   "lăn",
+   "bơi"
+  ],
+  "thutu": [
+   1,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em hình dung thứ tự: lấy bột, làm tròn, trưng bày.",
+  "feedback_full": "Véo để lấy bột; lăn để bột tròn; cắm lên bó rơm. “Bơi” không phải việc của người nặn tò he."
+ },
+ {
+  "type": "mcq",
+  "skill": "phieu",
+  "stem": "Bạn Lan điền phiếu mượn sách như sau. Chỗ nào Lan điền SAI mục?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ngày trả: 20 tháng 4"
+   },
+   {
+    "id": "B",
+    "text": "Họ và tên người mượn: Vũ Ngọc Lan"
+   },
+   {
+    "id": "C",
+    "text": "Lớp: 3C"
+   },
+   {
+    "id": "D",
+    "text": "Tên sách: Phạm Hổ"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em kiểm tra xem sau mỗi mục có đúng loại thông tin không: tên sách, tên người, lớp, ngày.",
+  "feedback_full": "Phạm Hổ là tên một nhà thơ nên phải ghi ở mục “Tên tác giả”, không ghi ở mục “Tên sách”. Ba mục còn lại đã điền đúng."
+ }
+]

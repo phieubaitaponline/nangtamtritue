@@ -1,0 +1,134 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao ông gọi chiếc ống bút là “món quà quý nhất”?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì ống bút làm bằng vàng."
+   },
+   {
+    "id": "B",
+    "text": "Vì ống bút được mua với giá rất đắt."
+   },
+   {
+    "id": "C",
+    "text": "Vì ông chưa có chiếc ống bút nào."
+   },
+   {
+    "id": "D",
+    "text": "Vì hai cháu tự tay làm bằng cả tình yêu thương."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em xem hai chị em đã làm món quà như thế nào và ông khoe điều gì với khách.",
+  "feedback_full": "Ông khoe: “Quà hai cháu tôi tự làm đấy.” Hà nhặt ống tre, dán giấy, vẽ hoa mai ông thích, Bống vẽ chim. Quà quý vì tình cảm, không phải vì đắt tiền."
+ },
+ {
+  "type": "multi-select",
+  "skill": "tu-dac-diem",
+  "stem": "Đọc câu: “Chiếc ống bút tròn, nhỏ nhắn đứng ngay ngắn trên bàn.” Những từ nào chỉ đặc điểm?",
+  "options": [
+   {
+    "id": "A",
+    "text": "ống bút"
+   },
+   {
+    "id": "B",
+    "text": "ngay ngắn"
+   },
+   {
+    "id": "C",
+    "text": "bàn"
+   },
+   {
+    "id": "D",
+    "text": "nhỏ nhắn"
+   },
+   {
+    "id": "E",
+    "text": "tròn"
+   },
+   {
+    "id": "F",
+    "text": "đứng"
+   }
+  ],
+  "answer": [
+   "B",
+   "D",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Từ chỉ đặc điểm trả lời câu hỏi “như thế nào?”.",
+  "feedback_full": "Tròn, nhỏ nhắn tả ống bút; ngay ngắn tả cách đứng. Ống bút, bàn là sự vật; “đứng” là hoạt động."
+ },
+ {
+  "type": "dropdown",
+  "skill": "cau-khien",
+  "stem": "Chọn từ ngữ để mỗi câu trở thành câu khiến phù hợp.",
+  "lines": [
+   "Con ___ vẽ lên tường nhé!",
+   " Bống ơi, ___ đưa chị hộp màu với!",
+   " Các em giữ trật tự ___!"
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "rất",
+    "đừng",
+    "đã"
+   ],
+   [
+    "hãy",
+    "vừa",
+    "ai"
+   ],
+   [
+    "chưa",
+    "à",
+    "nào"
+   ]
+  ],
+  "dung": [
+   1,
+   0,
+   2
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Câu khiến dùng để nhờ, khuyên, yêu cầu; thường có các từ “hãy, đừng, chớ, nào, nhé”.",
+  "feedback_full": "“Đừng” khuyên không làm; “hãy” nhờ làm; “nào” cuối câu để yêu cầu. Các từ “đã, rất, vừa, à, chưa” không tạo thành câu khiến ở đây."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "ta-do-vat",
+  "stem": "Sắp xếp các câu thành đoạn văn tả chiếc hộp bút. Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Em luôn lau hộp bút sạch sẽ để dùng được lâu.",
+   "Đầu năm học, chị tặng em một chiếc hộp bút.",
+   "Chị em học ở trường trung học.",
+   "Bên trong có hai ngăn, một ngăn để bút, một ngăn để thước và tẩy.",
+   "Hộp bút hình chữ nhật, màu xanh da trời."
+  ],
+  "thutu": [
+   1,
+   4,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xếp: giới thiệu, tả bên ngoài, tả bên trong, việc giữ gìn.",
+  "feedback_full": "Giới thiệu món quà; hình dáng, màu sắc bên ngoài; các ngăn bên trong; cách giữ gìn. Chuyện học của chị không tả hộp bút."
+ }
+]

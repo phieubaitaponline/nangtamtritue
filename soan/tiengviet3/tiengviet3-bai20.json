@@ -1,0 +1,131 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Những chi tiết nào cho thấy cả nhà Thảo biết lắng nghe, quan tâm nhau?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Trong bữa cơm, không ai xem điện thoại hay ti vi."
+   },
+   {
+    "id": "B",
+    "text": "Bát canh cải xanh mướt, bốc khói nghi ngút."
+   },
+   {
+    "id": "C",
+    "text": "Bé Bi nhặt được con ốc vỏ xoắn."
+   },
+   {
+    "id": "D",
+    "text": "Nghe Thảo kể, ông xoa đầu khen cháu ngoan."
+   },
+   {
+    "id": "E",
+    "text": "Mỗi người đều kể chuyện của mình cho cả nhà nghe."
+   }
+  ],
+  "answer": [
+   "A",
+   "D",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em chọn chi tiết về cách mọi người trò chuyện, đối xử với nhau.",
+  "feedback_full": "Không xem điện thoại để trò chuyện, ai cũng kể chuyện, ông khen cháu: đó là lắng nghe và quan tâm. Bát canh, con ốc chỉ là đồ vật được nhắc đến."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-vung",
+  "stem": "Mỗi nhóm có một từ ngữ khác loại. Bấm vào từ ngữ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "cô ruột",
+     "bà ngoại",
+     "chú",
+     "bà nội"
+    ],
+    "reasons": [
+     "Người này thuộc họ ngoại, những người còn lại thuộc họ nội.",
+     "Người này không phải người thân, những người còn lại là người thân.",
+     "Người này thuộc họ nội, những người còn lại thuộc họ ngoại."
+    ],
+    "odd": 1,
+    "reason": 0
+   },
+   {
+    "cards": [
+     "kính trọng",
+     "chăm sóc",
+     "nhường nhịn",
+     "cãi nhau"
+    ],
+    "reasons": [
+     "Từ ngữ này chỉ việc nên làm với người thân, các từ ngữ còn lại chỉ việc không nên làm.",
+     "Từ ngữ này chỉ người thân, các từ ngữ còn lại chỉ việc làm.",
+     "Từ ngữ này chỉ việc không nên làm với người thân, các từ ngữ còn lại chỉ việc nên làm."
+    ],
+    "odd": 3,
+    "reason": 2
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Họ nội là bên bố, họ ngoại là bên mẹ. Nhóm 2: em tìm việc làm người thân buồn.",
+  "feedback_full": "Bà nội, chú, cô ruột là người bên bố; bà ngoại là người bên mẹ. Nhường nhịn, chăm sóc, kính trọng là việc nên làm; cãi nhau thì không nên."
+ },
+ {
+  "type": "mcq",
+  "skill": "dau-hai-cham",
+  "stem": "Trong câu nào, dấu hai chấm báo hiệu phần liệt kê?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bà bảo: “Cháu ăn thêm đi!”"
+   },
+   {
+    "id": "B",
+    "text": "Mâm cơm có ba món: cá kho, rau luộc và canh chua."
+   },
+   {
+    "id": "C",
+    "text": "Bé Bi khoe: “Con nhặt được con ốc!”"
+   },
+   {
+    "id": "D",
+    "text": "Ông hỏi: “Hôm nay ở lớp có gì vui?”"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Sau dấu hai chấm là lời nói hay là tên nhiều thứ được kể ra?",
+  "feedback_full": "“Cá kho, rau luộc và canh chua” là phần kể ra các món ăn. Ở ba câu còn lại, sau dấu hai chấm là lời nói đặt trong dấu ngoặc kép."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "ta-ngoi-nha",
+  "stem": "Kéo câu tả phù hợp với từng phần của ngôi nhà. Có một thẻ thừa.",
+  "sentences": [
+   "Phía trước nhà: ___",
+   "Phòng khách: ___",
+   "Căn bếp: ___"
+  ],
+  "cards": [
+   "Bộ bàn ghế gỗ kê giữa phòng, nơi cả nhà tiếp khách.",
+   "Xoong nồi treo gọn gàng, lúc nào cũng thơm mùi thức ăn.",
+   "Chiếc xe buýt màu vàng chạy trên phố.",
+   "Khoảng sân lát gạch đỏ, có giàn hoa giấy che nắng."
+  ],
+  "thutu": [
+   3,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem đồ vật trong mỗi câu thường có ở đâu.",
+  "feedback_full": "Sân và giàn hoa ở trước nhà; bàn ghế tiếp khách ở phòng khách; xoong nồi ở bếp. Xe buýt không thuộc ngôi nhà."
+ }
+]

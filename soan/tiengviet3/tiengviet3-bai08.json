@@ -1,0 +1,136 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Chi tiết “mắt cứ ngoái lại phía sau” cho biết điều gì về Khang?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Khang để quên đồ ở nhà bà."
+   },
+   {
+    "id": "B",
+    "text": "Khang lưu luyến, chưa muốn xa bạn và xa quê."
+   },
+   {
+    "id": "C",
+    "text": "Khang đang tìm quyển truyện tranh."
+   },
+   {
+    "id": "D",
+    "text": "Khang sợ xe chạy quá nhanh."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em xem lúc đó ai đang đứng vẫy ở đầu ngõ và Khang ôm vật gì trong lòng.",
+  "feedback_full": "Tú đứng vẫy mãi, Khang ôm chiếc mũ rơm bạn tặng và ngoái nhìn: bạn không nỡ rời xa Tú. Quyển truyện Khang đã tặng Tú rồi."
+ },
+ {
+  "type": "multi-select",
+  "skill": "tu-vung",
+  "stem": "Những từ ngữ nào chỉ hoạt động thường làm trong mùa hè ở quê?",
+  "options": [
+   {
+    "id": "A",
+    "text": "nắng gay gắt"
+   },
+   {
+    "id": "B",
+    "text": "tắm sông cùng người lớn"
+   },
+   {
+    "id": "C",
+    "text": "quả dưa hấu"
+   },
+   {
+    "id": "D",
+    "text": "hái quả trong vườn"
+   },
+   {
+    "id": "E",
+    "text": "chiếc nón lá"
+   },
+   {
+    "id": "F",
+    "text": "thả diều"
+   }
+  ],
+  "answer": [
+   "B",
+   "D",
+   "F"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Hoạt động là việc con người làm. Em bỏ các từ chỉ đồ vật, quả, thời tiết.",
+  "feedback_full": "Thả diều, tắm sông, hái quả là việc làm. Nón lá là đồ vật, nắng gay gắt là thời tiết, dưa hấu là quả."
+ },
+ {
+  "type": "dropdown",
+  "skill": "dau-cau",
+  "stem": "Chọn dấu câu đúng cho mỗi chỗ trống.",
+  "lines": [
+   "Khang nói___ “Hè sau tớ lại về!”",
+   " Vườn bà có nhiều quả___ ổi, mít, na.",
+   " Cậu đã xếp quần áo vào va li chưa___"
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "?",
+    ".",
+    ":"
+   ],
+   [
+    ":",
+    "!",
+    "."
+   ],
+   [
+    ":",
+    ".",
+    "?"
+   ]
+  ],
+  "dung": [
+   2,
+   0,
+   2
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Trước lời nói hoặc trước phần kể ra nhiều thứ dùng một dấu; cuối câu hỏi dùng dấu khác.",
+  "feedback_full": "Dấu hai chấm báo hiệu lời nói (Khang nói:) và báo hiệu phần liệt kê (nhiều quả: ổi, mít, na). Câu hỏi kết thúc bằng dấu chấm hỏi."
+ },
+ {
+  "type": "mcq",
+  "skill": "viet-doan",
+  "stem": "Câu nào thể hiện rõ nhất tình cảm với một người bạn?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Em rất quý Tú vì bạn luôn nhường em phần quả ngon nhất."
+   },
+   {
+    "id": "B",
+    "text": "Nhà Tú có một cái ao."
+   },
+   {
+    "id": "C",
+    "text": "Tú cao hơn em một chút."
+   },
+   {
+    "id": "D",
+    "text": "Tú học cùng trường với em."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Câu cần tìm có từ chỉ tình cảm và nêu lí do.",
+  "feedback_full": "“Rất quý” là từ chỉ tình cảm, “luôn nhường em phần quả ngon nhất” là lí do. Các câu khác chỉ cho biết thông tin về Tú."
+ }
+]

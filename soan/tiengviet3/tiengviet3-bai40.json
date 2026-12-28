@@ -1,0 +1,117 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Những việc nào nên làm để bầy voi rừng được sống bình yên?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Báo cho kiểm lâm khi thấy người săn bắn voi."
+   },
+   {
+    "id": "B",
+    "text": "Bắt voi con về nuôi trong nhà."
+   },
+   {
+    "id": "C",
+    "text": "Mua đồ trang trí làm bằng ngà voi."
+   },
+   {
+    "id": "D",
+    "text": "Chặt cây rừng làm nương rẫy."
+   },
+   {
+    "id": "E",
+    "text": "Trồng và bảo vệ rừng."
+   }
+  ],
+  "answer": [
+   "A",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Voi cần nơi ở, thức ăn và không bị săn bắt. Em xem việc nào giúp được điều đó.",
+  "feedback_full": "Bảo vệ rừng là giữ nơi ở, thức ăn cho voi; báo kiểm lâm giúp ngăn săn bắn. Phá rừng, mua ngà voi, bắt voi con đều làm voi gặp nguy hiểm."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-vung",
+  "stem": "Kéo từ ngữ về núi rừng thích hợp vào đoạn văn. Có một thẻ thừa.",
+  "sentences": [
+   "Mùa mưa, ___ đổ từ vách đá cao xuống trắng xoá.",
+   "Bà con trồng ngô, trồng sắn trên ___.",
+   "Đàn dơi treo mình ngủ trong ___ tối om."
+  ],
+  "cards": [
+   "nương rẫy",
+   "hải cảng",
+   "thác nước",
+   "hang động"
+  ],
+  "thutu": [
+   2,
+   0,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm nơi có nước đổ, nơi trồng trọt và nơi dơi ở.",
+  "feedback_full": "Nước đổ từ vách đá là thác; ngô, sắn trồng trên nương rẫy; dơi ngủ trong hang động. Hải cảng là nơi tàu biển đỗ, không ở núi rừng."
+ },
+ {
+  "type": "mcq",
+  "skill": "cau-hoi",
+  "stem": "Câu “Mùa khô, bầy voi tìm đến con suối giữa rừng.” KHÔNG trả lời được câu hỏi nào?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Khi nào bầy voi tìm đến con suối?"
+   },
+   {
+    "id": "B",
+    "text": "Con suối ở đâu?"
+   },
+   {
+    "id": "C",
+    "text": "Con vật nào tìm đến con suối?"
+   },
+   {
+    "id": "D",
+    "text": "Vì sao bầy voi đi thành đàn?"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em lần lượt tìm câu trả lời cho từng câu hỏi ngay trong câu văn.",
+  "feedback_full": "Trong câu có “Mùa khô” (khi nào), “giữa rừng” (ở đâu), “bầy voi” (con vật nào). Câu không nói lí do voi đi thành đàn."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "doan-canh",
+  "stem": "Sắp xếp các câu thành đoạn văn nêu tình cảm với hồ nước quê em. Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Hạt sen bán ở chợ có nhiều giá khác nhau.",
+   "Dạo bước bên hồ, em thấy lòng thật thư thái.",
+   "Dù đi đâu xa, em vẫn mong ngày trở lại ngắm hồ sen.",
+   "Cảnh vật em yêu nhất ở quê là hồ sen đầu làng.",
+   "Mùa hạ, hoa sen nở hồng cả mặt hồ, hương thơm thoang thoảng."
+  ],
+  "thutu": [
+   3,
+   4,
+   1,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xếp: giới thiệu cảnh, tả cảnh, cảm xúc khi đứng trước cảnh, mong muốn.",
+  "feedback_full": "Giới thiệu hồ sen; tả hoa, hương; “lòng thật thư thái” là cảm xúc; “mong ngày trở lại” kết đoạn. Giá hạt sen không nêu tình cảm với cảnh."
+ }
+]

@@ -1,0 +1,115 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài thơ. Những sự vật nào được tả bằng việc làm của con người?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Đàn bướm vàng bay qua."
+   },
+   {
+    "id": "B",
+    "text": "Ông mặt trời thức dậy, vén mây."
+   },
+   {
+    "id": "C",
+    "text": "Sóc nâu chuyền cành hái quả."
+   },
+   {
+    "id": "D",
+    "text": "Suối róc rách hát cả ngày."
+   },
+   {
+    "id": "E",
+    "text": "Rừng xanh rửa mặt bằng giọt sương."
+   }
+  ],
+  "answer": [
+   "B",
+   "D",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Mặt trời, rừng, suối có thật sự thức dậy, rửa mặt, hát không?",
+  "feedback_full": "Thức dậy, vén mây, rửa mặt, hát là việc của người nhưng được dùng cho mặt trời, rừng, suối. Sóc chuyền cành, bướm bay là việc thật của con vật."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "van-iu",
+  "stem": "Kéo tiếng có vần đúng vào mỗi câu. Có một thẻ thừa.",
+  "sentences": [
+   "Chú ___ cao cổ thò đầu qua hàng rào.",
+   "Buổi ___ trong rừng thật yên ả.",
+   "Gió thổi mạnh, cành hoa ___ xuống."
+  ],
+  "cards": [
+   "chiều",
+   "trĩu",
+   "hiêu",
+   "hươu"
+  ],
+  "thutu": [
+   3,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em đánh vần các tiếng có vần iêu, ươu, iu.",
+  "feedback_full": "“Hươu” có vần ươu, viết “hiêu” là sai; “chiều” có vần iêu; “trĩu” có vần iu."
+ },
+ {
+  "type": "mcq",
+  "skill": "khi-nao",
+  "stem": "Từ ngữ nào điền vào chỗ trống để câu trả lời được câu hỏi “Khi nào?”: “___, cả khu rừng rộn rã tiếng chim.”",
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì trời nắng đẹp"
+   },
+   {
+    "id": "B",
+    "text": "Trên ngọn cây"
+   },
+   {
+    "id": "C",
+    "text": "Lúc bình minh"
+   },
+   {
+    "id": "D",
+    "text": "Với giọng hót trong"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em chọn từ ngữ chỉ thời gian.",
+  "feedback_full": "“Lúc bình minh” chỉ thời gian. “Trên ngọn cây” chỉ nơi chốn; “với giọng hót trong” chỉ cách hót; “vì trời nắng đẹp” chỉ lí do."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-rung",
+  "stem": "Kéo câu trả lời phù hợp với từng gợi ý để viết về rừng thông. Có một thẻ thừa.",
+  "sentences": [
+   "Rừng ở đâu? ___",
+   "Trong rừng có gì? ___",
+   "Em có cảm xúc gì? ___"
+  ],
+  "cards": [
+   "Em thấy khoan khoái mỗi lần được dạo dưới tán thông.",
+   "Rừng thông nằm trên ngọn đồi sau trường em.",
+   "Ngày mai, lớp em thi kể chuyện.",
+   "Hàng nghìn cây thông thẳng tắp, lá xanh quanh năm."
+  ],
+  "thutu": [
+   1,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm từ chỉ nơi chốn, từ tả cây cối và từ chỉ cảm xúc.",
+  "feedback_full": "“Nằm trên ngọn đồi” cho biết ở đâu; “hàng nghìn cây thông” cho biết có gì; “khoan khoái” là cảm xúc. Chuyện thi kể chuyện không nói về rừng."
+ }
+]

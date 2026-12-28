@@ -1,0 +1,120 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài thơ. Những việc làm nào cho thấy ông bà rất vui và quý cháu?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Đêm đến, bà kể chuyện cổ tích cho cháu nghe."
+   },
+   {
+    "id": "B",
+    "text": "Bà bưng đĩa ổi vàng mời cháu."
+   },
+   {
+    "id": "C",
+    "text": "Ông đón cháu ở đầu ngõ."
+   },
+   {
+    "id": "D",
+    "text": "Bạn nhỏ thả diều cùng bạn."
+   },
+   {
+    "id": "E",
+    "text": "Cò trắng bay lượn vòng trên đồng."
+   }
+  ],
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em chỉ chọn việc do ông hoặc bà làm.",
+  "feedback_full": "Ông ra tận đầu ngõ đón, bà mang ổi, bà kể chuyện: tất cả vì yêu cháu. Thả diều là việc của bạn nhỏ, cò bay là cảnh đồng quê."
+ },
+ {
+  "type": "mcq",
+  "skill": "tu-ngu",
+  "stem": "Dòng nào chỉ gồm các từ chỉ hoạt động?",
+  "options": [
+   {
+    "id": "A",
+    "text": "tưới, hái, thả, kể"
+   },
+   {
+    "id": "B",
+    "text": "xanh, vàng, thơm, mát"
+   },
+   {
+    "id": "C",
+    "text": "ngõ, đĩa, diều, gà"
+   },
+   {
+    "id": "D",
+    "text": "tưới, vườn, thả, kể"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em thử ghép từng từ sau tiếng “đang”, từ nào không hợp thì dòng đó bị loại.",
+  "feedback_full": "Tưới, hái, thả, kể đều là việc làm. Dòng có “vườn” lẫn từ chỉ sự vật; dòng “ngõ, đĩa, diều, gà” chỉ sự vật; dòng “xanh, vàng, thơm, mát” chỉ đặc điểm."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "cau",
+  "stem": "Kéo từ ngữ vào chỗ trống để được đúng kiểu câu ghi trong ngoặc. Có một thẻ thừa.",
+  "sentences": [
+   "Ông nội em ___ (câu giới thiệu)",
+   "Đàn gà con ___ (câu nêu hoạt động)",
+   "Cánh diều ___ (câu nêu đặc điểm)"
+  ],
+  "cards": [
+   "chạy lon ton theo mẹ.",
+   "của bạn Nam",
+   "là người trồng cây rất giỏi.",
+   "đỏ rực, mềm mại."
+  ],
+  "thutu": [
+   2,
+   0,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Câu giới thiệu thường có từ “là”. Câu nêu hoạt động trả lời “làm gì?”. Câu nêu đặc điểm trả lời “thế nào?”.",
+  "feedback_full": "“Là người trồng cây rất giỏi” giới thiệu ông; “chạy lon ton theo mẹ” nêu hoạt động; “đỏ rực, mềm mại” nêu đặc điểm. “Của bạn Nam” chưa làm thành câu."
+ },
+ {
+  "type": "mcq",
+  "skill": "tin-nhan",
+  "stem": "Hoa cần nhắn cho anh trai: mẹ dặn anh đón em Bi lúc 5 giờ. Tin nhắn nào đủ ý và phù hợp nhất?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Anh Tuấn ơi, hôm nay em ăn hai bát cơm. Em Hoa"
+   },
+   {
+    "id": "B",
+    "text": "Anh Tuấn ơi, mẹ dặn anh đón em Bi lúc 5 giờ chiều nay nhé! Em Hoa"
+   },
+   {
+    "id": "C",
+    "text": "Anh đón em nhé!"
+   },
+   {
+    "id": "D",
+    "text": "Mẹ dặn đón em Bi lúc 5 giờ."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tin nhắn cần có lời gọi, nội dung rõ ràng (việc gì, lúc nào) và tên người viết.",
+  "feedback_full": "Tin nhắn đúng có lời gọi “Anh Tuấn ơi”, việc cần làm, thời gian và tên người viết. Các tin khác thiếu giờ, thiếu tên hoặc nói chuyện không liên quan."
+ }
+]

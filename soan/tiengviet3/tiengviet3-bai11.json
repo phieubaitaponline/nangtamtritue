@@ -1,0 +1,122 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao cô Thu khen cách giúp bạn của Nam?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì Nam làm xong bài đầu tiên."
+   },
+   {
+    "id": "B",
+    "text": "Vì Nam chỉ cho Lan hiểu để tự làm bài."
+   },
+   {
+    "id": "C",
+    "text": "Vì Nam làm bài giúp Lan."
+   },
+   {
+    "id": "D",
+    "text": "Vì Nam cho Lan chép bài của mình."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc lại lời cô Thu ở đoạn 4.",
+  "feedback_full": "Cô nói: “Nam đã giúp bạn theo cách rất hay, đó là chỉ cho bạn tự hiểu bài.” Nam không cho chép bài và cũng không làm thay Lan."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "chinh-ta",
+  "stem": "Kéo tiếng viết đúng chính tả vào mỗi từ. Có một thẻ thừa.",
+  "sentences": [
+   "Tiếng suối chảy ___ rách.",
+   "Cô giáo ___ dàng nhắc nhở em.",
+   "Bố treo chiếc đồng hồ báo ___ lên tường."
+  ],
+  "cards": [
+   "dờ",
+   "giờ",
+   "dịu",
+   "róc"
+  ],
+  "thutu": [
+   3,
+   2,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em nhớ các từ quen thuộc: tiếng nước chảy, tính nết của cô, vật chỉ thời gian.",
+  "feedback_full": "Róc rách viết r; dịu dàng viết d; giờ (thời gian) viết gi. “Dờ” chỉ có trong từ như “dật dờ”, không hợp ở đây."
+ },
+ {
+  "type": "multi-select",
+  "skill": "tu-ngu",
+  "stem": "Những từ ngữ nào chỉ tính tốt của một người bạn trong học tập?",
+  "options": [
+   {
+    "id": "A",
+    "text": "chăm chỉ"
+   },
+   {
+    "id": "B",
+    "text": "que tính"
+   },
+   {
+    "id": "C",
+    "text": "giảng bài"
+   },
+   {
+    "id": "D",
+    "text": "ỷ lại"
+   },
+   {
+    "id": "E",
+    "text": "kiên trì"
+   },
+   {
+    "id": "F",
+    "text": "sẵn lòng giúp đỡ"
+   }
+  ],
+  "answer": [
+   "A",
+   "E",
+   "F"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em tìm từ chỉ tính nết đáng khen, bỏ từ chỉ đồ vật, việc làm và tính chưa tốt.",
+  "feedback_full": "Chăm chỉ, kiên trì, sẵn lòng giúp đỡ là tính tốt. Que tính là đồ vật; giảng bài là việc làm; ỷ lại là hay dựa vào người khác, tính chưa tốt."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Sắp xếp các câu thành đoạn văn kể về một lần em được bạn giúp. Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Thấy em lúng túng, bạn Hương khẽ đưa cho em chiếc bút của mình.",
+   "Hộp bút của Hương được mua ở siêu thị.",
+   "Em cảm ơn Hương và thầm hứa sẽ giúp lại bạn.",
+   "Nhờ có bút của Hương, em làm xong bài kiểm tra đúng giờ.",
+   "Tuần trước, em để quên hộp bút ở nhà."
+  ],
+  "thutu": [
+   4,
+   0,
+   3,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xếp: chuyện xảy ra, bạn giúp, kết quả, tình cảm của em.",
+  "feedback_full": "Quên bút, Hương cho mượn, làm xong bài, cảm ơn bạn. Nơi mua hộp bút không cần kể."
+ }
+]

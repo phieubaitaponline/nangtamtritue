@@ -1,0 +1,129 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài thơ. Hai câu “Nét chữ cô nắn nót / Vẫn theo em chẳng nhoà” ý nói gì?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Bạn nhỏ mang theo quyển vở cũ khi đi xa."
+   },
+   {
+    "id": "B",
+    "text": "Cô giáo luôn đi theo bạn nhỏ khắp nơi."
+   },
+   {
+    "id": "C",
+    "text": "Bút của cô viết rất đậm, không phai mực."
+   },
+   {
+    "id": "D",
+    "text": "Bạn nhỏ sẽ nhớ mãi công ơn dạy dỗ của cô."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em nghĩ xem điều gì có thể theo ta mãi khi ta lớn lên, đi xa.",
+  "feedback_full": "“Mai này em khôn lớn” mà nét chữ vẫn “chẳng nhoà” nghĩa là bạn nhỏ luôn nhớ những điều cô đã dạy. Đây không phải chuyện mực đậm hay cô đi theo."
+ },
+ {
+  "type": "multi-select",
+  "skill": "chinh-ta",
+  "stem": "Những câu nào viết đúng chính tả tất cả các tiếng?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cô giáo khen Lam lăng động."
+   },
+   {
+    "id": "B",
+    "text": "Trang vở trắn tinh thơm mùi giấy."
+   },
+   {
+    "id": "C",
+    "text": "Lan nắn nót viết từng dòng."
+   },
+   {
+    "id": "D",
+    "text": "Cô lói nhẹ nhàng với cả lớp."
+   },
+   {
+    "id": "E",
+    "text": "Nắng lên, sương tan dần."
+   }
+  ],
+  "answer": [
+   "C",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em chú ý tiếng bắt đầu bằng l, n và tiếng có vần ăn, ăng.",
+  "feedback_full": "Hai câu đúng viết đúng l/n. “Lói” phải viết “nói”; “trắn tinh” phải viết “trắng tinh”; “lăng động” phải viết “năng động”."
+ },
+ {
+  "type": "dropdown",
+  "skill": "tu-ngu",
+  "stem": "Chọn từ chỉ hoạt động phù hợp với bàn tay cô giáo.",
+  "lines": [
+   "Tay cô ___ từng nét chữ trên bảng.",
+   " Cô khéo léo ___ tờ giấy thành chiếc thuyền.",
+   " Khi bạn Bi ngã, cô ___ bạn dậy."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "nhai",
+    "viết",
+    "đá"
+   ],
+   [
+    "gấp",
+    "nghe",
+    "uống"
+   ],
+   [
+    "đọc",
+    "ném",
+    "đỡ"
+   ]
+  ],
+  "dung": [
+   1,
+   0,
+   2
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em thử làm động tác bằng tay cho từng từ, từ nào hợp với vật hoặc người trong câu?",
+  "feedback_full": "Tay viết chữ, gấp giấy, đỡ bạn dậy. Các từ khác không phải việc của tay hoặc không hợp nghĩa."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Kéo mỗi câu vào đúng phần của đoạn văn kể về giờ học Âm nhạc. Có một thẻ thừa.",
+  "sentences": [
+   "Giới thiệu giờ học: ___",
+   "Kể việc cô làm: ___",
+   "Kể việc các bạn làm: ___",
+   "Nêu cảm xúc: ___"
+  ],
+  "cards": [
+   "Phòng y tế ở cạnh cổng trường.",
+   "Em chỉ mong giờ Âm nhạc kéo dài mãi.",
+   "Cô vừa đàn vừa hát mẫu cho chúng em nghe.",
+   "Cả lớp vỗ tay theo nhịp rồi hát vang.",
+   "Chiều thứ Năm, lớp em có giờ Âm nhạc."
+  ],
+  "thutu": [
+   4,
+   2,
+   3,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem mỗi câu nói về thời gian, về cô, về các bạn hay về cảm xúc của em.",
+  "feedback_full": "“Chiều thứ Năm” giới thiệu; “cô vừa đàn vừa hát” là việc của cô; “cả lớp vỗ tay” là việc của các bạn; “em chỉ mong” là cảm xúc. Phòng y tế không liên quan."
+ }
+]

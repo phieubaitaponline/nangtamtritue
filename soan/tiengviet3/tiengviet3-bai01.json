@@ -1,0 +1,132 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Mùa hè của Mai và Khoa có điểm gì giống nhau?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Hai bạn đều tập bơi với cậu Tư."
+   },
+   {
+    "id": "B",
+    "text": "Hai bạn đều trồng rau cùng bà."
+   },
+   {
+    "id": "C",
+    "text": "Hai bạn đều được đi biển."
+   },
+   {
+    "id": "D",
+    "text": "Mỗi bạn đều tự mình làm được một việc mới."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em xem lúc đầu Mai chưa biết làm gì, Khoa được bà dạy việc gì và cuối hè mỗi bạn làm được gì.",
+  "feedback_full": "Mai từ chỗ sợ nước đã bơi được một đoạn dài; Khoa được bà dạy và tự gieo được chậu húng quế. Chỉ Mai ra biển và tập bơi với cậu Tư; chỉ Khoa trồng rau với bà."
+ },
+ {
+  "type": "dropdown",
+  "skill": "chinh-ta",
+  "stem": "Chọn tiếng viết đúng chính tả để hoàn thành câu chuyện.",
+  "lines": [
+   "Chủ nhật, An ___ lại chuyện đi trại hè.",
+   " An khoe bức tranh vẽ ___ diều no gió.",
+   " Bạn nào cũng thích chiếc ___ dẻo An mang về."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "cể",
+    "kể",
+    "quể"
+   ],
+   [
+    "kánh",
+    "kính",
+    "cánh"
+   ],
+   [
+    "kẹo",
+    "quẹo",
+    "cẹo"
+   ]
+  ],
+  "dung": [
+   1,
+   2,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em nhớ: trước e, ê, i ta viết chữ nào? Trước a, o, u ta viết chữ nào?",
+  "feedback_full": "Âm “cờ” đứng trước e, ê, i viết là k: kể, kẹo. Đứng trước a, ă, â, o, ô, ơ, u, ư viết là c: cánh."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-ngu",
+  "stem": "Mỗi nhóm có một từ khác loại. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "vỏ ốc",
+     "con thuyền",
+     "bãi cát",
+     "bơi lội"
+    ],
+    "reasons": [
+     "Từ này chỉ sự vật, các từ còn lại chỉ hoạt động.",
+     "Từ này chỉ hoạt động, các từ còn lại chỉ sự vật.",
+     "Từ này chỉ đặc điểm, các từ còn lại chỉ sự vật."
+    ],
+    "odd": 3,
+    "reason": 1
+   },
+   {
+    "cards": [
+     "gieo hạt",
+     "mặn chát",
+     "nhổ cỏ",
+     "tưới cây"
+    ],
+    "reasons": [
+     "Từ này chỉ sự vật, các từ còn lại chỉ hoạt động.",
+     "Từ này chỉ hoạt động, các từ còn lại chỉ đặc điểm.",
+     "Từ này chỉ đặc điểm, các từ còn lại chỉ hoạt động."
+    ],
+    "odd": 1,
+    "reason": 2
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em hỏi từng từ: đó là một vật, một việc làm hay một điểm riêng của vật?",
+  "feedback_full": "Vỏ ốc, bãi cát, con thuyền là sự vật; “bơi lội” là hoạt động. Tưới cây, nhổ cỏ, gieo hạt là việc làm; “mặn chát” là đặc điểm của vị."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-doan",
+  "stem": "Đoạn văn kể về mùa hè của Bình còn thiếu chi tiết. Kéo chi tiết phù hợp vào chỗ trống. Có một thẻ thừa.",
+  "sentences": [
+   "Hè này, Bình về quê ngoại ___.",
+   "Sáng sáng, Bình theo ông ra ao ___.",
+   "Tối đến, cả nhà trải chiếu ngoài sân ___."
+  ],
+  "cards": [
+   "cho cá ăn",
+   "ngắm trăng",
+   "chơi hai tuần",
+   "làm bài kiểm tra cuối kì"
+  ],
+  "thutu": [
+   2,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem mỗi câu nói về lúc nào, ở đâu, rồi chọn việc hợp với nơi đó.",
+  "feedback_full": "Về quê chơi hai tuần; ra ao để cho cá ăn; tối ngồi ngoài sân để ngắm trăng. Làm bài kiểm tra không phải việc trong kì nghỉ ở quê."
+ }
+]

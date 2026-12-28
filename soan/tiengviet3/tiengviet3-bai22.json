@@ -1,0 +1,126 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài đọc. Vì sao bà nói Minh “như là đôi mắt của ông”?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì Minh đọc báo, đọc truyện cho ông nghe."
+   },
+   {
+    "id": "B",
+    "text": "Vì mắt Minh giống hệt mắt ông."
+   },
+   {
+    "id": "C",
+    "text": "Vì Minh mua kính mới cho ông."
+   },
+   {
+    "id": "D",
+    "text": "Vì Minh dắt ông đi, nhắc ông chỗ có bậc thềm."
+   },
+   {
+    "id": "E",
+    "text": "Vì Minh cũng phải nheo mắt khi đọc."
+   }
+  ],
+  "answer": [
+   "A",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Mắt giúp ta đọc chữ và nhìn đường. Em xem Minh đã làm thay mắt ông những việc gì.",
+  "feedback_full": "Mắt ông mờ nên Minh đọc thay ông và dắt ông đi, nhắc ông bước cẩn thận. Bà không so hình dáng đôi mắt; bài không kể chuyện mua kính."
+ },
+ {
+  "type": "dropdown",
+  "skill": "tu-ngu",
+  "stem": "Chọn từ chỉ đặc điểm phù hợp với người ông.",
+  "lines": [
+   "Mái tóc ông ___ như cước.",
+   " Giọng ông kể chuyện ___, dễ nghe.",
+   " Dáng ông hơi ___ vì tuổi cao."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "bạc trắng",
+    "đen nhánh",
+    "vàng hoe"
+   ],
+   [
+    "chua loét",
+    "nhăn nheo",
+    "trầm ấm"
+   ],
+   [
+    "xanh mướt",
+    "còng",
+    "tròn xoe"
+   ]
+  ],
+  "dung": [
+   0,
+   2,
+   1
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em xem từ nào dùng cho tóc người già, từ nào dùng cho giọng nói, từ nào dùng cho dáng người.",
+  "feedback_full": "Cước màu trắng nên tóc bạc trắng; giọng nói thì trầm ấm; dáng người già thường còng. Các từ khác không hợp với tóc, giọng, dáng của ông."
+ },
+ {
+  "type": "mcq",
+  "skill": "cau-ke",
+  "stem": "Dòng nào chuyển câu hỏi “Ông có thích đọc báo không?” thành câu kể đúng?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Ông đọc báo đi!"
+   },
+   {
+    "id": "B",
+    "text": "Ông thích đọc báo."
+   },
+   {
+    "id": "C",
+    "text": "Ông thích đọc báo chưa?"
+   },
+   {
+    "id": "D",
+    "text": "Ông có thích đọc báo."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Câu kể nêu một điều, kết thúc bằng dấu chấm, không có từ để hỏi hay lời yêu cầu.",
+  "feedback_full": "“Ông thích đọc báo.” là câu kể trọn ý. “Ông có thích đọc báo.” còn sót từ của câu hỏi nên chưa đúng; hai câu còn lại là câu hỏi và câu khiến."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "doan-tinh-cam",
+  "stem": "Đoạn văn nêu tình cảm với bố còn thiếu. Kéo câu vào đúng chỗ. Có một thẻ thừa.",
+  "sentences": [
+   "Giới thiệu: ___",
+   "Kỉ niệm: ___",
+   "Tình cảm: ___"
+  ],
+  "cards": [
+   "Hôm em sốt cao, bố cõng em đi khám giữa trời mưa.",
+   "Em thương bố và mong mình lớn thật nhanh để đỡ đần bố.",
+   "Bố em có hai chiếc áo sơ mi trắng.",
+   "Người em gần gũi nhất trong nhà là bố."
+  ],
+  "thutu": [
+   3,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Kỉ niệm là chuyện đã xảy ra một lần; tình cảm có các từ như “thương”, “mong”.",
+  "feedback_full": "Câu “gần gũi nhất” giới thiệu; “hôm em sốt cao” là kỉ niệm; “em thương bố” là tình cảm. Số áo của bố không cho thấy tình cảm."
+ }
+]

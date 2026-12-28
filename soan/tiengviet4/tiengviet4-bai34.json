@@ -49,7 +49,7 @@
    },
    {
     "id": "C",
-    "text": "Bữa sáng nay em ăn món mì nhanh."
+    "text": "Bữa sáng nay em ăn món ăn nhanh."
    },
    {
     "id": "D",
@@ -61,7 +61,7 @@
   ],
   "instruction": "Chọn đáp án đúng.",
   "hint": "Em hỏi: “nhanh” trả lời cho câu hỏi “làm việc gì như thế nào?” hay “vật đó thuộc loại nào?”.",
-  "feedback_full": "“Chép bài rất nhanh”: “nhanh” cho biết hoạt động chép diễn ra thế nào. Ở các câu kia, “nhanh” đi với xe, tàu, mì nên chỉ đặc điểm của sự vật."
+  "feedback_full": "“Chép bài rất nhanh”: “nhanh” cho biết hoạt động chép diễn ra thế nào. Ở các câu kia, “nhanh” đi với xe, tàu, món ăn nên chỉ đặc điểm của sự vật."
  },
  {
   "type": "dropdown",
@@ -110,7 +110,7 @@
   ],
   "cards": [
    "em tự gấp quần áo, rửa bát sau bữa cơm.",
-   "tối nào mẹ cũng khâu áo đến khuya, mắt đỏ hoe.",
+   "tối nào mẹ cũng khâu áo đến khuya, mắt mỏi nhừ.",
    "nhà em có ba tầng.",
    "mẹ ôm em vào lòng, tay xoa nhẹ mái tóc."
   ],

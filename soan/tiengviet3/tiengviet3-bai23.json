@@ -1,0 +1,124 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-hieu",
+  "stem": "Đọc lại bài thơ. Người anh thể hiện tình yêu với em qua những việc nào?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Đỡ em khi ngã, thổi vết đau và hứa che chở em."
+   },
+   {
+    "id": "B",
+    "text": "Dạy em chào hỏi mọi người."
+   },
+   {
+    "id": "C",
+    "text": "Buộc nơ cho em mỗi sáng."
+   },
+   {
+    "id": "D",
+    "text": "Vẽ ông mặt trời tặng em."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc khổ 3 và khổ 4, tìm việc của “tôi”.",
+  "feedback_full": "“Tôi chạy đến đỡ em / Thổi vết đau” và “Tôi hứa sẽ luôn luôn / Che chở em”. Vẽ ông mặt trời, chào to là việc của em bé; bài không nói ai buộc nơ."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "chinh-ta",
+  "stem": "Kéo tiếng viết đúng chính tả vào mỗi câu. Có một thẻ thừa.",
+  "sentences": [
+   "Bé ngủ một ___ thật ngon.",
+   "Anh ___ nước cho em rửa tay.",
+   "Hạt ___ lăn trên tà áo mới của mẹ."
+  ],
+  "cards": [
+   "sương",
+   "sươn",
+   "giấc",
+   "dội"
+  ],
+  "thutu": [
+   2,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em phân biệt gi, d và vần ương, ươn.",
+  "feedback_full": "“Giấc ngủ” viết gi; “dội nước” viết d; “hạt sương” có vần ương. “Sươn” là cách viết sai của “sương”."
+ },
+ {
+  "type": "multi-select",
+  "skill": "tu-ngu",
+  "stem": "Những từ ngữ nào tả dáng vẻ đáng yêu của em bé?",
+  "options": [
+   {
+    "id": "A",
+    "text": "nghiêm nghị"
+   },
+   {
+    "id": "B",
+    "text": "bụ bẫm"
+   },
+   {
+    "id": "C",
+    "text": "bạc phơ"
+   },
+   {
+    "id": "D",
+    "text": "lẫm chẫm"
+   },
+   {
+    "id": "E",
+    "text": "bập bẹ"
+   },
+   {
+    "id": "F",
+    "text": "cao lớn"
+   }
+  ],
+  "answer": [
+   "B",
+   "D",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em nhớ lại một em bé mới tập đi, tập nói trông thế nào.",
+  "feedback_full": "Bụ bẫm: mũm mĩm; lẫm chẫm: mới tập đi; bập bẹ: mới tập nói. Bạc phơ, nghiêm nghị, cao lớn thường tả người lớn."
+ },
+ {
+  "type": "mcq",
+  "skill": "viet-doan",
+  "stem": "Bạn Tâm viết: “Bống rất đáng yêu.” Câu nào viết tiếp hay nhất để làm rõ ý đó?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Tâm học lớp 3, trường ở gần nhà."
+   },
+   {
+    "id": "B",
+    "text": "Bống là tên ở nhà của em trai Tâm."
+   },
+   {
+    "id": "C",
+    "text": "Mỗi khi Tâm đi học về, Bống lại giơ hai tay đòi anh bế."
+   },
+   {
+    "id": "D",
+    "text": "Bống cũng rất đáng yêu, đáng yêu lắm."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Câu viết tiếp nên kể một việc cụ thể cho thấy Bống đáng yêu.",
+  "feedback_full": "“Giơ hai tay đòi anh bế” là hình ảnh cụ thể, giúp người đọc hình dung. Câu lặp lại “đáng yêu” không thêm điều gì; hai câu còn lại nói sang ý khác."
+ }
+]
