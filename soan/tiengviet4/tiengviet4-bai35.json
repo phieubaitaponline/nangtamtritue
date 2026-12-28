@@ -1,0 +1,109 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Chi tiết “Vai áo ông ướt sũng” nói lên điều gì về ông nội?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Ông không quản mưa ướt để đến đón cháu."
+   },
+   {
+    "id": "B",
+    "text": "Ông thích đi dưới trời mưa."
+   },
+   {
+    "id": "C",
+    "text": "Ông quên mang áo mưa cho Bin."
+   },
+   {
+    "id": "D",
+    "text": "Ông giận Bin vì phải đi đón."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em nhớ lại hôm ấy trời thế nào, ông đến để làm gì và thái độ của ông ra sao.",
+  "feedback_full": "Trời mưa to nhưng ông vẫn đến, còn mang thêm áo mưa nhỏ cho Bin và cười hiền. Vì vậy vai áo ướt sũng cho thấy ông thương cháu, không ngại mưa gió."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "cn-vn",
+  "stem": "Xét câu: “Những chú chim non trong vòm lá hót líu lo.” Mỗi ý đúng hay sai?",
+  "rows": [
+   {
+    "text": "Vị ngữ là “hót líu lo”.",
+    "answer": true
+   },
+   {
+    "text": "Chủ ngữ là “Những chú chim non trong vòm lá”.",
+    "answer": true
+   },
+   {
+    "text": "Chủ ngữ chỉ là từ “vòm lá”.",
+    "answer": false
+   },
+   {
+    "text": "Vị ngữ cho biết hoạt động của chủ ngữ.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi ý.",
+  "hint": "Em đặt câu hỏi “Con gì hót líu lo?” rồi trả lời thật đầy đủ.",
+  "feedback_full": "Hỏi “Con gì hót líu lo?”, trả lời: những chú chim non trong vòm lá, đó là chủ ngữ. “Hót líu lo” cho biết chủ ngữ làm gì nên là vị ngữ nêu hoạt động."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "cn-vn",
+  "stem": "Kéo vị ngữ thích hợp vào chỗ trống để được đúng kiểu câu ghi trong ngoặc. Có một thẻ thừa.",
+  "sentences": [
+   "Ông nội em ___ (giới thiệu)",
+   "Mái tóc của ông ___ (nêu đặc điểm)",
+   "Chiều chiều, ông ___ (nêu hoạt động)"
+  ],
+  "cards": [
+   "dắt em ra bờ sông hóng mát.",
+   "chiếc gậy trúc của ông",
+   "bạc trắng như cước.",
+   "là một thầy giáo về hưu."
+  ],
+  "thutu": [
+   3,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Vị ngữ giới thiệu thường bắt đầu bằng “là”; vị ngữ nêu đặc điểm trả lời “thế nào?”; vị ngữ nêu hoạt động trả lời “làm gì?”.",
+  "feedback_full": "“Là một thầy giáo về hưu” giới thiệu về ông; “bạc trắng như cước” tả mái tóc; “dắt em ra bờ sông hóng mát” kể việc ông làm. “Chiếc gậy trúc của ông” chỉ gọi tên sự vật, không làm vị ngữ ở các câu này."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-tinh-cam",
+  "stem": "Sắp xếp các câu thành đoạn văn nêu tình cảm với anh trai. Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Xe đạp có hai bánh và một bàn đạp.",
+   "Trong nhà, em thân nhất với anh Tuấn.",
+   "Nhờ có anh, em không những biết đi xe mà còn thấy mình can đảm hơn.",
+   "Hồi em tập đi xe đạp, chiều nào anh cũng chạy theo giữ yên xe.",
+   "Có lần em ngã, anh vội đỡ em dậy, phủi đất trên áo rồi động viên em tập tiếp."
+  ],
+  "thutu": [
+   1,
+   3,
+   4,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm câu giới thiệu người được nhắc đến, rồi kỉ niệm chung, một lần cụ thể và điều em nhận được.",
+  "feedback_full": "Mở đầu giới thiệu anh; rồi kể anh giúp tập xe; “Có lần” kể một chuyện cụ thể; kết nêu điều em nhận được từ anh. Câu nói về cấu tạo xe đạp không nêu tình cảm."
+ }
+]

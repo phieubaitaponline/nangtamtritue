@@ -1,0 +1,114 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những việc làm nào cho thấy bà luôn nghĩ đến con cháu?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Các cháu ăn bưởi ngon lành."
+   },
+   {
+    "id": "B",
+    "text": "Chim thường mổ quả trong vườn."
+   },
+   {
+    "id": "C",
+    "text": "Vườn nhà bà có một cây bưởi già."
+   },
+   {
+    "id": "D",
+    "text": "Bà để dành những quả bưởi to nhất chờ Tết."
+   },
+   {
+    "id": "E",
+    "text": "Bà ra vườn bọc từng quả bưởi giữa mùa đông rét buốt."
+   }
+  ],
+  "answer": [
+   "D",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em chọn chi tiết kể việc bà làm, không chọn chi tiết tả cảnh hay việc của người khác.",
+  "feedback_full": "Để dành quả to nhất và chịu rét bọc từng quả đều vì muốn con cháu có bưởi ngon ngày Tết. Cây bưởi già là cảnh vật; các cháu ăn, chim mổ quả không phải việc của bà."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Các từ sau đều chỉ hoạt động của mắt. Kéo mỗi từ vào câu phù hợp nhất. Có một thẻ thừa.",
+  "sentences": [
+   "Bé ___ qua khe cửa xem ai đang gọi.",
+   "Du khách đứng trên đồi, ___ cảnh hoàng hôn tuyệt đẹp.",
+   "Bác sĩ ___ vết thương để tìm mảnh kính vỡ."
+  ],
+  "cards": [
+   "xem xét kĩ",
+   "lim dim ngủ",
+   "hé nhìn",
+   "say sưa ngắm"
+  ],
+  "thutu": [
+   2,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em dựa vào mục đích nhìn: nhìn qua khe hở, nhìn để thưởng thức hay nhìn để tìm.",
+  "feedback_full": "Nhìn qua khe hẹp là “hé nhìn”; nhìn để thưởng thức cảnh đẹp là “ngắm”; nhìn cẩn thận để tìm là “xem xét kĩ”. “Lim dim ngủ” là mắt gần nhắm lại, không hợp câu nào."
+ },
+ {
+  "type": "mcq",
+  "skill": "tu-ngu",
+  "stem": "Từ “trông” trong câu nào có nghĩa là “chăm sóc, coi giữ”?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bà đứng trông theo cho đến khi xe khuất."
+   },
+   {
+    "id": "B",
+    "text": "Từ trên cao trông xuống, dòng sông như dải lụa."
+   },
+   {
+    "id": "C",
+    "text": "Trông trời, trông đất, trông mây."
+   },
+   {
+    "id": "D",
+    "text": "Chủ nhật, em ở nhà trông em bé cho mẹ đi chợ."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em thử thay “trông” bằng “nhìn” ở từng câu, câu nào không thay được thì xem kĩ.",
+  "feedback_full": "“Trông em bé” nghĩa là ở bên chăm sóc, coi giữ em bé. Ở ba câu còn lại, có thể thay “trông” bằng “nhìn” nên “trông” chỉ hoạt động của mắt."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-tinh-cam",
+  "stem": "Kéo mỗi ý vào đúng phần của đoạn văn nêu tình cảm với nhân vật Dế Mèn. Có một thẻ thừa.",
+  "sentences": [
+   "Mở đầu: ___",
+   "Điều ấn tượng: ___",
+   "Tình cảm gợi ra: ___"
+  ],
+  "cards": [
+   "Dế thường sống ở bãi cỏ.",
+   "Trong các nhân vật đã đọc, em mến nhất chú Dế Mèn.",
+   "Dế Mèn dám đứng ra bênh vực chị Nhà Trò yếu ớt.",
+   "Em cảm phục và cũng muốn giúp đỡ bạn bè bị bắt nạt."
+  ],
+  "thutu": [
+   1,
+   2,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Mở đầu giới thiệu nhân vật; tiếp theo nêu việc làm đáng nhớ; sau đó nêu cảm xúc của em.",
+  "feedback_full": "“Em mến nhất chú Dế Mèn” giới thiệu nhân vật; bênh vực Nhà Trò là việc làm gây ấn tượng; “cảm phục” là tình cảm. Nơi sống của loài dế không thuộc đoạn văn này."
+ }
+]

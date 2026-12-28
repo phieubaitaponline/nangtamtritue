@@ -1,0 +1,123 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Điều gì đã thôi thúc Lan ước mơ trở thành bác sĩ?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Lời khuyên của thầy giáo dạy khoa học."
+   },
+   {
+    "id": "B",
+    "text": "Mong muốn được nhiều người biết đến."
+   },
+   {
+    "id": "C",
+    "text": "Ý thích được mặc chiếc áo trắng."
+   },
+   {
+    "id": "D",
+    "text": "Tình thương bà và mong muốn chữa khỏi bệnh cho bà."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc lại câu kể về lúc bà ốm.",
+  "feedback_full": "“Mỗi lần thấy bà ốm, Lan lại mong ước mình có thể chữa khỏi bệnh cho bà”, vì thế Lan muốn làm bác sĩ. Đoạn văn không nhắc đến lời khuyên của thầy, áo trắng hay sự nổi tiếng."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-ngu",
+  "stem": "Mỗi nhóm có một từ khác nghĩa với các từ còn lại. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "nguyện vọng",
+     "ước muốn",
+     "mơ hồ",
+     "mơ ước"
+    ],
+    "reasons": [
+     "Từ này nói về điều mong muốn, các từ còn lại nghĩa là không rõ ràng.",
+     "Từ này chỉ người, các từ còn lại chỉ vật.",
+     "Từ này nghĩa là không rõ ràng, các từ còn lại nói về điều mong muốn."
+    ],
+    "odd": 2,
+    "reason": 2
+   },
+   {
+    "cards": [
+     "cao cả",
+     "lớn lao",
+     "cao đẹp",
+     "tầm thường"
+    ],
+    "reasons": [
+     "Từ này chỉ hoạt động, các từ còn lại chỉ đặc điểm.",
+     "Từ này dùng để khen, các từ còn lại dùng để chê.",
+     "Từ này dùng để chê, các từ còn lại dùng để khen ước mơ đẹp."
+    ],
+    "odd": 3,
+    "reason": 2
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Đừng chỉ nhìn các tiếng giống nhau; em thử giải nghĩa từng từ.",
+  "feedback_full": "“Mơ hồ” có tiếng “mơ” nhưng nghĩa là không rõ ràng; ba từ kia chỉ điều mong muốn. “Tầm thường” có ý chê; cao đẹp, lớn lao, cao cả có ý khen."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Kéo thành ngữ phù hợp vào mỗi tình huống. Có một thẻ thừa.",
+  "sentences": [
+   "Lan mong có bạn chơi cùng thì đúng lúc Hoa đến, thật là ___",
+   "Việc trong tay làm chưa xong đã đòi việc khác, đúng là ___",
+   "Dù đường xa, đèo dốc, các chú bộ đội vẫn vững bước vì đã ___"
+  ],
+  "cards": [
+   "chân cứng đá mềm.",
+   "cầu được ước thấy.",
+   "đứng núi này trông núi nọ.",
+   "chậm như rùa."
+  ],
+  "thutu": [
+   1,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em nghĩ xem mỗi tình huống nói về điều mong muốn thành sự thật, sự không yên lòng với việc đang có hay sức dẻo dai.",
+  "feedback_full": "“Cầu được ước thấy”: điều mong muốn thành sự thật. “Đứng núi này trông núi nọ”: không bằng lòng với cái đang có. “Chân cứng đá mềm”: khoẻ mạnh, vượt mọi gian khó. “Chậm như rùa” không hợp câu nào."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-con-vat",
+  "stem": "Kéo mỗi ý vào đúng mục trong dàn ý bài văn tả con trâu. Có một thẻ thừa.",
+  "sentences": [
+   "Tả bao quát: ___",
+   "Tả chi tiết một bộ phận: ___",
+   "Tả hoạt động: ___",
+   "Nêu tình cảm: ___"
+  ],
+  "cards": [
+   "cặp sừng cong vút như hai lưỡi liềm",
+   "chiếc máy cày chạy bằng dầu",
+   "to lớn, da đen bóng, trông vạm vỡ",
+   "kéo cày băng băng trên thửa ruộng",
+   "em coi trâu như người bạn của gia đình"
+  ],
+  "thutu": [
+   2,
+   0,
+   3,
+   4
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Bao quát là nhìn cả con vật; chi tiết là một bộ phận; hoạt động là việc con vật làm.",
+  "feedback_full": "Tầm vóc, màu da là tả bao quát; cặp sừng là một bộ phận; kéo cày là hoạt động; coi như người bạn là tình cảm. Máy cày không phải con trâu."
+ }
+]

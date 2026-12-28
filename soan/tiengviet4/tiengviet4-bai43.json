@@ -1,0 +1,125 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Trình tự nào đúng với các hoạt động trong buổi lễ?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Xem văn nghệ, rồi mới tập hát."
+   },
+   {
+    "id": "B",
+    "text": "Nghe cô hiệu trưởng kể chuyện về Bác, rồi xem văn nghệ."
+   },
+   {
+    "id": "C",
+    "text": "Trang trí cờ hoa sau khi buổi lễ kết thúc."
+   },
+   {
+    "id": "D",
+    "text": "Tập hát trong buổi lễ, rồi nghe kể chuyện."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em chú ý cụm từ “Sau đó” và phân biệt việc chuẩn bị với việc diễn ra trong buổi lễ.",
+  "feedback_full": "Cô hiệu trưởng kể chuyện trước, “Sau đó, các lớp biểu diễn văn nghệ”. Tập hát là việc chuẩn bị nhiều ngày trước buổi lễ; cờ hoa đã rực rỡ từ đầu."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "trang-ngu",
+  "stem": "Kéo trạng ngữ bổ sung đúng loại thông tin ghi trong ngoặc. Có một thẻ thừa.",
+  "sentences": [
+   "___, Bác Hồ rời bến Nhà Rồng. (thời gian)",
+   "___, nhân dân ta đã chiến đấu anh dũng. (mục đích)",
+   "___, hàng nghìn người lắng nghe Bác đọc Tuyên ngôn. (nơi chốn)"
+  ],
+  "cards": [
+   "Tại Quảng trường Ba Đình",
+   "Ngày 5 tháng 6 năm 1911",
+   "Nhân dân cả nước",
+   "Để giành lại độc lập"
+  ],
+  "thutu": [
+   1,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Trạng ngữ chỉ thời gian trả lời “khi nào?”, chỉ nơi chốn trả lời “ở đâu?”, chỉ mục đích trả lời “để làm gì?”.",
+  "feedback_full": "“Ngày 5 tháng 6 năm 1911” chỉ thời gian; “Để giành lại độc lập” chỉ mục đích; “Tại Quảng trường Ba Đình” chỉ nơi chốn. “Nhân dân cả nước” chỉ người nên không phải trạng ngữ."
+ },
+ {
+  "type": "mcq",
+  "skill": "trang-ngu",
+  "stem": "Câu nào đặt dấu phẩy đúng để tách trạng ngữ?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Trong, vườn Bác hàng dâm bụt nở đỏ tươi."
+   },
+   {
+    "id": "B",
+    "text": "Trong vườn Bác hàng dâm bụt, nở đỏ tươi."
+   },
+   {
+    "id": "C",
+    "text": "Trong vườn, Bác hàng dâm bụt nở đỏ tươi."
+   },
+   {
+    "id": "D",
+    "text": "Trong vườn Bác, hàng dâm bụt nở đỏ tươi."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em tìm bộ phận trả lời câu hỏi “Ở đâu?”, dấu phẩy đặt ngay sau bộ phận đó.",
+  "feedback_full": "“Trong vườn Bác” cho biết nơi chốn nên là trạng ngữ, dấu phẩy đặt ngay sau. “Hàng dâm bụt” là chủ ngữ, “nở đỏ tươi” là vị ngữ, không tách hai bộ phận này bằng dấu phẩy."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "trang-ngu",
+  "stem": "Mỗi nhóm có một trạng ngữ khác loại. Bấm vào trạng ngữ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "Giữa rừng Việt Bắc",
+     "Để bảo vệ biên giới",
+     "Trên đỉnh đồi",
+     "Bên bờ suối"
+    ],
+    "reasons": [
+     "Trạng ngữ này chỉ nơi chốn, các trạng ngữ còn lại chỉ mục đích.",
+     "Trạng ngữ này chỉ mục đích, các trạng ngữ còn lại chỉ nơi chốn.",
+     "Trạng ngữ này chỉ thời gian, các trạng ngữ còn lại chỉ nơi chốn."
+    ],
+    "odd": 1,
+    "reason": 1
+   },
+   {
+    "cards": [
+     "Mùa thu năm ấy",
+     "Sau chiến thắng",
+     "Tờ mờ sáng",
+     "Dưới mái nhà sàn"
+    ],
+    "reasons": [
+     "Trạng ngữ này chỉ thời gian, các trạng ngữ còn lại chỉ nơi chốn.",
+     "Trạng ngữ này chỉ nơi chốn, các trạng ngữ còn lại chỉ thời gian.",
+     "Trạng ngữ này chỉ mục đích, các trạng ngữ còn lại chỉ thời gian."
+    ],
+    "odd": 3,
+    "reason": 1
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em đặt câu hỏi “Khi nào?”, “Ở đâu?”, “Để làm gì?” cho từng cụm từ.",
+  "feedback_full": "Bên bờ suối, trên đỉnh đồi, giữa rừng trả lời “ở đâu?”; “Để bảo vệ biên giới” trả lời “để làm gì?”. Tờ mờ sáng, mùa thu năm ấy, sau chiến thắng trả lời “khi nào?”; “Dưới mái nhà sàn” trả lời “ở đâu?”."
+ }
+]

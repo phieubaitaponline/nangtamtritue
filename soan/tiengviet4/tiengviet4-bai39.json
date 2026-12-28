@@ -1,0 +1,127 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những ý nào cho thấy khu vườn vừa đẹp vừa có ích?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Hoa trong vườn cho đàn ong hút mật."
+   },
+   {
+    "id": "B",
+    "text": "Khu vườn bỏ hoang, không ai chăm sóc."
+   },
+   {
+    "id": "C",
+    "text": "Phượng nở đỏ rực, vườn rực rỡ sắc hoa."
+   },
+   {
+    "id": "D",
+    "text": "Trong vườn chỉ có một loài cây."
+   },
+   {
+    "id": "E",
+    "text": "Nhãn chín vàng, trĩu nặng, sắp được hái."
+   }
+  ],
+  "answer": [
+   "A",
+   "C",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em tìm chi tiết về sắc hoa, về quả chín và về đàn ong.",
+  "feedback_full": "Hoa rực rỡ là vẻ đẹp; quả nhãn chín và mật cho ong là lợi ích. Chiều nào bà cũng tưới cây nên vườn không bỏ hoang; trong vườn có cả phượng và nhãn."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "cn-vn",
+  "stem": "Mỗi nhận xét về vị ngữ trong các câu dưới đây đúng hay sai?",
+  "rows": [
+   {
+    "text": "“Lũ trẻ trèo lên cây hái quả.” – Vị ngữ nêu đặc điểm của lũ trẻ.",
+    "answer": false
+   },
+   {
+    "text": "“Lá ổi hơi nhám.” – Vị ngữ nêu đặc điểm của lá ổi.",
+    "answer": true
+   },
+   {
+    "text": "“Cây ổi là món quà của ông.” – Vị ngữ giới thiệu về cây ổi.",
+    "answer": true
+   },
+   {
+    "text": "“Hoa ổi trắng muốt.” – Vị ngữ là “Hoa ổi”.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi ý.",
+  "hint": "Vị ngữ trả lời câu hỏi “làm gì?”, “thế nào?” hoặc “là ai, là gì?”. Em thử đặt từng câu hỏi.",
+  "feedback_full": "“Là món quà của ông” giới thiệu; “hơi nhám” nêu đặc điểm. “Trèo lên cây hái quả” trả lời “làm gì?” nên nêu hoạt động. Trong “Hoa ổi trắng muốt”, “Hoa ổi” là chủ ngữ, “trắng muốt” mới là vị ngữ."
+ },
+ {
+  "type": "dropdown",
+  "skill": "cn-vn",
+  "stem": "Chọn vị ngữ để đoạn văn hợp lí.",
+  "lines": [
+   "Ông ngoại ___.",
+   " Cây xoài ông trồng ___ khắp sân.",
+   " Mùa thu, lá vàng ___."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "rụng đầy gốc",
+    "toả bóng mát rượi",
+    "là người trồng nhiều cây nhất xóm"
+   ],
+   [
+    "cầm bình tưới",
+    "toả bóng mát rượi",
+    "là người trồng cây"
+   ],
+   [
+    "rụng đầy gốc",
+    "là người trồng cây",
+    "cầm bình tưới"
+   ]
+  ],
+  "dung": [
+   2,
+   1,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em xem mỗi chủ ngữ là người, là cây hay là lá, rồi chọn điều có thể nói về nó.",
+  "feedback_full": "Ông ngoại là người nên hợp với “là người trồng nhiều cây nhất xóm”; cây xoài toả bóng mát; lá vàng rụng xuống gốc."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-huong-dan",
+  "stem": "Sắp xếp các việc theo đúng trình tự trong hướng dẫn sử dụng bình nước giữ nhiệt. Có một thẻ thừa.",
+  "sentences": [
+   "Việc thứ nhất: ___",
+   "Việc thứ hai: ___",
+   "Việc thứ ba: ___",
+   "Việc thứ tư: ___"
+  ],
+  "cards": [
+   "Vặn chặt nắp để nước không đổ ra ngoài.",
+   "Uống hết nước thì rửa bình, để khô ráo.",
+   "Rót nước vào, chừa cách miệng bình khoảng hai đốt ngón tay.",
+   "Bình của em có hình chú gấu.",
+   "Rửa sạch và tráng bình trước khi dùng."
+  ],
+  "thutu": [
+   4,
+   2,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em nghĩ đến lúc trước khi dùng, trong khi dùng và sau khi dùng.",
+  "feedback_full": "Trước khi dùng phải rửa bình; rồi rót nước; sau đó vặn nắp; dùng xong rửa và để khô. Hình chú gấu là đặc điểm của bình, không phải một việc cần làm."
+ }
+]

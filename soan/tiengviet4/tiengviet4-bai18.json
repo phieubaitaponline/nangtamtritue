@@ -1,0 +1,132 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Hình ảnh so sánh chiếc đèn “đỏ rực như một bông hoa lửa” giúp em cảm nhận điều gì?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Chiếc đèn có mùi thơm như hoa."
+   },
+   {
+    "id": "B",
+    "text": "Chiếc đèn sáng rực, đẹp lung linh khi được thắp nến."
+   },
+   {
+    "id": "C",
+    "text": "Chiếc đèn được làm từ những cánh hoa thật."
+   },
+   {
+    "id": "D",
+    "text": "Chiếc đèn bị cháy và phải dập lửa."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "“Hoa lửa” gợi cho em màu sắc và ánh sáng như thế nào?",
+  "feedback_full": "Giấy bóng kính đỏ có ánh nến bên trong nên toả sáng rực rỡ, đẹp như bông hoa. Đèn làm bằng tre và giấy bóng kính, không bị cháy, cũng không có mùi thơm của hoa."
+ },
+ {
+  "type": "dropdown",
+  "skill": "tu-ngu",
+  "stem": "Chọn từ có tiếng “sáng” phù hợp nghĩa của mỗi câu.",
+  "lines": [
+   "Nhạc sĩ vừa ___ một ca khúc về mái trường.",
+   " Ông Ê-đi-xơn đã ___ ra nhiều loại máy móc có ích.",
+   " Căn phòng có cửa sổ lớn nên rất ___."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "sáng tác",
+    "sáng sớm",
+    "sáng chế"
+   ],
+   [
+    "sáng sủa",
+    "sáng chế",
+    "sáng tác"
+   ],
+   [
+    "sáng sủa",
+    "sáng sớm",
+    "sáng tác"
+   ]
+  ],
+  "dung": [
+   0,
+   1,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em xem câu nói về bài hát, về máy móc hay về ánh sáng trong phòng.",
+  "feedback_full": "“Sáng tác”: làm ra tác phẩm nghệ thuật. “Sáng chế”: nghĩ và chế tạo ra cái mới. “Sáng sủa”: có nhiều ánh sáng."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-ngu",
+  "stem": "Mỗi nhóm có một từ khác nhóm. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "nhà văn",
+     "hoạ sĩ",
+     "nhạc sĩ",
+     "thợ rèn"
+    ],
+    "reasons": [
+     "Từ này chỉ người sáng tác nghệ thuật, các từ còn lại chỉ người làm ra đồ dùng.",
+     "Từ này chỉ người làm ra đồ dùng bằng sắt, các từ còn lại chỉ người sáng tác nghệ thuật.",
+     "Từ này chỉ đồ vật, các từ còn lại chỉ người."
+    ],
+    "odd": 3,
+    "reason": 1
+   },
+   {
+    "cards": [
+     "khán giả",
+     "vở kịch",
+     "bức tượng",
+     "bài hát"
+    ],
+    "reasons": [
+     "Từ này chỉ tác phẩm nghệ thuật, các từ còn lại chỉ người xem.",
+     "Từ này chỉ nơi biểu diễn, các từ còn lại chỉ tác phẩm nghệ thuật.",
+     "Từ này chỉ người xem, các từ còn lại chỉ tác phẩm nghệ thuật."
+    ],
+    "odd": 0,
+    "reason": 2
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em hỏi: người này làm ra thứ gì? Từ này chỉ tác phẩm hay chỉ người?",
+  "feedback_full": "Nhà văn viết truyện, nhạc sĩ viết nhạc, hoạ sĩ vẽ tranh; “thợ rèn” làm đồ dùng bằng sắt. Bài hát, vở kịch, bức tượng là tác phẩm; “khán giả” là người xem."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-tuong-tuong",
+  "stem": "Bin tìm ý cho đoạn văn tưởng tượng viết tiếp câu chuyện «Con quạ thông minh». Kéo mỗi ý vào đúng phần. Có một thẻ thừa.",
+  "sentences": [
+   "Mở đầu: ___",
+   "Triển khai: ___",
+   "Kết thúc: ___"
+  ],
+  "cards": [
+   "Quạ là loài chim có bộ lông màu đen.",
+   "Đọc truyện «Con quạ thông minh», em hình dung ra lần khát nước thứ hai của quạ.",
+   "Lần này không có sỏi, quạ bèn ngậm một cọng rơm rỗng làm ống hút.",
+   "Em tin rằng quạ sẽ còn nghĩ ra nhiều cách hay hơn nữa."
+  ],
+  "thutu": [
+   1,
+   2,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Mở đầu nhắc câu chuyện gợi tưởng tượng; triển khai kể điều tưởng tượng; kết thúc nêu cảm nghĩ.",
+  "feedback_full": "Câu nhắc tên truyện là mở đầu; chi tiết quạ dùng cọng rơm là điều tưởng tượng mới; câu “Em tin rằng…” nêu cảm nghĩ nên là kết thúc. Màu lông quạ không phải ý tưởng tượng."
+ }
+]

@@ -1,0 +1,115 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những chi tiết nào cho thấy tiếng sáo của ông rất cuốn hút?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Hàng cau nghiêng đầu, đung đưa theo điệu nhạc."
+   },
+   {
+    "id": "B",
+    "text": "Chị gió dừng chân bên ngõ để lắng nghe."
+   },
+   {
+    "id": "C",
+    "text": "Ông trăng vừa nhô lên đã mỉm cười."
+   },
+   {
+    "id": "D",
+    "text": "Ông tự làm cây sáo từ thời còn trẻ."
+   },
+   {
+    "id": "E",
+    "text": "Cây sáo có những lỗ tròn xếp thẳng hàng."
+   }
+  ],
+  "answer": [
+   "A",
+   "B",
+   "C"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em tìm những chi tiết tả cảnh vật như đang thưởng thức tiếng sáo.",
+  "feedback_full": "Gió dừng lại nghe, cau đung đưa, trăng mỉm cười: cảnh vật đều say theo tiếng sáo. Hai chi tiết còn lại chỉ nói về hình dáng và nguồn gốc cây sáo."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "nhan-hoa",
+  "stem": "Xét hai câu: (1) “Mây ơi, xuống đây chơi với bé!” (2) “Bác mây lững thững dạo chơi trên đỉnh núi.” Mỗi ý đúng hay sai?",
+  "rows": [
+   {
+    "text": "Câu (2) vừa gọi mây như gọi người, vừa tả mây có hoạt động của người.",
+    "answer": true
+   },
+   {
+    "text": "Chỉ câu (2) có hình ảnh nhân hoá.",
+    "answer": false
+   },
+   {
+    "text": "Câu (1) nhân hoá bằng cách trò chuyện với mây như với người.",
+    "answer": true
+   },
+   {
+    "text": "Câu (1) là câu so sánh mây với em bé.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi ý.",
+  "hint": "Có ba cách nhân hoá: gọi sự vật như gọi người, tả sự vật như tả người, trò chuyện với sự vật như với người.",
+  "feedback_full": "Câu (1) có lời gọi “Mây ơi” là trò chuyện với mây. Câu (2) có “bác” (gọi như gọi người) và “lững thững dạo chơi” (tả như tả người). Cả hai câu đều nhân hoá; câu (1) không có hình ảnh so sánh."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "nhan-hoa",
+  "stem": "Kéo câu có hình ảnh nhân hoá thích hợp vào sau mỗi câu tả bình thường. Có một thẻ thừa.",
+  "sentences": [
+   "Suối chảy qua khe đá. → ___",
+   "Sương phủ kín đỉnh núi. → ___",
+   "Chim hót trên cành. → ___"
+  ],
+  "cards": [
+   "Suối chảy qua khe đá rất nhanh.",
+   "Mấy nghệ sĩ chim đang say sưa biểu diễn trên cành.",
+   "Ngọn núi quàng chiếc khăn sương trắng muốt.",
+   "Cô suối vừa đi vừa hát, luồn qua khe đá."
+  ],
+  "thutu": [
+   3,
+   2,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Câu thay thế phải nói về đúng sự vật ban đầu và tả sự vật đó như tả người.",
+  "feedback_full": "Suối được gọi là “cô”, biết đi, biết hát; núi biết “quàng khăn”; chim được gọi là “nghệ sĩ”. Câu “Suối chảy qua khe đá rất nhanh” chỉ thêm từ tả tốc độ, chưa có nhân hoá."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-tuong-tuong",
+  "stem": "Sắp xếp các câu thành đoạn văn viết tiếp câu chuyện «Thạch Sanh» theo tưởng tượng. Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Em có một cây đàn ghi-ta mua ở cửa hàng.",
+   "Tiếng đàn vừa dứt, mưa rơi xuống, cả làng reo hò mừng rỡ.",
+   "Sau khi lên làm vua, Thạch Sanh không quên cây đàn thần năm xưa.",
+   "Thạch Sanh bèn mang đàn ra giữa cánh đồng gảy một khúc nhạc.",
+   "Một năm nọ, trời hạn hán, ruộng đồng nứt nẻ, dân làng lo lắng."
+  ],
+  "thutu": [
+   2,
+   4,
+   3,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xếp theo mạch: nhân vật và cây đàn, khó khăn, việc làm, kết quả.",
+  "feedback_full": "Đoạn mở bằng việc Thạch Sanh giữ cây đàn, rồi đến khó khăn (hạn hán), việc làm (gảy đàn), kết quả (mưa rơi). Câu về đàn ghi-ta của em không thuộc câu chuyện."
+ }
+]

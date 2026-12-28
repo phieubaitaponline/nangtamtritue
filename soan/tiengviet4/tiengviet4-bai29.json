@@ -1,0 +1,142 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những nhận xét nào đúng về các sản phẩm dự thi?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Mỗi sản phẩm đều giúp giải quyết một việc có ích trong cuộc sống."
+   },
+   {
+    "id": "B",
+    "text": "Chú rô-bốt của Nam góp phần giữ gìn môi trường biển."
+   },
+   {
+    "id": "C",
+    "text": "Sản phẩm của Hùng và Mai giống hệt nhau."
+   },
+   {
+    "id": "D",
+    "text": "Cả ba sản phẩm đều dùng để vui chơi, không có ích gì."
+   },
+   {
+    "id": "E",
+    "text": "Ban giám khảo thấy các ý tưởng rất bình thường."
+   }
+  ],
+  "answer": [
+   "A",
+   "B"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em nêu công dụng của từng sản phẩm: chiếc mũ, chiếc cặp, chú rô-bốt.",
+  "feedback_full": "Mũ nhắc uống nước giúp giữ sức khoẻ, cặp phát sáng giúp đi lại an toàn khi trời tối, rô-bốt nhặt rác giữ sạch bãi biển. Ban giám khảo “rất bất ngờ” nên các ý tưởng không hề bình thường."
+ },
+ {
+  "type": "dropdown",
+  "skill": "tu-ngu",
+  "stem": "Chọn từ thích hợp cho mỗi chỗ trống.",
+  "lines": [
+   "Các bạn nhỏ thi nhau ___ ra những đồ vật có ích.",
+   " Chiếc máy này rất ___, chưa ai từng nghĩ ra.",
+   " Em mơ về một thế giới ___ không còn chiến tranh."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "sáng chế",
+    "bắt chước",
+    "đánh mất"
+   ],
+   [
+    "quen thuộc",
+    "cũ kĩ",
+    "độc đáo"
+   ],
+   [
+    "chật hẹp",
+    "hoà bình",
+    "ồn ào"
+   ]
+  ],
+  "dung": [
+   0,
+   2,
+   1
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em dựa vào các cụm từ “đồ vật có ích”, “chưa ai từng nghĩ ra”, “không còn chiến tranh”.",
+  "feedback_full": "“Sáng chế”: làm ra cái mới; “độc đáo”: riêng, không giống ai; “hoà bình”: không có chiến tranh."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "dau-gach-ngang",
+  "stem": "Mỗi nhóm có một thẻ dùng dấu gạch ngang khác các thẻ còn lại. Bấm vào thẻ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "– Tớ sẽ làm rô-bốt.",
+     "tình hữu nghị Việt – Lào",
+     "tàu Hà Nội – Vinh",
+     "trận Việt Nam – Thái Lan"
+    ],
+    "reasons": [
+     "Dấu gạch ngang đánh dấu lời nói của nhân vật, ở các thẻ còn lại dùng để nối các tên.",
+     "Dấu gạch ngang đánh dấu các ý liệt kê, ở các thẻ còn lại đánh dấu lời nói.",
+     "Dấu gạch ngang nối các tên, ở các thẻ còn lại đánh dấu lời nói."
+    ],
+    "odd": 0,
+    "reason": 0
+   },
+   {
+    "cards": [
+     "– Tớ đang vẽ.",
+     "– Cậu làm gì thế?",
+     "cầu hàng không Huế – Đà Nẵng",
+     "– Chào Nam!"
+    ],
+    "reasons": [
+     "Dấu gạch ngang nối các tên, ở các thẻ còn lại đánh dấu lời nói của nhân vật.",
+     "Dấu gạch ngang đánh dấu lời nói, ở các thẻ còn lại nối các tên.",
+     "Dấu gạch ngang đánh dấu các ý liệt kê, ở các thẻ còn lại nối các tên."
+    ],
+    "odd": 2,
+    "reason": 0
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em xem dấu gạch ngang đứng ở đầu lời nói hay đứng giữa hai tên.",
+  "feedback_full": "Nhóm 1: ba thẻ có dấu gạch ngang nối hai tên; “– Tớ sẽ làm rô-bốt.” là lời nói. Nhóm 2: ba thẻ là lời nói; “Huế – Đà Nẵng” là hai tên được nối với nhau."
+ },
+ {
+  "type": "mcq",
+  "skill": "viet-con-vat",
+  "stem": "Đoạn văn của Bin: “Chú chó có bộ lông vàng. Bộ lông vàng của chú rất vàng. Chú có đôi tai.” Nhận xét nào đúng nhất?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Đoạn văn lặp từ và chưa tả rõ đặc điểm của đôi tai."
+   },
+   {
+    "id": "B",
+    "text": "Đoạn văn tả nhầm sang con vật khác."
+   },
+   {
+    "id": "C",
+    "text": "Đoạn văn đã đủ chi tiết, không cần sửa."
+   },
+   {
+    "id": "D",
+    "text": "Đoạn văn sai chính tả ở nhiều chỗ."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đếm xem từ “vàng” xuất hiện mấy lần và câu cuối cho biết gì về đôi tai.",
+  "feedback_full": "Từ “vàng” lặp ba lần, “bộ lông” lặp hai lần; câu cuối chỉ nói “có đôi tai” mà không tả tai thế nào. Đoạn văn không sai chính tả và vẫn tả con chó."
+ }
+]

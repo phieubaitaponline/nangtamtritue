@@ -1,0 +1,109 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Điều gì đáng khen nhất ở việc làm của Lan và Hùng?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Hai bạn nhặt cam nhanh hơn người khác."
+   },
+   {
+    "id": "B",
+    "text": "Hai bạn có túi to để đựng cam."
+   },
+   {
+    "id": "C",
+    "text": "Hai bạn đến trường sớm."
+   },
+   {
+    "id": "D",
+    "text": "Hai bạn chủ động giúp người gặp khó khăn mà không cần ai nhờ."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em xem có ai yêu cầu Lan và Hùng giúp cụ già không.",
+  "feedback_full": "Lan “vội chạy lại”, Hùng “cũng dừng xe giúp một tay”, rồi hai bạn đưa cụ về tận ngõ: tất cả đều tự nguyện. Nhặt nhanh hay có túi to không phải điều đáng quý nhất."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "cn-vn",
+  "stem": "Kéo chủ ngữ phù hợp vào chỗ trống. Có một thẻ thừa.",
+  "sentences": [
+   "___ gieo mình xuống vũng nước, bắn tung toé.",
+   "___ vừa giảng bài vừa viết lên bảng.",
+   "___ phi nước đại trên thảo nguyên."
+  ],
+  "cards": [
+   "Rất chăm chú",
+   "Đàn ngựa",
+   "Thầy giáo",
+   "Những hạt mưa"
+  ],
+  "thutu": [
+   3,
+   2,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em đặt câu hỏi “Ai?”, “Cái gì?”, “Con gì?” cho phần đã có ở mỗi câu.",
+  "feedback_full": "Cái gì gieo mình xuống vũng nước? Những hạt mưa. Ai giảng bài? Thầy giáo. Con gì phi nước đại? Đàn ngựa. “Rất chăm chú” chỉ đặc điểm nên không làm chủ ngữ được."
+ },
+ {
+  "type": "mcq",
+  "skill": "cn-vn",
+  "stem": "Câu nào có chủ ngữ là “Chiếc thuyền của bác Năm”?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Em rất thích chiếc thuyền của bác Năm."
+   },
+   {
+    "id": "B",
+    "text": "Bác Năm chèo chiếc thuyền ra giữa sông."
+   },
+   {
+    "id": "C",
+    "text": "Chiếc thuyền của bác Năm lướt nhẹ trên sông."
+   },
+   {
+    "id": "D",
+    "text": "Trên chiếc thuyền của bác Năm, lũ trẻ cười đùa."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Ở mỗi câu, em tìm bộ phận trả lời cho câu hỏi “Ai / Cái gì… làm gì, thế nào?”.",
+  "feedback_full": "“Cái gì lướt nhẹ trên sông?” – Chiếc thuyền của bác Năm. Ở các câu khác, chủ ngữ là “Bác Năm”, “lũ trẻ”, “Em”."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-tinh-cam",
+  "stem": "Bạn viết đoạn văn nêu tình cảm với nhân vật Trần Quốc Toản còn mắc lỗi. Kéo câu đã sửa vào sau mỗi câu có lỗi. Có một thẻ thừa.",
+  "sentences": [
+   "“Em thích Quốc Toản vì Quốc Toản hay.” (lí do mơ hồ) → ___",
+   "“Quốc Toản bóp nát quả cam. Quốc Toản bóp nát quả cam vì giận.” (lặp ý) → ___",
+   "“Em iu quý Quốc Toản lém.” (dùng từ chưa đúng) → ___"
+  ],
+  "cards": [
+   "Căm giận quân giặc, Quốc Toản bóp nát quả cam lúc nào không hay.",
+   "Em khâm phục Quốc Toản vì tuổi nhỏ mà chí lớn.",
+   "Quả cam có vỏ màu vàng.",
+   "Em vô cùng yêu quý Quốc Toản."
+  ],
+  "thutu": [
+   1,
+   0,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em đọc lỗi trong ngoặc: lí do phải cụ thể, ý không lặp, từ ngữ đúng chuẩn.",
+  "feedback_full": "Lí do cụ thể là “tuổi nhỏ mà chí lớn”; hai câu lặp ý được gộp thành một; “iu”, “lém” là cách viết sai, cần viết “yêu quý”, “vô cùng”. Màu vỏ cam không sửa lỗi nào."
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Vì sao cô giáo xúc động khi nhận tấm thiệp?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì tấm thiệp chứa đựng tình cảm và công sức của cả lớp."
+   },
+   {
+    "id": "B",
+    "text": "Vì cô chưa từng nhận được tấm thiệp nào."
+   },
+   {
+    "id": "C",
+    "text": "Vì cô đã chờ món quà từ lâu."
+   },
+   {
+    "id": "D",
+    "text": "Vì tấm thiệp được mua với giá rất đắt."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em xem các bạn đã làm tấm thiệp như thế nào và cô có biết trước không.",
+  "feedback_full": "Cả lớp cùng làm, Mai khéo léo làm hoa giấy, ai cũng giữ bí mật để cô bất ngờ. Tình cảm ấy làm cô xúc động. Tấm thiệp tự làm, không phải mua; cô không hề biết trước."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "trang-ngu",
+  "stem": "Kéo trạng ngữ chỉ nguyên nhân hoặc mục đích vào câu phù hợp. Có một thẻ thừa.",
+  "sentences": [
+   "___, em ghi chép bài cẩn thận.",
+   "___, con đường trở nên lầy lội.",
+   "___, em đã làm được bài toán khó."
+  ],
+  "cards": [
+   "Nhờ cô giáo chỉ bảo",
+   "Để nhớ bài lâu hơn",
+   "Vì mưa lớn suốt đêm",
+   "Trên sân trường"
+  ],
+  "thutu": [
+   1,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "“Để” nêu mục đích; “vì” nêu nguyên nhân; “nhờ” nêu nguyên nhân đem lại kết quả tốt.",
+  "feedback_full": "Ghi chép cẩn thận để nhớ bài (mục đích); đường lầy lội vì mưa lớn (nguyên nhân); làm được bài nhờ cô chỉ bảo (nguyên nhân có kết quả tốt). “Trên sân trường” chỉ nơi chốn."
+ },
+ {
+  "type": "mcq",
+  "skill": "trang-ngu",
+  "stem": "Câu nào dùng từ mở đầu trạng ngữ CHƯA hợp lí?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nhờ chăm luyện viết, chữ Hùng đẹp hẳn lên."
+   },
+   {
+    "id": "B",
+    "text": "Để có sức khoẻ tốt, em ăn nhiều rau xanh."
+   },
+   {
+    "id": "C",
+    "text": "Nhờ trời mưa to, chuyến dã ngoại của lớp bị hoãn."
+   },
+   {
+    "id": "D",
+    "text": "Vì bị ốm, Lan không đến lớp được."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "“Nhờ” thường đi với kết quả tốt. Em xem kết quả trong từng câu có tốt không.",
+  "feedback_full": "Chuyến dã ngoại bị hoãn là kết quả không mong muốn nên phải dùng “Vì trời mưa to”. Các câu khác dùng “vì”, “nhờ”, “để” hợp lí."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-thuat-lai",
+  "stem": "Sắp xếp các câu thuật lại buổi thăm cô giáo cũ. Có một câu không thuộc đoạn văn.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Vừa thấy chúng em ở cổng, cô vui mừng ra đón.",
+   "Sáng 20 tháng 11, nhóm em rủ nhau đến thăm cô Lan, cô giáo dạy lớp Một.",
+   "Trước lúc ra về, chúng em tặng cô bó hoa và hẹn sang năm lại đến.",
+   "Ngồi quanh bàn trà, chúng em kể cho cô nghe chuyện học hành.",
+   "Cô Lan dạy ở tầng hai."
+  ],
+  "thutu": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xếp theo thời gian: rủ nhau đi, gặp cô ở cổng, ngồi trò chuyện, ra về.",
+  "feedback_full": "Câu đầu giới thiệu sự việc; “Vừa thấy chúng em ở cổng” là lúc đến; “Ngồi quanh bàn trà” là lúc trò chuyện; “Trước lúc ra về” là kết thúc. Chỗ dạy của cô không thuộc diễn biến buổi thăm."
+ }
+]

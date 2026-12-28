@@ -1,0 +1,133 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Nhờ đâu mùa đông gia đình bác Gấu được no đủ, yên vui?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Nhờ mùa đông trong rừng có nhiều quả chín."
+   },
+   {
+    "id": "B",
+    "text": "Nhờ các bạn trong rừng mang thức ăn đến."
+   },
+   {
+    "id": "C",
+    "text": "Nhờ cả nhà chăm chỉ chuẩn bị thức ăn từ mùa thu."
+   },
+   {
+    "id": "D",
+    "text": "Nhờ Gấu con ngủ suốt mùa thu."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em nối việc cả nhà làm vào mùa thu với kết quả ở mùa đông.",
+  "feedback_full": "Mùa thu, cả nhà tìm mật ong, quả rừng và cất vào kho nên mùa đông có đủ thức ăn. Đoạn văn không nói ai mang thức ăn đến; Gấu con hái quả chứ không ngủ."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-loai",
+  "stem": "Mỗi nhóm có một từ khác từ loại. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "nảy mầm",
+     "vườn cây",
+     "bầu trời",
+     "trái ngọt"
+    ],
+    "reasons": [
+     "Từ này là tính từ, các từ còn lại là danh từ.",
+     "Từ này là danh từ, các từ còn lại là động từ.",
+     "Từ này là động từ, các từ còn lại là danh từ."
+    ],
+    "odd": 0,
+    "reason": 2
+   },
+   {
+    "cards": [
+     "lạnh giá",
+     "ấm áp",
+     "mát mẻ",
+     "mùa đông"
+    ],
+    "reasons": [
+     "Từ này là động từ, các từ còn lại là tính từ.",
+     "Từ này là tính từ, các từ còn lại là danh từ.",
+     "Từ này là danh từ, các từ còn lại là tính từ."
+    ],
+    "odd": 3,
+    "reason": 2
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em hỏi: từ này gọi tên sự vật, chỉ hoạt động hay chỉ đặc điểm?",
+  "feedback_full": "Vườn cây, trái ngọt, bầu trời gọi tên sự vật; “nảy mầm” chỉ hoạt động. Lạnh giá, ấm áp, mát mẻ chỉ đặc điểm; “mùa đông” gọi tên một mùa nên là danh từ."
+ },
+ {
+  "type": "multi-select",
+  "skill": "tu-loai",
+  "stem": "Đọc câu: “Chớp mắt, hạt giống nhỏ vươn mình thành cây cao, quả chín thơm lừng.” Những nhận xét nào đúng?",
+  "options": [
+   {
+    "id": "A",
+    "text": "“Vươn” là danh từ."
+   },
+   {
+    "id": "B",
+    "text": "“Nhỏ”, “cao”, “thơm lừng” là tính từ."
+   },
+   {
+    "id": "C",
+    "text": "“Hạt giống”, “cây”, “quả” là danh từ."
+   },
+   {
+    "id": "D",
+    "text": "“Thơm lừng” là động từ."
+   },
+   {
+    "id": "E",
+    "text": "Câu không có tính từ nào."
+   }
+  ],
+  "answer": [
+   "B",
+   "C"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em xếp từng từ vào ba nhóm: sự vật, hoạt động, đặc điểm.",
+  "feedback_full": "Hạt giống, cây, quả chỉ sự vật nên là danh từ. Nhỏ, cao, thơm lừng chỉ đặc điểm nên là tính từ. “Vươn” chỉ hoạt động nên là động từ."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-thu",
+  "stem": "Kéo mỗi câu vào đúng phần trong bức thư Bin gửi ông bà. Có một câu không dùng trong thư này.",
+  "sentences": [
+   "Lời xưng hô ở đầu thư: ___",
+   "Thăm hỏi: ___",
+   "Kể về mình: ___",
+   "Lời chúc, hứa hẹn: ___"
+  ],
+  "cards": [
+   "Em xin trân trọng cảm ơn Ban Giám hiệu.",
+   "Cháu chúc ông bà mạnh khoẻ, Tết này cháu sẽ về thăm.",
+   "Dạo này ông còn đau lưng nữa không ạ?",
+   "Ông bà kính yêu của cháu!",
+   "Cháu vừa đạt giải Ba cuộc thi vẽ của trường."
+  ],
+  "thutu": [
+   3,
+   2,
+   4,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm câu gọi người nhận, câu hỏi về ông bà, câu kể chuyện của Bin và câu ở cuối thư.",
+  "feedback_full": "Thư mở đầu bằng lời xưng hô, rồi thăm hỏi, kể về mình, cuối cùng chúc và hứa hẹn. Câu cảm ơn Ban Giám hiệu dùng trong đơn gửi nhà trường."
+ }
+]

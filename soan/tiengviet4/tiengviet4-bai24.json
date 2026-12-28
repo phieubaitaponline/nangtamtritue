@@ -1,0 +1,132 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Việc Minh ghi điều chưa hiểu vào sổ để hỏi thầy cho thấy Minh là người thế nào?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Hay quên nên phải ghi chép mọi thứ."
+   },
+   {
+    "id": "B",
+    "text": "Không thích đọc sách một mình."
+   },
+   {
+    "id": "C",
+    "text": "Muốn được thầy khen chữ đẹp."
+   },
+   {
+    "id": "D",
+    "text": "Ham học hỏi và nghiêm túc tìm hiểu."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em nghĩ xem người bỏ qua điều chưa hiểu và người ghi lại để hỏi khác nhau thế nào.",
+  "feedback_full": "Minh không bỏ qua điều chưa hiểu mà tìm cách hỏi cho rõ, đó là ham học hỏi. Đoạn văn cho biết Minh đọc sách say sưa và không nhắc tới chuyện hay quên hay chữ đẹp."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tinh-tu",
+  "stem": "Mỗi nhóm có một từ khác nhóm. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "chịu khó",
+     "lười nhác",
+     "cần mẫn",
+     "chăm chỉ"
+    ],
+    "reasons": [
+     "Từ này chỉ tính nết chưa tốt, các từ còn lại chỉ tính nết tốt.",
+     "Từ này chỉ hình dáng, các từ còn lại chỉ tính nết.",
+     "Từ này chỉ tính nết tốt, các từ còn lại chỉ tính nết chưa tốt."
+    ],
+    "odd": 1,
+    "reason": 0
+   },
+   {
+    "cards": [
+     "mảnh khảnh",
+     "tài giỏi",
+     "sáng dạ",
+     "thông minh"
+    ],
+    "reasons": [
+     "Từ này chỉ vóc dáng, các từ còn lại chỉ trí tuệ, tài năng.",
+     "Từ này chỉ cảm xúc, các từ còn lại chỉ trí tuệ, tài năng.",
+     "Từ này chỉ trí tuệ, các từ còn lại chỉ vóc dáng."
+    ],
+    "odd": 0,
+    "reason": 0
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Các từ đều là tính từ nói về người. Em xem từ nào nói về mặt khác hẳn.",
+  "feedback_full": "Chăm chỉ, cần mẫn, chịu khó là đức tính tốt; “lười nhác” thì ngược lại. Thông minh, sáng dạ, tài giỏi nói về trí tuệ, tài năng; “mảnh khảnh” nói về vóc dáng gầy, thon."
+ },
+ {
+  "type": "dropdown",
+  "skill": "tu-ngu",
+  "stem": "Chọn từ ngữ chỉ phẩm chất phù hợp với việc làm của mỗi nhà khoa học.",
+  "lines": [
+   "Thất bại hàng trăm lần vẫn làm lại thí nghiệm, ông thật ___.",
+   " Bà đo đi đo lại từng con số, làm việc rất ___.",
+   " Dám tự tiêm thử thuốc mới lên người mình, ông rất ___."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "nóng vội",
+    "kiên trì",
+    "lười nhác"
+   ],
+   [
+    "cẩn thận",
+    "ồn ào",
+    "cẩu thả"
+   ],
+   [
+    "rụt rè",
+    "dũng cảm",
+    "nhút nhát"
+   ]
+  ],
+  "dung": [
+   1,
+   0,
+   1
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Mỗi câu nêu một việc làm; em chọn phẩm chất mà việc làm đó thể hiện.",
+  "feedback_full": "Thất bại vẫn làm lại là kiên trì; đo đi đo lại là cẩn thận; dám thử thuốc trên chính mình là dũng cảm. Các từ còn lại trái nghĩa hoặc không liên quan."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-don",
+  "stem": "Kéo câu đã sửa đúng vào sau mỗi câu trong lá đơn xin vào đội bóng của Nam. Có một thẻ thừa.",
+  "sentences": [
+   "“Cho em vào đội bóng đi!” (chưa lễ phép) → ___",
+   "“Em tên là Nam.” (thông tin chưa đủ) → ___",
+   "“Em thích thì em tập.” (lời hứa chưa phù hợp) → ___"
+  ],
+  "cards": [
+   "Em xin hứa sẽ tập luyện đều đặn và chấp hành nội quy của đội.",
+   "Đội bóng mặc áo màu xanh rất đẹp.",
+   "Em tên là Lê Hoài Nam, học sinh lớp 4B.",
+   "Em kính mong thầy cho phép em được tham gia đội bóng."
+  ],
+  "thutu": [
+   3,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Đơn cần lời lẽ lễ phép, thông tin đầy đủ và lời hứa rõ ràng.",
+  "feedback_full": "Câu xin phép dùng “kính mong thầy cho phép”; giới thiệu cần họ tên, lớp; lời hứa nêu việc sẽ thực hiện. Câu khen áo đội bóng không cần trong đơn."
+ }
+]

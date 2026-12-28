@@ -1,0 +1,125 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Vì sao Su thấy lòng “vui phơi phới”?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì chú chim non đã được về với mẹ an toàn."
+   },
+   {
+    "id": "B",
+    "text": "Vì Su được nuôi chú chim trong lồng."
+   },
+   {
+    "id": "C",
+    "text": "Vì trận gió đêm qua đã tạnh."
+   },
+   {
+    "id": "D",
+    "text": "Vì Su hái được nhiều bưởi."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc câu kể sự việc xảy ra ngay trước khi Su mỉm cười.",
+  "feedback_full": "Lát sau, chim mẹ bay về, kêu ríu rít bên chim con: việc giúp đỡ của hai bà cháu đã có kết quả tốt nên Su vui. Su không nuôi chim trong lồng; đoạn văn không nói đến việc hái bưởi."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "cn-vn",
+  "stem": "Mỗi nhóm có một câu mà vị ngữ khác loại. Bấm vào câu đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "Bộ lông cò trắng muốt.",
+     "Cò con vỗ cánh.",
+     "Cò mẹ bay về tổ.",
+     "Ông bắc thang."
+    ],
+    "reasons": [
+     "Vị ngữ của câu này nêu đặc điểm, các câu còn lại nêu hoạt động.",
+     "Vị ngữ của câu này nêu hoạt động, các câu còn lại nêu đặc điểm.",
+     "Vị ngữ của câu này giới thiệu, các câu còn lại nêu đặc điểm."
+    ],
+    "odd": 0,
+    "reason": 0
+   },
+   {
+    "cards": [
+     "Ngõ nhỏ quanh co.",
+     "Đêm quê yên tĩnh.",
+     "Khóm tre xanh rì.",
+     "Tre là bạn của nhà nông."
+    ],
+    "reasons": [
+     "Vị ngữ của câu này nêu đặc điểm, các câu còn lại nêu hoạt động.",
+     "Vị ngữ của câu này nêu hoạt động, các câu còn lại nêu đặc điểm.",
+     "Vị ngữ của câu này giới thiệu, nhận xét bằng từ “là”, các câu còn lại nêu đặc điểm."
+    ],
+    "odd": 3,
+    "reason": 2
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em đặt câu hỏi cho vị ngữ: “làm gì?”, “thế nào?” hay “là gì?”.",
+  "feedback_full": "Vỗ cánh, bay về tổ, bắc thang trả lời “làm gì?”; “trắng muốt” trả lời “thế nào?”. Quanh co, xanh rì, yên tĩnh trả lời “thế nào?”; “là bạn của nhà nông” trả lời “là gì?”."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-huong-dan",
+  "stem": "Kéo mỗi lời dặn vào đúng phần trong bản hướng dẫn sử dụng đèn pin. Có một thẻ thừa.",
+  "sentences": [
+   "Trước khi dùng: ___",
+   "Trong khi dùng: ___",
+   "Sau khi dùng: ___"
+  ],
+  "cards": [
+   "Đom đóm cũng phát ra ánh sáng.",
+   "Tắt đèn, tháo pin ra nếu lâu không dùng đến.",
+   "Lắp pin đúng chiều và vặn chặt nắp.",
+   "Đẩy công tắc để bật đèn, không chiếu thẳng vào mắt người khác."
+  ],
+  "thutu": [
+   2,
+   3,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em hình dung mình đang cầm đèn: chuẩn bị gì, bật thế nào, dùng xong làm gì.",
+  "feedback_full": "Lắp pin là việc chuẩn bị; bật công tắc và tránh chiếu vào mắt là lúc dùng; tắt đèn, tháo pin là bảo quản. Câu về đom đóm không phải lời hướng dẫn."
+ },
+ {
+  "type": "mcq",
+  "skill": "viet-huong-dan",
+  "stem": "Câu nào phù hợp nhất để viết trong bản hướng dẫn sử dụng kéo?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Kéo của mình là chiếc kéo đẹp nhất lớp."
+   },
+   {
+    "id": "B",
+    "text": "Hôm qua, mình đã cắt được một bông hoa giấy."
+   },
+   {
+    "id": "C",
+    "text": "Ôi, chiếc kéo này sắc quá đi mất!"
+   },
+   {
+    "id": "D",
+    "text": "Khi đưa kéo cho người khác, cầm phần lưỡi và chìa tay cầm ra."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Câu hướng dẫn phải cho người đọc biết cần làm gì và làm như thế nào.",
+  "feedback_full": "Câu nói cách đưa kéo nêu rõ việc cần làm để an toàn. Các câu còn lại là lời khen, lời kể, lời cảm thán, không hướng dẫn cách sử dụng."
+ }
+]

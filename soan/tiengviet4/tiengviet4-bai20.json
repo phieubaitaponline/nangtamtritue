@@ -1,0 +1,121 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Câu nào vừa có hình ảnh so sánh vừa có hình ảnh nhân hoá?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Những đám mây trắng như những chiếc thuyền nhỏ trôi về phía chân trời."
+   },
+   {
+    "id": "B",
+    "text": "Trên cánh đồng, đàn cò trắng chấp chới bay về tổ."
+   },
+   {
+    "id": "C",
+    "text": "Chị gió heo may khẽ lùa qua hàng cây, làm mấy chiếc lá vàng rơi lả tả."
+   },
+   {
+    "id": "D",
+    "text": "Ông mặt trời đỏ ối như một quả cam chín, chậm rãi lặn xuống sau rặng núi."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Câu cần tìm phải có từ “như” và có từ dùng để gọi hoặc tả người.",
+  "feedback_full": "“Đỏ ối như một quả cam chín” là so sánh; “ông” là từ gọi người dùng cho mặt trời nên là nhân hoá. Câu tả mây chỉ có so sánh, câu tả gió chỉ có nhân hoá, câu tả cò không có cả hai."
+ },
+ {
+  "type": "dropdown",
+  "skill": "nhan-hoa",
+  "stem": "Hoàn thành đoạn văn bằng những hình ảnh nhân hoá phù hợp.",
+  "lines": [
+   "Đêm rằm, ___ trăng ghé xuống thăm khu vườn nhỏ.",
+   " Những khóm cúc ___ khoe áo mới vàng tươi.",
+   " Lũ đom đóm ___ đi tìm bạn khắp bờ ao."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "quả",
+    "chị",
+    "ánh"
+   ],
+   [
+    "có nhiều lá",
+    "cao ngang gối",
+    "thích thú"
+   ],
+   [
+    "có cánh",
+    "thắp đèn",
+    "nhỏ xíu"
+   ]
+  ],
+  "dung": [
+   1,
+   2,
+   1
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em chọn từ vốn dùng để gọi, để tả hoặc chỉ việc làm của con người.",
+  "feedback_full": "“Chị” là từ gọi người; “thích thú” là cảm xúc của người; “thắp đèn” là việc làm của người. Các từ còn lại chỉ nêu đặc điểm thật của sự vật."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Các từ dưới đây đều tả bầu trời. Kéo mỗi từ vào câu phù hợp. Có một thẻ thừa.",
+  "sentences": [
+   "Trưa hè không một gợn mây, bầu trời ___, nhìn hút mắt.",
+   "Cơn dông sắp đến, bầu trời ___, mây đen kéo tới.",
+   "Mặt trời sắp lặn, bầu trời phía tây ___ như có lửa."
+  ],
+  "cards": [
+   "xám xịt",
+   "đỏ rực",
+   "trắng bệch",
+   "xanh ngắt"
+  ],
+  "thutu": [
+   3,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em chú ý các chi tiết: không gợn mây, mây đen, như có lửa.",
+  "feedback_full": "Trời không mây thì “xanh ngắt”; trời sắp dông thì “xám xịt”; lúc hoàng hôn trời “đỏ rực”. “Trắng bệch” thường tả nước da nhợt nhạt nên không dùng cho bầu trời ở các câu này."
+ },
+ {
+  "type": "mcq",
+  "skill": "viet-tuong-tuong",
+  "stem": "Đoạn văn tưởng tượng của Su bị nhận xét: “Các chi tiết tưởng tượng chưa liên quan đến câu chuyện gốc «Tấm Cám».” Su nên sửa thế nào?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bỏ hết các chi tiết tưởng tượng."
+   },
+   {
+    "id": "B",
+    "text": "Thêm vài câu nói về món ăn Su thích."
+   },
+   {
+    "id": "C",
+    "text": "Chép lại nguyên văn truyện «Tấm Cám»."
+   },
+   {
+    "id": "D",
+    "text": "Chọn chi tiết tưởng tượng nối tiếp số phận các nhân vật trong truyện."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Lời nhận xét yêu cầu các chi tiết phải gắn với câu chuyện gốc, nhưng vẫn là tưởng tượng.",
+  "feedback_full": "Chi tiết tưởng tượng phải nối với nhân vật, sự việc của truyện gốc. Chép nguyên văn hay bỏ tưởng tượng thì không còn là đoạn văn tưởng tượng; món ăn Su thích không liên quan."
+ }
+]

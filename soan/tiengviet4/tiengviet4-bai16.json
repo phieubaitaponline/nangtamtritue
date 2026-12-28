@@ -1,0 +1,119 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Vì sao Hoa xúc động ôm các bạn?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì cảm nhận được tình cảm của các bạn trước lúc chia tay."
+   },
+   {
+    "id": "B",
+    "text": "Vì bà cụ hàng xóm cho Hoa nắm ổi chín."
+   },
+   {
+    "id": "C",
+    "text": "Vì các bạn cũng theo Hoa ra thành phố."
+   },
+   {
+    "id": "D",
+    "text": "Vì được nhận nhiều món quà đắt tiền."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em nghĩ xem các bạn đến nhà Hoa vào tối nào và những món quà ấy nói lên điều gì.",
+  "feedback_full": "Tối trước ngày Hoa đi xa, các bạn đến tặng kẹp tóc, quyển truyện, con diều: quà nhỏ nhưng đầy tình bạn. Vì thế Hoa xúc động. Các bạn không đi cùng Hoa; nắm ổi là chuyện xảy ra trước đó."
+ },
+ {
+  "type": "dropdown",
+  "skill": "dong-tu",
+  "stem": "Chọn động từ thích hợp để hoàn thành đoạn văn về buổi chia tay.",
+  "lines": [
+   "Xe chuyển bánh, bà vẫn đứng ở cổng ___ tay chào.",
+   " Em ngoái đầu lại, trong lòng ___ quê da diết.",
+   " Bố ___ vai em và nói: “Hè này nhà mình lại về.”"
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "khoanh",
+    "vẫy",
+    "rửa"
+   ],
+   [
+    "giận",
+    "sợ",
+    "nhớ"
+   ],
+   [
+    "vỗ nhẹ lên",
+    "chạy lên",
+    "bước lên"
+   ]
+  ],
+  "dung": [
+   1,
+   2,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em xem từ nào hợp với “tay chào”, với “trong lòng” và với cử chỉ an ủi của bố.",
+  "feedback_full": "Vẫy tay chào là cử chỉ tạm biệt; “nhớ” là động từ chỉ tình cảm hợp với “da diết”; bố vỗ nhẹ lên vai để động viên em."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-dien",
+  "stem": "Bốn từ sau cùng bắt đầu bằng chữ B. Sắp xếp theo đúng thứ tự xuất hiện trong từ điển. Có một thẻ thừa bắt đầu bằng chữ khác.",
+  "sentences": [
+   "Từ thứ nhất: ___",
+   "Từ thứ hai: ___",
+   "Từ thứ ba: ___",
+   "Từ thứ tư: ___"
+  ],
+  "cards": [
+   "bút mực",
+   "nắng mới",
+   "ba lô",
+   "biển cả",
+   "bến đò"
+  ],
+  "thutu": [
+   2,
+   4,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Các từ giống nhau chữ cái đầu thì so chữ cái thứ hai theo thứ tự bảng chữ cái: a, …, ê, …, i, …, u.",
+  "feedback_full": "Chữ cái thứ hai lần lượt là a (ba), ê (bến), i (biển), u (bút). Trong bảng chữ cái, a đứng trước ê, ê đứng trước i, i đứng trước u. “Nắng mới” bắt đầu bằng N nên là thẻ thừa."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-ke-chuyen",
+  "stem": "Cô giáo nhận xét bài văn kể chuyện của Bin. Kéo cách sửa phù hợp vào sau mỗi lời nhận xét. Có một thẻ thừa.",
+  "sentences": [
+   "“Bài kể thiếu đoạn kết của câu chuyện.” → ___",
+   "“Lời nói của nhân vật chưa có dấu câu.” → ___",
+   "“Em viết sai mấy tiếng có dấu hỏi, dấu ngã.” → ___"
+  ],
+  "cards": [
+   "Đổi tên câu chuyện thành tên khác.",
+   "Tra từ điển rồi viết lại các tiếng đó cho đúng.",
+   "Thêm dấu hai chấm và dấu ngoặc kép cho lời thoại.",
+   "Viết thêm sự việc cuối cùng và nêu suy nghĩ của em."
+  ],
+  "thutu": [
+   3,
+   2,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Mỗi lời nhận xét chỉ ra một loại lỗi: thiếu ý, thiếu dấu câu hay sai chính tả.",
+  "feedback_full": "Thiếu đoạn kết thì viết bổ sung; lời nói thiếu dấu thì thêm dấu hai chấm, ngoặc kép; sai dấu hỏi, dấu ngã là lỗi chính tả, cần tra từ điển. Không có lời nhận xét nào yêu cầu đổi tên câu chuyện."
+ }
+]

@@ -1,0 +1,117 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những suy luận nào đúng về chú mèo Mi?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Mi có bộ lông trắng muốt."
+   },
+   {
+    "id": "B",
+    "text": "Mi sợ bóng tối nên chỉ ở trong nhà bếp."
+   },
+   {
+    "id": "C",
+    "text": "Mi bắt chuột giỏi nên chuột không dám đến nhà."
+   },
+   {
+    "id": "D",
+    "text": "Ban ngày Mi nghỉ ngơi, ban đêm Mi hoạt động nhiều."
+   },
+   {
+    "id": "E",
+    "text": "Mi đi lại ồn ào vào ban đêm."
+   }
+  ],
+  "answer": [
+   "C",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em so sánh việc Mi làm ban ngày với việc Mi làm ban đêm, và đọc kĩ câu cuối.",
+  "feedback_full": "Ban ngày Mi nằm sưởi nắng, đêm đi tuần quanh nhà. Từ ngày có Mi, nhà không còn bóng chuột. Lông Mi màu xám vằn đen; Mi “rón rén” nên không ồn ào và không sợ bóng tối."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tinh-tu",
+  "stem": "Kéo các từ chỉ màu đỏ vào chỗ trống theo mức độ tăng dần. Có một thẻ thừa không chỉ màu đỏ.",
+  "sentences": [
+   "Đỏ nhạt: ___",
+   "Đỏ vừa: ___",
+   "Đỏ đậm nhất: ___"
+  ],
+  "cards": [
+   "đỏ",
+   "đỏ chót",
+   "tim tím",
+   "đo đỏ"
+  ],
+  "thutu": [
+   3,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Từ láy như “trăng trắng” chỉ mức độ nhạt hơn từ gốc; ghép thêm tiếng như “trắng tinh” chỉ mức độ cao hơn.",
+  "feedback_full": "“Đo đỏ” là hơi đỏ, “đỏ” là mức bình thường, “đỏ chót” là rất đỏ. “Tim tím” chỉ màu tím nhạt nên là thẻ thừa."
+ },
+ {
+  "type": "mcq",
+  "skill": "tinh-tu",
+  "stem": "Câu nào cho biết đặc điểm ở mức độ cao nhất?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Chú báo chạy hơi nhanh."
+   },
+   {
+    "id": "B",
+    "text": "Chú báo chạy nhanh."
+   },
+   {
+    "id": "C",
+    "text": "Chú báo chạy cực kì nhanh."
+   },
+   {
+    "id": "D",
+    "text": "Chú báo chạy khá nhanh."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em so sánh các từ đi kèm với “nhanh” xem từ nào chỉ mức độ mạnh hơn cả.",
+  "feedback_full": "“Hơi” chỉ mức độ thấp, “khá” chỉ mức độ trên trung bình, không có từ đi kèm là mức bình thường, còn “cực kì” chỉ mức độ rất cao."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-con-vat",
+  "stem": "Sắp xếp các câu thành đoạn văn tả chú gà trống theo trình tự từ bao quát đến chi tiết. Có một câu không thuộc đoạn văn.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Trên đầu chú là chiếc mào đỏ chót như bông hoa.",
+   "Dưới mào, đôi mắt tròn, sáng, lúc nào cũng linh hoạt.",
+   "Nhìn từ xa, chú gà trống nhà em oai vệ như một võ sĩ.",
+   "Mẹ em nấu món gà rất ngon.",
+   "Cuối cùng phải kể đến đôi chân vàng óng có cựa sắc nhọn."
+  ],
+  "thutu": [
+   2,
+   0,
+   1,
+   4
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Câu tả bao quát đứng đầu, sau đó em xếp các bộ phận từ trên xuống dưới.",
+  "feedback_full": "“Nhìn từ xa” tả bao quát; sau đó tả mào, mắt (“Dưới mào”), chân (“Cuối cùng”). Câu về món gà không tả con vật."
+ }
+]

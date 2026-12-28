@@ -1,0 +1,111 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Cảnh vật trong vườn được tả theo cách nào?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Theo từng vị trí: góc vườn, dưới gốc cây, trên cành."
+   },
+   {
+    "id": "B",
+    "text": "Theo bốn mùa trong năm."
+   },
+   {
+    "id": "C",
+    "text": "Theo thứ tự các cây từ già đến non."
+   },
+   {
+    "id": "D",
+    "text": "Theo lời kể của ông về ngày xưa."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em chú ý những cụm từ đứng đầu các câu tả cây bưởi, đàn gà, đàn chim.",
+  "feedback_full": "“Ở góc vườn”, “Dưới gốc cây”, “Trên cành xoan” cho thấy cảnh được tả theo vị trí. Đoạn văn chỉ kể trong một ngày chủ nhật, không tả bốn mùa."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "trang-ngu",
+  "stem": "Kéo trạng ngữ thích hợp để đoạn văn tả cảnh vườn sáng sớm được liền mạch. Có một thẻ thừa.",
+  "sentences": [
+   "___, sương còn đọng trên lá.",
+   "___, bầy cá quẫy đuôi đớp mồi.",
+   "___, chú gà trống đứng gáy vang."
+  ],
+  "cards": [
+   "Dưới ao",
+   "Trên đống rơm",
+   "Đàn gà con",
+   "Sáng tinh mơ"
+  ],
+  "thutu": [
+   3,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem sự vật trong câu thường ở đâu, hoặc việc đó xảy ra lúc nào.",
+  "feedback_full": "Sương đọng trên lá vào lúc sáng tinh mơ; cá quẫy đuôi dưới ao; gà trống đứng trên đống rơm gáy. “Đàn gà con” chỉ con vật, không phải trạng ngữ."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "trang-ngu",
+  "stem": "Xét câu: “Chiều chiều, trên bãi thả, lũ trẻ chúng tôi hò hét thả diều.” Mỗi ý đúng hay sai?",
+  "rows": [
+   {
+    "text": "“Chiều chiều” là trạng ngữ chỉ mục đích.",
+    "answer": false
+   },
+   {
+    "text": "Chủ ngữ của câu là “lũ trẻ chúng tôi”.",
+    "answer": true
+   },
+   {
+    "text": "“Trên bãi thả” là trạng ngữ chỉ nơi chốn.",
+    "answer": true
+   },
+   {
+    "text": "Câu có hai trạng ngữ.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi ý.",
+  "hint": "Em lần lượt hỏi: Khi nào? Ở đâu? Ai? Làm gì?",
+  "feedback_full": "“Chiều chiều” trả lời “khi nào?” nên chỉ thời gian; “trên bãi thả” trả lời “ở đâu?” nên chỉ nơi chốn. Như vậy câu có hai trạng ngữ. Ai hò hét thả diều? Lũ trẻ chúng tôi."
+ },
+ {
+  "type": "mcq",
+  "skill": "trang-ngu",
+  "stem": "Từ câu “Đàn cò trắng bay về tổ.”, bạn nào đã thêm đủ cả trạng ngữ chỉ thời gian và nơi chốn?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Chiều tà, đàn cò trắng bay về tổ."
+   },
+   {
+    "id": "B",
+    "text": "Trên cánh đồng, đàn cò trắng thong thả bay về tổ."
+   },
+   {
+    "id": "C",
+    "text": "Chiều tà, trên cánh đồng, đàn cò trắng bay về tổ."
+   },
+   {
+    "id": "D",
+    "text": "Đàn cò trắng muốt vội vã bay về tổ."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Câu cần tìm phải trả lời được cả hai câu hỏi “Khi nào?” và “Ở đâu?”.",
+  "feedback_full": "“Chiều tà” chỉ thời gian, “trên cánh đồng” chỉ nơi chốn. Các câu còn lại chỉ có một loại trạng ngữ hoặc chỉ thêm từ tả đàn cò, cách bay."
+ }
+]

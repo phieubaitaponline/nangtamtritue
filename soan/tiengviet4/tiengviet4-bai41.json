@@ -1,0 +1,117 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Câu nào nêu ý nghĩa của ngày Giỗ Tổ Hùng Vương?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Đền thờ các Vua Hùng được xây dựng trên núi Nghĩa Lĩnh."
+   },
+   {
+    "id": "B",
+    "text": "Lễ hội có nhiều hoạt động văn hoá dân gian như rước kiệu, hát xoan, thi gói bánh chưng."
+   },
+   {
+    "id": "C",
+    "text": "Ngày Giỗ Tổ nhắc nhở mỗi người Việt Nam luôn nhớ về cội nguồn."
+   },
+   {
+    "id": "D",
+    "text": "Mùng Mười tháng Ba âm lịch là ngày Giỗ Tổ Hùng Vương."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Bốn câu lần lượt nói về thời gian, địa điểm, hoạt động và ý nghĩa. Em phân biệt từng câu.",
+  "feedback_full": "“Nhắc nhở mỗi người luôn nhớ về cội nguồn” cho biết ngày lễ có ý nghĩa gì. Ba câu còn lại nêu ngày tổ chức, nơi đặt đền thờ và các hoạt động."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "cn-vn",
+  "stem": "Kéo bộ phận thích hợp để hoàn thành câu về lịch sử, lễ hội. Có một thẻ thừa.",
+  "sentences": [
+   "___ dời đô về Thăng Long.",
+   "Hội Gióng ___",
+   "___ được tổ chức ở nhiều địa phương vào mùa xuân."
+  ],
+  "cards": [
+   "diễn ra vào tháng Tư âm lịch.",
+   "Các lễ hội truyền thống",
+   "rất đông vui và",
+   "Vua Lý Thái Tổ"
+  ],
+  "thutu": [
+   3,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Dòng 1 và 3 thiếu bộ phận trả lời “Ai?”, “Cái gì?”; dòng 2 thiếu bộ phận nói về Hội Gióng.",
+  "feedback_full": "“Vua Lý Thái Tổ” và “Các lễ hội truyền thống” là chủ ngữ; “diễn ra vào tháng Tư âm lịch” là vị ngữ. “Rất đông vui và” chưa trọn ý nên không ghép được."
+ },
+ {
+  "type": "multi-select",
+  "skill": "cn-vn",
+  "stem": "Những câu nào có chủ ngữ được gạch bằng ngoặc vuông ĐÚNG?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Tiếng trống hội [vang lên rộn rã]."
+   },
+   {
+    "id": "B",
+    "text": "[Người dân khắp nơi] nô nức về dự hội."
+   },
+   {
+    "id": "C",
+    "text": "[Trên sân đình], các cụ già chơi cờ."
+   },
+   {
+    "id": "D",
+    "text": "[Đội múa lân của xã em biểu diễn] rất hay."
+   },
+   {
+    "id": "E",
+    "text": "[Chiếc bánh chưng xanh] tượng trưng cho đất."
+   }
+  ],
+  "answer": [
+   "B",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Bộ phận trong ngoặc phải trả lời đủ câu hỏi “Ai?”, “Cái gì?” và không lẫn sang phần chỉ hoạt động hay nơi chốn.",
+  "feedback_full": "Ai nô nức về dự hội? Người dân khắp nơi. Cái gì tượng trưng cho đất? Chiếc bánh chưng xanh. “Đội múa lân của xã em biểu diễn” đã lẫn cả hoạt động; “vang lên rộn rã” là vị ngữ; “Trên sân đình” chỉ nơi chốn."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-ke-chuyen",
+  "stem": "Kéo mỗi ý vào đúng phần trong dàn ý kể câu chuyện về Lương Định Của. Có một thẻ thừa.",
+  "sentences": [
+   "Mở bài: ___",
+   "Sự việc 1: ___",
+   "Sự việc 2: ___",
+   "Kết bài: ___"
+  ],
+  "cards": [
+   "Nhận mười hạt thóc giống quý đúng lúc trời rét đậm.",
+   "Bày tỏ lòng kính trọng một người hết lòng vì cây lúa.",
+   "Liệt kê các món ăn nấu từ gạo.",
+   "Giới thiệu nhà khoa học Lương Định Của và lí do em chọn kể về ông.",
+   "Ông gieo năm hạt trong phòng, năm hạt ủ trong người cho ấm để nảy mầm."
+  ],
+  "thutu": [
+   3,
+   0,
+   4,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Phải có hạt giống rồi mới tìm cách ươm; kết bài nêu cảm nghĩ.",
+  "feedback_full": "Mở bài giới thiệu nhân vật; sự việc 1 là nhận hạt giống khi trời rét; sự việc 2 là cách ông giữ hạt giống; kết bài nêu lòng kính trọng. Các món ăn từ gạo không liên quan đến câu chuyện."
+ }
+]

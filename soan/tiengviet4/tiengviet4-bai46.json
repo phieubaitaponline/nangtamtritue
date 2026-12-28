@@ -1,0 +1,129 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Vì sao đôi mắt bà Năm “rưng rưng”?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì bà bị bụi bay vào mắt khi quét lá."
+   },
+   {
+    "id": "B",
+    "text": "Vì bà cảm động trước sự quan tâm của các em nhỏ."
+   },
+   {
+    "id": "C",
+    "text": "Vì bà buồn do các em làm hỏng vườn."
+   },
+   {
+    "id": "D",
+    "text": "Vì bài hát về chú bộ đội gợi bà nhớ người con đã hi sinh."
+   },
+   {
+    "id": "E",
+    "text": "Vì bà không muốn các em đến nữa."
+   }
+  ],
+  "answer": [
+   "B",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em nhớ bà Năm là mẹ của ai, và Lan hát bài hát về ai. Bà vừa cười hiền vừa rưng rưng.",
+  "feedback_full": "Bà là mẹ liệt sĩ nên bài hát về chú bộ đội gợi nhớ con; các em đến quét dọn, hát tặng làm bà ấm lòng. Bà “cười hiền” nên không hề buồn bực; các em mới là người quét lá."
+ },
+ {
+  "type": "dropdown",
+  "skill": "trang-ngu",
+  "stem": "Chọn trạng ngữ phù hợp với mỗi câu.",
+  "lines": [
+   "___, mẹ đã dậy nhóm bếp nấu cơm.",
+   " ___, mẹ gieo mấy luống rau xanh non.",
+   " ___, tiếng ru của mẹ đưa em vào giấc ngủ."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "Trong cặp sách",
+    "Khi gà vừa gáy sáng",
+    "Để đi ngủ sớm"
+   ],
+   [
+    "Dưới đáy sông",
+    "Đêm khuya thanh vắng",
+    "Ngoài vườn"
+   ],
+   [
+    "Khi tan trường",
+    "Những trưa hè",
+    "Trên bảng đen"
+   ]
+  ],
+  "dung": [
+   1,
+   2,
+   1
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em chọn trạng ngữ hợp với việc mẹ làm ở mỗi câu: nhóm bếp sáng sớm, gieo rau, ru con ngủ.",
+  "feedback_full": "Mẹ nhóm bếp từ lúc gà gáy; rau được gieo ngoài vườn; tiếng ru đưa em ngủ vào những trưa hè. Các trạng ngữ khác không hợp nghĩa."
+ },
+ {
+  "type": "mcq",
+  "skill": "nhan-hoa",
+  "stem": "Câu thơ, câu văn nào nói về lời ru có dùng hình ảnh nhân hoá?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mẹ ru em ngủ mỗi trưa hè."
+   },
+   {
+    "id": "B",
+    "text": "Lời ru của mẹ dài và chậm."
+   },
+   {
+    "id": "C",
+    "text": "Lời ru của mẹ rất êm."
+   },
+   {
+    "id": "D",
+    "text": "Lời ru rón rén bước vào giấc ngủ của em."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em tìm từ chỉ hoạt động của người được dùng cho lời ru.",
+  "feedback_full": "“Rón rén bước vào” là hoạt động của người, ở đây dùng cho lời ru nên là nhân hoá. Hai câu tả lời ru êm, dài, chậm chỉ nêu đặc điểm; câu còn lại kể việc làm của mẹ."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-thuat-lai",
+  "stem": "Sắp xếp các câu thuật lại buổi lễ kết nạp Đội theo đúng trình tự. Có một câu không thuộc đoạn văn.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Mở đầu buổi lễ, tất cả nghiêm trang chào cờ.",
+   "Sáng 26 tháng 3, liên đội em tổ chức lễ kết nạp đội viên mới.",
+   "Khép lại buổi lễ, các đội viên mới đồng thanh đọc lời hứa.",
+   "Tiếp đó, anh phụ trách đọc danh sách, từng bạn bước lên đeo khăn quàng đỏ.",
+   "Khăn quàng của em được giặt hôm qua."
+  ],
+  "thutu": [
+   1,
+   0,
+   3,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Các cụm từ “Mở đầu buổi lễ”, “Tiếp đó”, “Khép lại buổi lễ” giúp em xếp thứ tự.",
+  "feedback_full": "Câu đầu giới thiệu thời gian, sự kiện; sau đó là chào cờ, đeo khăn quàng, đọc lời hứa. Câu nói về việc giặt khăn không thuật lại buổi lễ."
+ }
+]

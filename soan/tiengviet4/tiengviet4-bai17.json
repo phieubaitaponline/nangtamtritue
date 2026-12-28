@@ -1,0 +1,129 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những nhận xét nào đúng về cách tác giả tả khu vườn?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Các sự vật được gọi là ông, chị, cô, chú, bác nên trở nên gần gũi như người."
+   },
+   {
+    "id": "B",
+    "text": "Cảnh vật thức dậy theo nhau, tạo cảm giác một buổi sáng tươi vui."
+   },
+   {
+    "id": "C",
+    "text": "Bác cây bàng được tả như một người lười biếng, chẳng làm gì."
+   },
+   {
+    "id": "D",
+    "text": "Tác giả kể chuyện một gia đình đi chơi vườn."
+   },
+   {
+    "id": "E",
+    "text": "Khu vườn được tả buồn bã, vắng lặng."
+   }
+  ],
+  "answer": [
+   "A",
+   "B"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em để ý các từ dùng để gọi sự vật và việc mỗi sự vật làm trong buổi sáng.",
+  "feedback_full": "Ông mặt trời, chị gió, cô hoa hồng, chú chim sẻ, bác cây bàng đều được nhân hoá. Ông mặt trời thức dậy, chị gió đánh thức hoa, chim ríu rít nên cảnh rất vui. Bác bàng xoè tán che mát cho cả khu vườn chứ không lười."
+ },
+ {
+  "type": "mcq",
+  "skill": "nhan-hoa",
+  "stem": "Câu nào KHÔNG sử dụng biện pháp nhân hoá?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Dòng sông mặc chiếc áo lụa đào thướt tha."
+   },
+   {
+    "id": "B",
+    "text": "Dòng sông thì thầm kể chuyện ngày xưa."
+   },
+   {
+    "id": "C",
+    "text": "Dòng sông uốn khúc quanh làng, nước trong vắt."
+   },
+   {
+    "id": "D",
+    "text": "Dòng sông hiền từ ôm lấy xóm làng."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Với mỗi câu, em hỏi: có từ nào vốn chỉ dùng cho người mà lại dùng cho dòng sông không?",
+  "feedback_full": "“Mặc áo”, “thì thầm kể chuyện”, “hiền từ ôm lấy” là từ chỉ hoạt động, đặc điểm của người. “Uốn khúc quanh làng, nước trong vắt” tả hình dáng, màu nước thật của dòng sông nên không phải nhân hoá."
+ },
+ {
+  "type": "dropdown",
+  "skill": "nhan-hoa",
+  "stem": "Chọn từ ngữ để mỗi câu có hình ảnh nhân hoá hợp với cảnh.",
+  "lines": [
+   "Mưa xuống, những mầm cây ___ sau giấc ngủ dài.",
+   " Nắng to, mấy khóm hoa ___ cúi đầu.",
+   " Gió về, luỹ tre ___ bên bờ ao."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "tỉnh giấc",
+    "màu xanh",
+    "cao năm phân"
+   ],
+   [
+    "màu đỏ",
+    "mệt mỏi",
+    "trong chậu"
+   ],
+   [
+    "rì rầm trò chuyện",
+    "mọc dày đặc",
+    "có nhiều gai"
+   ]
+  ],
+  "dung": [
+   0,
+   1,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Cả ba lựa chọn đều có thể nói về cây, nhưng chỉ một lựa chọn tả cây như tả người.",
+  "feedback_full": "“Tỉnh giấc”, “mệt mỏi”, “rì rầm trò chuyện” là từ dùng cho người nên tạo ra hình ảnh nhân hoá. Các từ còn lại chỉ nêu màu sắc, kích thước, đặc điểm thật của cây."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-tuong-tuong",
+  "stem": "Sắp xếp các câu thành đoạn văn tưởng tượng về một chiếc bút chì. Có một câu không thuộc đoạn văn.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Nó thấy bức tranh của bé Na còn dang dở trên bàn.",
+   "Sáng ra, bé Na ngạc nhiên reo lên khi thấy bức tranh đã hoàn thành.",
+   "Bút chì có ruột làm bằng than chì.",
+   "Đêm khuya, chiếc bút chì bỗng cựa mình, nhảy ra khỏi hộp bút.",
+   "Thế là bút chì miệt mài vẽ thêm mặt trời và một ngôi nhà vào bức tranh ấy."
+  ],
+  "thutu": [
+   3,
+   0,
+   4,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em dựa vào thời gian và mối liên hệ: thấy tranh dang dở rồi mới vẽ thêm.",
+  "feedback_full": "Đêm khuya bút chì thức dậy, thấy tranh dang dở, “thế là” vẽ thêm, sáng ra bé Na ngạc nhiên. Câu về ruột bút chì là thông tin khoa học, không thuộc câu chuyện tưởng tượng."
+ }
+]

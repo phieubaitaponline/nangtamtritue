@@ -1,0 +1,132 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Vì sao có thể nói công việc của bố Hải vừa đẹp vừa vất vả?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì có hôm biển xanh phẳng lặng, có hôm bão sóng dữ dội, bố lại phải thả lưới suốt ngày đêm."
+   },
+   {
+    "id": "B",
+    "text": "Vì Hải muốn lái tàu giống như bố."
+   },
+   {
+    "id": "C",
+    "text": "Vì bố chỉ ngắm biển và kể chuyện cho Hải nghe."
+   },
+   {
+    "id": "D",
+    "text": "Vì bố ít khi phải ra khơi."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em tìm một chi tiết nói về cảnh đẹp và một chi tiết nói về nỗi vất vả, nguy hiểm.",
+  "feedback_full": "Biển lặng xanh biếc như tấm gương là vẻ đẹp; bão, sóng dữ, kéo lưới suốt ngày đêm, xa nhà cả tháng là vất vả. Ước mơ của Hải không phải lí do."
+ },
+ {
+  "type": "dropdown",
+  "skill": "tu-ngu",
+  "stem": "Chọn từ chỉ người phù hợp với công việc trên tàu.",
+  "lines": [
+   "___ là người chỉ huy cao nhất trên tàu.",
+   " Các ___ kéo neo, thả lưới theo lệnh.",
+   " ___ lo bữa ăn nóng hổi cho cả đoàn tàu."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "Đầu bếp",
+    "Thuyền trưởng",
+    "Hành khách"
+   ],
+   [
+    "phi công",
+    "y tá",
+    "thuỷ thủ"
+   ],
+   [
+    "Đầu bếp",
+    "Thuyền trưởng",
+    "Hoa tiêu"
+   ]
+  ],
+  "dung": [
+   1,
+   2,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em xem việc nêu trong câu là chỉ huy, làm việc với neo và lưới, hay nấu ăn.",
+  "feedback_full": "Thuyền trưởng chỉ huy con tàu; thuỷ thủ làm các việc kéo neo, thả lưới; đầu bếp nấu ăn. Hoa tiêu là người dẫn đường cho tàu."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-ngu",
+  "stem": "Mỗi nhóm có một từ khác nhóm. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "ruộng bậc thang",
+     "bến cảng",
+     "cầu tàu",
+     "hải đăng"
+    ],
+    "reasons": [
+     "Từ này chỉ cảnh vật vùng núi, các từ còn lại gắn với biển, tàu thuyền.",
+     "Từ này chỉ người, các từ còn lại chỉ cảnh vật.",
+     "Từ này gắn với biển, các từ còn lại chỉ cảnh vật vùng núi."
+    ],
+    "odd": 0,
+    "reason": 0
+   },
+   {
+    "cards": [
+     "thợ lặn",
+     "thuyền viên",
+     "ngư dân",
+     "mỏ neo"
+    ],
+    "reasons": [
+     "Từ này chỉ vật, các từ còn lại chỉ người.",
+     "Từ này chỉ người, các từ còn lại chỉ vật.",
+     "Từ này chỉ hiện tượng tự nhiên, các từ còn lại chỉ người."
+    ],
+    "odd": 3,
+    "reason": 0
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Nhóm 1: em hỏi vật đó thường thấy ở đâu. Nhóm 2: em hỏi từ đó chỉ người hay vật.",
+  "feedback_full": "Bến cảng, hải đăng, cầu tàu đều ở vùng biển; ruộng bậc thang ở miền núi. Ngư dân, thợ lặn, thuyền viên là người; mỏ neo là đồ vật."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-con-vat",
+  "stem": "Su quan sát con chó Vện bằng nhiều giác quan. Kéo mỗi ghi chép vào đúng giác quan. Có một thẻ thừa.",
+  "sentences": [
+   "Nhìn bằng mắt: ___",
+   "Nghe bằng tai: ___",
+   "Chạm bằng tay: ___"
+  ],
+  "cards": [
+   "Vện được mua cách đây hai năm",
+   "lông vàng xen những vằn nâu, tai dựng đứng",
+   "thấy người lạ thì sủa vang, gặp chủ thì kêu ư ử",
+   "lông mềm như nhung, chiếc mũi lúc nào cũng ươn ướt"
+  ],
+  "thutu": [
+   1,
+   2,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em hỏi: muốn biết điều này thì phải nhìn, phải nghe hay phải sờ?",
+  "feedback_full": "Màu lông, dáng tai thì nhìn; tiếng sủa, tiếng kêu thì nghe; mềm, ươn ướt thì chạm tay mới biết. Thời gian mua chó không phải điều quan sát được."
+ }
+]

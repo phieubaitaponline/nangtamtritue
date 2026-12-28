@@ -1,0 +1,126 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những chi tiết nào cho thấy tinh thần lạc quan, vượt khó của các chú bộ đội?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Trên đảo, nắng rất gay gắt."
+   },
+   {
+    "id": "B",
+    "text": "Trồng rau xanh trong những thùng xốp nhỏ."
+   },
+   {
+    "id": "C",
+    "text": "Nước ngọt rất quý."
+   },
+   {
+    "id": "D",
+    "text": "Chú Hải là chiến sĩ ở đảo Sinh Tồn."
+   },
+   {
+    "id": "E",
+    "text": "Mỗi lần gọi điện về nhà đều cười rất tươi."
+   }
+  ],
+  "answer": [
+   "B",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Khó khăn là hoàn cảnh; vượt khó là việc làm và thái độ của con người trước hoàn cảnh ấy.",
+  "feedback_full": "Thiếu đất, thiếu nước vẫn trồng rau trong thùng xốp; xa nhà vẫn cười tươi: đó là vượt khó, lạc quan. Nắng gay gắt, nước ngọt quý là khó khăn; câu cuối chỉ giới thiệu về chú Hải."
+ },
+ {
+  "type": "dropdown",
+  "skill": "cn-vn",
+  "stem": "Chọn chủ ngữ phù hợp với vị ngữ của mỗi câu.",
+  "lines": [
+   "___ tuần tra quanh đảo suốt ngày đêm.",
+   " ___ nhấp nháy, dẫn đường cho tàu thuyền.",
+   " ___ là quần đảo thiêng liêng của Tổ quốc."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "Các chiến sĩ hải quân",
+    "Những rặng san hô",
+    "Ngọn hải đăng"
+   ],
+   [
+    "Chú bộ đội",
+    "Bãi cát trắng",
+    "Ánh đèn hải đăng"
+   ],
+   [
+    "Các chiến sĩ",
+    "Trường Sa",
+    "Con tàu"
+   ]
+  ],
+  "dung": [
+   0,
+   2,
+   1
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em hỏi: ai tuần tra? cái gì nhấp nháy? tên nào là quần đảo?",
+  "feedback_full": "Tuần tra là việc của các chiến sĩ; ánh đèn hải đăng nhấp nháy dẫn đường; Trường Sa là tên một quần đảo."
+ },
+ {
+  "type": "mcq",
+  "skill": "cn-vn",
+  "stem": "Câu nào có vị ngữ gồm hai hoạt động?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Người lính đảo là tấm gương sáng."
+   },
+   {
+    "id": "B",
+    "text": "Người lính đảo trồng rau và nuôi gà."
+   },
+   {
+    "id": "C",
+    "text": "Người lính đảo và ngư dân bám biển."
+   },
+   {
+    "id": "D",
+    "text": "Người lính đảo rất kiên cường."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em tìm vị ngữ của từng câu rồi đếm số việc làm được nhắc đến.",
+  "feedback_full": "Vị ngữ “trồng rau và nuôi gà” gồm hai hoạt động. “Rất kiên cường” nêu đặc điểm; “bám biển” chỉ là một hoạt động (còn “và” nối hai chủ ngữ); “là tấm gương sáng” dùng để nhận xét."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-ke-chuyen",
+  "stem": "Bin kể chuyện về Yết Kiêu. Kéo câu tả suy nghĩ, hành động, lời nói của nhân vật vào đúng chỗ. Có một thẻ thừa.",
+  "sentences": [
+   "Hành động của Yết Kiêu: ___",
+   "Lời nói của Yết Kiêu: ___",
+   "Suy nghĩ của Yết Kiêu: ___"
+  ],
+  "cards": [
+   "Chàng thầm nhủ phải đuổi bằng được quân giặc ra khỏi bờ cõi.",
+   "Em rất thích môn bơi lội.",
+   "Chàng lặn xuống nước, đục thủng từng chiếc thuyền giặc.",
+   "“Tâu bệ hạ, thần chỉ xin một chiếc dùi sắt.”"
+  ],
+  "thutu": [
+   2,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Lời nói đặt trong dấu ngoặc kép; suy nghĩ thường đi với “thầm nhủ”, “nghĩ”; hành động kể việc làm.",
+  "feedback_full": "Lặn xuống đục thuyền là hành động; câu trong ngoặc kép là lời nói; “thầm nhủ” báo hiệu suy nghĩ. Câu “Em rất thích môn bơi lội” là lời của người viết, không phải chi tiết về Yết Kiêu."
+ }
+]

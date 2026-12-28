@@ -1,0 +1,119 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những chi tiết nào cho thấy chú thỏ quý mến bạn nhỏ?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Đôi tai thỏ lúc nào cũng dựng đứng."
+   },
+   {
+    "id": "B",
+    "text": "Thỏ dụi dụi đầu vào tay bạn nhỏ."
+   },
+   {
+    "id": "C",
+    "text": "Đôi mắt thỏ đỏ hồng, tròn xoe."
+   },
+   {
+    "id": "D",
+    "text": "Thấy bạn nhỏ, thỏ nhảy tót ra."
+   },
+   {
+    "id": "E",
+    "text": "Cái miệng nhỏ xinh nhóp nhép không ngừng."
+   }
+  ],
+  "answer": [
+   "B",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em chọn các chi tiết tả cử chỉ của thỏ hướng về bạn nhỏ, không phải chi tiết tả hình dáng hay lúc ăn.",
+  "feedback_full": "Nhảy tót ra đón và dụi đầu vào tay là cử chỉ thân thiết. Tai, mắt là ngoại hình; nhóp nhép là lúc thỏ đang ăn rau."
+ },
+ {
+  "type": "mcq",
+  "skill": "dau-gach-ngang",
+  "stem": "Câu nào dùng dấu gạch ngang để nối các từ ngữ trong một liên danh?",
+  "options": [
+   {
+    "id": "A",
+    "text": "– Thưa bà, cháu đi học về ạ."
+   },
+   {
+    "id": "B",
+    "text": "Chuyến bay Hà Nội – Cần Thơ cất cánh lúc bảy giờ."
+   },
+   {
+    "id": "C",
+    "text": "– Mai ơi, chờ tớ với!"
+   },
+   {
+    "id": "D",
+    "text": "– Em mang sách, bút và thước kẻ."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Liên danh là các tên được ghép lại với nhau. Em xem dấu gạch ngang đứng giữa hai tên hay đứng đầu dòng.",
+  "feedback_full": "“Hà Nội – Cần Thơ” nối hai tên địa danh chỉ chặng bay. Ở các câu kia, dấu gạch ngang đứng đầu dòng để đánh dấu lời nói của nhân vật."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "dau-gach-ngang",
+  "stem": "Mỗi nhận xét về cách dùng dấu gạch ngang dưới đây đúng hay sai?",
+  "rows": [
+   {
+    "text": "Trong đoạn hội thoại, dấu gạch ngang đặt ở đầu lời nói của nhân vật.",
+    "answer": true
+   },
+   {
+    "text": "Khi liệt kê các việc cần làm, có thể đặt dấu gạch ngang ở đầu mỗi việc.",
+    "answer": true
+   },
+   {
+    "text": "Viết “cầu truyền hình Hà Nội – Huế” là dùng dấu gạch ngang để nối các tên.",
+    "answer": true
+   },
+   {
+    "text": "Dấu gạch ngang được đặt ở cuối mỗi câu hỏi.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi ý.",
+  "hint": "Em nhớ lại ba công dụng: đánh dấu lời nói, đánh dấu ý liệt kê, nối các từ ngữ trong liên danh.",
+  "feedback_full": "Ba ý đầu ứng với ba công dụng của dấu gạch ngang. Cuối câu hỏi phải đặt dấu chấm hỏi, không đặt dấu gạch ngang."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-con-vat",
+  "stem": "Sắp xếp các câu thành đoạn văn tả hoạt động của chú mèo khi bắt chuột. Có một câu không thuộc đoạn văn.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Mèo Mướp có bộ ria trắng.",
+   "Đêm đến, mèo Mướp bắt đầu một cuộc săn.",
+   "Nghe tiếng sột soạt sau chum gạo, chú lập tức nằm rạp xuống.",
+   "Chờ con chuột vừa ló đầu ra, chú lao vút tới như một mũi tên.",
+   "Chỉ trong nháy mắt, con chuột đã nằm gọn dưới móng vuốt của chú."
+  ],
+  "thutu": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xếp theo diễn biến: bắt đầu săn, phát hiện, lao tới, kết quả.",
+  "feedback_full": "Mèo bắt đầu săn, nghe tiếng động thì nằm rạp, chờ chuột ló ra rồi lao tới, cuối cùng bắt được chuột. Câu tả bộ ria là ngoại hình, không thuộc đoạn tả hoạt động này."
+ }
+]

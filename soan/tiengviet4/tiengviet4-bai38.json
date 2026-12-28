@@ -1,0 +1,137 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Vì sao Tùng đỏ mặt, xin lỗi các bạn?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì Tùng làm chậm hơn các bạn."
+   },
+   {
+    "id": "B",
+    "text": "Vì Tùng hiểu ra việc nhặt cỏ, xới đất cũng quan trọng như việc của mình."
+   },
+   {
+    "id": "C",
+    "text": "Vì Tùng làm đổ nước vào các bạn."
+   },
+   {
+    "id": "D",
+    "text": "Vì cô giáo phạt Tùng."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc câu hỏi của cô giáo và nghĩ xem câu hỏi ấy nhắc Tùng điều gì.",
+  "feedback_full": "Cô hỏi nếu đất không tơi xốp thì cây có lớn được không. Tùng nhận ra việc nhặt cỏ, xới đất rất cần thiết nên xấu hổ vì đã chê bạn. Cô chỉ cười và hỏi, không phạt Tùng."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tinh-tu",
+  "stem": "Mỗi nhóm có một từ khác loại. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "mênh mông",
+     "dòng sông",
+     "rộng lớn",
+     "sâu thẳm"
+    ],
+    "reasons": [
+     "Từ này là động từ, các từ còn lại là tính từ.",
+     "Từ này là danh từ, các từ còn lại là tính từ.",
+     "Từ này là tính từ, các từ còn lại là danh từ."
+    ],
+    "odd": 1,
+    "reason": 1
+   },
+   {
+    "cards": [
+     "đoàn kết",
+     "to",
+     "cao",
+     "nhỏ"
+    ],
+    "reasons": [
+     "Từ này nói về tinh thần gắn bó của con người, các từ còn lại chỉ kích thước.",
+     "Từ này chỉ kích thước, các từ còn lại nói về tinh thần của con người.",
+     "Từ này chỉ màu sắc, các từ còn lại chỉ kích thước."
+    ],
+    "odd": 0,
+    "reason": 0
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Nhóm 1: em tìm từ gọi tên sự vật. Nhóm 2: em tìm từ không dùng để đo to nhỏ, cao thấp.",
+  "feedback_full": "“Dòng sông” gọi tên sự vật; ba từ kia chỉ đặc điểm. To, nhỏ, cao chỉ kích thước; “đoàn kết” nói về sự gắn bó giữa mọi người."
+ },
+ {
+  "type": "dropdown",
+  "skill": "cn-vn",
+  "stem": "Chọn vị ngữ phù hợp với chủ ngữ và nội dung bài học.",
+  "lines": [
+   "Một cây nhỏ ___.",
+   " Con ong ___ để làm ra mật ngọt.",
+   " Mọi người trong lớp ___ như anh em một nhà."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "bơi qua khu rừng",
+    "là cả khu rừng",
+    "không làm nên khu rừng"
+   ],
+   [
+    "lười biếng nằm ngủ",
+    "chăm chỉ tìm hoa",
+    "bơi dưới nước"
+   ],
+   [
+    "thương yêu nhau",
+    "xa lánh nhau",
+    "chê bai nhau"
+   ]
+  ],
+  "dung": [
+   2,
+   1,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em chọn vị ngữ đúng với thực tế và thể hiện ý: sống phải gắn bó, góp sức cùng nhau.",
+  "feedback_full": "Một cây không thể thành rừng; ong phải đi tìm hoa mới có mật; “như anh em một nhà” nghĩa là thương yêu nhau. Các vị ngữ khác sai sự thật hoặc trái ý câu."
+ },
+ {
+  "type": "mcq",
+  "skill": "viet-tinh-cam",
+  "stem": "Su viết: “Em thích nhân vật Mai An Tiêm.” Cô khuyên Su viết rõ tình cảm hơn. Cách viết nào tốt nhất?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Em khâm phục Mai An Tiêm vì giữa đảo hoang, chàng vẫn không nản lòng."
+   },
+   {
+    "id": "B",
+    "text": "Mai An Tiêm sống ở đảo hoang."
+   },
+   {
+    "id": "C",
+    "text": "Mai An Tiêm là một nhân vật trong truyện."
+   },
+   {
+    "id": "D",
+    "text": "Em thích nhân vật Mai An Tiêm lắm lắm lắm."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Câu hay cần có từ chỉ tình cảm rõ ràng và một lí do cụ thể.",
+  "feedback_full": "Câu có “khâm phục” nêu rõ tình cảm, “giữa đảo hoang vẫn không nản lòng” là lí do. Lặp “lắm” không làm rõ thêm; hai câu còn lại chỉ nêu thông tin, không có tình cảm."
+ }
+]

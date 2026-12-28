@@ -1,0 +1,118 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Vì sao mọi người gọi bác Hạnh là “người mẹ hiền áo trắng”?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì bác luôn mặc áo trắng khi ở nhà."
+   },
+   {
+    "id": "B",
+    "text": "Vì bác là mẹ của bà cụ Tư."
+   },
+   {
+    "id": "C",
+    "text": "Vì bác chăm sóc người bệnh tận tuỵ, yêu thương như mẹ chăm con."
+   },
+   {
+    "id": "D",
+    "text": "Vì bác có nhiều con nhỏ."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "“Áo trắng” gợi đến nghề nào? “Mẹ hiền” gợi đến tình cảm nào?",
+  "feedback_full": "“Áo trắng” chỉ nghề bác sĩ; “mẹ hiền” chỉ tình thương. Bác đội mưa đến khám, ngồi canh bà cụ đến sáng nên được ví như người mẹ. Bà cụ Tư chỉ là người bệnh bác chữa."
+ },
+ {
+  "type": "multi-select",
+  "skill": "cau",
+  "stem": "Những trường hợp nào dưới đây đã là câu?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cả nhà ngồi quanh bếp lửa."
+   },
+   {
+    "id": "B",
+    "text": "Trăng lên rồi!"
+   },
+   {
+    "id": "C",
+    "text": "Chiếc cặp mới của bạn Lan"
+   },
+   {
+    "id": "D",
+    "text": "Bạn đã đọc quyển sách này chưa?"
+   },
+   {
+    "id": "E",
+    "text": "Rất chăm chỉ và cẩn thận"
+   }
+  ],
+  "answer": [
+   "A",
+   "B",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em đọc từng trường hợp rồi hỏi: đã hiểu trọn vẹn một ý chưa, hay còn muốn hỏi “thì sao?”, “ai thế?”.",
+  "feedback_full": "Ba trường hợp đúng đều nói trọn một ý và có dấu kết thúc câu. “Chiếc cặp mới của bạn Lan” chưa cho biết chiếc cặp thế nào; “Rất chăm chỉ và cẩn thận” chưa cho biết nói về ai."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "cau",
+  "stem": "Kéo từ ngữ thích hợp để biến mỗi cụm từ thành một câu trọn vẹn. Có một thẻ thừa.",
+  "sentences": [
+   "Người thầy thuốc già ___",
+   "___ mọc đầy trên sườn đồi.",
+   "Trời mưa to nhưng ___"
+  ],
+  "cards": [
+   "rất nhiều loại thuốc",
+   "ân cần khám bệnh cho mọi người.",
+   "Những cây thuốc quý",
+   "ông vẫn đi chữa bệnh."
+  ],
+  "thutu": [
+   1,
+   2,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Ở mỗi dòng, em tìm phần còn thiếu: ai/cái gì, hay làm gì/thế nào.",
+  "feedback_full": "Dòng 1 thiếu phần cho biết thầy thuốc làm gì. Dòng 2 thiếu phần cho biết cái gì mọc. Dòng 3 cần một ý trọn vẹn sau “nhưng”. “Rất nhiều loại thuốc” không ghép được thành câu ở chỗ trống nào."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-tinh-cam",
+  "stem": "Sắp xếp các câu thành đoạn văn nêu tình cảm với cô y tá trường. Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Có lần em bị ngã trầy đầu gối, cô nhẹ nhàng rửa vết thương rồi băng lại.",
+   "Cô vừa làm vừa kể chuyện vui khiến em quên cả đau.",
+   "Phòng y tế nằm ở tầng một.",
+   "Em rất quý cô Thuỷ, cô y tá của trường em.",
+   "Từ hôm ấy, em càng thêm yêu mến cô và mơ ước được làm việc giống cô."
+  ],
+  "thutu": [
+   3,
+   0,
+   1,
+   4
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Mở đầu nêu tình cảm; phần giữa kể một kỉ niệm theo diễn biến; câu có “Từ hôm ấy” kết lại.",
+  "feedback_full": "Câu đầu nêu tình cảm với cô; tiếp theo là kỉ niệm: em ngã, cô băng vết thương, cô vừa làm vừa kể chuyện; câu kết khẳng định tình cảm. Vị trí phòng y tế không thể hiện tình cảm."
+ }
+]

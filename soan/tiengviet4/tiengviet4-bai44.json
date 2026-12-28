@@ -1,0 +1,124 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những lí do nào khiến mọi người vừa khâm phục vừa quý mến bác Tư?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Bác là người giàu nhất xóm."
+   },
+   {
+    "id": "B",
+    "text": "Bác giữ bí mật nghề, không dạy cho ai."
+   },
+   {
+    "id": "C",
+    "text": "Bác sửa bàn ghế cho trường, dạy nghề mà không lấy tiền."
+   },
+   {
+    "id": "D",
+    "text": "Bác bán đồ gỗ với giá cao nhất xóm."
+   },
+   {
+    "id": "E",
+    "text": "Bác có tay nghề giỏi, đồ làm ra vừa đẹp vừa bền."
+   }
+  ],
+  "answer": [
+   "C",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Khâm phục thường vì tài năng, quý mến thường vì tấm lòng. Em tìm chi tiết cho mỗi điều.",
+  "feedback_full": "Tủ, bàn bác làm đẹp, chắc chắn, bền lâu nên mọi người khâm phục. Bác giúp trường, dạy nghề miễn phí nên mọi người quý mến. Đoạn văn không nói bác bán đắt hay giàu có."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "thanh-ngu",
+  "stem": "Kéo thành ngữ phù hợp vào mỗi câu. Có một thẻ thừa.",
+  "sentences": [
+   "Đội bóng ấy thắng liên tiếp nhiều mùa giải, thật là ___",
+   "Trần Quốc Tuấn giỏi cả binh pháp lẫn thơ văn, đúng là ___",
+   "Sau trận Bạch Đằng, quân giặc ___ phải tháo chạy."
+  ],
+  "cards": [
+   "hao binh tổn tướng",
+   "bách chiến bách thắng.",
+   "nhút nhát như thỏ.",
+   "văn võ song toàn."
+  ],
+  "thutu": [
+   1,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm ý chính của mỗi câu: thắng liên tiếp, giỏi cả hai mặt, bị thiệt hại nhiều.",
+  "feedback_full": "“Bách chiến bách thắng”: đánh trận nào thắng trận đó. “Văn võ song toàn”: giỏi cả văn lẫn võ. “Hao binh tổn tướng”: bị thiệt hại nhiều quân, tướng. “Nhút nhát như thỏ” không hợp câu nào."
+ },
+ {
+  "type": "dropdown",
+  "skill": "tu-ngu",
+  "stem": "Chọn từ có tiếng “tài” đúng nghĩa cho mỗi câu.",
+  "lines": [
+   "Nghệ nhân có đôi bàn tay ___, chạm khắc tinh xảo.",
+   " Một công ty đã ___ sách vở cho học sinh vùng cao.",
+   " Mỗi người phải biết giữ gìn ___ chung của lớp."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "tài hoa",
+    "tài sản",
+    "tài trợ"
+   ],
+   [
+    "tài giỏi",
+    "tài hoa",
+    "tài trợ"
+   ],
+   [
+    "tài sản",
+    "tài hoa",
+    "tài năng"
+   ]
+  ],
+  "dung": [
+   0,
+   2,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em xem câu nói về sự khéo léo, về việc giúp đỡ tiền của hay về đồ đạc.",
+  "feedback_full": "“Tài hoa”: có tài về nghệ thuật; “tài trợ”: giúp đỡ tiền, của; “tài sản”: của cải, đồ đạc có giá trị."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-y-kien",
+  "stem": "Sắp xếp các câu thành đoạn văn nêu lí do yêu thích câu chuyện «Thánh Gióng». Có một câu không phù hợp.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Tre là loài cây mọc thành khóm.",
+   "«Thánh Gióng» là câu chuyện em đọc mãi không chán.",
+   "Trước hết, em thích chi tiết cậu bé ba tuổi vươn vai thành tráng sĩ, thật kì diệu.",
+   "Hơn nữa, hình ảnh Gióng nhổ tre đánh giặc cho em thấy tinh thần không chịu khuất phục.",
+   "Tóm lại, câu chuyện khiến em thêm tự hào về truyền thống đánh giặc của dân tộc."
+  ],
+  "thutu": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Các từ nối “Trước hết”, “Hơn nữa”, “Tóm lại” cho biết thứ tự.",
+  "feedback_full": "Câu đầu nêu ý kiến; “Trước hết” là lí do thứ nhất; “Hơn nữa” là lí do thứ hai; “Tóm lại” là câu kết. Câu tả cây tre không nêu lí do yêu thích."
+ }
+]

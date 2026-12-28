@@ -1,0 +1,137 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những suy luận nào đúng về Nam?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Nam không thích ngôi trường mới."
+   },
+   {
+    "id": "B",
+    "text": "Nam viết thư chỉ để xin quà."
+   },
+   {
+    "id": "C",
+    "text": "Nam muốn chia sẻ niềm vui của mình với ông."
+   },
+   {
+    "id": "D",
+    "text": "Nam viết thư vì bị cô giáo phê bình."
+   },
+   {
+    "id": "E",
+    "text": "Nam quan tâm đến ông vì hỏi thăm sức khoẻ và hứa về giúp ông."
+   }
+  ],
+  "answer": [
+   "C",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em xem Nam kể với ông chuyện gì, hỏi ông điều gì và hứa điều gì.",
+  "feedback_full": "Nam khoe được cô khen, kể về trường mới có hàng cây xanh mát: đó là chia sẻ niềm vui. Nam hỏi thăm sức khoẻ, hứa giúp ông chăm vườn cam: đó là quan tâm. Nam không xin quà và được cô khen chứ không bị phê bình."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-ngu",
+  "stem": "Mỗi nhóm có một từ khác nghĩa. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "quả cảm",
+     "liều lĩnh",
+     "dũng cảm",
+     "anh dũng"
+    ],
+    "reasons": [
+     "Từ này chỉ tính lười, các từ còn lại chỉ tính chăm.",
+     "Từ này chỉ việc làm bất chấp, thiếu suy nghĩ, các từ còn lại chỉ lòng can đảm đáng khen.",
+     "Từ này chỉ lòng can đảm đáng khen, các từ còn lại chỉ việc làm thiếu suy nghĩ."
+    ],
+    "odd": 1,
+    "reason": 1
+   },
+   {
+    "cards": [
+     "sốt sắng",
+     "nhiệt tình",
+     "hăng say",
+     "thờ ơ"
+    ],
+    "reasons": [
+     "Từ này chỉ thái độ tích cực, các từ còn lại chỉ thái độ không quan tâm.",
+     "Từ này chỉ thái độ không quan tâm, các từ còn lại chỉ thái độ tích cực.",
+     "Từ này chỉ hình dáng, các từ còn lại chỉ thái độ."
+    ],
+    "odd": 3,
+    "reason": 1
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em thử hỏi: từ nào không thể dùng để khen như ba từ kia?",
+  "feedback_full": "Dũng cảm, quả cảm, anh dũng đều khen người có gan làm việc tốt; “liều lĩnh” là làm mà không nghĩ đến hậu quả. Hăng say, nhiệt tình, sốt sắng là tích cực; “thờ ơ” là không để tâm."
+ },
+ {
+  "type": "dropdown",
+  "skill": "tu-ngu",
+  "stem": "Chọn cách viết đúng cho mỗi chỗ trống.",
+  "lines": [
+   "Năm 1911, từ bến ___, Bác Hồ ra đi tìm đường cứu nước.",
+   " Con tàu đưa Bác sang nước ___.",
+   " Trên tàu, Bác làm việc trong gian ___ rất nóng."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "Nhà rồng",
+    "Nhà Rồng",
+    "nhà rồng"
+   ],
+   [
+    "pháp",
+    "PHÁP",
+    "Pháp"
+   ],
+   [
+    "bếp",
+    "BẾP",
+    "Bếp"
+   ]
+  ],
+  "dung": [
+   1,
+   2,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em xét từng chỗ trống là tên riêng của một nơi hay chỉ gọi chung một sự vật.",
+  "feedback_full": "“Nhà Rồng” là tên riêng của bến cảng nên viết hoa cả hai tiếng; “Pháp” là tên nước; “bếp” là danh từ chung nên viết thường."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-thu",
+  "stem": "Bin viết thư cho cô giáo cũ nhưng còn vài câu chưa phù hợp. Kéo câu viết lại vào sau mỗi câu. Có một thẻ thừa.",
+  "sentences": [
+   "“Chào cậu!” (xưng hô chưa đúng) → ___",
+   "“Cô nhớ trả lời ngay đấy!” (chưa lễ phép) → ___",
+   "“Thôi, hết rồi.” (kết thư cộc lốc) → ___"
+  ],
+  "cards": [
+   "Em rất mong nhận được thư của cô ạ.",
+   "Em chúc cô luôn mạnh khoẻ và nhiều niềm vui.",
+   "Cô Hoa kính mến!",
+   "Em là học sinh, cô là cô giáo."
+  ],
+  "thutu": [
+   2,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Người nhận là cô giáo cũ nên lời thư cần kính trọng và tình cảm.",
+  "feedback_full": "Mở đầu thư gửi cô cần lời xưng hô kính mến; lời đề nghị cần lễ phép; cuối thư nên có lời chúc. Câu “Em là học sinh, cô là cô giáo” không sửa câu nào."
+ }
+]

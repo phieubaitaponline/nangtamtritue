@@ -1,0 +1,135 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những từ ngữ “nặng trĩu”, “lộp độp”, “trắng xoá” cho thấy cơn mưa như thế nào?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Mưa đá rơi vỡ mái nhà."
+   },
+   {
+    "id": "B",
+    "text": "Mưa phùn nhẹ nhàng."
+   },
+   {
+    "id": "C",
+    "text": "Mưa rất to, hạt mưa lớn."
+   },
+   {
+    "id": "D",
+    "text": "Mưa kéo dài nhiều ngày."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em hình dung hạt mưa nặng rơi thành tiếng trên mái tôn và làm sân ngập nước.",
+  "feedback_full": "Hạt mưa nặng trĩu, rơi lộp độp thành tiếng, sân chẳng mấy chốc trắng xoá nước: đó là mưa rào rất to. “Một lúc sau, mưa tạnh” nên mưa không kéo dài nhiều ngày."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tinh-tu",
+  "stem": "Mỗi nhóm có một từ khác loại. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "vuông vắn",
+     "ẩm ướt",
+     "ướt sũng",
+     "khô ráo"
+    ],
+    "reasons": [
+     "Từ này chỉ đặc điểm về hình dáng, các từ còn lại chỉ đặc điểm có liên quan đến nước.",
+     "Từ này chỉ hoạt động, các từ còn lại chỉ đặc điểm.",
+     "Từ này chỉ màu sắc, các từ còn lại chỉ hình dáng."
+    ],
+    "odd": 0,
+    "reason": 0
+   },
+   {
+    "cards": [
+     "ào ào",
+     "lộp độp",
+     "lao xuống",
+     "rì rầm"
+    ],
+    "reasons": [
+     "Từ này chỉ sự vật, các từ còn lại tả âm thanh.",
+     "Từ này tả âm thanh, các từ còn lại chỉ hoạt động.",
+     "Từ này chỉ hoạt động, các từ còn lại tả âm thanh."
+    ],
+    "odd": 2,
+    "reason": 2
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Nhóm 1: em xem từ nào không nói về khô hay ướt. Nhóm 2: em xem từ nào không nghe được bằng tai.",
+  "feedback_full": "Ướt sũng, khô ráo, ẩm ướt đều nói về nước; “vuông vắn” nói về hình dáng. Ào ào, lộp độp, rì rầm tả tiếng mưa, tiếng nói; “lao xuống” là hoạt động."
+ },
+ {
+  "type": "multi-select",
+  "skill": "tinh-tu",
+  "stem": "Đọc câu: “Sau cơn mưa, con đường làng sạch bóng, những chiếc lá non xanh mướt rung rinh.” Những từ nào là tính từ?",
+  "options": [
+   {
+    "id": "A",
+    "text": "rung rinh"
+   },
+   {
+    "id": "B",
+    "text": "non"
+   },
+   {
+    "id": "C",
+    "text": "cơn mưa"
+   },
+   {
+    "id": "D",
+    "text": "sạch bóng"
+   },
+   {
+    "id": "E",
+    "text": "con đường"
+   },
+   {
+    "id": "F",
+    "text": "xanh mướt"
+   }
+  ],
+  "answer": [
+   "B",
+   "D",
+   "F"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em hỏi “như thế nào?” cho con đường và cho chiếc lá; “rung rinh” là chiếc lá đang làm gì.",
+  "feedback_full": "“Sạch bóng” tả con đường; “non”, “xanh mướt” tả chiếc lá. “Cơn mưa”, “con đường” là danh từ; “rung rinh” chỉ sự chuyển động nhẹ của lá nên là động từ."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-huong-dan",
+  "stem": "Bạn Nam viết hướng dẫn làm con thuyền giấy còn mắc lỗi. Kéo cách sửa phù hợp vào sau mỗi lỗi. Có một thẻ thừa.",
+  "sentences": [
+   "Chưa nêu cần giấy gì, bút gì: ___",
+   "Viết bước 3 trước bước 2: ___",
+   "Chỉ viết “gấp giấy”, người đọc không biết gấp thế nào: ___"
+  ],
+  "cards": [
+   "Nói rõ gấp theo đường nào, gấp về phía nào.",
+   "Bổ sung phần chuẩn bị ở đầu bài.",
+   "Đổi lại thứ tự các bước cho đúng.",
+   "Thêm lời chào và chữ kí ở cuối bài."
+  ],
+  "thutu": [
+   1,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xác định mỗi lỗi thuộc loại nào: thiếu vật liệu, sai trình tự hay cách làm chưa cụ thể.",
+  "feedback_full": "Thiếu vật liệu thì bổ sung phần chuẩn bị; sai thứ tự thì đổi lại; chưa cụ thể thì nói rõ cách gấp. Bài hướng dẫn không cần lời chào, chữ kí như thư, đơn."
+ }
+]

@@ -1,0 +1,130 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những chi tiết nào chứng tỏ khán giả bị cuốn hút bởi tiếng đàn của Lan?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Tràng pháo tay giòn giã vang lên khi tiếng nhạc dứt."
+   },
+   {
+    "id": "B",
+    "text": "Khán giả lắng nghe say sưa."
+   },
+   {
+    "id": "C",
+    "text": "Buổi biểu diễn diễn ra vào một tối mùa thu."
+   },
+   {
+    "id": "D",
+    "text": "Sân khấu có những chùm bóng bay đủ màu."
+   },
+   {
+    "id": "E",
+    "text": "Cả sân trường im phăng phắc."
+   }
+  ],
+  "answer": [
+   "A",
+   "B",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em tìm chi tiết tả thái độ của người nghe, không phải cảnh sân khấu hay thời gian.",
+  "feedback_full": "Im phăng phắc, lắng nghe say sưa, vỗ tay giòn giã đều là thái độ của khán giả trước tiếng đàn hay. Bóng bay là cách trang trí; tối mùa thu là thời gian."
+ },
+ {
+  "type": "dropdown",
+  "skill": "tinh-tu",
+  "stem": "Chọn từ thích hợp để tạo thành những so sánh quen thuộc.",
+  "lines": [
+   "Cô bé có mái tóc ___ như gỗ mun.",
+   " Bà em ___ như bụt.",
+   " Chú sóc chuyền cành ___ như chớp."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "xanh",
+    "đen",
+    "trắng"
+   ],
+   [
+    "hiền",
+    "dữ",
+    "nhanh"
+   ],
+   [
+    "chậm",
+    "nhanh",
+    "hiền"
+   ]
+  ],
+  "dung": [
+   1,
+   0,
+   1
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em nghĩ đến đặc điểm nổi bật của gỗ mun, ông bụt và tia chớp.",
+  "feedback_full": "Gỗ mun có màu đen; ông bụt trong truyện cổ tích rất hiền; tia chớp loé lên rất nhanh."
+ },
+ {
+  "type": "mcq",
+  "skill": "tinh-tu",
+  "stem": "Dòng nào gồm các tính từ đều có thể dùng để tả âm thanh?",
+  "options": [
+   {
+    "id": "A",
+    "text": "trầm bổng, réo rắt, du dương"
+   },
+   {
+    "id": "B",
+    "text": "trầm bổng, mềm mại, vuông vức"
+   },
+   {
+    "id": "C",
+    "text": "du dương, cao lớn, trong trẻo"
+   },
+   {
+    "id": "D",
+    "text": "réo rắt, xanh thẳm, êm dịu"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em thử ghép từng từ với “tiếng đàn” xem có hợp nghĩa không.",
+  "feedback_full": "Tiếng đàn trầm bổng, réo rắt, du dương đều hợp nghĩa. “Vuông vức” tả hình khối, “xanh thẳm” tả màu, “cao lớn” tả vóc dáng nên không tả được âm thanh."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-don",
+  "stem": "Lan viết đơn xin tham gia Câu lạc bộ Vẽ. Sắp xếp các phần theo đúng thứ tự trong đơn. Có một thẻ thừa.",
+  "sentences": [
+   "Phần thứ nhất: ___",
+   "Phần thứ hai: ___",
+   "Phần thứ ba: ___",
+   "Phần thứ tư: ___"
+  ],
+  "cards": [
+   "Lời chúc mừng năm mới",
+   "Chữ kí và họ tên người viết đơn",
+   "Kính gửi: Ban Chủ nhiệm Câu lạc bộ Vẽ",
+   "Giới thiệu bản thân, nêu lí do xin tham gia, lời hứa",
+   "Quốc hiệu, tiêu ngữ và tên đơn"
+  ],
+  "thutu": [
+   4,
+   2,
+   3,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em nhớ lại một lá đơn từ trên xuống dưới: dòng đầu trang, nơi nhận, nội dung, cuối trang.",
+  "feedback_full": "Đơn mở đầu bằng quốc hiệu, tiêu ngữ, tên đơn; sau đó là nơi nhận; tiếp đến nội dung; cuối cùng là chữ kí, họ tên. Lời chúc mừng năm mới dùng trong thư, thiệp."
+ }
+]

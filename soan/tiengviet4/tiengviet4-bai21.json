@@ -1,0 +1,129 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại bài hướng dẫn. Những lời giải thích nào đúng?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Bước 3 cần người lớn giúp vì đinh ghim nhọn, dễ gây đau."
+   },
+   {
+    "id": "B",
+    "text": "Đứng yên thì chong chóng mới quay tít."
+   },
+   {
+    "id": "C",
+    "text": "Bước 1 dặn chừa lại một khoảng ở giữa để các cánh không bị rời ra."
+   },
+   {
+    "id": "D",
+    "text": "Cần gấp thật mạnh tay để các cánh cong đều."
+   },
+   {
+    "id": "E",
+    "text": "Có thể ghim đinh trước rồi mới kẻ đường chéo."
+   }
+  ],
+  "answer": [
+   "A",
+   "C"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em hình dung nếu cắt đứt hẳn qua tâm giấy thì sao, và đọc lại lời dặn ở từng bước.",
+  "feedback_full": "Nếu cắt hết vào tâm, tờ giấy sẽ rời thành bốn mảnh. Đinh ghim nhọn nên cần người lớn giúp. Bài dặn “Không gấp mạnh tay”; các bước phải theo thứ tự; chạy nhanh thì chong chóng mới quay tít."
+ },
+ {
+  "type": "mcq",
+  "skill": "tu-loai",
+  "stem": "Trong câu “Bạn Hà khéo léo dán đôi tai trắng muốt lên đầu thỏ.”, dòng nào nêu đúng các tính từ?",
+  "options": [
+   {
+    "id": "A",
+    "text": "khéo léo, dán"
+   },
+   {
+    "id": "B",
+    "text": "khéo léo, trắng muốt"
+   },
+   {
+    "id": "C",
+    "text": "đôi tai, trắng muốt"
+   },
+   {
+    "id": "D",
+    "text": "dán, đầu thỏ"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Tính từ chỉ đặc điểm. Em tìm từ tả cách làm của Hà và từ tả màu của tai thỏ.",
+  "feedback_full": "“Khéo léo” chỉ đặc điểm của hoạt động dán; “trắng muốt” chỉ đặc điểm của đôi tai. “Dán” là động từ; “đôi tai”, “đầu thỏ” là danh từ."
+ },
+ {
+  "type": "dropdown",
+  "skill": "tinh-tu",
+  "stem": "Chọn tính từ phù hợp nhất với sự vật, hoạt động trong mỗi câu.",
+  "lines": [
+   "Tấm bìa này ___ quá, gấp mãi không được.",
+   " Hà cắt giấy ___ nên đường cắt rất thẳng.",
+   " Chiếc hộp ___ này đựng vừa đúng một chiếc nhẫn."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "cay",
+    "cứng",
+    "ngọt"
+   ],
+   [
+    "cẩu thả",
+    "ồn ào",
+    "cẩn thận"
+   ],
+   [
+    "khổng lồ",
+    "nhỏ xíu",
+    "rộng lớn"
+   ]
+  ],
+  "dung": [
+   1,
+   2,
+   1
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em dựa vào kết quả nêu trong câu: gấp không được, đường cắt thẳng, chỉ vừa một chiếc nhẫn.",
+  "feedback_full": "Bìa cứng nên khó gấp; cắt cẩn thận nên đường cắt thẳng; hộp chỉ vừa một chiếc nhẫn nên rất nhỏ. Các từ khác trái nghĩa hoặc không hợp."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-huong-dan",
+  "stem": "Sắp xếp các bước gấp chiếc quạt giấy theo đúng trình tự. Có một thẻ thừa.",
+  "sentences": [
+   "Chuẩn bị: ___",
+   "Bước 1: ___",
+   "Bước 2: ___",
+   "Bước 3: ___"
+  ],
+  "cards": [
+   "Khi đã gấp hết tờ giấy, buộc chặt một đầu bằng sợi dây.",
+   "Quạt điện mát hơn quạt giấy.",
+   "Gấp tờ giấy thành các nếp nhỏ đều nhau, một nếp xuôi, một nếp ngược.",
+   "Lấy một tờ giấy màu hình chữ nhật và một sợi dây nhỏ.",
+   "Xoè đầu còn lại ra thành hình cánh quạt."
+  ],
+  "thutu": [
+   3,
+   2,
+   0,
+   4
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Phải có vật liệu trước; muốn buộc thì phải gấp xong; muốn xoè đẹp thì phải buộc chặt một đầu.",
+  "feedback_full": "Chuẩn bị giấy và dây, gấp nếp, buộc một đầu, xoè đầu còn lại. Câu so sánh quạt điện với quạt giấy không phải một bước làm."
+ }
+]

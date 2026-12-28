@@ -1,0 +1,126 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những việc làm nào của Nam cho thấy bạn sẵn sàng dành thời gian của mình cho bạn nhỏ?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Có một chiếc bút mới."
+   },
+   {
+    "id": "B",
+    "text": "Suốt ba tuần liền, ngày nào cũng chép bài giúp."
+   },
+   {
+    "id": "C",
+    "text": "Ngồi cạnh bạn nhỏ trong lớp."
+   },
+   {
+    "id": "D",
+    "text": "Bị gãy tay phải."
+   },
+   {
+    "id": "E",
+    "text": "Giờ ra chơi, ở lại lớp đọc truyện cho bạn nghe."
+   }
+  ],
+  "answer": [
+   "B",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Dành thời gian nghĩa là bớt lúc học, lúc chơi của mình để làm việc cho bạn.",
+  "feedback_full": "Chép bài suốt ba tuần và bỏ giờ ra chơi để đọc truyện đều tốn thời gian của Nam. Ngồi cạnh là chỗ ngồi được xếp; bút mới là món quà; người gãy tay là bạn nhỏ chứ không phải Nam."
+ },
+ {
+  "type": "mcq",
+  "skill": "tinh-tu",
+  "stem": "Trong câu nào, tính từ “nhanh” chỉ đặc điểm của hoạt động?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Đây là chuyến tàu nhanh."
+   },
+   {
+    "id": "B",
+    "text": "Nam chép bài rất nhanh."
+   },
+   {
+    "id": "C",
+    "text": "Bữa sáng nay em ăn món mì nhanh."
+   },
+   {
+    "id": "D",
+    "text": "Chiếc xe này là loại xe nhanh."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em hỏi: “nhanh” trả lời cho câu hỏi “làm việc gì như thế nào?” hay “vật đó thuộc loại nào?”.",
+  "feedback_full": "“Chép bài rất nhanh”: “nhanh” cho biết hoạt động chép diễn ra thế nào. Ở các câu kia, “nhanh” đi với xe, tàu, mì nên chỉ đặc điểm của sự vật."
+ },
+ {
+  "type": "dropdown",
+  "skill": "tu-ngu",
+  "stem": "Chọn từ chỉ tình cảm phù hợp nhất với mỗi câu.",
+  "lines": [
+   "Em rất ___ sự kiên trì của bạn Minh.",
+   " Em luôn ___ cô giáo đã dạy em những nét chữ đầu tiên.",
+   " Hai chị em rất ___ nhau, có gì ngon cũng để phần."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "thờ ơ",
+    "khâm phục",
+    "trêu chọc"
+   ],
+   [
+    "biết ơn",
+    "ganh tị",
+    "nghi ngờ"
+   ],
+   [
+    "lạnh nhạt",
+    "giận hờn",
+    "thương yêu"
+   ]
+  ],
+  "dung": [
+   1,
+   0,
+   2
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Mỗi câu nêu một lí do: bạn kiên trì, cô đã dạy mình, chị em nhường nhau.",
+  "feedback_full": "Trước sự kiên trì, ta khâm phục; với người đã dạy mình, ta biết ơn; để phần món ngon cho nhau là thương yêu. Các từ còn lại không hợp với những việc tốt ấy."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-tinh-cam",
+  "stem": "Kéo chi tiết làm rõ cho mỗi tình cảm trong đoạn văn viết về mẹ. Có một thẻ thừa.",
+  "sentences": [
+   "Em thương mẹ vất vả: ___",
+   "Em thấy ấm áp khi ở bên mẹ: ___",
+   "Em muốn làm mẹ vui: ___"
+  ],
+  "cards": [
+   "em tự gấp quần áo, rửa bát sau bữa cơm.",
+   "tối nào mẹ cũng khâu áo đến khuya, mắt đỏ hoe.",
+   "nhà em có ba tầng.",
+   "mẹ ôm em vào lòng, tay xoa nhẹ mái tóc."
+  ],
+  "thutu": [
+   1,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Mỗi chi tiết phải giúp người đọc hiểu vì sao có tình cảm đó.",
+  "feedback_full": "Khâu áo đến khuya cho thấy mẹ vất vả; ôm và xoa tóc gợi sự ấm áp; tự làm việc nhà là cách làm mẹ vui. Ngôi nhà ba tầng không liên quan đến tình cảm với mẹ."
+ }
+]

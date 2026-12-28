@@ -1,0 +1,127 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Vì sao Hoa rủ cả nhóm chuyển sang chơi ô ăn quan?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì nhóm bạn bị mất quả cầu."
+   },
+   {
+    "id": "B",
+    "text": "Vì trò này ngồi chơi được nên Minh có thể tham gia."
+   },
+   {
+    "id": "C",
+    "text": "Vì cô giáo yêu cầu đổi trò chơi."
+   },
+   {
+    "id": "D",
+    "text": "Vì Hoa đá cầu không giỏi."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em so sánh cách chơi đá cầu với cách chơi ô ăn quan, rồi nghĩ đến đôi chân đau của Minh.",
+  "feedback_full": "Minh đau chân phải chống nạng nên không đá cầu được. Ô ăn quan chỉ cần ngồi và dùng tay. Hoa tinh ý, muốn Minh được chơi cùng. Các lí do khác không có trong đoạn văn."
+ },
+ {
+  "type": "dropdown",
+  "skill": "tu-ngu",
+  "stem": "Chọn từ ngữ chỉ cảm xúc phù hợp với mỗi tình huống.",
+  "lines": [
+   "Được các bạn vỗ tay cổ vũ, Minh ___, nói không nên lời.",
+   " Bị lạc mẹ giữa chợ, bé Na ___ khóc oà.",
+   " Nghe tin bạn thân sắp chuyển trường, em thấy ___."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "dửng dưng",
+    "tức giận",
+    "nghẹn ngào"
+   ],
+   [
+    "thích thú",
+    "hoảng sợ",
+    "bình thản"
+   ],
+   [
+    "buồn bã",
+    "hả hê",
+    "khoái chí"
+   ]
+  ],
+  "dung": [
+   2,
+   1,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em đặt mình vào nhân vật: đang cảm động, đang lo sợ hay đang buồn?",
+  "feedback_full": "“Nghẹn ngào”: xúc động đến không nói nên lời; “hoảng sợ” hợp với việc bị lạc; “buồn bã” hợp với việc sắp xa bạn."
+ },
+ {
+  "type": "multi-select",
+  "skill": "tu-ngu",
+  "stem": "Những câu nào thể hiện cảm xúc vui?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Bà cười móm mém, ôm cháu vào lòng."
+   },
+   {
+    "id": "B",
+    "text": "Cậu bé thở dài, lặng lẽ nhìn ra cửa."
+   },
+   {
+    "id": "C",
+    "text": "Cả đội nhảy cẫng lên khi trọng tài thổi còi kết thúc trận thắng."
+   },
+   {
+    "id": "D",
+    "text": "Bé reo lên: “A, mẹ về rồi!”"
+   },
+   {
+    "id": "E",
+    "text": "Mắt bé đỏ hoe vì con chim nhỏ đã bay mất."
+   }
+  ],
+  "answer": [
+   "A",
+   "C",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em chú ý tiếng reo, cử chỉ, nét mặt của nhân vật trong từng câu.",
+  "feedback_full": "Reo lên, nhảy cẫng lên, cười ôm cháu đều thể hiện niềm vui. Thở dài lặng lẽ, mắt đỏ hoe thể hiện nỗi buồn."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-con-vat",
+  "stem": "Kéo cách sửa phù hợp vào sau mỗi lời nhận xét về bài văn tả con vật. Có một thẻ thừa.",
+  "sentences": [
+   "“Bài chưa cho thấy em yêu con vật.” → ___",
+   "“Tả hoạt động lẫn với tả ngoại hình.” → ___",
+   "“Câu văn chưa có hình ảnh.” → ___"
+  ],
+  "cards": [
+   "Dùng so sánh, nhân hoá để tả các bộ phận.",
+   "Thêm câu nói về việc em chăm sóc, vuốt ve nó.",
+   "Viết thêm quốc hiệu, tiêu ngữ vào đầu bài.",
+   "Tách thành hai đoạn, mỗi đoạn tả một mặt."
+  ],
+  "thutu": [
+   1,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Mỗi lời nhận xét nói về tình cảm, về cách sắp xếp ý hay về cách diễn đạt?",
+  "feedback_full": "Thiếu tình cảm thì thêm việc làm, cử chỉ yêu thương; lẫn ý thì tách đoạn; câu khô khan thì dùng so sánh, nhân hoá. Quốc hiệu, tiêu ngữ chỉ dùng trong đơn, báo cáo."
+ }
+]
