@@ -1,20 +1,17 @@
 # Tiến độ thu lời đọc tiền tiểu học (nhánh tth-am)
-Cập nhật 28/12/2026. ĐANG THU tiếp trên Vimix.
+Cập nhật 28/12/2026. ĐÃ THU ĐỦ 1137/1137; các tiếng nên nghe thử ghi bên dưới.
 
 ## Đã xong
-- Có 1131/1137 tệp trong `am/` (gồm đủ 65 lời chào và 75 câu mẫu `loi_doc_1.json`).
-- `loi_doc_2.json`: đang thu tiếp, đã xong đến cụm `bk_v02`.
+- Có 1137/1137 tệp trong `am/` (gồm đủ 65 lời chào và 75 câu mẫu `loi_doc_1.json`).
+- `loi_doc_2.json`: đã thu HẾT, cụm cuối `bk_v02`.
 
-## Chưa đẩy, phải thu lại (đọc sai thanh hoặc cắt hỏng)
-bả a_4ad89d4554, ợ a_a8b9f11f58, bi a_aab9b7bd17, ị a_5612b46b00, gấu a_244c6be766, ự a_471bfabdea, ẻ a_cee5551686, rổ, rủ, ỵ, gu, ki, un, bạn bè, con tôm
+## Cắt lại 28/12
+Khoảng 540 tệp tiếng, từ rời đã đẩy trước 10:50 ngày 28/12 được cắt lại vì có tệp mất chữ đầu hoặc mất phần đầu âm s, x, h (ví dụ "cái nón", "cơn mưa", "thùng rác", "cái xẻng"). Ai đã lấy tệp cũ thì phải chép lại toàn bộ thư mục `am/`.
 
-## Đã đẩy nhưng nên nghe lại
-ưi a_eca8a8ec3c, ơi a_6f1ee200d4 (máy đo nghi sai thanh); á a_2b9cc8d86a, í a_265a0ae38f (rất ngắn, 0,23 giây).
-Việc kiểm chỉ đo bằng máy (thanh điệu, độ dài), chưa có người nghe.
-
-## Làm tiếp
-- Còn 67 cụm, bắt đầu từ `bk_013`, rồi `bd_b027`, `bk_014`, … đến `bk_050` (721 mã).
-- Sau đó làm một cụm thu lại 7 tiếng trên cùng ưi, ơi, á, í; mỗi tiếng đọc 3 lần trong cụm, `cat.py` tự chọn bản tốt nhất.
+## Nên nghe thử (chỉ kiểm bằng máy đo, chưa có người nghe)
+- Máy đo còn nghi: rổ, un, ắt, ất, ắp, oách.
+- Rất ngắn (dưới 0,25 giây trước khi làm chậm): á, í, cúc, uất, oác, oắt.
+- Từng sai rồi thu lại, máy đo đã đạt: ưi, ơi, bả, ợ, bi, ị, gấu, ự, ẻ, rủ, ỵ, gu, ki, ươi, oang, oanh, oong.
 
 ## Cách chạy lại (trên máy của thầy)
 Công cụ: `D:\QuanLy_BaiTap_Scorm\QuanLy_BaiTap_TienTieuHoc\07_Cong_cu_thu_giong\`. Tạo thư mục làm việc có `tth/` (bản sao nhánh này) và `tth_am/` (chép công cụ vào) nằm cạnh nhau, đặt `PYTHONUTF8=1`.
