@@ -2,24 +2,24 @@
  {
   "type": "mcq",
   "skill": "doc-hieu",
-  "stem": "Đọc lại bài đọc. Vì sao người dân Nha Trang gọi bác sĩ Y-éc-xanh thân mật là “ông Năm”?",
+  "stem": "Đọc lại bài đọc. Cách gọi thân mật “ông Năm” cho thấy điều gì?",
   "tho": true,
   "options": [
    {
     "id": "A",
-    "text": "Vì họ quý mến ông như người thân."
+    "text": "Người dân quý mến ông như người thân."
    },
    {
     "id": "B",
-    "text": "Vì ông có năm phòng thí nghiệm."
+    "text": "Ông có năm phòng thí nghiệm."
    },
    {
     "id": "C",
-    "text": "Vì ông không cho ai biết tên thật."
+    "text": "Ông không cho ai biết tên thật."
    },
    {
     "id": "D",
-    "text": "Vì ông đến Nha Trang năm lần."
+    "text": "Ông đến Nha Trang năm lần."
    }
   ],
   "answer": [
@@ -102,7 +102,7 @@
    }
   ],
   "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
-  "hint": "Nhóm 1: từ nào chỉ một nghề? Nhóm 2: từ nào không dùng để khen bác sĩ?",
+  "hint": "Nhóm 1: em hỏi từng từ ngữ chỉ người, đồ dùng hay nơi chốn? Nhóm 2: từ nào không dùng để khen bác sĩ?",
   "feedback_full": "“Ca sĩ” chỉ người; ống nghiệm, kính hiển vi, ống nghe là đồ dùng. Tận tâm, nhân hậu, ân cần là phẩm chất tốt; “lạnh lùng” là thiếu quan tâm."
  },
  {

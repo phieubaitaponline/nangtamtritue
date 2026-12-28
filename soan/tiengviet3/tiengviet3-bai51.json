@@ -43,7 +43,7 @@
    },
    {
     "id": "D",
-    "text": "Cầu Trường Tiền bắc qua sông Hương ở thành phố Huế."
+    "text": "Cầu Tràng Tiền bắc qua sông Hương ở thành phố Huế."
    }
   ],
   "answer": [
@@ -51,7 +51,7 @@
   ],
   "instruction": "Chọn đáp án đúng.",
   "hint": "Tên riêng địa lí Việt Nam: viết hoa chữ cái đầu của mỗi tiếng.",
-  "feedback_full": "Câu đúng viết hoa đủ: Trường Tiền, Hương, Huế. Các câu khác phải sửa: Ngự Bình, Đông Ba, Lăng Cô."
+  "feedback_full": "Câu đúng viết hoa đủ: Tràng Tiền, Hương, Huế. Các câu khác phải sửa: Ngự Bình, Đông Ba, Lăng Cô."
  },
  {
   "type": "drag-fill",
@@ -80,7 +80,7 @@
  {
   "type": "drag-fill",
   "skill": "doan-dien-bien",
-  "stem": "Kéo các sự việc của câu chuyện «Sự tích hồ Gươm» theo đúng thứ tự. Có một thẻ thừa.",
+  "stem": "Kéo các sự việc của câu chuyện «Sự tích Hồ Gươm» theo đúng thứ tự. Có một thẻ thừa.",
   "sentences": [
    "Sự việc 1: ___",
    "Sự việc 2: ___",
@@ -92,7 +92,7 @@
    "Lê Lợi được Đức Long Quân cho mượn gươm thần đánh giặc.",
    "Có gươm thần, nghĩa quân đánh đâu thắng đó.",
    "Sơn Tinh dâng núi cao để chặn nước lũ.",
-   "Từ đó, hồ có tên là hồ Gươm hay hồ Hoàn Kiếm."
+   "Từ đó, hồ có tên là Hồ Gươm hay Hồ Hoàn Kiếm."
   ],
   "thutu": [
    1,

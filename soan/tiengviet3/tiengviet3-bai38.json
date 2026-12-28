@@ -76,7 +76,7 @@
   "sentences": [
    "Lũ trẻ nhặt hoa gạo ___.",
    "Đàn cá lội tung tăng ___.",
-   "Các cụ già đánh cờ ___."
+   "Đội tế của làng làm lễ ___."
   ],
   "cards": [
    "vào sáng Chủ nhật",
@@ -91,7 +91,7 @@
   ],
   "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
   "hint": "Em chọn nơi phù hợp với từng việc; thẻ thừa là từ ngữ chỉ thời gian.",
-  "feedback_full": "Hoa rơi xuống nên nhặt dưới gốc cây; cá bơi trong hồ; các cụ chơi cờ ở sân đình. “Vào sáng Chủ nhật” trả lời câu hỏi “Khi nào?”."
+  "feedback_full": "Hoa rơi xuống nên nhặt dưới gốc cây; cá bơi trong hồ; đội tế làm lễ ở sân đình. “Vào sáng Chủ nhật” trả lời câu hỏi “Khi nào?”."
  },
  {
   "type": "multi-select",

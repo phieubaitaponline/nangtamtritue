@@ -8,7 +8,7 @@ Cập nhật 28/12/2026. Đang làm tiếp. Mỗi phiếu 4 câu, giữ 40 phút
 | Tiếng Việt 4 | 62/62 |
 | Tiếng Việt 3 | 62/62 |
 
-Tiếng Việt 4 đã soạn đủ, giải độc lập khớp 248/248. Tiếng Việt 3 đã soạn đủ, đang giải độc lập.
+Tiếng Việt 4 đã soạn đủ, giải độc lập khớp 248/248. Tiếng Việt 3 đã soạn đủ, giải độc lập khớp 248/248, đã sửa câu chữ. Còn lại: ghép vào phiếu và thử hiển thị.
 
 ## Lưu ý khi ghép Tiếng Việt 4
 - Câu có "tho": true hỏi về ĐOẠN VĂN tư liệu (tu_lieu) của phiếu, nằm ở các câu thuộc skill doc-doan, KHÔNG nằm ở câu 1. Khi ghép phải lấy tu_lieu của câu đầu tiên có trường này.

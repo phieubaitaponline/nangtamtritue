@@ -30,7 +30,7 @@
   "stem": "Chọn tiếng viết đúng chính tả cho mỗi chỗ trống.",
   "lines": [
    "Nắng trải trên bãi ___ vàng ven sông.",
-   " Diều bay cao, dây diều căng ___ trong gió.",
+   " Bố buộc dây diều thật ___ để diều không tuột.",
    " Đêm rằm, ___ sáng vằng vặc."
   ],
   "flow": true,
@@ -58,7 +58,7 @@
   ],
   "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
   "hint": "Em phân biệt at và ac, ăt và ăc, tr và ch.",
-  "feedback_full": "Bãi cát có vần at; căng chắc có vần ăc; trăng viết tr, vần ăng."
+  "feedback_full": "Bãi cát có vần at; buộc chắc có vần ăc; trăng viết tr, vần ăng."
  },
  {
   "type": "mcq",

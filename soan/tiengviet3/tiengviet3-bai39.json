@@ -36,7 +36,7 @@
   "lines": [
    "Mưa ___ rả rích suốt mấy ngày liền.",
    " Bố đan chiếc nón thật ___ xắn.",
-   " Mái nhà lợp lá cọ rất ___ đáo."
+   " Mái nhà lợp lá cọ rất ___, mưa không dột."
   ],
   "flow": true,
   "line_options": [
@@ -63,7 +63,7 @@
   ],
   "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
   "hint": "Em phân biệt r, d, gi và vần in, inh.",
-  "feedback_full": "Mưa rơi viết r; xinh xắn viết x, vần inh; kín đáo có vần in, viết k trước i."
+  "feedback_full": "Mưa rơi viết r; xinh xắn viết x, vần inh; kín có vần in, viết k trước i."
  },
  {
   "type": "multi-select",

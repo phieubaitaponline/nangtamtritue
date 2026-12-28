@@ -71,7 +71,7 @@
    }
   ],
   "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
-  "hint": "Nhóm 1: từ nào gọi tên một người? Nhóm 2: từ nào không cất được vào cặp sách?",
+  "hint": "Nhóm 1: em hỏi từng từ ngữ chỉ người, đồ dùng hay nơi chốn? Nhóm 2: từ nào không cất được vào cặp sách?",
   "feedback_full": "Bác bảo vệ là người; phòng đọc sách, sân bóng, vườn trường là nơi chốn. “Phát biểu” là việc làm; bảng con, hộp màu, vở là đồ dùng."
  },
  {

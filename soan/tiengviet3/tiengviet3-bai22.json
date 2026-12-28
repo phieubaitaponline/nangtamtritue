@@ -89,7 +89,7 @@
    },
    {
     "id": "D",
-    "text": "Ông có thích đọc báo."
+    "text": "Ông có thích đọc báo không."
    }
   ],
   "answer": [
@@ -97,7 +97,7 @@
   ],
   "instruction": "Chọn đáp án đúng.",
   "hint": "Câu kể nêu một điều, kết thúc bằng dấu chấm, không có từ để hỏi hay lời yêu cầu.",
-  "feedback_full": "“Ông thích đọc báo.” là câu kể trọn ý. “Ông có thích đọc báo.” còn sót từ của câu hỏi nên chưa đúng; hai câu còn lại là câu hỏi và câu khiến."
+  "feedback_full": "“Ông thích đọc báo.” là câu kể trọn ý. “Ông có thích đọc báo không.” vẫn còn từ để hỏi nên chưa đúng; hai câu còn lại là câu hỏi và câu khiến."
  },
  {
   "type": "drag-fill",

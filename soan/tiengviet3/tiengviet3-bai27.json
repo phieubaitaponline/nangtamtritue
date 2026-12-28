@@ -74,7 +74,7 @@
   "stem": "Kéo từ ngữ chỉ hành động đẹp phù hợp vào mỗi câu. Có một thẻ thừa.",
   "sentences": [
    "Lớp em ___ sách vở cho các bạn vùng lũ.",
-   "Bạn Lan ___ chiếc bánh làm đôi để mời bạn.",
+   "Bạn Lan ___ chiếc bánh của mình với bạn ngồi bên.",
    "Cả lớp ___ bạn Bình khi bạn bị ngã đau."
   ],
   "cards": [
@@ -90,7 +90,7 @@
   ],
   "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
   "hint": "Em xem việc nào làm với sách vở, việc nào làm với chiếc bánh, việc nào làm khi bạn đau.",
-  "feedback_full": "Góp sách vở là quyên góp; chia bánh là chia sẻ; nói lời an ủi bạn là động viên. “Chế giễu” là việc không nên làm."
+  "feedback_full": "Góp sách vở là quyên góp; cho bạn cùng ăn bánh là chia sẻ; nói lời an ủi bạn là động viên. “Chế giễu” là việc không nên làm."
  },
  {
   "type": "drag-fill",

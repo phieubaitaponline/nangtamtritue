@@ -48,7 +48,7 @@
    },
    {
     "id": "D",
-    "text": "Tập xong, em nghĩ một lát."
+    "text": "Tập xong, em ngồi nghĩ cho đỡ mệt."
    },
    {
     "id": "E",
@@ -61,7 +61,7 @@
   ],
   "instruction": "Chọn tất cả đáp án đúng.",
   "hint": "Em chú ý l, n và dấu hỏi, dấu ngã.",
-  "feedback_full": "Viết đúng: nhảy, dẻo, giữ. Phải sửa: nhất lớp, nghỉ một lát (nghỉ ngơi), cùng nhau."
+  "feedback_full": "Viết đúng: nhảy, dẻo, giữ. Phải sửa: nhất lớp, ngồi nghỉ cho đỡ mệt, cùng nhau."
  },
  {
   "type": "drag-fill",

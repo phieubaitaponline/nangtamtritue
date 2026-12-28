@@ -15,7 +15,7 @@
    },
    {
     "id": "C",
-    "text": "Sóc nâu chuyền cành hái quả."
+    "text": "Đàn sóc nâu chuyền cành."
    },
    {
     "id": "D",
@@ -32,7 +32,7 @@
    "E"
   ],
   "instruction": "Chọn tất cả đáp án đúng.",
-  "hint": "Mặt trời, rừng, suối có thật sự thức dậy, rửa mặt, hát không?",
+  "hint": "Em tìm những việc chỉ con người mới làm nhưng bài thơ lại dùng cho cảnh vật.",
   "feedback_full": "Thức dậy, vén mây, rửa mặt, hát là việc của người nhưng được dùng cho mặt trời, rừng, suối. Sóc chuyền cành, bướm bay là việc thật của con vật."
  },
  {
