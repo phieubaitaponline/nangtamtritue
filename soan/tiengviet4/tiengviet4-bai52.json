@@ -1,0 +1,118 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Hình ảnh so sánh nào cho thấy quả xoài đã lớn hơn trước nhiều?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Nhỏ như ngón tay."
+   },
+   {
+    "id": "B",
+    "text": "Vỏ xoài chuyển sang màu vàng ươm."
+   },
+   {
+    "id": "C",
+    "text": "Mùi thơm ngọt ngào lan khắp sân."
+   },
+   {
+    "id": "D",
+    "text": "Căng tròn như những chiếc đèn lồng xanh."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em tìm câu có từ “như” và so kích thước của hai vật được dùng để so sánh.",
+  "feedback_full": "Lúc đầu quả “nhỏ như ngón tay”, ít lâu sau “căng tròn như những chiếc đèn lồng xanh”. Đèn lồng to hơn ngón tay nhiều nên cho thấy quả đã lớn. Hai chi tiết còn lại không có so sánh."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "so-sanh",
+  "stem": "Kéo hình ảnh so sánh phù hợp để hoàn thành câu văn tả cây trái. Có một thẻ thừa.",
+  "sentences": [
+   "Chùm sấu non treo trên cành như ___",
+   "Quả bí đao nằm dài trên giàn như ___",
+   "Quả ớt chín đỏ, cong cong như ___"
+  ],
+  "cards": [
+   "chú lợn con đang ngủ.",
+   "ngọn lửa nhỏ.",
+   "tờ giấy trắng.",
+   "những viên bi xanh."
+  ],
+  "thutu": [
+   3,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em so hình dáng, màu sắc của mỗi loại quả với từng thẻ.",
+  "feedback_full": "Quả sấu tròn, xanh như viên bi; quả bí đao to, dài nằm như chú lợn con; quả ớt đỏ, cong như ngọn lửa. Tờ giấy trắng không giống loại quả nào ở đây."
+ },
+ {
+  "type": "multi-select",
+  "skill": "trang-ngu",
+  "stem": "Những câu nào có trạng ngữ?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Cánh đồng lúa chín vàng ươm."
+   },
+   {
+    "id": "B",
+    "text": "Chiều chiều, chúng tôi rủ nhau ra bãi cỏ."
+   },
+   {
+    "id": "C",
+    "text": "Bằng những sợi nắng vàng, mặt trời dệt áo cho cánh đồng."
+   },
+   {
+    "id": "D",
+    "text": "Tiếng sáo diều vi vu trầm bổng."
+   },
+   {
+    "id": "E",
+    "text": "Để kịp mùa gặt, bác nông dân dậy từ tờ mờ sáng."
+   }
+  ],
+  "answer": [
+   "B",
+   "C",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em tìm bộ phận đứng đầu câu, có dấu phẩy ngăn cách, cho biết thời gian, phương tiện hay mục đích.",
+  "feedback_full": "“Chiều chiều” chỉ thời gian; “Bằng những sợi nắng vàng” chỉ phương tiện; “Để kịp mùa gặt” chỉ mục đích. Hai câu còn lại chỉ có chủ ngữ và vị ngữ."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-cay-coi",
+  "stem": "Sắp xếp các câu thành đoạn văn tả sự thay đổi của lá sen. Có một câu không thuộc đoạn văn.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Khi đã già, lá sẫm màu, to như chiếc ô, đứng cao hẳn lên khỏi mặt hồ.",
+   "Hồ sen có bán vé vào cửa.",
+   "Lá sen thay đổi theo tuổi của mình.",
+   "Vài hôm sau, lá mở dần ra, nằm sát mặt nước.",
+   "Lúc mới nhú, lá cuộn tròn như chiếc kèn xanh nhỏ xíu."
+  ],
+  "thutu": [
+   2,
+   4,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Câu đầu nêu ý chung; sau đó em xếp theo thời gian: mới nhú, vài hôm sau, khi đã già.",
+  "feedback_full": "Câu chủ đề: lá sen thay đổi theo tuổi. Tiếp theo là lúc mới nhú, vài hôm sau, khi già. Câu về vé vào cửa không tả lá sen."
+ }
+]

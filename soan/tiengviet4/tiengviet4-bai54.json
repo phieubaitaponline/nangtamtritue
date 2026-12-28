@@ -1,0 +1,109 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Vì sao cây cầu tre được so sánh với chiếc võng?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Vì cầu được treo giữa hai cây dừa."
+   },
+   {
+    "id": "B",
+    "text": "Vì người ta nằm ngủ trên cầu."
+   },
+   {
+    "id": "C",
+    "text": "Vì khi có người đi qua, cầu cũng rung rinh, đung đưa."
+   },
+   {
+    "id": "D",
+    "text": "Vì cầu cũng được đan bằng sợi dây."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em tìm từ chỉ chuyển động đứng ngay trước “như chiếc võng”.",
+  "feedback_full": "“Cầu lại rung rinh như chiếc võng”: điểm giống nhau là chuyển động đung đưa. Cầu làm bằng tre già ghép lại, bắc qua kênh, không đan bằng dây hay treo trên cây."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "so-sanh",
+  "stem": "Kéo vế còn thiếu vào mỗi câu so sánh về những chiếc cầu. Có một thẻ thừa.",
+  "sentences": [
+   "Cầu vồng cong cong như ___ bắc ngang trời.",
+   "Những dây cáp trên cầu treo căng đều như ___",
+   "Nhìn từ xa, đoàn xe qua cầu nhỏ như ___"
+  ],
+  "cards": [
+   "quả trứng gà.",
+   "đàn kiến nối đuôi nhau.",
+   "chiếc cầu bảy sắc",
+   "dây đàn khổng lồ."
+  ],
+  "thutu": [
+   2,
+   3,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm điểm giống nhau: cong và nhiều màu, căng đều, nhỏ và nối dài.",
+  "feedback_full": "Cầu vồng cong, nhiều màu như chiếc cầu bảy sắc; dây cáp căng như dây đàn; đoàn xe nhìn từ xa nhỏ, nối nhau như đàn kiến. Quả trứng gà không có điểm giống phù hợp."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "so-sanh",
+  "stem": "Đọc câu: “Chiếc cầu như người bạn thầm lặng, nghiêng mình soi bóng xuống dòng kênh.” Mỗi ý đúng hay sai?",
+  "rows": [
+   {
+    "text": "Dòng kênh được so sánh với người bạn.",
+    "answer": false
+   },
+   {
+    "text": "Câu không có biện pháp so sánh.",
+    "answer": false
+   },
+   {
+    "text": "Câu có hình ảnh so sánh chiếc cầu với người bạn.",
+    "answer": true
+   },
+   {
+    "text": "“Nghiêng mình soi bóng” là hình ảnh nhân hoá.",
+    "answer": true
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi ý.",
+  "hint": "Em tìm từ so sánh, rồi tìm từ chỉ hoạt động của người được dùng cho chiếc cầu.",
+  "feedback_full": "Có từ “như” nối “chiếc cầu” với “người bạn thầm lặng” nên là so sánh. “Nghiêng mình soi bóng” là hoạt động của người dùng cho cầu nên là nhân hoá. Dòng kênh chỉ là nơi cầu soi bóng."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-cay-coi",
+  "stem": "Bin lập dàn ý tả cây dừa theo trình tự từ xa đến gần. Kéo mỗi ý vào đúng chỗ. Có một thẻ thừa.",
+  "sentences": [
+   "Nhìn từ xa: ___",
+   "Đến gần: ___",
+   "Nhìn lên tán lá: ___",
+   "Tình cảm: ___"
+  ],
+  "cards": [
+   "em nhớ mãi vị nước dừa ngọt mát quê ngoại",
+   "cây dừa như chiếc chổi khổng lồ quét lên trời xanh",
+   "thân cây bạc phếch, có nhiều vòng sẹo",
+   "những tàu lá dài xoè ra như chiếc lược",
+   "cây chuối có buồng quả chín vàng"
+  ],
+  "thutu": [
+   1,
+   2,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Từ xa thấy hình dáng chung; đến gần mới thấy rõ thân, rồi ngước nhìn tán lá.",
+  "feedback_full": "Hình dáng cả cây nhìn từ xa; vòng sẹo trên thân chỉ thấy khi đến gần; tàu lá thấy khi nhìn lên; vị nước dừa gắn với tình cảm. Buồng chuối thuộc cây khác."
+ }
+]

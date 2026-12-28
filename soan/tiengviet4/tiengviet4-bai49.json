@@ -1,0 +1,117 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những chi tiết nào cho thấy cây bàng gắn bó, có ích với các bạn học sinh?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Lá bàng to như cái quạt xoè ra che mát cả góc sân."
+   },
+   {
+    "id": "B",
+    "text": "Cành cây dang rộng che mát cho chúng em mỗi giờ ra chơi."
+   },
+   {
+    "id": "C",
+    "text": "Giữa sân trường có một cây bàng già."
+   },
+   {
+    "id": "D",
+    "text": "Thân cây to, sần sùi."
+   },
+   {
+    "id": "E",
+    "text": "Mùa đông, lá bàng chuyển sang màu đỏ rồi rụng dần."
+   }
+  ],
+  "answer": [
+   "A",
+   "B"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "“Có ích” nghĩa là cây đem lại điều gì đó cho các bạn. Em tìm chi tiết về bóng mát.",
+  "feedback_full": "Lá và cành bàng toả bóng cho các bạn vui chơi. Các chi tiết còn lại tả thân cây, màu lá, chỗ cây đứng."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "trang-ngu",
+  "stem": "Kéo trạng ngữ chỉ phương tiện phù hợp vào mỗi câu. Có một thẻ thừa không chỉ phương tiện.",
+  "sentences": [
+   "___, bác thợ mộc bào nhẵn tấm gỗ.",
+   "___, bà vá lại chiếc áo cho cháu.",
+   "___, nhà em đi thăm quê ngoại."
+  ],
+  "cards": [
+   "Vào ngày nghỉ hè",
+   "Bằng chuyến xe buổi sớm",
+   "Bằng chiếc bào sắc",
+   "Với cây kim, sợi chỉ"
+  ],
+  "thutu": [
+   2,
+   3,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Trạng ngữ chỉ phương tiện trả lời câu hỏi “Bằng cái gì?”, “Với cái gì?”.",
+  "feedback_full": "Bào gỗ bằng chiếc bào; vá áo với kim, chỉ; về quê bằng chuyến xe. “Vào ngày nghỉ hè” trả lời câu hỏi “Khi nào?” nên chỉ thời gian."
+ },
+ {
+  "type": "mcq",
+  "skill": "trang-ngu",
+  "stem": "Bộ phận in trong ngoặc vuông của câu nào là trạng ngữ chỉ phương tiện?",
+  "options": [
+   {
+    "id": "A",
+    "text": "[Với mẹ], em lúc nào cũng còn bé bỏng."
+   },
+   {
+    "id": "B",
+    "text": "[Bằng tuổi em], anh đã biết nấu cơm."
+   },
+   {
+    "id": "C",
+    "text": "[Trong chiếc giỏ mây], mẹ đựng rất nhiều len."
+   },
+   {
+    "id": "D",
+    "text": "[Với đôi tay khéo léo], mẹ đan cho em chiếc khăn."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Không phải cứ có “bằng”, “với” là chỉ phương tiện. Em thử hỏi “Làm việc đó bằng cái gì, với cái gì?”.",
+  "feedback_full": "Mẹ đan khăn với cái gì? Với đôi tay khéo léo. “Với mẹ” nghĩa là theo mẹ nghĩ; “Bằng tuổi em” nói về tuổi; “Trong chiếc giỏ mây” chỉ nơi chốn."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-cay-coi",
+  "stem": "Kéo mỗi câu vào đúng phần của bài văn tả cây tre. Có một thẻ thừa.",
+  "sentences": [
+   "Mở bài: ___",
+   "Thân bài – tả thân tre: ___",
+   "Thân bài – tả lá tre: ___",
+   "Kết bài: ___"
+  ],
+  "cards": [
+   "Lá mỏng, thon dài, xào xạc mỗi khi gió thổi.",
+   "Em được mẹ mua cho đôi giày mới.",
+   "Thân tre tròn, chia thành nhiều đốt, cứng cáp vươn thẳng.",
+   "Đầu làng em có một luỹ tre xanh đã nhiều năm tuổi.",
+   "Dù đi đâu, em vẫn nhớ bóng tre mát rượi của quê hương."
+  ],
+  "thutu": [
+   3,
+   2,
+   0,
+   4
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Mở bài giới thiệu cây; thân bài tả từng bộ phận; kết bài nêu tình cảm.",
+  "feedback_full": "Câu “Đầu làng em có…” giới thiệu cây; “chia thành nhiều đốt” tả thân; “mỏng, thon dài” tả lá; “em vẫn nhớ” nêu tình cảm. Câu về đôi giày không liên quan."
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn thư. Người viết thư có mong muốn gì ở bạn Lan?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Mong Lan tặng truyện cho mình."
+   },
+   {
+    "id": "B",
+    "text": "Mong Lan cùng đến thăm các em nhỏ vào tuần sau."
+   },
+   {
+    "id": "C",
+    "text": "Mong Lan viết truyện cho các em."
+   },
+   {
+    "id": "D",
+    "text": "Mong Lan đến học ở lớp mình."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc kĩ câu hỏi ở cuối đoạn thư.",
+  "feedback_full": "Cuối thư, người viết hỏi: “Bạn có muốn cùng mình đến thăm các em vào tuần sau không?”, tức là rủ Lan cùng đi. Truyện đã được tặng cho các em nhỏ."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tinh-tu",
+  "stem": "Kéo tính từ có mức độ hoặc sắc thái phù hợp vào mỗi câu. Có một thẻ thừa.",
+  "sentences": [
+   "Bà đã già nhưng mái tóc mới ___ vài sợi.",
+   "Chú chim non ___, chưa đủ lông cánh.",
+   "Rừng rậm ___, ánh nắng khó lọt qua kẽ lá."
+  ],
+  "cards": [
+   "âm u",
+   "chật cứng",
+   "bạc",
+   "bé xíu"
+  ],
+  "thutu": [
+   2,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em chọn từ chỉ màu tóc, từ chỉ kích thước và từ tả ánh sáng trong rừng.",
+  "feedback_full": "Tóc bạc; chim non bé xíu; rừng rậm thiếu ánh sáng nên âm u. “Chật cứng” nói về chỗ quá ít khoảng trống nên không hợp với câu nào."
+ },
+ {
+  "type": "multi-select",
+  "skill": "tinh-tu",
+  "stem": "Đọc câu: “Chú hươu hiền lành, nhút nhát có cặp sừng xinh xắn đang gặm cỏ non.” Những từ nào là tính từ?",
+  "options": [
+   {
+    "id": "A",
+    "text": "non"
+   },
+   {
+    "id": "B",
+    "text": "hiền lành"
+   },
+   {
+    "id": "C",
+    "text": "xinh xắn"
+   },
+   {
+    "id": "D",
+    "text": "cặp sừng"
+   },
+   {
+    "id": "E",
+    "text": "gặm"
+   },
+   {
+    "id": "F",
+    "text": "nhút nhát"
+   }
+  ],
+  "answer": [
+   "A",
+   "B",
+   "C",
+   "F"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em tìm các từ trả lời câu hỏi “Như thế nào?” cho hươu, cho sừng và cho cỏ.",
+  "feedback_full": "Hiền lành, nhút nhát chỉ tính nết của hươu; xinh xắn tả cặp sừng; non tả cỏ. “Cặp sừng” là danh từ, “gặm” là động từ."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-tuong-tuong",
+  "stem": "Bin đóng vai chú chim sẻ kể chuyện nhưng còn lỗi. Kéo câu đã sửa vào sau mỗi câu. Có một thẻ thừa.",
+  "sentences": [
+   "“Chú sẻ bay về tổ và tôi rất mệt.” (xưng hô không thống nhất) → ___",
+   "“Tôi lái ô tô đi tìm mồi.” (không hợp nhân vật) → ___",
+   "“Tôi rất rất rất vui.” (diễn đạt vụng) → ___"
+  ],
+  "cards": [
+   "Tôi vui đến nỗi cất tiếng hót vang.",
+   "Sẻ là loài chim nhỏ thuộc họ Sẻ.",
+   "Tôi bay về tổ, mệt rã rời.",
+   "Tôi chuyền từ cành này sang cành khác tìm mồi."
+  ],
+  "thutu": [
+   2,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Vai kể là chim sẻ: phải xưng “tôi” từ đầu đến cuối và làm những việc chim có thể làm.",
+  "feedback_full": "Câu 1 thống nhất xưng “tôi”; câu 2 thay việc lái ô tô bằng việc của chim; câu 3 thay từ lặp bằng hành động thể hiện niềm vui. Câu còn lại là thông tin khoa học, không phải lời kể."
+ }
+]

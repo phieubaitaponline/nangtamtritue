@@ -1,0 +1,128 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Hoạt động nào giúp bạn nhỏ được tự tay trải nghiệm chứ không chỉ ngắm nhìn?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Đi dạo quanh hồ Xuân Hương."
+   },
+   {
+    "id": "B",
+    "text": "Nhìn sương mù giăng khắp các con dốc."
+   },
+   {
+    "id": "C",
+    "text": "Đi du lịch cùng bố mẹ."
+   },
+   {
+    "id": "D",
+    "text": "Hái những quả dâu đỏ mọng trong vườn."
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em tìm cụm từ “tự tay” trong đoạn văn.",
+  "feedback_full": "“Được đi thăm vườn dâu tây và tự tay hái những quả dâu đỏ mọng” là hoạt động bạn nhỏ trực tiếp làm. Các ý khác là đi, ngắm cảnh hoặc nêu người đi cùng."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "dau-cau",
+  "stem": "Mỗi nhóm có một câu dùng dấu gạch ngang khác công dụng. Bấm vào câu đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "– Cháu cảm ơn bà ạ!",
+     "– Tớ đi Đà Lạt.",
+     "– Mai cậu đi đâu?",
+     "Tuyến xe Huế – Hội An rất đông khách."
+    ],
+    "reasons": [
+     "Dấu gạch ngang đánh dấu lời nói, ở các câu còn lại nối các từ ngữ trong liên danh.",
+     "Dấu gạch ngang nối các từ ngữ trong liên danh, ở các câu còn lại đánh dấu lời nói.",
+     "Dấu gạch ngang đánh dấu phần chú thích, ở các câu còn lại đánh dấu lời nói."
+    ],
+    "odd": 3,
+    "reason": 1
+   },
+   {
+    "cards": [
+     "– Tạm biệt cậu nhé!",
+     "Trận Lào – Việt Nam hoà 1 đều.",
+     "Đường bay Hà Nội – Đà Lạt vừa mở.",
+     "Cầu truyền hình Huế – Sài Gòn rất hay."
+    ],
+    "reasons": [
+     "Dấu gạch ngang đánh dấu các ý liệt kê, ở các câu còn lại đánh dấu lời nói.",
+     "Dấu gạch ngang nối các từ ngữ trong liên danh, ở các câu còn lại đánh dấu lời nói.",
+     "Dấu gạch ngang đánh dấu lời nói, ở các câu còn lại nối các từ ngữ trong liên danh."
+    ],
+    "odd": 0,
+    "reason": 2
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em xem dấu gạch ngang đứng đầu câu hay đứng giữa hai tên.",
+  "feedback_full": "Đứng đầu dòng trước lời nhân vật là đánh dấu lời nói; đứng giữa hai địa danh, hai đội là nối các từ ngữ trong liên danh."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-thu-dt",
+  "stem": "Sắp xếp các việc khi viết thư điện tử gửi ảnh cho ông bà. Có một thẻ thừa.",
+  "sentences": [
+   "Việc thứ nhất: ___",
+   "Việc thứ hai: ___",
+   "Việc thứ ba: ___",
+   "Việc thứ tư: ___"
+  ],
+  "cards": [
+   "Bấm nút gửi.",
+   "Dán tem lên phong bì.",
+   "Mở hộp thư, chọn viết thư mới.",
+   "Đính kèm ảnh rồi đọc lại toàn bộ thư.",
+   "Điền địa chỉ người nhận, chủ đề và nội dung thư."
+  ],
+  "thutu": [
+   2,
+   4,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Trước khi bấm gửi phải viết xong, đính kèm đủ và đọc lại.",
+  "feedback_full": "Mở thư mới, điền địa chỉ – chủ đề – nội dung, đính kèm ảnh và soát lại, cuối cùng mới gửi. Dán tem chỉ dùng cho thư gửi qua bưu điện."
+ },
+ {
+  "type": "mcq",
+  "skill": "viet-thu-dt",
+  "stem": "Thư điện tử Bin gửi cô giáo để nộp bài có chủ đề “aaa”. Chủ đề nào nên thay vào?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nộp bài văn tả cây – Nguyễn Văn Bin, lớp 4A"
+   },
+   {
+    "id": "B",
+    "text": "Cô ơi!!!"
+   },
+   {
+    "id": "C",
+    "text": "Thư"
+   },
+   {
+    "id": "D",
+    "text": "Hôm nay trời đẹp"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Chủ đề tốt giúp người nhận biết ngay thư viết về việc gì, của ai.",
+  "feedback_full": "Chủ đề nêu rõ việc nộp bài, tên và lớp giúp cô nhận ra ngay. “Thư”, “Cô ơi!!!” quá chung; “Hôm nay trời đẹp” không đúng nội dung thư."
+ }
+]

@@ -1,0 +1,119 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Cảnh dòng sông buổi chiều có những hình ảnh nào?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Khói bếp lan nhẹ trên những mái nhà ven sông."
+   },
+   {
+    "id": "B",
+    "text": "Mặt sông lấp lánh ánh nắng sớm."
+   },
+   {
+    "id": "C",
+    "text": "Tàu lớn chạy ra biển khơi."
+   },
+   {
+    "id": "D",
+    "text": "Thuyền nan chở rau, chở cá xuôi về chợ."
+   },
+   {
+    "id": "E",
+    "text": "Đàn cò trắng chao liệng trên mặt nước."
+   }
+  ],
+  "answer": [
+   "A",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em tách đoạn văn thành hai phần: phần bắt đầu bằng “Mỗi sáng” và phần bắt đầu bằng “Chiều về”.",
+  "feedback_full": "Sau từ “Chiều về” là hình ảnh đàn cò và khói bếp. Mặt sông lấp lánh, thuyền nan đi chợ là cảnh buổi sáng; đoạn văn không có tàu lớn."
+ },
+ {
+  "type": "mcq",
+  "skill": "dau-cau",
+  "stem": "Phần nào của câu “Nhà thơ Trần Đăng Khoa sinh năm 1958 là tác giả bài Hạt gạo làng ta.” nên đặt trong dấu ngoặc đơn?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Hạt gạo làng ta"
+   },
+   {
+    "id": "B",
+    "text": "sinh năm 1958"
+   },
+   {
+    "id": "C",
+    "text": "Nhà thơ Trần Đăng Khoa"
+   },
+   {
+    "id": "D",
+    "text": "là tác giả"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Dấu ngoặc đơn đánh dấu phần chú thích; nếu bỏ phần đó đi, câu vẫn trọn ý.",
+  "feedback_full": "Bỏ “sinh năm 1958”, câu vẫn đủ ý: “Nhà thơ Trần Đăng Khoa là tác giả bài Hạt gạo làng ta.” Đó là phần chú thích về tác giả. Tên bài thơ thì đặt trong dấu ngoặc kép."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "dau-cau",
+  "stem": "Kéo dấu câu phù hợp vào mỗi yêu cầu. Có một thẻ thừa.",
+  "sentences": [
+   "Ghi thêm năm sinh, năm mất sau tên nhà văn: dùng ___",
+   "Ghi tên một bài thơ trong câu văn: dùng ___",
+   "Nối tên hai thành phố trong tên một chuyến tàu: dùng ___"
+  ],
+  "cards": [
+   "dấu ngoặc kép",
+   "dấu gạch ngang",
+   "dấu chấm than",
+   "dấu ngoặc đơn"
+  ],
+  "thutu": [
+   3,
+   0,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em nhớ ví dụ: Tô Hoài (1920 – 2014); bài thơ “Mùa thu”; chuyến tàu Hà Nội – Vinh.",
+  "feedback_full": "Phần chú thích năm sinh, năm mất đặt trong ngoặc đơn; tên tác phẩm đặt trong ngoặc kép; các tên trong liên danh nối bằng gạch ngang. Dấu chấm than dùng ở cuối câu cảm, câu khiến."
+ },
+ {
+  "type": "mcq",
+  "skill": "viet-cay-coi",
+  "stem": "Đâu là kết bài mở rộng cho bài văn tả cây hoa giấy?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Mỗi lần đi xa về, thấy giàn hoa giấy trước cổng, em lại thấy mình đã về đến nơi bình yên nhất."
+   },
+   {
+    "id": "B",
+    "text": "Em rất thích cây hoa giấy."
+   },
+   {
+    "id": "C",
+    "text": "Cánh hoa giấy mỏng, rung rinh trong gió."
+   },
+   {
+    "id": "D",
+    "text": "Cổng nhà em có một giàn hoa giấy tím hồng."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Kết bài mở rộng nêu tình cảm kèm liên tưởng, suy nghĩ sâu hơn, không chỉ một câu ngắn.",
+  "feedback_full": "Câu nói về cảm giác bình yên khi về nhà là liên tưởng gắn với cây nên là kết bài mở rộng. “Em rất thích cây hoa giấy” là kết bài không mở rộng; hai câu còn lại là mở bài và thân bài."
+ }
+]

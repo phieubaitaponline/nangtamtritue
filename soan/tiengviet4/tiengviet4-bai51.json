@@ -1,0 +1,130 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những từ ngữ nào diễn tả âm thanh, không khí náo nhiệt của ngày hội?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "tiếng trống hội vang lên rộn ràng"
+   },
+   {
+    "id": "B",
+    "text": "tiếng reo hò cổ vũ dậy khắp sân"
+   },
+   {
+    "id": "C",
+    "text": "quê em mở hội đình"
+   },
+   {
+    "id": "D",
+    "text": "Từ sáng sớm"
+   },
+   {
+    "id": "E",
+    "text": "mặc áo dài, chít khăn chỉnh tề"
+   }
+  ],
+  "answer": [
+   "A",
+   "B"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em nhắm mắt tưởng tượng: ở hội đình, em nghe thấy những gì?",
+  "feedback_full": "Tiếng reo hò, tiếng trống là âm thanh làm hội thêm náo nhiệt. “Áo dài, khăn chỉnh tề” tả trang phục trang nghiêm; hai ý còn lại nêu sự việc và thời gian."
+ },
+ {
+  "type": "mcq",
+  "skill": "dau-cau",
+  "stem": "Câu nào dùng dấu ngoặc kép đúng để đánh dấu tên tác phẩm?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Em rất thích “bài thơ Đi hội chùa Hương”."
+   },
+   {
+    "id": "B",
+    "text": "Em rất thích bài thơ “Đi hội chùa Hương”."
+   },
+   {
+    "id": "C",
+    "text": "Em rất thích bài “thơ Đi hội” chùa Hương."
+   },
+   {
+    "id": "D",
+    "text": "“Em rất thích bài thơ” Đi hội chùa Hương."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Dấu ngoặc kép chỉ bao trọn phần tên của tác phẩm, không bao cả từ gọi loại tác phẩm.",
+  "feedback_full": "Tên bài thơ là “Đi hội chùa Hương” nên chỉ đặt dấu ngoặc kép ở phần này. “Bài thơ” là từ chỉ loại tác phẩm, không nằm trong tên."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "dau-cau",
+  "stem": "Mỗi nhóm có một câu dùng dấu ngoặc kép khác công dụng. Bấm vào câu đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "Lớp em hát bài “Đi học”.",
+     "Bà dặn: “Cháu nhớ giữ ấm nhé!”",
+     "Bố tặng em cuốn “Góc sân và khoảng trời”.",
+     "Em đọc truyện “Cây khế”."
+    ],
+    "reasons": [
+     "Dấu ngoặc kép đánh dấu lời nói, ở các câu còn lại đánh dấu tên tác phẩm.",
+     "Dấu ngoặc kép đánh dấu tên tác phẩm, ở các câu còn lại đánh dấu lời nói.",
+     "Dấu ngoặc kép đánh dấu tên người, ở các câu còn lại đánh dấu lời nói."
+    ],
+    "odd": 1,
+    "reason": 0
+   },
+   {
+    "cards": [
+     "Ông bảo: “Cứ bình tĩnh.”",
+     "Bé reo: “Trăng lên rồi!”",
+     "Mẹ mua báo “Nhi đồng”.",
+     "Cô hỏi: “Em tên là gì?”"
+    ],
+    "reasons": [
+     "Dấu ngoặc kép đánh dấu lời nói, ở các câu còn lại đánh dấu tên tờ báo.",
+     "Dấu ngoặc kép đánh dấu tên tờ báo, ở các câu còn lại đánh dấu lời nói.",
+     "Dấu ngoặc kép đánh dấu phần chú thích, ở các câu còn lại đánh dấu lời nói."
+    ],
+    "odd": 2,
+    "reason": 1
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Trước lời nói thường có dấu hai chấm; trước tên tác phẩm thường có các từ “truyện”, “bài”, “cuốn”, “báo”.",
+  "feedback_full": "“Cháu nhớ giữ ấm nhé!” là lời của bà; ba câu kia có tên truyện, bài hát, sách. “Nhi đồng” là tên báo; ba câu kia có lời của cô, của bé, của ông."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-cay-coi",
+  "stem": "Mai quan sát cây hoa lan. Kéo câu văn viết từ mỗi ghi chép vào đúng chỗ. Có một thẻ thừa.",
+  "sentences": [
+   "Ghi chép: “hoa trắng, năm cánh” → ___",
+   "Ghi chép: “thơm nhẹ, nhất là buổi tối” → ___",
+   "Ghi chép: “sờ lá thấy dày, trơn” → ___"
+  ],
+  "cards": [
+   "Chậu lan được đặt mua qua mạng.",
+   "Chiếc lá dày dặn, láng bóng, chạm tay vào mát rượi.",
+   "Đêm xuống, hương lan dịu nhẹ lan khắp hiên nhà.",
+   "Mỗi bông lan có năm cánh trắng ngần xếp đều như chiếc nơ."
+  ],
+  "thutu": [
+   3,
+   2,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm câu văn nói đúng bộ phận và đúng giác quan của ghi chép.",
+  "feedback_full": "Ghi chép về màu sắc, số cánh ứng với câu tả bông hoa; ghi chép về mùi thơm ứng với câu tả hương; ghi chép khi sờ lá ứng với câu tả chiếc lá. Việc đặt mua không phải kết quả quan sát."
+ }
+]

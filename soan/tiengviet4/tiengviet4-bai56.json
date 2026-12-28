@@ -1,0 +1,114 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Vì sao ngày trở về, bạn nhỏ vừa buồn vừa vui?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Buồn vì phải xa ông bà, vui vì có thêm kỉ niệm đẹp."
+   },
+   {
+    "id": "B",
+    "text": "Buồn vì trời mưa, vui vì được đi xe."
+   },
+   {
+    "id": "C",
+    "text": "Buồn vì hết tiền, vui vì được về nhà."
+   },
+   {
+    "id": "D",
+    "text": "Buồn vì quê quá yên tĩnh, vui vì về thành phố ồn ào."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em đọc lại câu cuối của đoạn văn, chú ý từ “nhưng”.",
+  "feedback_full": "Câu cuối cho biết: “em buồn vì phải xa ông bà nhưng vui vì có thêm nhiều kỉ niệm đẹp”. Bạn nhỏ không chê quê yên tĩnh; đoạn văn không nhắc đến tiền hay mưa."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "tu-ngu",
+  "stem": "Kéo từ trái nghĩa với từ trong ngoặc vào mỗi câu. Có một thẻ thừa.",
+  "sentences": [
+   "Đường làng ngày nay ___ (gập ghềnh) nên xe đi rất êm.",
+   "Nước giếng mùa hè ___ (nóng) lạ thường.",
+   "Bà em tuy tuổi cao nhưng vẫn ___ (yếu ớt), sáng nào cũng ra vườn."
+  ],
+  "cards": [
+   "nhấp nhô",
+   "bằng phẳng",
+   "mát lạnh",
+   "khoẻ mạnh"
+  ],
+  "thutu": [
+   1,
+   2,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Tìm từ có nghĩa trái ngược với từ trong ngoặc và làm cho câu hợp lí.",
+  "feedback_full": "“Bằng phẳng” trái nghĩa với “gập ghềnh”; “mát lạnh” trái nghĩa với “nóng”; “khoẻ mạnh” trái nghĩa với “yếu ớt”. “Nhấp nhô” gần nghĩa với “gập ghềnh” nên là thẻ thừa."
+ },
+ {
+  "type": "mcq",
+  "skill": "tu-ngu",
+  "stem": "Câu tục ngữ, thành ngữ nào có cặp từ trái nghĩa?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nước chảy đá mòn"
+   },
+   {
+    "id": "B",
+    "text": "Đói cho sạch, rách cho thơm"
+   },
+   {
+    "id": "C",
+    "text": "Uống nước nhớ nguồn"
+   },
+   {
+    "id": "D",
+    "text": "Lên thác xuống ghềnh"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em tìm hai từ chỉ hai hướng hoặc hai đặc điểm trái ngược hẳn nhau trong cùng một câu.",
+  "feedback_full": "“Lên” và “xuống” chỉ hai hướng trái ngược. “Nước – đá”, “nước – nguồn” không trái nghĩa; “đói – rách”, “sạch – thơm” cũng không trái nghĩa nhau."
+ },
+ {
+  "type": "mcq",
+  "skill": "viet-cay-coi",
+  "stem": "Cô khen bài văn của Lan vì “có mở bài gián tiếp hay”. Mở bài nào là của Lan?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Nhà bà em có trồng một cây hồng xiêm."
+   },
+   {
+    "id": "B",
+    "text": "Nhà bà có bao nhiêu cây trái, cây nào cũng gắn với một kỉ niệm. Nhưng em nhớ nhất cây hồng xiêm bên giếng."
+   },
+   {
+    "id": "C",
+    "text": "Em mong cây hồng xiêm mãi tươi tốt."
+   },
+   {
+    "id": "D",
+    "text": "Cây hồng xiêm cao bằng mái nhà, lá xanh sẫm."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Mở bài gián tiếp nói chuyện khác trước rồi mới dẫn đến cây định tả.",
+  "feedback_full": "Đoạn đúng nói về vườn cây và kỉ niệm trước, rồi mới giới thiệu cây hồng xiêm. Câu “Nhà bà em có trồng…” là mở bài trực tiếp; hai câu còn lại thuộc thân bài và kết bài."
+ }
+]

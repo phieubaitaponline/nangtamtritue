@@ -1,0 +1,128 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Vì sao các bạn nữ phân loại rác trước khi bỏ vào thùng?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Để đếm xem ai nhặt được nhiều rác nhất."
+   },
+   {
+    "id": "B",
+    "text": "Để thùng rác trông nhiều màu hơn."
+   },
+   {
+    "id": "C",
+    "text": "Để rác có thể tái chế được xử lí riêng, bớt ô nhiễm."
+   },
+   {
+    "id": "D",
+    "text": "Để mang rác về nhà."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em nghĩ xem vỏ chai nhựa và túi ni lông có thể được dùng lại như thế nào nếu không lẫn với rác khác.",
+  "feedback_full": "Phân loại giúp những thứ như vỏ chai được đem tái chế, giảm rác thải ra môi trường. Đoạn văn không nói đến việc thi đua hay mang rác về nhà."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-loai",
+  "stem": "Mỗi nhóm có một từ khác từ loại. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "rộn ràng",
+     "nhảy múa",
+     "náo nhiệt",
+     "tưng bừng"
+    ],
+    "reasons": [
+     "Từ này là tính từ, các từ còn lại là động từ.",
+     "Từ này là động từ, các từ còn lại là tính từ.",
+     "Từ này là danh từ, các từ còn lại là tính từ."
+    ],
+    "odd": 1,
+    "reason": 1
+   },
+   {
+    "cards": [
+     "công viên",
+     "bồ câu",
+     "lá cờ",
+     "trong lành"
+    ],
+    "reasons": [
+     "Từ này là động từ, các từ còn lại là danh từ.",
+     "Từ này là tính từ, các từ còn lại là danh từ.",
+     "Từ này là danh từ, các từ còn lại là tính từ."
+    ],
+    "odd": 3,
+    "reason": 1
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em xem từ nào chỉ hoạt động, từ nào chỉ đặc điểm, từ nào gọi tên sự vật.",
+  "feedback_full": "Rộn ràng, tưng bừng, náo nhiệt chỉ đặc điểm của không khí ngày hội; “nhảy múa” là hoạt động. Công viên, bồ câu, lá cờ gọi tên sự vật; “trong lành” chỉ đặc điểm."
+ },
+ {
+  "type": "mcq",
+  "skill": "nhan-hoa",
+  "stem": "Câu nào vừa gọi sự vật như gọi người, vừa trò chuyện với sự vật?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Gió thổi lá cờ bay phần phật."
+   },
+   {
+    "id": "B",
+    "text": "Chị gió ơi, chị chở bài ca đi khắp nơi nhé!"
+   },
+   {
+    "id": "C",
+    "text": "Lá cờ đỏ như ngọn lửa."
+   },
+   {
+    "id": "D",
+    "text": "Cô gió nhẹ nhàng lướt qua sân trường."
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em tìm câu có từ xưng gọi của người, có lời gọi “ơi” và lời nhờ, lời hỏi.",
+  "feedback_full": "“Chị gió ơi, chị chở…” vừa gọi gió là “chị”, vừa nói chuyện với gió. “Cô gió nhẹ nhàng…” chỉ gọi và tả như người, không trò chuyện; hai câu còn lại không nhân hoá."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "giay-moi",
+  "stem": "Giấy mời dưới đây còn thiếu thông tin. Kéo phần bổ sung vào đúng chỗ. Có một thẻ thừa.",
+  "sentences": [
+   "“Mời bạn đến dự.” – thiếu người được mời: ___",
+   "“Đến dự buổi vui lắm.” – thiếu tên sự kiện: ___",
+   "“Đến sớm nhé.” – thiếu thời gian: ___",
+   "“Ở chỗ cũ.” – thiếu địa điểm: ___"
+  ],
+  "cards": [
+   "Hôm qua lớp mình học môn Toán",
+   "vào 14 giờ 30 phút thứ Sáu, ngày 10 tháng 5",
+   "tại thư viện của trường",
+   "Thân mời bạn Trần Gia Huy, lớp 4C",
+   "tới dự Hội đọc sách của lớp 4A"
+  ],
+  "thutu": [
+   3,
+   4,
+   1,
+   2
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Giấy mời cần trả lời đủ: mời ai, dự việc gì, lúc nào, ở đâu.",
+  "feedback_full": "Người được mời: bạn Trần Gia Huy; sự kiện: Hội đọc sách; thời gian: 14 giờ 30 phút thứ Sáu; địa điểm: thư viện. Việc hôm qua học Toán không cần ghi trong giấy mời."
+ }
+]

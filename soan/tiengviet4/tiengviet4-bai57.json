@@ -1,0 +1,137 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những điều nào cho thấy trung tâm cứu hộ khác với nơi nuôi nhốt thú?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Con vật phải làm xiếc mỗi ngày."
+   },
+   {
+    "id": "B",
+    "text": "Khi khoẻ lại, con vật được thả về rừng."
+   },
+   {
+    "id": "C",
+    "text": "Lớp em đi thăm vào cuối tuần."
+   },
+   {
+    "id": "D",
+    "text": "Con vật được đem bán cho người xem."
+   },
+   {
+    "id": "E",
+    "text": "Con vật bị thương được chữa bệnh."
+   }
+  ],
+  "answer": [
+   "B",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em nghĩ xem trung tâm giúp con vật điều gì và cuối cùng con vật được sống ở đâu.",
+  "feedback_full": "Trung tâm chữa bệnh rồi thả con vật về rừng, không giữ lại. Đoạn văn không nói bán thú hay làm xiếc; ngày đi thăm không nói lên điều khác biệt."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-ngu",
+  "stem": "Mỗi nhóm có một từ mà tiếng “bình” mang nghĩa khác. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "thái bình",
+     "bình tĩnh",
+     "bình an",
+     "bình thơ"
+    ],
+    "reasons": [
+     "Tiếng “bình” nghĩa là nêu nhận xét, trong các từ còn lại nghĩa là yên ổn.",
+     "Tiếng “bình” nghĩa là yên ổn, trong các từ còn lại nghĩa là nêu nhận xét.",
+     "Tiếng “bình” chỉ đồ đựng nước, trong các từ còn lại nghĩa là yên ổn."
+    ],
+    "odd": 3,
+    "reason": 0
+   },
+   {
+    "cards": [
+     "bình phẩm",
+     "bình bầu",
+     "bình hoa",
+     "bình chọn"
+    ],
+    "reasons": [
+     "Tiếng “bình” chỉ đồ vật để đựng, trong các từ còn lại có nghĩa là xem xét, đánh giá.",
+     "Tiếng “bình” nghĩa là đánh giá, trong các từ còn lại chỉ đồ vật để đựng.",
+     "Tiếng “bình” nghĩa là yên ổn, trong các từ còn lại chỉ đồ vật để đựng."
+    ],
+    "odd": 2,
+    "reason": 0
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em giải nghĩa từng từ: bình an là yên ổn, bình chọn là đánh giá để chọn ra…",
+  "feedback_full": "Bình tĩnh, bình an, thái bình đều có nghĩa yên ổn; “bình thơ” là nêu ý kiến khen, chê về bài thơ. Bình phẩm, bình bầu, bình chọn là xem xét, đánh giá; “bình hoa” là lọ cắm hoa."
+ },
+ {
+  "type": "dropdown",
+  "skill": "tu-ngu",
+  "stem": "Chọn từ thích hợp cho mỗi chỗ trống trong lời kêu gọi bảo vệ động vật.",
+  "lines": [
+   "Nhiều loài thú quý đang có nguy cơ ___.",
+   " Chúng ta cần ngăn chặn việc ___ thú rừng trái phép.",
+   " Hãy trả lại cho chúng một ngôi nhà ___ giữa thiên nhiên."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "sinh sôi",
+    "phát triển",
+    "tuyệt chủng"
+   ],
+   [
+    "săn bắt",
+    "chăm sóc",
+    "bảo vệ"
+   ],
+   [
+    "ồn ào",
+    "chật chội",
+    "bình yên"
+   ]
+  ],
+  "dung": [
+   2,
+   0,
+   2
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em xem câu nói về điều đáng lo, điều cần ngăn chặn hay điều mong muốn.",
+  "feedback_full": "“Tuyệt chủng” là mất hẳn giống loài, là điều đáng lo; “săn bắt” trái phép cần ngăn chặn; “bình yên” là điều mong muốn cho muôn loài."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-tuong-tuong",
+  "stem": "Em đóng vai chú voi con kể lại chuyện được cứu hộ. Kéo mỗi câu vào đúng loại chi tiết. Có một thẻ thừa.",
+  "sentences": [
+   "Lời tự giới thiệu: ___",
+   "Sự việc: ___",
+   "Cảm xúc của nhân vật: ___"
+  ],
+  "cards": [
+   "Khi được trở về rừng, tôi sung sướng vẫy tai chào các bác nhân viên.",
+   "Bạn voi ấy thật đáng thương.",
+   "Một hôm, chân tôi vướng vào bẫy, đau đến ứa nước mắt.",
+   "Tôi là voi con, sống cùng mẹ ở bìa rừng."
+  ],
+  "thutu": [
+   3,
+   2,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Người kể là voi con nên phải xưng “tôi”. Em tìm câu giới thiệu, câu kể chuyện, câu nêu cảm xúc.",
+  "feedback_full": "Ba câu đều xưng “tôi”, đúng vai voi con: giới thiệu, kể việc mắc bẫy, nêu niềm vui. Câu “Bạn voi ấy…” là lời người khác nói về voi nên không hợp với vai đã chọn."
+ }
+]

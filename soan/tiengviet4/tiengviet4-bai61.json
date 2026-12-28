@@ -1,0 +1,111 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những chi tiết nào cho thấy Trung thu là tết của sự sum họp và vui chơi?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Tối rằm, trăng tròn vành vạnh."
+   },
+   {
+    "id": "B",
+    "text": "Từ mấy hôm trước, phố phường đã có đèn ông sao."
+   },
+   {
+    "id": "C",
+    "text": "Trung thu vào rằm tháng Tám."
+   },
+   {
+    "id": "D",
+    "text": "Các bạn nhỏ rước đèn, múa lân quanh xóm."
+   },
+   {
+    "id": "E",
+    "text": "Cả nhà quây quần phá cỗ, ăn bánh nướng, bánh dẻo."
+   }
+  ],
+  "answer": [
+   "D",
+   "E"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Vui chơi là việc các bạn nhỏ làm; sum họp là việc cả nhà cùng làm.",
+  "feedback_full": "Rước đèn, múa lân là vui chơi; cả nhà quây quần phá cỗ là sum họp. Các ý còn lại tả trăng, nêu thời gian và cách trang trí phố phường."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "dau-cau",
+  "stem": "Kéo phần được đánh dấu bằng dấu câu thích hợp vào mỗi câu. Có một thẻ thừa.",
+  "sentences": [
+   "Hoa anh đào ___ nở rộ vào mùa xuân ở Nhật Bản.",
+   "Lớp em cùng đọc bài ___ trong sách giáo khoa.",
+   "Cô hướng dẫn viên nói: ___"
+  ],
+  "cards": [
+   "“Mời các em vào xem búp bê!”",
+   "(quốc hoa của Nhật Bản)",
+   "– Xem búp bê",
+   "“Lễ hội ở Nhật Bản”"
+  ],
+  "thutu": [
+   1,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Phần chú thích đặt trong ngoặc đơn; tên bài và lời nói đặt trong ngoặc kép, em dựa vào nghĩa để phân biệt.",
+  "feedback_full": "“Quốc hoa của Nhật Bản” giải thích thêm cho hoa anh đào nên đặt trong ngoặc đơn; “Lễ hội ở Nhật Bản” là tên bài; “Mời các em vào xem búp bê!” là lời của cô, đứng sau dấu hai chấm."
+ },
+ {
+  "type": "truefalse-grid",
+  "skill": "dau-cau",
+  "stem": "Xét câu: Bạn Hoa kể: “Tết Đoan Ngọ (mùng 5 tháng 5 âm lịch), nhà tớ ăn bánh gio.” Mỗi ý đúng hay sai?",
+  "rows": [
+   {
+    "text": "Dấu hai chấm báo hiệu phần liệt kê.",
+    "answer": false
+   },
+   {
+    "text": "Dấu ngoặc đơn đánh dấu phần chú thích về ngày Tết Đoan Ngọ.",
+    "answer": true
+   },
+   {
+    "text": "Dấu ngoặc kép đánh dấu lời nói của Hoa.",
+    "answer": true
+   },
+   {
+    "text": "Dấu ngoặc kép đánh dấu tên một bài thơ.",
+    "answer": false
+   }
+  ],
+  "instruction": "Chọn Đúng hoặc Sai cho mỗi ý.",
+  "hint": "Em xem phần trong mỗi dấu câu là lời giải thích, lời nói hay tên tác phẩm.",
+  "feedback_full": "“Mùng 5 tháng 5 âm lịch” giải thích thời gian nên đặt trong ngoặc đơn. Toàn bộ câu sau “kể:” là lời của Hoa, đặt trong ngoặc kép; dấu hai chấm báo hiệu lời nói đó."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-thu-dt",
+  "stem": "Kéo câu viết lại phù hợp vào sau mỗi câu chưa hay trong thư điện tử thăm bạn. Có một thẻ thừa.",
+  "sentences": [
+   "“Cậu khoẻ không? Thôi tớ kể chuyện tớ.” → ___",
+   "“Tớ có chuyện vui.” → ___",
+   "“Hết thư.” → ___"
+  ],
+  "cards": [
+   "Tớ vừa được chọn vào đội văn nghệ của trường đấy!",
+   "Dạo này cậu thế nào? Vết đau ở chân đã khỏi hẳn chưa?",
+   "Kính mong nhà trường xem xét.",
+   "Tớ mong sớm nhận được thư của cậu."
+  ],
+  "thutu": [
+   1,
+   0,
+   3
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Câu viết lại cần cụ thể, thân mật và thể hiện sự quan tâm đến bạn.",
+  "feedback_full": "Lời thăm hỏi nên nhắc điều cụ thể của bạn; chuyện vui cần kể rõ; cuối thư nên bày tỏ mong muốn. Câu “Kính mong nhà trường…” dùng trong đơn."
+ }
+]

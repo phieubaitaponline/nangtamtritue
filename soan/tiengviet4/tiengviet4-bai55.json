@@ -1,0 +1,127 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những chi tiết nào làm nên vẻ đẹp riêng của vùng cao?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Sương núi giăng mờ khắp thung lũng."
+   },
+   {
+    "id": "B",
+    "text": "Tết năm ấy, cả nhà đi bằng xe."
+   },
+   {
+    "id": "C",
+    "text": "Các em bé người Mông mặc váy sặc sỡ."
+   },
+   {
+    "id": "D",
+    "text": "Hoa mận nở trắng muốt như tuyết hai bên đường."
+   },
+   {
+    "id": "E",
+    "text": "Bố đưa cả nhà đi chơi."
+   }
+  ],
+  "answer": [
+   "A",
+   "C",
+   "D"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Em chọn chi tiết tả cảnh, tả người ở vùng cao; bỏ chi tiết kể về chuyến đi của gia đình.",
+  "feedback_full": "Hoa mận trắng, váy áo sặc sỡ của các em bé Mông, sương núi là nét riêng của vùng cao. Hai ý còn lại chỉ kể ai đi, đi khi nào, bằng gì."
+ },
+ {
+  "type": "dropdown",
+  "skill": "viet-hoa",
+  "stem": "Chọn cách viết hoa đúng cho mỗi chỗ trống.",
+  "lines": [
+   "Mẹ em là hội viên ___.",
+   " Anh trai em học ở ___.",
+   " Cả nhà ghé thăm thị xã ___."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "hội Liên Hiệp Phụ Nữ Việt Nam",
+    "Hội liên hiệp phụ nữ Việt Nam",
+    "Hội Liên hiệp Phụ nữ Việt Nam"
+   ],
+   [
+    "Trường Đại học Sư phạm Hà Nội",
+    "trường Đại Học Sư Phạm Hà Nội",
+    "Trường đại học sư phạm Hà Nội"
+   ],
+   [
+    "Sa pa",
+    "sa Pa",
+    "Sa Pa"
+   ]
+  ],
+  "dung": [
+   2,
+   0,
+   2
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Tên cơ quan, tổ chức: viết hoa chữ đầu của mỗi bộ phận tạo thành tên. Tên địa lí: viết hoa chữ đầu mỗi tiếng.",
+  "feedback_full": "Hội / Liên hiệp / Phụ nữ / Việt Nam; Trường / Đại học / Sư phạm / Hà Nội: viết hoa chữ đầu mỗi bộ phận (riêng Việt Nam, Hà Nội là tên địa lí nên viết hoa từng tiếng). Sa Pa viết hoa cả hai tiếng."
+ },
+ {
+  "type": "mcq",
+  "skill": "viet-hoa",
+  "stem": "Tên tổ chức nào còn viết SAI quy tắc viết hoa?",
+  "options": [
+   {
+    "id": "A",
+    "text": "Đài Tiếng nói Việt Nam"
+   },
+   {
+    "id": "B",
+    "text": "Viện Bảo tàng Lịch sử Việt Nam"
+   },
+   {
+    "id": "C",
+    "text": "Quỹ nhi đồng Liên hợp quốc"
+   },
+   {
+    "id": "D",
+    "text": "Hội Khuyến học Việt Nam"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em tách từng tên thành các bộ phận rồi kiểm tra chữ đầu của mỗi bộ phận.",
+  "feedback_full": "Tên đúng là “Quỹ Nhi đồng Liên hợp quốc”: phải viết hoa chữ N của bộ phận “Nhi đồng”. Ba tên còn lại đã viết hoa chữ đầu của các bộ phận."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-cay-coi",
+  "stem": "Su đọc soát bài văn tả cây đào. Kéo câu đã sửa vào sau mỗi câu có lỗi. Có một thẻ thừa.",
+  "sentences": [
+   "“Cánh hoa đào mỏng manh, cánh hoa đào mỏng manh.” (lặp câu) → ___",
+   "“Thân đào sần xùi, nhiều mấu.” (sai chính tả) → ___",
+   "“Cây đào rất đẹp.” (chung chung) → ___"
+  ],
+  "cards": [
+   "Cây đào khoác tấm áo hồng rực rỡ đón Tết.",
+   "Tết đến, em được mừng tuổi.",
+   "Cánh hoa đào mỏng manh, khẽ rung trong gió xuân.",
+   "Thân đào sần sùi, nhiều mấu."
+  ],
+  "thutu": [
+   2,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em tìm câu giữ đúng ý ban đầu nhưng đã hết lỗi ghi trong ngoặc.",
+  "feedback_full": "Câu lặp được thay phần sau bằng chi tiết mới; “sần xùi” phải viết “sần sùi”; câu chung chung được thay bằng hình ảnh cụ thể. Chuyện mừng tuổi không tả cây đào."
+ }
+]

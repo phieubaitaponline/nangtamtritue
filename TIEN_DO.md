@@ -1,14 +1,14 @@
 # Tiến độ câu Nâng cao (nhánh nang-cao)
-Cập nhật 27/12/2026. TẠM DỪNG theo ý thầy, chờ giao lại. Mỗi phiếu 4 câu, giữ 40 phút.
+Cập nhật 28/12/2026. Đang làm tiếp. Mỗi phiếu 4 câu, giữ 40 phút.
 
 | Bộ | Đã soạn |
 |---|---|
 | Toán 5 | 74/74 |
 | Toán 4 | 73/73 |
-| Tiếng Việt 4 | 15/62 (Bài 1–15) |
+| Tiếng Việt 4 | 62/62 |
 | Tiếng Việt 3 | 0/62 |
 
-Không có bài nào dở. **Làm tiếp: Tiếng Việt 4 Bài 16**, xong lớp 4 mới sang Tiếng Việt 3 Bài 1.
+Tiếng Việt 4 đã soạn đủ, đang giải độc lập. **Làm tiếp: Tiếng Việt 3 từ Bài 1.**
 
 ## Lưu ý khi ghép Tiếng Việt 4
 - Câu có "tho": true hỏi về ĐOẠN VĂN tư liệu (tu_lieu) của phiếu, nằm ở các câu thuộc skill doc-doan, KHÔNG nằm ở câu 1. Khi ghép phải lấy tu_lieu của câu đầu tiên có trường này.

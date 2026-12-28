@@ -1,0 +1,135 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Chi tiết nào cho thấy A Páo chăm lo cho Hồng chu đáo, biết tính trước?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Hồng gặm cỏ thong thả."
+   },
+   {
+    "id": "B",
+    "text": "Bộ lông Hồng nâu bóng như được thoa dầu."
+   },
+   {
+    "id": "C",
+    "text": "Mùa đông, A Páo phơi cỏ khô để dành cho Hồng."
+   },
+   {
+    "id": "D",
+    "text": "Chiều về, Hồng bước chậm rãi như đang dạo chơi."
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em tìm chi tiết kể việc A Páo làm để chuẩn bị cho lúc khó tìm thức ăn.",
+  "feedback_full": "Mùa đông cỏ khan hiếm nên A Páo phơi cỏ để dành, đó là biết lo xa cho Hồng. Ba chi tiết còn lại tả bộ lông, dáng đi và lúc ăn của ngựa."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "so-sanh",
+  "stem": "Mỗi nhóm có một câu so sánh khác loại. Bấm vào câu đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "Đuôi ngựa dài như chiếc chổi.",
+     "Ngựa phi như tên bắn.",
+     "Lông ngựa mượt như nhung.",
+     "Mắt ngựa đen như hạt nhãn."
+    ],
+    "reasons": [
+     "Câu này so sánh hoạt động, các câu còn lại so sánh đặc điểm của sự vật.",
+     "Câu này không có hình ảnh so sánh, các câu còn lại có.",
+     "Câu này so sánh đặc điểm của sự vật, các câu còn lại so sánh hoạt động."
+    ],
+    "odd": 1,
+    "reason": 0
+   },
+   {
+    "cards": [
+     "Thuyền lướt nhanh như bay.",
+     "Gió rít như thổi còi.",
+     "Trăng tròn như quả bóng.",
+     "Bé nhảy như sóc."
+    ],
+    "reasons": [
+     "Câu này so sánh hoạt động, các câu còn lại so sánh đặc điểm của sự vật.",
+     "Câu này so sánh đặc điểm của sự vật, các câu còn lại so sánh hoạt động.",
+     "Câu này không có hình ảnh so sánh, các câu còn lại có."
+    ],
+    "odd": 2,
+    "reason": 1
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em tìm từ đứng ngay trước “như”: từ đó chỉ việc làm hay chỉ hình dáng, màu sắc?",
+  "feedback_full": "Phi là hoạt động; đen, dài, mượt là đặc điểm của mắt, đuôi, lông. Tròn là đặc điểm của trăng; nhảy, lướt, rít là hoạt động."
+ },
+ {
+  "type": "dropdown",
+  "skill": "so-sanh",
+  "stem": "Chọn hình ảnh so sánh phù hợp để hoàn thành đoạn văn tả ngựa.",
+  "lines": [
+   "Bốn chân ngựa rắn chắc như ___.",
+   " Tiếng vó gõ xuống đường đá giòn như ___.",
+   " Chiếc bờm tung bay như ___ trước gió."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "sợi chỉ",
+    "cọng bún",
+    "cột sắt"
+   ],
+   [
+    "tiếng gió thoảng",
+    "nhịp phách",
+    "tiếng thì thầm"
+   ],
+   [
+    "ngọn cờ",
+    "hòn đá",
+    "chiếc nồi"
+   ]
+  ],
+  "dung": [
+   2,
+   1,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Hai sự vật được so sánh phải có điểm giống nhau: rắn chắc, giòn vang, bay phấp phới.",
+  "feedback_full": "Cột sắt rắn chắc như chân ngựa; nhịp phách giòn vang như tiếng vó; ngọn cờ tung bay như bờm ngựa. Các lựa chọn khác không có điểm giống nhau đó."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-thuat-lai",
+  "stem": "Bin chữa lại bài văn thuật lại hội khoẻ Phù Đổng cho đúng trình tự. Sắp xếp các câu. Có một câu thừa.",
+  "sentences": [
+   "Câu mở đầu: ___",
+   "Câu thứ hai: ___",
+   "Câu thứ ba: ___",
+   "Câu kết: ___"
+  ],
+  "cards": [
+   "Em ra về, trong lòng mong chờ hội khoẻ năm sau.",
+   "Kéo co cần một sợi dây thừng dài.",
+   "Sáng qua, trường em tưng bừng khai mạc hội khoẻ Phù Đổng.",
+   "Sau lễ diễu hành, các vận động viên về sân thi đấu của mình.",
+   "Khi trận kéo co cuối cùng kết thúc, thầy hiệu trưởng lên trao giải."
+  ],
+  "thutu": [
+   2,
+   3,
+   4,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xếp: khai mạc, thi đấu, trao giải, ra về.",
+  "feedback_full": "Khai mạc và diễu hành trước, rồi thi đấu; hết trận cuối mới trao giải; sau cùng là cảm xúc khi ra về. Câu về sợi dây thừng không thuật lại sự việc."
+ }
+]

@@ -1,0 +1,137 @@
+[
+ {
+  "type": "multi-select",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Những việc làm nào đúng với lời khuyên của đoạn văn?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Dùng bình nước riêng thay cho chai nhựa dùng một lần."
+   },
+   {
+    "id": "B",
+    "text": "Mang túi vải khi đi chợ."
+   },
+   {
+    "id": "C",
+    "text": "Xin thêm nhiều ống hút nhựa khi mua nước."
+   },
+   {
+    "id": "D",
+    "text": "Thả bóng bay xuống biển."
+   },
+   {
+    "id": "E",
+    "text": "Vứt túi ni lông xuống sông vì sông rộng."
+   }
+  ],
+  "answer": [
+   "A",
+   "B"
+  ],
+  "instruction": "Chọn tất cả đáp án đúng.",
+  "hint": "Lời khuyên là hạn chế túi ni lông và đồ nhựa dùng một lần. Em xem việc nào làm giảm rác nhựa.",
+  "feedback_full": "Túi vải thay túi ni lông, bình nước riêng thay chai nhựa đều giảm rác. Bóng bay, túi ni lông trôi ra biển có thể bị rùa, cá nuốt phải; ống hút nhựa cũng là đồ dùng một lần."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-ngu",
+  "stem": "Mỗi nhóm có một từ mà tiếng “kì” mang nghĩa khác. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "kì quái",
+     "kì lạ",
+     "kì bí",
+     "kì hạn"
+    ],
+    "reasons": [
+     "Tiếng “kì” chỉ lá cờ, trong các từ còn lại nghĩa là lạ.",
+     "Tiếng “kì” nghĩa là thời hạn, trong các từ còn lại nghĩa là lạ.",
+     "Tiếng “kì” nghĩa là lạ, trong các từ còn lại nghĩa là thời hạn."
+    ],
+    "odd": 3,
+    "reason": 1
+   },
+   {
+    "cards": [
+     "thời kì",
+     "học kì",
+     "quốc kì",
+     "định kì"
+    ],
+    "reasons": [
+     "Tiếng “kì” nghĩa là lá cờ, trong các từ còn lại chỉ khoảng thời gian.",
+     "Tiếng “kì” chỉ khoảng thời gian, trong các từ còn lại nghĩa là lá cờ.",
+     "Tiếng “kì” nghĩa là lạ, trong các từ còn lại chỉ khoảng thời gian."
+    ],
+    "odd": 2,
+    "reason": 0
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Em giải nghĩa: học kì là một khoảng thời gian học, quốc kì là vật gì của đất nước?",
+  "feedback_full": "Kì lạ, kì quái, kì bí đều có nghĩa là lạ; “kì hạn” là thời gian đã định. Học kì, định kì, thời kì chỉ thời gian; “quốc kì” là lá cờ của một nước."
+ },
+ {
+  "type": "dropdown",
+  "skill": "tu-ngu",
+  "stem": "Chọn từ thích hợp cho mỗi chỗ trống trong bài viết về Trái Đất nóng lên.",
+  "lines": [
+   "Nhiệt độ tăng làm băng ở hai cực ___.",
+   " Nước biển ___, nhiều vùng ven bờ có thể bị ngập.",
+   " Trồng cây xanh là cách ___ môi trường."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "tan chảy",
+    "toả hương",
+    "đông cứng"
+   ],
+   [
+    "đứng yên",
+    "cạn khô",
+    "dâng cao"
+   ],
+   [
+    "làm bẩn",
+    "bảo vệ",
+    "tàn phá"
+   ]
+  ],
+  "dung": [
+   0,
+   2,
+   1
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em nghĩ xem khi trời nóng thì nước đá thế nào, và nước tan ra sẽ chảy đi đâu.",
+  "feedback_full": "Trời nóng làm băng tan chảy; nước từ băng tan làm biển dâng cao; trồng cây giúp bảo vệ môi trường."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-tuong-tuong",
+  "stem": "Kéo đoạn kết mới phù hợp với mỗi câu chuyện. Có một thẻ thừa.",
+  "sentences": [
+   "«Cây khế» – người anh thay đổi: ___",
+   "«Rùa và Thỏ» – thỏ biết sửa sai: ___",
+   "«Con quạ thông minh» – quạ giúp bạn: ___"
+  ],
+  "cards": [
+   "Hoàng tử cưới công chúa, mở tiệc linh đình.",
+   "Uống xong, quạ gọi bầy chim đến và chỉ cách làm nước dâng lên.",
+   "Lần đua sau, thỏ chạy một mạch rồi quay lại cổ vũ rùa.",
+   "Được em cứu về, người anh ân hận, từ đó hai anh em hoà thuận."
+  ],
+  "thutu": [
+   3,
+   2,
+   1
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Đoạn kết mới phải có nhân vật của truyện và đúng với hướng thay đổi đã nêu.",
+  "feedback_full": "Người anh ân hận hợp với «Cây khế»; thỏ chạy một mạch, cổ vũ rùa hợp với «Rùa và Thỏ»; quạ chỉ cách làm nước dâng hợp với «Con quạ thông minh». Hoàng tử, công chúa không có trong ba truyện này."
+ }
+]

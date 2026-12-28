@@ -1,0 +1,132 @@
+[
+ {
+  "type": "mcq",
+  "skill": "doc-doan",
+  "stem": "Đọc lại đoạn văn. Cây bưởi được tả theo trình tự nào?",
+  "tho": true,
+  "options": [
+   {
+    "id": "A",
+    "text": "Theo sự phát triển của cây: ra hoa, đậu quả non, quả chín."
+   },
+   {
+    "id": "B",
+    "text": "Từ xa đến gần."
+   },
+   {
+    "id": "C",
+    "text": "Từ bên trong quả ra ngoài vỏ."
+   },
+   {
+    "id": "D",
+    "text": "Từ gốc cây lên đến ngọn cây."
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "instruction": "Chọn đáp án đúng.",
+  "hint": "Em chú ý các từ “Mùa xuân”, “Hoa rụng”, “Đến mùa thu”.",
+  "feedback_full": "Mùa xuân cây trổ hoa, hoa rụng thì quả non nhú ra, đến mùa thu quả chín vàng óng: đó là trình tự phát triển theo thời gian. Đoạn văn không tả gốc, ngọn hay ruột quả."
+ },
+ {
+  "type": "odd-one-out",
+  "skill": "tu-ngu",
+  "stem": "Mỗi nhóm có một từ khác nghĩa hoặc khác nhóm. Bấm vào từ đó và chọn lí do.",
+  "sets": [
+   {
+    "cards": [
+     "quê cha đất tổ",
+     "nơi chôn rau cắt rốn",
+     "quê hương",
+     "xứ người"
+    ],
+    "reasons": [
+     "Từ này chỉ nơi xa lạ, không phải quê mình, các từ còn lại chỉ nơi mình sinh ra.",
+     "Từ này chỉ nơi mình sinh ra, các từ còn lại chỉ nơi xa lạ.",
+     "Từ này chỉ người, các từ còn lại chỉ nơi chốn."
+    ],
+    "odd": 3,
+    "reason": 0
+   },
+   {
+    "cards": [
+     "cây đa",
+     "luỹ tre",
+     "đường cao tốc",
+     "con đò"
+    ],
+    "reasons": [
+     "Từ này chỉ cây cối, các từ còn lại chỉ con đường.",
+     "Từ này gợi cảnh làng quê xưa, các từ còn lại gợi cảnh hiện đại.",
+     "Từ này gợi cảnh hiện đại, các từ còn lại gợi cảnh làng quê xưa."
+    ],
+    "odd": 2,
+    "reason": 2
+   }
+  ],
+  "instruction": "Tìm thẻ lạc nhóm và chọn lí do.",
+  "hint": "Nhóm 1: từ nào không phải là nơi mình sinh ra? Nhóm 2: thứ gì không có ở làng quê ngày xưa?",
+  "feedback_full": "Quê hương, quê cha đất tổ, nơi chôn rau cắt rốn đều chỉ nơi sinh ra; “xứ người” là nơi xa lạ. Luỹ tre, cây đa, con đò gợi làng quê xưa; đường cao tốc là công trình hiện đại."
+ },
+ {
+  "type": "dropdown",
+  "skill": "tu-ngu",
+  "stem": "Chọn từ thích hợp để hoàn thành đoạn văn về quê hương.",
+  "lines": [
+   "Dù đi xa, ông vẫn ___ về nơi mình sinh ra.",
+   " Con đường làng ___ dấu chân bao thế hệ.",
+   " Mỗi lần trở về, lòng ông lại ___."
+  ],
+  "flow": true,
+  "line_options": [
+   [
+    "đau đáu nhớ",
+    "vội vã quên",
+    "thờ ơ nghĩ"
+   ],
+   [
+    "xoá sạch",
+    "bỏ quên",
+    "in đậm"
+   ],
+   [
+    "bồi hồi",
+    "dửng dưng",
+    "bực dọc"
+   ]
+  ],
+  "dung": [
+   0,
+   2,
+   0
+  ],
+  "instruction": "Bấm vào từng ô rồi chọn đáp án đúng.",
+  "hint": "Em chọn từ thể hiện tình cảm gắn bó với quê.",
+  "feedback_full": "“Đau đáu nhớ”: nhớ không nguôi; “in đậm”: để lại dấu rõ; “bồi hồi”: xúc động. Các từ khác trái với tình yêu quê hương."
+ },
+ {
+  "type": "drag-fill",
+  "skill": "viet-cay-coi",
+  "stem": "Kéo chi tiết tả sự vật có liên quan đến cây vào câu phù hợp. Có một thẻ thừa.",
+  "sentences": [
+   "Hoa nhãn vừa nở, ___ đã rủ nhau bay đến.",
+   "Trên cành cao, ___ hót líu lo gọi bạn.",
+   "Dưới tán lá mát, ___ ngồi đọc sách cho nhau nghe."
+  ],
+  "cards": [
+   "mấy bạn nhỏ",
+   "chiếc tủ lạnh",
+   "bầy ong mật",
+   "đôi chim sâu"
+  ],
+  "thutu": [
+   2,
+   3,
+   0
+  ],
+  "instruction": "Kéo thẻ thả vào chỗ trống thích hợp.",
+  "hint": "Em xem con vật nào tìm hoa, con vật nào hót trên cành và ai có thể đọc sách.",
+  "feedback_full": "Ong tìm đến hoa để hút mật; chim hót trên cành; các bạn nhỏ đọc sách dưới bóng cây. Tủ lạnh không liên quan đến cảnh cây nhãn."
+ }
+]
