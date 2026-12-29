@@ -19,3 +19,6 @@ Công cụ: `D:\QuanLy_BaiTap_Scorm\QuanLy_BaiTap_TienTieuHoc\07_Cong_cu_thu_gio
 2. Mở trang Text to Speech của Vimix đã đăng nhập, chạy nội dung `ham_vimix.js`. Lệnh tự lấy `jobs_tiep.json` và thu lần lượt. Dừng sau cụm đang chạy: `__tb.dung=true`. Chạy lại lần sau thì bỏ các cụm đã có khỏi `jobs_tiep.json`.
 3. Khoảng 200 câu một lần: `python cat.py jobs_tiep.json`, `python ktra.py`, `python xuat.py`; chuyển mã báo SAI ra `giu/` rồi mới commit, đẩy.
 - Giọng Chi, tốc độ 0,8, mp3 mono 48 kbps. Không xoá Lịch sử Vimix, không mua thêm credit.
+
+## Bộ "Bé tập đọc" (loi_doc_3.json) – 29/12/2026
+- ĐÃ THU ĐỦ 585/585, cùng giọng và cách cắt. 11 tiếng nghi sai thanh đã thu lại; máy đo còn nghi 2 tiếng, nên nghe thử: ghê, vỉa.
