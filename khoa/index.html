@@ -210,6 +210,19 @@ const THE = `<section class="the-gv"><img class="anh-gv" src="../avatar.jpg" alt
 let lech = 0; const bay = () => Date.now() + lech;
 function chan(t, l) { $('#noiDung').innerHTML = `<div class="chan-lk"><div style="font-size:40px">🔒</div><h1>${t}</h1><p>${l}</p><p style="color:var(--phu)">Em xin thầy cô link mới để làm bài.</p></div>`; }
 const daNop = () => { try { return JSON.parse(localStorage.getItem('nttt_xong') || '{}'); } catch (e) { return {}; } };
+const chuanMk = s => String(s || '').normalize('NFC').trim().replace(/\s+/g, ' ').toLowerCase();
+/* link có mật khẩu (đuôi .m, chữ ký thêm "|MK:<mật khẩu>"): hỏi một lần, nhớ theo link để các phiếu trong bộ khỏi hỏi lại */
+async function hoiMk(k, thu, het) {
+  let o = {}; try { o = JSON.parse(localStorage.getItem('nttt_mk') || '{}'); } catch (e) { }
+  if (o[k] && await thu(o[k][0])) return;
+  await new Promise(xong => {
+    $('#noiDung').innerHTML = `${THE}<form class="chan-lk" id="fMk"><div style="font-size:40px">🔑</div><h1>Nhập mật khẩu để mở bộ phiếu</h1><p>Mật khẩu do thầy cô gửi kèm link.</p><input class="tim-kiem" id="oMk" type="text" maxlength="40" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Mật khẩu" style="max-width:280px;text-align:center;font-weight:700"><p id="lMk" role="alert" style="color:#A61B29;font-weight:700;min-height:1.5em;margin:8px 0"></p><button class="nut chinh">Mở bộ phiếu</button></form>`;
+    $('#oMk').focus(); $('#oMk').oninput = () => { $('#lMk').textContent = ''; };
+    $('#fMk').onsubmit = async e => { e.preventDefault(); const mk = chuanMk($('#oMk').value); if (!mk) { $('#lMk').textContent = 'Nhập mật khẩu nhé.'; return; }
+      if (!await thu(mk)) { $('#lMk').textContent = 'Mật khẩu chưa đúng, thử lại nhé.'; $('#oMk').select(); return; }
+      Object.keys(o).forEach(x => { if (!(o[x][1] > Date.now() - 864e5)) delete o[x]; }); o[k] = [mk, het]; try { localStorage.setItem('nttt_mk', JSON.stringify(o)); } catch (e) { } xong(); };
+  });
+}
 let M = null, TK = '', HET = 0, tu = '';
 function veDs() {
   const xong = daNop(), k = khongDau(tu).trim(), mn = M.lop === 0; let h = '';
@@ -225,17 +238,20 @@ function veDs() {
 function kiemHan() { if (HET && bay() > HET) { chan('Link đã hết hạn', `Link này hết hạn lúc ${gio(HET)}.`); HET = 0; M = null; } }
 (async () => {
   TK = new URLSearchParams(location.search).get('k') || ''; const p = TK.split('.');
-  if (p.length !== 3 || !/^[a-z0-9]{1,30}$/.test(p[0]) || !/^[0-9a-z]{1,8}$/.test(p[1])) return chan('Link chưa đúng', 'Link bị thiếu hoặc sai ký tự. Em kiểm tra lại link nhé.');
-  let dung = false;
-  try { const key = await crypto.subtle.importKey('jwk', PUB, { name: 'ECDSA', namedCurve: 'P-256' }, false, ['verify']); dung = await crypto.subtle.verify({ name: 'ECDSA', hash: 'SHA-256' }, key, b64(p[2]), new TextEncoder().encode('KHOA:' + p[0] + '|' + p[1])); } catch (e) { }
-  if (!dung) return chan('Link chưa đúng', 'Link bị thiếu ký tự hoặc đã bị sửa.');
+  const coMk = p.length === 4 && p[3] === 'm';
+  if ((p.length !== 3 && !coMk) || !/^[a-z0-9]{1,30}$/.test(p[0]) || !/^[0-9a-z]{1,8}$/.test(p[1])) return chan('Link chưa đúng', 'Link bị thiếu hoặc sai ký tự. Em kiểm tra lại link nhé.');
+  let thu = async () => false;
+  try { const key = await crypto.subtle.importKey('jwk', PUB, { name: 'ECDSA', namedCurve: 'P-256' }, false, ['verify']); thu = async mk => { try { return await crypto.subtle.verify({ name: 'ECDSA', hash: 'SHA-256' }, key, b64(p[2]), new TextEncoder().encode('KHOA:' + p[0] + '|' + p[1] + (coMk ? '|MK:' + mk : ''))); } catch (e) { return false; } }; } catch (e) { }
+  if (!coMk && !await thu('')) return chan('Link chưa đúng', 'Link bị thiếu ký tự hoặc đã bị sửa.');
   let r = null;
   try { r = await fetch(p[0] + '.json?t=' + Date.now(), { cache: 'no-store' }); const d = Date.parse(r.headers.get('Date') || ''); if (d) lech = d - Date.now(); } catch (e) { }
   const het = parseInt(p[1], 36) * 60000;
   if (bay() > het) return chan('Link đã hết hạn', `Link này hết hạn lúc ${gio(het)}.`);
   if (!r || (!r.ok && r.status !== 404)) { $('#noiDung').innerHTML = '<div class="cho">Mạng đang chậm, chưa mở được danh sách.<br><br><button class="nut chinh" onclick="location.reload()">Thử lại</button></div>'; return; }
   if (!r.ok) return chan('Bộ phiếu đang khoá', 'Trung tâm đang tạm khoá bộ phiếu này.');
-  M = await r.json(); HET = het; const mn = M.lop === 0; document.title = M.ten + ' – Trung tâm Nâng Tầm Trí Tuệ';
+  const bo = await r.json();
+  if (coMk) { await hoiMk(p.slice(1).join('.'), thu, het); if (bay() > het) return chan('Link đã hết hạn', `Link này hết hạn lúc ${gio(het)}.`); }
+  M = bo; HET = het; const mn = M.lop === 0; document.title = M.ten + ' – Trung tâm Nâng Tầm Trí Tuệ';
   $('#noiDung').innerHTML = `${THE}<h1 style="margin:18px 0 0;font-size:26px">${esc(M.ten)}</h1>
     <div class="han">⏳ Link mở được đến <b>${gio(het)}</b><span style="flex:1 1 240px;color:var(--phu)">${mn ? 'Bố mẹ chọn bài rồi ngồi chơi cùng bé nhé.' : 'Chọn phiếu để làm. Mỗi phiếu làm trong 40 phút, hết giờ tự nộp.'}</span></div>
     <div class="thanh-cong-cu"><input class="tim-kiem" id="tk" placeholder="Tìm bài${mn ? '' : ', đề'}…"></div><div class="ds" id="ds"></div>`;
