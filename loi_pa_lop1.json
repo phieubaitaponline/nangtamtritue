@@ -1,0 +1,5366 @@
+{
+"h_b33df902de": {
+"loi": "2 cộng 3",
+"kieu": "cau"
+},
+"h_1c064a42a7": {
+"loi": "4 cộng 4",
+"kieu": "cau"
+},
+"h_7b7035fcc7": {
+"loi": "5 lớn hơn 1 cộng 5",
+"kieu": "cau"
+},
+"h_5e75286685": {
+"loi": "7 trừ 4 bằng 2",
+"kieu": "cau"
+},
+"h_20044ec512": {
+"loi": "4 cộng 2 bằng 9 trừ 3",
+"kieu": "cau"
+},
+"h_eb868dd7db": {
+"loi": "Hình D",
+"kieu": "tu"
+},
+"h_511660d811": {
+"loi": "7 trừ 1",
+"kieu": "cau"
+},
+"h_8e1414a6cf": {
+"loi": "5 trừ 2",
+"kieu": "cau"
+},
+"h_eb3ee32c72": {
+"loi": "1 cộng 4",
+"kieu": "cau"
+},
+"h_dc7959d744": {
+"loi": "5 trừ 2 bằng 3",
+"kieu": "cau"
+},
+"h_15f771e8dd": {
+"loi": "7 cộng 1 bằng 8",
+"kieu": "cau"
+},
+"h_aa07189bbd": {
+"loi": "6 trừ 2 bằng 4",
+"kieu": "cau"
+},
+"h_8ec5012aa9": {
+"loi": "Con mèo",
+"kieu": "tu"
+},
+"h_d06df7c325": {
+"loi": "Con thỏ",
+"kieu": "tu"
+},
+"h_fc93b80025": {
+"loi": "Con chó",
+"kieu": "tu"
+},
+"h_e958d5b47e": {
+"loi": "9, 7, 4, 2",
+"kieu": "cau"
+},
+"h_2116200640": {
+"loi": "3, 5, 6, 8",
+"kieu": "cau"
+},
+"h_173c69f453": {
+"loi": "8, 5, 6, 1",
+"kieu": "cau"
+},
+"h_1d53ce2af4": {
+"loi": "2, 9, 4, 7",
+"kieu": "cau"
+},
+"h_d7f25827f3": {
+"loi": "2 cộng 5 lớn hơn 9",
+"kieu": "cau"
+},
+"h_496760064a": {
+"loi": "5 cộng 1 bằng 8 trừ 2",
+"kieu": "cau"
+},
+"h_a2c7f56db2": {
+"loi": "10 trừ 2 bé hơn 7",
+"kieu": "cau"
+},
+"h_11b4c29b01": {
+"loi": "6 trừ 6 lớn hơn 1",
+"kieu": "cau"
+},
+"h_ed2f8b1321": {
+"loi": "8 bé hơn 5",
+"kieu": "cau"
+},
+"h_f8fab5903a": {
+"loi": "4 bé hơn 6",
+"kieu": "cau"
+},
+"h_9022c1299a": {
+"loi": "7 bằng 9",
+"kieu": "cau"
+},
+"h_98411d949d": {
+"loi": "2 lớn hơn 3",
+"kieu": "cau"
+},
+"h_d12b5ec748": {
+"loi": "2 cộng 2 cộng 1",
+"kieu": "cau"
+},
+"h_584088d1ec": {
+"loi": "7 trừ 2 trừ 1",
+"kieu": "cau"
+},
+"h_0a66c95a99": {
+"loi": "10 trừ 3 trừ 2",
+"kieu": "cau"
+},
+"h_523f645c0c": {
+"loi": "3 cộng 5 trừ 2",
+"kieu": "cau"
+},
+"h_7107823e93": {
+"loi": "4 cộng 3 bằng 7",
+"kieu": "cau"
+},
+"h_fb049e4d3b": {
+"loi": "3 cộng 3 bằng 6",
+"kieu": "cau"
+},
+"h_403183d107": {
+"loi": "5 cộng 2 bằng 7",
+"kieu": "cau"
+},
+"h_9f2fd4b241": {
+"loi": "Quyển sổ",
+"kieu": "tu"
+},
+"h_5f53d7659f": {
+"loi": "Đồng hồ",
+"kieu": "tu"
+},
+"h_a506f47f2d": {
+"loi": "Lá cờ",
+"kieu": "tu"
+},
+"h_30819544fc": {
+"loi": "Khung tranh",
+"kieu": "tu"
+},
+"h_04b1ea9730": {
+"loi": "2 và 8",
+"kieu": "cau"
+},
+"h_5747aebb3c": {
+"loi": "4 và 5",
+"kieu": "cau"
+},
+"h_c605db0927": {
+"loi": "3 và 6",
+"kieu": "cau"
+},
+"h_abccdf0b13": {
+"loi": "7 và 2",
+"kieu": "cau"
+},
+"h_2a47677e3c": {
+"loi": "Hình tròn ở bên phải hình tam giác",
+"kieu": "cau"
+},
+"h_2b3cb4dd90": {
+"loi": "Hình vuông ở bên trái hình tròn",
+"kieu": "cau"
+},
+"h_3890604ff1": {
+"loi": "Hình tròn ở giữa hình tam giác và hình vuông",
+"kieu": "cau"
+},
+"h_84f433aef1": {
+"loi": "Hình chữ nhật ở bên trái hình vuông",
+"kieu": "cau"
+},
+"h_43c3cb33c0": {
+"loi": "3 lớn hơn 7",
+"kieu": "cau"
+},
+"h_d8d28cfe21": {
+"loi": "6 bé hơn 4",
+"kieu": "cau"
+},
+"h_3b6ac8784a": {
+"loi": "5 bé hơn 8",
+"kieu": "cau"
+},
+"h_783067270b": {
+"loi": "9 bằng 8",
+"kieu": "cau"
+},
+"h_6f0a417e29": {
+"loi": "Viên gạch",
+"kieu": "tu"
+},
+"h_04e6cc78c4": {
+"loi": "Hộp sữa",
+"kieu": "tu"
+},
+"h_e50453f7fc": {
+"loi": "Khối ru-bích",
+"kieu": "tu"
+},
+"h_4175b15632": {
+"loi": "2, 5, 3, 8",
+"kieu": "cau"
+},
+"h_c20db5e104": {
+"loi": "1, 4, 6, 9",
+"kieu": "cau"
+},
+"h_7247623cdb": {
+"loi": "9, 6, 4, 1",
+"kieu": "cau"
+},
+"h_7968292467": {
+"loi": "3, 7, 5, 10",
+"kieu": "cau"
+},
+"h_1e2d87fd42": {
+"loi": "3 cộng 2 bằng 5",
+"kieu": "cau"
+},
+"h_790f209847": {
+"loi": "1 cộng 2 bằng 3",
+"kieu": "cau"
+},
+"h_f610d56b21": {
+"loi": "2 cộng 2 bằng 4",
+"kieu": "cau"
+},
+"h_6838dec79f": {
+"loi": "2 cộng 4 trừ 3",
+"kieu": "cau"
+},
+"h_7529e346b1": {
+"loi": "3 cộng 4 trừ 2",
+"kieu": "cau"
+},
+"h_d82f22b845": {
+"loi": "9 trừ 3 trừ 2",
+"kieu": "cau"
+},
+"h_d31ca229d3": {
+"loi": "9 trừ 8 cộng 1",
+"kieu": "cau"
+},
+"h_01a60f5cac": {
+"loi": "Hình tam giác ở trên cùng",
+"kieu": "cau"
+},
+"h_542854d96a": {
+"loi": "Hình vuông ở giữa",
+"kieu": "cau"
+},
+"h_62d4267c41": {
+"loi": "Hình tròn ở giữa",
+"kieu": "cau"
+},
+"h_0568c9dc4a": {
+"loi": "Hình vuông ở trên hình tròn",
+"kieu": "cau"
+},
+"h_53c8dd34b1": {
+"loi": "80 vỏ chai",
+"kieu": "cau"
+},
+"h_923a95a80d": {
+"loi": "79 vỏ chai",
+"kieu": "cau"
+},
+"h_c3ab2b53f8": {
+"loi": "78 vỏ chai",
+"kieu": "cau"
+},
+"h_b10ef369de": {
+"loi": "23 bạn",
+"kieu": "tu"
+},
+"h_583ccf9da7": {
+"loi": "21 bạn",
+"kieu": "tu"
+},
+"h_6d345e5c5a": {
+"loi": "22 bạn",
+"kieu": "tu"
+},
+"h_4d134bc072": {
+"loi": "24",
+"kieu": "tu"
+},
+"h_5c9bb2fc06": {
+"loi": "51 cộng 7 bằng 57",
+"kieu": "cau"
+},
+"h_3f3f90bb32": {
+"loi": "85 lớn hơn 58",
+"kieu": "cau"
+},
+"h_7ae201ad8b": {
+"loi": "33 gồm 3 chục và 3 đơn vị.",
+"kieu": "cau"
+},
+"h_8d8cb7c9b6": {
+"loi": "Ngày ngay sau Chủ nhật là thứ Hai.",
+"kieu": "cau"
+},
+"h_ba4ddb85a9": {
+"loi": "43 bé hơn 34",
+"kieu": "cau"
+},
+"h_a519c95c7b": {
+"loi": "59 trừ 9 bằng 50",
+"kieu": "cau"
+},
+"h_3be6014791": {
+"loi": "60 con",
+"kieu": "tu"
+},
+"h_0ff0cae39f": {
+"loi": "58 con",
+"kieu": "tu"
+},
+"h_d2265f4ac6": {
+"loi": "59 con",
+"kieu": "tu"
+},
+"h_f2299e0613": {
+"loi": "55 cái kẹo",
+"kieu": "cau"
+},
+"h_44d63dd680": {
+"loi": "56 cái kẹo",
+"kieu": "cau"
+},
+"h_8173621a17": {
+"loi": "54 cái kẹo",
+"kieu": "cau"
+},
+"h_7227c49748": {
+"loi": "3 giờ",
+"kieu": "tu"
+},
+"h_2f740e391a": {
+"loi": "40 bé hơn 39",
+"kieu": "cau"
+},
+"h_8d433d165e": {
+"loi": "96 trừ 5 bằng 91",
+"kieu": "cau"
+},
+"h_da5d1d0b6c": {
+"loi": "18 gồm 1 chục và 8 đơn vị.",
+"kieu": "cau"
+},
+"h_1810ba4f09": {
+"loi": "11 cộng 11 bằng 22",
+"kieu": "cau"
+},
+"h_d74426fc9c": {
+"loi": "Ngày ngay sau thứ Sáu là thứ Bảy.",
+"kieu": "cau"
+},
+"h_44c3959e22": {
+"loi": "70 gồm 0 chục và 7 đơn vị.",
+"kieu": "cau"
+},
+"h_58c4388e27": {
+"loi": "69 ngôi sao",
+"kieu": "cau"
+},
+"h_5d553b3dd0": {
+"loi": "70 ngôi sao",
+"kieu": "cau"
+},
+"h_824e9fd0ba": {
+"loi": "68 ngôi sao",
+"kieu": "cau"
+},
+"h_ea59448570": {
+"loi": "26 con cá",
+"kieu": "cau"
+},
+"h_75ad2871e7": {
+"loi": "24 con cá",
+"kieu": "cau"
+},
+"h_7a03d839e9": {
+"loi": "25 con cá",
+"kieu": "cau"
+},
+"h_904c15206e": {
+"loi": "22 cộng 22 bằng 44",
+"kieu": "cau"
+},
+"h_639c7cd50e": {
+"loi": "79 gồm 9 chục và 7 đơn vị.",
+"kieu": "cau"
+},
+"h_fbd5978b69": {
+"loi": "48 lớn hơn 50",
+"kieu": "cau"
+},
+"h_63ac7d72c2": {
+"loi": "Ngày ngay sau thứ Tư là thứ Năm.",
+"kieu": "cau"
+},
+"h_a851b4d411": {
+"loi": "60 cộng 9 bằng 69",
+"kieu": "cau"
+},
+"h_bbf36595d7": {
+"loi": "64 viên bi",
+"kieu": "cau"
+},
+"h_96c84924e6": {
+"loi": "62 viên bi",
+"kieu": "cau"
+},
+"h_4f02a287b6": {
+"loi": "63 viên bi",
+"kieu": "cau"
+},
+"h_0bccd5af2e": {
+"loi": "60 nhãn vở",
+"kieu": "cau"
+},
+"h_ceda13929b": {
+"loi": "61 nhãn vở",
+"kieu": "cau"
+},
+"h_25720cab94": {
+"loi": "59 nhãn vở",
+"kieu": "cau"
+},
+"h_84aadb41ec": {
+"loi": "9 giờ",
+"kieu": "tu"
+},
+"h_cb7a1d775e": {
+"loi": "37",
+"kieu": "tu"
+},
+"h_b4ebf4a2f2": {
+"loi": "65 gồm 6 chục và 5 đơn vị.",
+"kieu": "cau"
+},
+"h_909c68e4e5": {
+"loi": "87 trừ 7 bằng 8",
+"kieu": "cau"
+},
+"h_df5fccf3e4": {
+"loi": "53 bé hơn 55",
+"kieu": "cau"
+},
+"h_8f076bf0e8": {
+"loi": "Ngày ngay sau thứ Hai là Chủ nhật.",
+"kieu": "cau"
+},
+"h_5ee69f35f5": {
+"loi": "25 trừ 5 bằng 20",
+"kieu": "cau"
+},
+"h_06a1a269a5": {
+"loi": "38 cái bàn",
+"kieu": "cau"
+},
+"h_295bf06cf1": {
+"loi": "39 cái bàn",
+"kieu": "cau"
+},
+"h_ede0e5a8de": {
+"loi": "37 cái bàn",
+"kieu": "cau"
+},
+"h_086e35fb4c": {
+"loi": "42 quả khế",
+"kieu": "cau"
+},
+"h_9047ec55d1": {
+"loi": "41 quả khế",
+"kieu": "cau"
+},
+"h_16ee6bd1d6": {
+"loi": "40 quả khế",
+"kieu": "cau"
+},
+"h_45f6056aa8": {
+"loi": "30 cộng 40 bằng 70",
+"kieu": "cau"
+},
+"h_bca85bff51": {
+"loi": "17 lớn hơn 71",
+"kieu": "cau"
+},
+"h_30a3069cf4": {
+"loi": "92 gồm 9 chục và 2 đơn vị.",
+"kieu": "cau"
+},
+"h_ef67afca93": {
+"loi": "Ngày ngay sau thứ Năm là thứ Sáu.",
+"kieu": "cau"
+},
+"h_0f4da84341": {
+"loi": "66 bé hơn 77",
+"kieu": "cau"
+},
+"h_4ff5f1ba2f": {
+"loi": "38 trừ 6 bằng 34",
+"kieu": "cau"
+},
+"h_6371f27c50": {
+"loi": "88 quả",
+"kieu": "tu"
+},
+"h_2fdadfc871": {
+"loi": "87 quả",
+"kieu": "tu"
+},
+"h_b487198250": {
+"loi": "86 quả",
+"kieu": "tu"
+},
+"h_9c29545872": {
+"loi": "24 bông hoa",
+"kieu": "cau"
+},
+"h_ea850394dd": {
+"loi": "25 bông hoa",
+"kieu": "cau"
+},
+"h_92f854b111": {
+"loi": "23 bông hoa",
+"kieu": "cau"
+},
+"h_fe2ef495a1": {
+"loi": "46",
+"kieu": "tu"
+},
+"h_8de0f39572": {
+"loi": "74 trừ 4 bằng 70",
+"kieu": "cau"
+},
+"h_f521c16b29": {
+"loi": "26 gồm 6 chục và 2 đơn vị.",
+"kieu": "cau"
+},
+"h_ce4075024f": {
+"loi": "88 bé hơn 89",
+"kieu": "cau"
+},
+"h_0f0d86ffbf": {
+"loi": "80 cộng 10 bằng 90",
+"kieu": "cau"
+},
+"h_c3fb4783b3": {
+"loi": "49 lớn hơn 51",
+"kieu": "cau"
+},
+"h_fc7b9001e8": {
+"loi": "50 quả trứng",
+"kieu": "cau"
+},
+"h_ab677b6057": {
+"loi": "49 quả trứng",
+"kieu": "cau"
+},
+"h_d79063d88a": {
+"loi": "48 quả trứng",
+"kieu": "cau"
+},
+"h_061955e02f": {
+"loi": "53 viên bi",
+"kieu": "cau"
+},
+"h_1d21defa8e": {
+"loi": "54 viên bi",
+"kieu": "cau"
+},
+"h_b14cf81b22": {
+"loi": "52 viên bi",
+"kieu": "cau"
+},
+"h_2df58246f2": {
+"loi": "23 bé hơn 32",
+"kieu": "cau"
+},
+"h_daa39c89cb": {
+"loi": "68 trừ 8 bằng 60",
+"kieu": "cau"
+},
+"h_539e0c6588": {
+"loi": "47 gồm 7 chục và 4 đơn vị.",
+"kieu": "cau"
+},
+"h_54329f9572": {
+"loi": "Ngày ngay sau thứ Hai là thứ Ba.",
+"kieu": "cau"
+},
+"h_f637b08ccb": {
+"loi": "45 cộng 32 bằng 77",
+"kieu": "cau"
+},
+"h_39c73ca1df": {
+"loi": "89 bé hơn 80",
+"kieu": "cau"
+},
+"h_7ff99fea1c": {
+"loi": "57 cây",
+"kieu": "tu"
+},
+"h_25dcfe87f9": {
+"loi": "58 cây",
+"kieu": "tu"
+},
+"h_a6ecbe3a45": {
+"loi": "56 cây",
+"kieu": "tu"
+},
+"h_b017941dab": {
+"loi": "41 quyển sách",
+"kieu": "cau"
+},
+"h_fcc8ba36d8": {
+"loi": "40 quyển sách",
+"kieu": "cau"
+},
+"h_8d368f9ebd": {
+"loi": "39 quyển sách",
+"kieu": "cau"
+},
+"h_bd307a3ec3": {
+"loi": "13",
+"kieu": "tu"
+},
+"h_f6dfe55b10": {
+"loi": "90 trừ 30 bằng 50",
+"kieu": "cau"
+},
+"h_b0525ca906": {
+"loi": "56 lớn hơn 49",
+"kieu": "cau"
+},
+"h_9afdcf6280": {
+"loi": "98 trừ 90 bằng 8",
+"kieu": "cau"
+},
+"h_7d848fa644": {
+"loi": "Ngày ngay sau thứ Năm là thứ Tư.",
+"kieu": "cau"
+},
+"h_9b682de46f": {
+"loi": "37 lớn hơn 27",
+"kieu": "cau"
+},
+"h_3065ac4f5f": {
+"loi": "81 tờ",
+"kieu": "tu"
+},
+"h_452c295ea7": {
+"loi": "80 tờ",
+"kieu": "tu"
+},
+"h_f05c49b1b2": {
+"loi": "79 tờ",
+"kieu": "tu"
+},
+"h_4081967293": {
+"loi": "31 cái nón",
+"kieu": "cau"
+},
+"h_42755e13d7": {
+"loi": "29 cái nón",
+"kieu": "cau"
+},
+"h_e150e1ee96": {
+"loi": "30 cái nón",
+"kieu": "cau"
+},
+"h_decf6f810e": {
+"loi": "19 lớn hơn 91",
+"kieu": "cau"
+},
+"h_4fa450f141": {
+"loi": "35 cộng 4 bằng 39",
+"kieu": "cau"
+},
+"h_82ef24bd84": {
+"loi": "60 gồm 6 chục và 0 đơn vị.",
+"kieu": "cau"
+},
+"h_f3b057f358": {
+"loi": "54 gồm 5 chục và 4 đơn vị.",
+"kieu": "cau"
+},
+"h_42ea8e501a": {
+"loi": "12 cộng 6 bằng 19",
+"kieu": "cau"
+},
+"h_14adb16ecf": {
+"loi": "40 người",
+"kieu": "tu"
+},
+"h_d2e081332a": {
+"loi": "38 người",
+"kieu": "tu"
+},
+"h_815aca2b7d": {
+"loi": "39 người",
+"kieu": "tu"
+},
+"h_1f0567b0be": {
+"loi": "26 quả",
+"kieu": "tu"
+},
+"h_3e52029f53": {
+"loi": "25 quả",
+"kieu": "tu"
+},
+"h_f9d2101e51": {
+"loi": "24 quả",
+"kieu": "tu"
+},
+"h_abe6c88c12": {
+"loi": "72 trừ 2 bằng 70",
+"kieu": "cau"
+},
+"h_ccc7e70443": {
+"loi": "28 gồm 2 chục và 8 đơn vị.",
+"kieu": "cau"
+},
+"h_c1961521ab": {
+"loi": "64 bé hơn 46",
+"kieu": "cau"
+},
+"h_380f4f9140": {
+"loi": "76 lớn hơn 67",
+"kieu": "cau"
+},
+"h_5ae7e998f7": {
+"loi": "84 trừ 23 bằng 61",
+"kieu": "cau"
+},
+"h_aa51241d13": {
+"loi": "6 quả bóng",
+"kieu": "cau"
+},
+"h_e151b12d84": {
+"loi": "4 quả bóng",
+"kieu": "cau"
+},
+"h_2724a28262": {
+"loi": "5 quả bóng",
+"kieu": "cau"
+},
+"h_ef0bf89d3f": {
+"loi": "5 lớn hơn 4",
+"kieu": "cau"
+},
+"h_c5d602db0c": {
+"loi": "6 gồm 3 và 2.",
+"kieu": "cau"
+},
+"h_dd1df8dc1a": {
+"loi": "Mặt đồng hồ tròn có dạng hình tam giác.",
+"kieu": "cau"
+},
+"h_be1fce3a03": {
+"loi": "7 trừ 4 bằng 3",
+"kieu": "cau"
+},
+"h_8e2a2bea3b": {
+"loi": "5 bé hơn 6",
+"kieu": "cau"
+},
+"h_7e670290b6": {
+"loi": "4 viên bi",
+"kieu": "cau"
+},
+"h_5c7b260913": {
+"loi": "6 viên bi",
+"kieu": "cau"
+},
+"h_a4a686abc9": {
+"loi": "5 viên bi",
+"kieu": "cau"
+},
+"h_beb1b63f24": {
+"loi": "10 trừ 3 bằng 7",
+"kieu": "cau"
+},
+"h_6149f6da59": {
+"loi": "2 lớn hơn 5",
+"kieu": "cau"
+},
+"h_1ff9b8ac20": {
+"loi": "8 gồm 7 và 1.",
+"kieu": "cau"
+},
+"h_e9ff40c692": {
+"loi": "Quyển vở có dạng hình chữ nhật.",
+"kieu": "cau"
+},
+"h_882f3c235f": {
+"loi": "4 cộng 6 bằng 9",
+"kieu": "cau"
+},
+"h_29f81c2153": {
+"loi": "9 lớn hơn 2",
+"kieu": "cau"
+},
+"h_c1220595ef": {
+"loi": "7 bạn",
+"kieu": "tu"
+},
+"h_deae9bfa49": {
+"loi": "6 bạn",
+"kieu": "tu"
+},
+"h_77157201e5": {
+"loi": "5 bạn",
+"kieu": "tu"
+},
+"h_a4cd4a1807": {
+"loi": "4 gồm 2 và 2.",
+"kieu": "cau"
+},
+"h_7876797fef": {
+"loi": "9 lớn hơn 6",
+"kieu": "cau"
+},
+"h_e794fc040d": {
+"loi": "3 cộng 4 bằng 6",
+"kieu": "cau"
+},
+"h_dba108a3c5": {
+"loi": "Hình tam giác có 4 cạnh.",
+"kieu": "cau"
+},
+"h_0e0f7f0e23": {
+"loi": "10 trừ 9 bằng 1",
+"kieu": "cau"
+},
+"h_19235266f1": {
+"loi": "3 bé hơn 4",
+"kieu": "cau"
+},
+"h_099792f92c": {
+"loi": "7 quả bóng",
+"kieu": "cau"
+},
+"h_52c8cdae26": {
+"loi": "8 quả bóng",
+"kieu": "cau"
+},
+"h_79c814dd4d": {
+"loi": "9 quả bóng",
+"kieu": "cau"
+},
+"h_81fc796b80": {
+"loi": "7 bé hơn 1",
+"kieu": "cau"
+},
+"h_8f6e01a102": {
+"loi": "5 gồm 4 và 1.",
+"kieu": "cau"
+},
+"h_48d1581d70": {
+"loi": "Lá cờ Tổ quốc có dạng hình chữ nhật.",
+"kieu": "cau"
+},
+"h_04de40cb4f": {
+"loi": "5 cộng 4 bằng 9",
+"kieu": "cau"
+},
+"h_478b6e1460": {
+"loi": "0 lớn hơn 6",
+"kieu": "cau"
+},
+"h_94d2c3d843": {
+"loi": "5 cái bút",
+"kieu": "cau"
+},
+"h_a05887a5f7": {
+"loi": "4 cái bút",
+"kieu": "cau"
+},
+"h_c2d9b70338": {
+"loi": "3 cái bút",
+"kieu": "cau"
+},
+"h_f5804deeba": {
+"loi": "10 gồm 8 và 3.",
+"kieu": "cau"
+},
+"h_64de435f33": {
+"loi": "2 cộng 6 bằng 8",
+"kieu": "cau"
+},
+"h_3b8c2d285c": {
+"loi": "3 bé hơn 8",
+"kieu": "cau"
+},
+"h_65738b857a": {
+"loi": "Hình tròn có 4 cạnh.",
+"kieu": "cau"
+},
+"h_cea2695d74": {
+"loi": "8 trừ 0 bằng 8",
+"kieu": "cau"
+},
+"h_191e8b0099": {
+"loi": "7 lớn hơn 3",
+"kieu": "cau"
+},
+"h_14eb33bcb2": {
+"loi": "8 quả na",
+"kieu": "cau"
+},
+"h_81152ff811": {
+"loi": "9 quả na",
+"kieu": "cau"
+},
+"h_4205c51ced": {
+"loi": "10 quả na",
+"kieu": "cau"
+},
+"h_3a02dcb4b3": {
+"loi": "9 trừ 8 bằng 1",
+"kieu": "cau"
+},
+"h_4baaeb73d9": {
+"loi": "7 gồm 4 và 3.",
+"kieu": "cau"
+},
+"h_7e5256a8d0": {
+"loi": "6 lớn hơn 10",
+"kieu": "cau"
+},
+"h_366d0a12fc": {
+"loi": "Khăn vuông có dạng hình vuông.",
+"kieu": "cau"
+},
+"h_2768f7d495": {
+"loi": "6 cộng 2 bằng 8",
+"kieu": "cau"
+},
+"h_e987a29a54": {
+"loi": "10 bé hơn 9",
+"kieu": "cau"
+},
+"h_3bb30f1dfc": {
+"loi": "7 cái bánh",
+"kieu": "cau"
+},
+"h_751f28925a": {
+"loi": "5 cái bánh",
+"kieu": "cau"
+},
+"h_2301d8a455": {
+"loi": "6 cái bánh",
+"kieu": "cau"
+},
+"h_65512f7e29": {
+"loi": "6 bé hơn 9",
+"kieu": "cau"
+},
+"h_92877d829d": {
+"loi": "8 gồm 4 và 3.",
+"kieu": "cau"
+},
+"h_cb17ac93d4": {
+"loi": "Hình tam giác có 3 cạnh.",
+"kieu": "cau"
+},
+"h_fd2dfeddd1": {
+"loi": "8 trừ 5 bằng 3",
+"kieu": "cau"
+},
+"h_8229edf464": {
+"loi": "4 lớn hơn 9",
+"kieu": "cau"
+},
+"h_0c0ca81d1f": {
+"loi": "7 cái kẹo",
+"kieu": "cau"
+},
+"h_44fe98396f": {
+"loi": "9 cái kẹo",
+"kieu": "cau"
+},
+"h_84fb2e4ec8": {
+"loi": "8 cái kẹo",
+"kieu": "cau"
+},
+"h_792481b265": {
+"loi": "9 trừ 4 bằng 5",
+"kieu": "cau"
+},
+"h_8fad223186": {
+"loi": "10 gồm 5 và 5.",
+"kieu": "cau"
+},
+"h_961a24430a": {
+"loi": "2 cộng 7 bằng 8",
+"kieu": "cau"
+},
+"h_ca948b424b": {
+"loi": "5 con chim",
+"kieu": "cau"
+},
+"h_02a394df6c": {
+"loi": "3 con chim",
+"kieu": "cau"
+},
+"h_181479bfb2": {
+"loi": "4 con chim",
+"kieu": "cau"
+},
+"h_730cca87e3": {
+"loi": "10 bé hơn 8",
+"kieu": "cau"
+},
+"h_cdbcce9650": {
+"loi": "Cánh cửa lớp học thường có dạng hình tròn.",
+"kieu": "cau"
+},
+"h_af5f41ccc1": {
+"loi": "9 trừ 7 bằng 2",
+"kieu": "cau"
+},
+"h_ad3cdcf074": {
+"loi": "1 bé hơn 10",
+"kieu": "cau"
+},
+"h_0dcb88ade9": {
+"loi": "7 con chim",
+"kieu": "cau"
+},
+"h_5a0b00dc56": {
+"loi": "6 con chim",
+"kieu": "cau"
+},
+"h_4b82106ba7": {
+"loi": "8 trừ 6 bằng 3",
+"kieu": "cau"
+},
+"h_866d2dc955": {
+"loi": "0 bé hơn 2",
+"kieu": "cau"
+},
+"h_221789a697": {
+"loi": "9 gồm 6 và 3.",
+"kieu": "cau"
+},
+"h_0d2a5999db": {
+"loi": "Hình vuông có 4 cạnh bằng nhau.",
+"kieu": "cau"
+},
+"h_cd6c1c078c": {
+"loi": "3 cộng 6 bằng 9",
+"kieu": "cau"
+},
+"h_20d9918300": {
+"loi": "8 bé hơn 7",
+"kieu": "cau"
+},
+"h_80e28a51cb": {
+"loi": "54",
+"kieu": "tu"
+},
+"h_5968b5fd11": {
+"loi": "51 quả trứng",
+"kieu": "cau"
+},
+"h_c57084de20": {
+"loi": "34 cái mũ",
+"kieu": "cau"
+},
+"h_d7867d9b29": {
+"loi": "33 cái mũ",
+"kieu": "cau"
+},
+"h_d3afc97cc1": {
+"loi": "32 cái mũ",
+"kieu": "cau"
+},
+"h_b67d83aebc": {
+"loi": "48 trừ 8 bằng 4",
+"kieu": "cau"
+},
+"h_15b9e82e24": {
+"loi": "62 lớn hơn 26",
+"kieu": "cau"
+},
+"h_d13c53000c": {
+"loi": "15 gồm 1 chục và 5 đơn vị.",
+"kieu": "cau"
+},
+"h_6dc2c88cc3": {
+"loi": "73 cộng 6 bằng 79",
+"kieu": "cau"
+},
+"h_d0d02bfbe5": {
+"loi": "87 bé hơn 78",
+"kieu": "cau"
+},
+"h_80dfdf68ad": {
+"loi": "20 cộng 60 bằng 80",
+"kieu": "cau"
+},
+"h_d6ef08cc60": {
+"loi": "11 xăng-ti-mét",
+"kieu": "tu"
+},
+"h_d97fbe5e81": {
+"loi": "48 con hạc",
+"kieu": "cau"
+},
+"h_173a9b39b4": {
+"loi": "47 con hạc",
+"kieu": "cau"
+},
+"h_afa1e67af7": {
+"loi": "46 con hạc",
+"kieu": "cau"
+},
+"h_a616e86454": {
+"loi": "51 ô tô",
+"kieu": "cau"
+},
+"h_02d73eaf80": {
+"loi": "49 ô tô",
+"kieu": "cau"
+},
+"h_cd03baf323": {
+"loi": "50 ô tô",
+"kieu": "cau"
+},
+"h_90ab6f64c3": {
+"loi": "69 bé hơn 96",
+"kieu": "cau"
+},
+"h_f90b86d946": {
+"loi": "20 gồm 0 chục và 2 đơn vị.",
+"kieu": "cau"
+},
+"h_30be254a34": {
+"loi": "54 cộng 3 bằng 57",
+"kieu": "cau"
+},
+"h_5fa6319d1a": {
+"loi": "98 trừ 8 bằng 90",
+"kieu": "cau"
+},
+"h_64ef3f2823": {
+"loi": "45 lớn hơn 54",
+"kieu": "cau"
+},
+"h_5b4fb3a00a": {
+"loi": "31 cộng 7 bằng 38",
+"kieu": "cau"
+},
+"h_5c44f52e15": {
+"loi": "70 con cá",
+"kieu": "cau"
+},
+"h_8120629797": {
+"loi": "68 con cá",
+"kieu": "cau"
+},
+"h_e1b6fffafd": {
+"loi": "69 con cá",
+"kieu": "cau"
+},
+"h_a8f167ca0e": {
+"loi": "61 tờ",
+"kieu": "tu"
+},
+"h_d92331bf12": {
+"loi": "60 tờ",
+"kieu": "tu"
+},
+"h_cedf1e426d": {
+"loi": "59 tờ",
+"kieu": "tu"
+},
+"h_4f0725fcf2": {
+"loi": "77 trừ 7 bằng 70",
+"kieu": "cau"
+},
+"h_2b97401a87": {
+"loi": "43 lớn hơn 34",
+"kieu": "cau"
+},
+"h_e32d897856": {
+"loi": "86 gồm 6 chục và 8 đơn vị.",
+"kieu": "cau"
+},
+"h_14d894cca8": {
+"loi": "12 cộng 7 bằng 19",
+"kieu": "cau"
+},
+"h_62295adcb7": {
+"loi": "64 trừ 60 bằng 40",
+"kieu": "cau"
+},
+"h_ae822ad3f5": {
+"loi": "82 lớn hơn 28",
+"kieu": "cau"
+},
+"h_2f9c6fbd0f": {
+"loi": "70 quyển sách",
+"kieu": "cau"
+},
+"h_ccc05abab7": {
+"loi": "69 quyển sách",
+"kieu": "cau"
+},
+"h_83a11b909d": {
+"loi": "68 quyển sách",
+"kieu": "cau"
+},
+"h_0240097b49": {
+"loi": "52 con",
+"kieu": "tu"
+},
+"h_f65725d314": {
+"loi": "50 con",
+"kieu": "tu"
+},
+"h_084e745989": {
+"loi": "51 con",
+"kieu": "tu"
+},
+"h_1271a72f18": {
+"loi": "91 gồm 9 chục và 1 đơn vị.",
+"kieu": "cau"
+},
+"h_dad76fed41": {
+"loi": "28 lớn hơn 30",
+"kieu": "cau"
+},
+"h_af30ed6196": {
+"loi": "60 cộng 5 bằng 65",
+"kieu": "cau"
+},
+"h_e02ae467d8": {
+"loi": "39 trừ 9 bằng 30",
+"kieu": "cau"
+},
+"h_bdc79f32cc": {
+"loi": "51 bé hơn 15",
+"kieu": "cau"
+},
+"h_75dbfd7630": {
+"loi": "43 cộng 5 bằng 48",
+"kieu": "cau"
+},
+"h_1d513c0bcb": {
+"loi": "81",
+"kieu": "tu"
+},
+"h_59129aacfb": {
+"loi": "66",
+"kieu": "tu"
+},
+"h_82aff97f4e": {
+"loi": "91 viên bi",
+"kieu": "cau"
+},
+"h_2f47917b1c": {
+"loi": "89 viên bi",
+"kieu": "cau"
+},
+"h_181e32dd53": {
+"loi": "90 viên bi",
+"kieu": "cau"
+},
+"h_b815167208": {
+"loi": "20 cái bút",
+"kieu": "cau"
+},
+"h_f49cd26ee6": {
+"loi": "21 cái bút",
+"kieu": "cau"
+},
+"h_2cdec53edb": {
+"loi": "19 cái bút",
+"kieu": "cau"
+},
+"h_850d88c663": {
+"loi": "50 trừ 20 bằng 20",
+"kieu": "cau"
+},
+"h_d9b429ed21": {
+"loi": "47 bé hơn 74",
+"kieu": "cau"
+},
+"h_86f0d29c93": {
+"loi": "67 cộng 2 bằng 69",
+"kieu": "cau"
+},
+"h_f6242e92f4": {
+"loi": "70 trừ 10 bằng 60",
+"kieu": "cau"
+},
+"h_c1ba8a0be2": {
+"loi": "92 bé hơn 29",
+"kieu": "cau"
+},
+"h_ca3512f4df": {
+"loi": "39",
+"kieu": "tu"
+},
+"h_a1667b7b93": {
+"loi": "88 con gà",
+"kieu": "cau"
+},
+"h_c7dc210d12": {
+"loi": "89 con gà",
+"kieu": "cau"
+},
+"h_c66827a82b": {
+"loi": "87 con gà",
+"kieu": "cau"
+},
+"h_0e87d65f35": {
+"loi": "53 trang",
+"kieu": "tu"
+},
+"h_3bd96f4c5d": {
+"loi": "51 trang",
+"kieu": "tu"
+},
+"h_a0c45426bd": {
+"loi": "52 trang",
+"kieu": "tu"
+},
+"h_dc1ecb092c": {
+"loi": "59 bé hơn 58",
+"kieu": "cau"
+},
+"h_8028d16402": {
+"loi": "14 cộng 14 bằng 28",
+"kieu": "cau"
+},
+"h_617e8e3640": {
+"loi": "76 trừ 6 bằng 76",
+"kieu": "cau"
+},
+"h_6a303ef95f": {
+"loi": "37 lớn hơn 33",
+"kieu": "cau"
+},
+"h_dde83f83b0": {
+"loi": "37 cái kẹo",
+"kieu": "cau"
+},
+"h_23281eb7b1": {
+"loi": "38 cái kẹo",
+"kieu": "cau"
+},
+"h_ba1b5c5db6": {
+"loi": "36 cái kẹo",
+"kieu": "cau"
+},
+"h_95f3f92968": {
+"loi": "43 quả bóng",
+"kieu": "cau"
+},
+"h_396de02c58": {
+"loi": "41 quả bóng",
+"kieu": "cau"
+},
+"h_693838492c": {
+"loi": "42 quả bóng",
+"kieu": "cau"
+},
+"h_5bed54ac8f": {
+"loi": "36 gồm 3 chục và 6 đơn vị.",
+"kieu": "cau"
+},
+"h_4c57111f88": {
+"loi": "52 lớn hơn 25",
+"kieu": "cau"
+},
+"h_6974147859": {
+"loi": "40 cộng 7 bằng 74",
+"kieu": "cau"
+},
+"h_a45148a290": {
+"loi": "28 trừ 3 bằng 25",
+"kieu": "cau"
+},
+"h_0ffe538257": {
+"loi": "63 bé hơn 70",
+"kieu": "cau"
+},
+"h_4e86531ed2": {
+"loi": "51 cây",
+"kieu": "tu"
+},
+"h_dc3c56705b": {
+"loi": "49 cây",
+"kieu": "tu"
+},
+"h_50c7b2c69a": {
+"loi": "50 cây",
+"kieu": "tu"
+},
+"h_976845e89a": {
+"loi": "20 quyển vở",
+"kieu": "cau"
+},
+"h_5c593b1d07": {
+"loi": "21 quyển vở",
+"kieu": "cau"
+},
+"h_6d6949fc2b": {
+"loi": "19 quyển vở",
+"kieu": "cau"
+},
+"h_f89508dd8f": {
+"loi": "81 bé hơn 18",
+"kieu": "cau"
+},
+"h_0311f48a2d": {
+"loi": "65 trừ 5 bằng 60",
+"kieu": "cau"
+},
+"h_36a038408c": {
+"loi": "90 gồm 9 chục và 0 đơn vị.",
+"kieu": "cau"
+},
+"h_af23f10257": {
+"loi": "32 cộng 6 bằng 38",
+"kieu": "cau"
+},
+"h_7d3e1e0b77": {
+"loi": "99 trừ 9 bằng 90",
+"kieu": "cau"
+},
+"h_887309d048": {
+"loi": "26",
+"kieu": "tu"
+},
+"h_4cd66dfabb": {
+"loi": "91",
+"kieu": "tu"
+},
+"h_b6888028aa": {
+"loi": "17 con chim",
+"kieu": "cau"
+},
+"h_869c051764": {
+"loi": "18 con chim",
+"kieu": "cau"
+},
+"h_8d91cbe7e7": {
+"loi": "16 con chim",
+"kieu": "cau"
+},
+"h_6488265914": {
+"loi": "23 quả",
+"kieu": "tu"
+},
+"h_a7ad7b2289": {
+"loi": "22 quả",
+"kieu": "tu"
+},
+"h_59da24635a": {
+"loi": "74 gồm 4 chục và 7 đơn vị.",
+"kieu": "cau"
+},
+"h_673db8a1d0": {
+"loi": "39 bé hơn 41",
+"kieu": "cau"
+},
+"h_9389ed147d": {
+"loi": "85 trừ 5 bằng 85",
+"kieu": "cau"
+},
+"h_8285d13037": {
+"loi": "60 lớn hơn 59",
+"kieu": "cau"
+},
+"h_ccd73898d1": {
+"loi": "11 cộng 8 bằng 19",
+"kieu": "cau"
+},
+"h_7b3d806fdc": {
+"loi": "66 bạn",
+"kieu": "tu"
+},
+"h_4db5c6c7cf": {
+"loi": "65 bạn",
+"kieu": "tu"
+},
+"h_bf5e25ab33": {
+"loi": "64 bạn",
+"kieu": "tu"
+},
+"h_8871bcb128": {
+"loi": "12 quả bưởi",
+"kieu": "cau"
+},
+"h_ca602ca6f3": {
+"loi": "13 quả bưởi",
+"kieu": "cau"
+},
+"h_cfe6ba2624": {
+"loi": "11 quả bưởi",
+"kieu": "cau"
+},
+"h_b4899cb870": {
+"loi": "88 lớn hơn 90",
+"kieu": "cau"
+},
+"h_3466b6cb6e": {
+"loi": "30 cộng 30 bằng 60",
+"kieu": "cau"
+},
+"h_04954ce118": {
+"loi": "26 cộng 2 bằng 28",
+"kieu": "cau"
+},
+"h_51040b3a1c": {
+"loi": "44 trừ 4 bằng 44",
+"kieu": "cau"
+},
+"h_4db535cfef": {
+"loi": "35 bé hơn 53",
+"kieu": "cau"
+},
+"h_b846966167": {
+"loi": "ngoài cổng làng",
+"kieu": "cau"
+},
+"h_f9a39a1bf9": {
+"loi": "trong sân trường",
+"kieu": "cau"
+},
+"h_89a8121f16": {
+"loi": "đầu hè nhà bà",
+"kieu": "cau"
+},
+"h_b27f727d9f": {
+"loi": "đỏ thắm",
+"kieu": "tu"
+},
+"h_f280f246d8": {
+"loi": "vàng tươi",
+"kieu": "tu"
+},
+"h_400476fd63": {
+"loi": "Bà rất yêu thương bạn nhỏ.",
+"kieu": "cau"
+},
+"h_6ed38505ef": {
+"loi": "Bà thích trồng cây.",
+"kieu": "cau"
+},
+"h_875f2a14e9": {
+"loi": "Bà muốn hái hết hoa.",
+"kieu": "cau"
+},
+"h_c3b06622d3": {
+"loi": "bẻ cành, hái hoa",
+"kieu": "cau"
+},
+"h_3cb7d4ad7e": {
+"loi": "giẫm lên hoa",
+"kieu": "cau"
+},
+"h_9c90763ab9": {
+"loi": "khăng",
+"kieu": "tu"
+},
+"h_20b760c907": {
+"loi": "trăn",
+"kieu": "tu"
+},
+"h_355fefefdc": {
+"loi": "măn",
+"kieu": "tu"
+},
+"h_d06cb93fd8": {
+"loi": "bong",
+"kieu": "tu"
+},
+"h_eac923ffd3": {
+"loi": "song",
+"kieu": "tu"
+},
+"h_d1b54ab921": {
+"loi": "Nhà em trồng cây ổi.",
+"kieu": "cau"
+},
+"h_7816fa935d": {
+"loi": "Nhà em có hai tầng.",
+"kieu": "cau"
+},
+"h_f975978f26": {
+"loi": "Em rất thích đọc sách.",
+"kieu": "cau"
+},
+"h_44a3b8e2b7": {
+"loi": "Ông em",
+"kieu": "tu"
+},
+"h_7d8275d001": {
+"loi": "mỗi buổi sáng.",
+"kieu": "cau"
+},
+"h_5a38d17f14": {
+"loi": "Bước ra nhà,",
+"kieu": "cau"
+},
+"h_d4311445db": {
+"loi": "Đi ra đồng,",
+"kieu": "cau"
+},
+"h_d1aa8522e3": {
+"loi": "Chạy lên đồi,",
+"kieu": "cau"
+},
+"h_c5af941279": {
+"loi": "có vừng đông",
+"kieu": "cau"
+},
+"h_ead0f7674d": {
+"loi": "cả đất trời",
+"kieu": "cau"
+},
+"h_da37fdf069": {
+"loi": "cau ra hoa",
+"kieu": "cau"
+},
+"h_e0fb0b8dcd": {
+"loi": "uống nước suối",
+"kieu": "cau"
+},
+"h_396c7a577f": {
+"loi": "ăn cỏ non",
+"kieu": "cau"
+},
+"h_12e6c63f0d": {
+"loi": "đi qua cầu",
+"kieu": "cau"
+},
+"h_7a1be44f8f": {
+"loi": "cãi nhau rồi húc nhau",
+"kieu": "cau"
+},
+"h_04ec6331dc": {
+"loi": "nhường nhau đi trước",
+"kieu": "cau"
+},
+"h_741398234f": {
+"loi": "cùng quay trở lại",
+"kieu": "cau"
+},
+"h_695fb5e031": {
+"loi": "Vì chiếc cầu bị gãy.",
+"kieu": "cau"
+},
+"h_7884846ce4": {
+"loi": "Vì chúng không biết nhường nhau.",
+"kieu": "cau"
+},
+"h_ec1cf31872": {
+"loi": "Vì chúng chạy quá nhanh.",
+"kieu": "cau"
+},
+"h_395e791e14": {
+"loi": "nhường nhau, lần lượt chơi",
+"kieu": "cau"
+},
+"h_6bda9a5ba2": {
+"loi": "xô bạn ra",
+"kieu": "cau"
+},
+"h_55b2446a27": {
+"loi": "khóc to",
+"kieu": "tu"
+},
+"h_6300ac71e8": {
+"loi": "xao",
+"kieu": "tu"
+},
+"h_00762ccfa7": {
+"loi": "se",
+"kieu": "tu"
+},
+"h_ff14aa94ae": {
+"loi": "soài",
+"kieu": "tu"
+},
+"h_2c233fc203": {
+"loi": "câng",
+"kieu": "tu"
+},
+"h_e9a2402548": {
+"loi": "sâng",
+"kieu": "tu"
+},
+"h_027d898d0c": {
+"loi": "vân",
+"kieu": "tu"
+},
+"h_711adcf3dd": {
+"loi": "nân",
+"kieu": "tu"
+},
+"h_5419a7374d": {
+"loi": "bơi lội",
+"kieu": "tu"
+},
+"h_bb9d747b2b": {
+"loi": "bắt chuột",
+"kieu": "tu"
+},
+"h_429f7b1a6d": {
+"loi": "gáy sáng",
+"kieu": "tu"
+},
+"h_7fc10bf6f4": {
+"loi": "đẻ trứng",
+"kieu": "tu"
+},
+"h_e4e6f15aad": {
+"loi": "chua ngọt",
+"kieu": "tu"
+},
+"h_7a9e32669b": {
+"loi": "xanh trong",
+"kieu": "tu"
+},
+"h_eceeb54fba": {
+"loi": "toả nắng",
+"kieu": "tu"
+},
+"h_2b8567bf13": {
+"loi": "ngủ ngon",
+"kieu": "tu"
+},
+"h_d4d2394785": {
+"loi": "tên là",
+"kieu": "tu"
+},
+"h_46fef5b18c": {
+"loi": "Bạn thân",
+"kieu": "tu"
+},
+"h_7dac966a94": {
+"loi": "thường chơi",
+"kieu": "tu"
+},
+"h_aa57e987b4": {
+"loi": "Em và bạn",
+"kieu": "cau"
+},
+"h_d968780cee": {
+"loi": "đồng hồ",
+"kieu": "tu"
+},
+"h_27de630390": {
+"loi": "quả táo",
+"kieu": "tu"
+},
+"h_ab44dca9fe": {
+"loi": "con bướm",
+"kieu": "tu"
+},
+"h_7d9bb1aae7": {
+"loi": "cái kéo",
+"kieu": "tu"
+},
+"h_ed76b25935": {
+"loi": "hay trèo",
+"kieu": "tu"
+},
+"h_db73b3a12c": {
+"loi": "hay hót",
+"kieu": "tu"
+},
+"h_42abdea7fd": {
+"loi": "hay ngủ",
+"kieu": "tu"
+},
+"h_8a8e89df41": {
+"loi": "để ăn hạt thóc",
+"kieu": "cau"
+},
+"h_d2fa3d3577": {
+"loi": "để chơi với bạn nhỏ",
+"kieu": "cau"
+},
+"h_25e8d42250": {
+"loi": "để bắt sâu cho luống rau",
+"kieu": "cau"
+},
+"h_295a8d8d7c": {
+"loi": "Chim hót cho mọi người vui.",
+"kieu": "cau"
+},
+"h_e428b0b9c3": {
+"loi": "Chim bắt sâu giúp rau tươi tốt.",
+"kieu": "cau"
+},
+"h_a8613eb608": {
+"loi": "Chim trèo cây rất giỏi.",
+"kieu": "cau"
+},
+"h_576c5d091c": {
+"loi": "lấy đá ném chim",
+"kieu": "cau"
+},
+"h_e068a3f2bd": {
+"loi": "bắt chim nhốt vào lồng",
+"kieu": "cau"
+},
+"h_dd487cd3bb": {
+"loi": "không phá tổ chim",
+"kieu": "cau"
+},
+"h_294a6853c5": {
+"loi": "chờn",
+"kieu": "tu"
+},
+"h_5e4b6ad299": {
+"loi": "ton",
+"kieu": "tu"
+},
+"h_8e115ee7ac": {
+"loi": "tơn",
+"kieu": "tu"
+},
+"h_c5f73bc389": {
+"loi": "sôn",
+"kieu": "tu"
+},
+"h_33d3b6ab90": {
+"loi": "nớn",
+"kieu": "tu"
+},
+"h_a98d52da2a": {
+"loi": "kền",
+"kieu": "tu"
+},
+"h_0cafcfece1": {
+"loi": "đền",
+"kieu": "tu"
+},
+"h_dd35624491": {
+"loi": "ten",
+"kieu": "tu"
+},
+"h_e39f075091": {
+"loi": "Bé đang chạy.",
+"kieu": "cau"
+},
+"h_2d5ad31809": {
+"loi": "Bé đang bơi.",
+"kieu": "cau"
+},
+"h_39b6fbdeed": {
+"loi": "Bé đang ngủ.",
+"kieu": "cau"
+},
+"h_be6fef441e": {
+"loi": "Bé đi xe đạp.",
+"kieu": "cau"
+},
+"h_c830575a1d": {
+"loi": "về tổ.",
+"kieu": "tu"
+},
+"h_27b2db636b": {
+"loi": "Đàn kiến",
+"kieu": "tu"
+},
+"h_e621a79c55": {
+"loi": "tha mồi",
+"kieu": "tu"
+},
+"h_7b9f3c4f8f": {
+"loi": "nhà em",
+"kieu": "tu"
+},
+"h_b3ae213486": {
+"loi": "Vì rừng không có bảng chỉ đường.",
+"kieu": "cau"
+},
+"h_8fdcec7ab2": {
+"loi": "Vì chồn không biết chữ.",
+"kieu": "cau"
+},
+"h_9628635d66": {
+"loi": "Vì trời tối.",
+"kieu": "cau"
+},
+"h_4b731ece0c": {
+"loi": "cà cuống, cá sộp, cá chuối",
+"kieu": "cau"
+},
+"h_8a87b3af77": {
+"loi": "sách vở",
+"kieu": "tu"
+},
+"h_763d7731ed": {
+"loi": "mấy chú dế",
+"kieu": "cau"
+},
+"h_6018a5e560": {
+"loi": "hoa sen",
+"kieu": "tu"
+},
+"h_cd9b3154f6": {
+"loi": "quả chín",
+"kieu": "tu"
+},
+"h_bbe6ad6305": {
+"loi": "Vì quà của bố rất đắt tiền.",
+"kieu": "cau"
+},
+"h_13ce6f0c21": {
+"loi": "Vì bố cho các con nhiều tiền.",
+"kieu": "cau"
+},
+"h_d339d6d078": {
+"loi": "Vì quà của bố có rất nhiều thứ thú vị.",
+"kieu": "cau"
+},
+"h_66bde224e5": {
+"loi": "Con chẳng thích đâu!",
+"kieu": "cau"
+},
+"h_2368039490": {
+"loi": "Sao quà ít thế?",
+"kieu": "cau"
+},
+"h_33b33cc49c": {
+"loi": "kua",
+"kieu": "tu"
+},
+"h_0e2921d9a3": {
+"loi": "kà",
+"kieu": "tu"
+},
+"h_ad36d4122f": {
+"loi": "câm",
+"kieu": "tu"
+},
+"h_6623851bc3": {
+"loi": "nám",
+"kieu": "tu"
+},
+"h_b0a8ee5c5b": {
+"loi": "cham",
+"kieu": "tu"
+},
+"h_b00c89a5de": {
+"loi": "châm",
+"kieu": "tu"
+},
+"h_bfebfdf49c": {
+"loi": "tấm",
+"kieu": "tu"
+},
+"h_9ede345dfa": {
+"loi": "Con thuyền",
+"kieu": "tu"
+},
+"h_cfcb3b0a06": {
+"loi": "Đàn gà con",
+"kieu": "cau"
+},
+"h_9a207eccb0": {
+"loi": "lướt trên sóng.",
+"kieu": "cau"
+},
+"h_00639dec57": {
+"loi": "quét nhà giúp mẹ.",
+"kieu": "cau"
+},
+"h_99c99fb850": {
+"loi": "canh giữ biển đảo.",
+"kieu": "cau"
+},
+"h_0a299c6192": {
+"loi": "theo mẹ đi kiếm mồi.",
+"kieu": "cau"
+},
+"h_56cb85bd13": {
+"loi": "Bạn nhỏ đang đọc sách.",
+"kieu": "cau"
+},
+"h_23189f3637": {
+"loi": "Bạn nhỏ đang bơi.",
+"kieu": "cau"
+},
+"h_08b5b6bc13": {
+"loi": "Bạn nhỏ đang đá bóng.",
+"kieu": "cau"
+},
+"h_f59cc952cf": {
+"loi": "chạy ra",
+"kieu": "tu"
+},
+"h_2b07b0f288": {
+"loi": "Hai anh em",
+"kieu": "cau"
+},
+"h_ff3049c8d1": {
+"loi": "con rùa",
+"kieu": "tu"
+},
+"h_ceb98e9c2b": {
+"loi": "hoa hồng",
+"kieu": "tu"
+},
+"h_231481d3cb": {
+"loi": "rủ nhau đi chơi xa",
+"kieu": "cau"
+},
+"h_2c626d1d69": {
+"loi": "đổi việc cho nhau",
+"kieu": "cau"
+},
+"h_c6a4540e6e": {
+"loi": "thi hát với nhau",
+"kieu": "cau"
+},
+"h_d5f2b791f9": {
+"loi": "Sơn ca",
+"kieu": "tu"
+},
+"h_af102a3035": {
+"loi": "Nai",
+"kieu": "tu"
+},
+"h_4c803e0e61": {
+"loi": "kể chuyện dưới nước.",
+"kieu": "cau"
+},
+"h_af89566c93": {
+"loi": "kể chuyện rừng sâu.",
+"kieu": "cau"
+},
+"h_772d16396d": {
+"loi": "kể chuyện bầu trời.",
+"kieu": "cau"
+},
+"h_26821551fe": {
+"loi": "Vì làm việc của bạn khác rất nguy hiểm.",
+"kieu": "cau"
+},
+"h_add7554590": {
+"loi": "Vì ba bạn giận nhau.",
+"kieu": "cau"
+},
+"h_7a7eb23eee": {
+"loi": "Vì ba bạn thấy chán.",
+"kieu": "cau"
+},
+"h_b7fc2dfa53": {
+"loi": "Đi ngay thôi!",
+"kieu": "cau"
+},
+"h_245f62930b": {
+"loi": "Bạn trèo trước đi!",
+"kieu": "cau"
+},
+"h_c6f12780fc": {
+"loi": "Nguy hiểm lắm, mình đừng trèo!",
+"kieu": "cau"
+},
+"h_96835dd8bf": {
+"loi": "tom",
+"kieu": "tu"
+},
+"h_b591b301ff": {
+"loi": "thom",
+"kieu": "tu"
+},
+"h_ecd815e846": {
+"loi": "thôm",
+"kieu": "tu"
+},
+"h_5fb552a76e": {
+"loi": "com",
+"kieu": "tu"
+},
+"h_b6ed3bb980": {
+"loi": "đom",
+"kieu": "tu"
+},
+"h_054f7f1ffd": {
+"loi": "đôm",
+"kieu": "tu"
+},
+"h_70de28be52": {
+"loi": "đơm",
+"kieu": "tu"
+},
+"h_505475f06e": {
+"loi": "pun",
+"kieu": "tu"
+},
+"h_d145a2a905": {
+"loi": "pin",
+"kieu": "tu"
+},
+"h_3cd1e39edf": {
+"loi": "gin",
+"kieu": "tu"
+},
+"h_79c32b6979": {
+"loi": "phun",
+"kieu": "tu"
+},
+"h_16f7d38d4e": {
+"loi": "phin",
+"kieu": "tu"
+},
+"h_44f1558980": {
+"loi": "xun",
+"kieu": "tu"
+},
+"h_5ad6281723": {
+"loi": "xanh ngắt",
+"kieu": "tu"
+},
+"h_5f432e9433": {
+"loi": "chín đỏ",
+"kieu": "tu"
+},
+"h_99e63163fb": {
+"loi": "trêu chọc",
+"kieu": "tu"
+},
+"h_749156a417": {
+"loi": "đàn kiến",
+"kieu": "tu"
+},
+"h_074a81c87d": {
+"loi": "cô tiên",
+"kieu": "tu"
+},
+"h_cb676f598b": {
+"loi": "bãi biển",
+"kieu": "tu"
+},
+"h_5cc0e01f7f": {
+"loi": "viên phấn",
+"kieu": "tu"
+},
+"h_df93da72b4": {
+"loi": "quả chuối",
+"kieu": "tu"
+},
+"h_948996ba97": {
+"loi": "cả nhà em",
+"kieu": "cau"
+},
+"h_e4e29fc628": {
+"loi": "Mùa hè,",
+"kieu": "tu"
+},
+"h_49d5a98226": {
+"loi": "đi tắm",
+"kieu": "tu"
+},
+"h_246490a0d2": {
+"loi": "lũ cá nhỏ",
+"kieu": "cau"
+},
+"h_5202cae397": {
+"loi": "không có con nào",
+"kieu": "cau"
+},
+"h_018141dce1": {
+"loi": "cá to",
+"kieu": "tu"
+},
+"h_4a28857127": {
+"loi": "đôi tay",
+"kieu": "tu"
+},
+"h_44e5faa2b4": {
+"loi": "đôi giày",
+"kieu": "tu"
+},
+"h_dcd2729b42": {
+"loi": "cái bàn",
+"kieu": "tu"
+},
+"h_94daf4d4b4": {
+"loi": "Cô giáo sẽ buồn.",
+"kieu": "cau"
+},
+"h_96284cbdfa": {
+"loi": "Sách, áo cũng bẩn theo.",
+"kieu": "cau"
+},
+"h_7cf1dc1961": {
+"loi": "Các bạn sẽ chê.",
+"kieu": "cau"
+},
+"h_38886830ae": {
+"loi": "Nên ăn thật nhiều kẹo.",
+"kieu": "cau"
+},
+"h_1443762247": {
+"loi": "Nên chơi một mình.",
+"kieu": "cau"
+},
+"h_c6736d45b4": {
+"loi": "Nên giữ tay sạch và nói lời hay.",
+"kieu": "cau"
+},
+"h_6c922d14e2": {
+"loi": "rửa tay với xà phòng",
+"kieu": "cau"
+},
+"h_e8f95170f0": {
+"loi": "lau tay vào áo",
+"kieu": "cau"
+},
+"h_747a9aaa72": {
+"loi": "bôi mực lên tay",
+"kieu": "cau"
+},
+"h_1004a2821b": {
+"loi": "giắt",
+"kieu": "tu"
+},
+"h_0b308c7456": {
+"loi": "mát rượi",
+"kieu": "tu"
+},
+"h_40ed70f157": {
+"loi": "Em học lớp 1A.",
+"kieu": "cau"
+},
+"h_ebe9ab14e3": {
+"loi": "Em có hai bạn thân.",
+"kieu": "cau"
+},
+"h_c3edf45814": {
+"loi": "Em thích học môn Tiếng Việt.",
+"kieu": "cau"
+},
+"h_730ad499ce": {
+"loi": "lời cô",
+"kieu": "tu"
+},
+"h_2e84fded47": {
+"loi": "luôn nhớ",
+"kieu": "tu"
+},
+"h_b510cc69e0": {
+"loi": "quả xoài",
+"kieu": "tu"
+},
+"h_cffa468864": {
+"loi": "con hươu",
+"kieu": "tu"
+},
+"h_bc6bb088f1": {
+"loi": "con thuyền",
+"kieu": "tu"
+},
+"h_5982463166": {
+"loi": "hái hoa",
+"kieu": "tu"
+},
+"h_a3102f2d44": {
+"loi": "tìm gà con",
+"kieu": "cau"
+},
+"h_e1118c3ef2": {
+"loi": "Vì thỏ anh mải chơi.",
+"kieu": "cau"
+},
+"h_a3caf82d7f": {
+"loi": "Vì thỏ anh bị lạc đường.",
+"kieu": "cau"
+},
+"h_67ec062df2": {
+"loi": "Vì thỏ anh giúp cô gà tìm con.",
+"kieu": "cau"
+},
+"h_2b158c27ff": {
+"loi": "Nên hái thật nhiều nấm.",
+"kieu": "cau"
+},
+"h_39f8f815f0": {
+"loi": "Nên biết giúp đỡ mọi người.",
+"kieu": "cau"
+},
+"h_b625613cfc": {
+"loi": "Nên về nhà thật sớm.",
+"kieu": "cau"
+},
+"h_1eb4d51613": {
+"loi": "bày đồ chơi khắp nhà",
+"kieu": "cau"
+},
+"h_e4d35277f7": {
+"loi": "quét nhà, nhặt rau",
+"kieu": "cau"
+},
+"h_4fc5f0b920": {
+"loi": "ngồi xem ti vi cả ngày",
+"kieu": "cau"
+},
+"h_a79d4df918": {
+"loi": "ngệ",
+"kieu": "tu"
+},
+"h_ddd9912339": {
+"loi": "nghô",
+"kieu": "tu"
+},
+"h_87c2ee21ee": {
+"loi": "Đàn cá",
+"kieu": "tu"
+},
+"h_966581b220": {
+"loi": "bơi dưới ao.",
+"kieu": "cau"
+},
+"h_d245dd3bb1": {
+"loi": "toả nắng ấm áp.",
+"kieu": "cau"
+},
+"h_66bcf4aa8b": {
+"loi": "bắt chuột rất giỏi.",
+"kieu": "cau"
+},
+"h_977884b560": {
+"loi": "kể chuyện cho bé nghe.",
+"kieu": "cau"
+},
+"h_54438083ff": {
+"loi": "Lớp học",
+"kieu": "tu"
+},
+"h_6f874cd04f": {
+"loi": "hót",
+"kieu": "tu"
+},
+"h_4b3048cc60": {
+"loi": "cành cây.",
+"kieu": "tu"
+},
+"h_caca05dd30": {
+"loi": "Chim sâu",
+"kieu": "tu"
+},
+"h_d0c32bf1e1": {
+"loi": "đưa võng và ru em ngủ",
+"kieu": "cau"
+},
+"h_191d4abe7d": {
+"loi": "dạy em học bài",
+"kieu": "cau"
+},
+"h_195665d437": {
+"loi": "dắt em đi chơi xa",
+"kieu": "cau"
+},
+"h_8b18feecaf": {
+"loi": "Thỏ Nâu",
+"kieu": "tu"
+},
+"h_b31b0c7046": {
+"loi": "vì bị ốm",
+"kieu": "cau"
+},
+"h_53f282d0ca": {
+"loi": "vì đi chơi xa",
+"kieu": "cau"
+},
+"h_b6c7ed93a1": {
+"loi": "vì dậy muộn",
+"kieu": "cau"
+},
+"h_9e51adfaef": {
+"loi": "Các bạn thích đi chơi.",
+"kieu": "cau"
+},
+"h_2634d6fd4a": {
+"loi": "Các bạn không thích học.",
+"kieu": "cau"
+},
+"h_90cdf43bf9": {
+"loi": "Các bạn rất yêu quý Thỏ Nâu.",
+"kieu": "cau"
+},
+"h_d71463d710": {
+"loi": "không cần để ý",
+"kieu": "cau"
+},
+"h_5fb2f4c2d5": {
+"loi": "trêu bạn",
+"kieu": "tu"
+},
+"h_85f0b312b3": {
+"loi": "hỏi thăm, động viên bạn",
+"kieu": "cau"
+},
+"h_7c824f2e1c": {
+"loi": "bai",
+"kieu": "tu"
+},
+"h_386ece946e": {
+"loi": "dau",
+"kieu": "tu"
+},
+"h_4b3f21fe85": {
+"loi": "lao",
+"kieu": "tu"
+},
+"h_18859195a1": {
+"loi": "tập viết",
+"kieu": "tu"
+},
+"h_591f1da16e": {
+"loi": "thư viện.",
+"kieu": "tu"
+},
+"h_6259f899ee": {
+"loi": "Bạn Nam",
+"kieu": "tu"
+},
+"h_4ecd38dfa1": {
+"loi": "sân cỏ.",
+"kieu": "tu"
+},
+"h_7eeec2d8d6": {
+"loi": "mặt trăng",
+"kieu": "tu"
+},
+"h_e94a896dba": {
+"loi": "cái chuông",
+"kieu": "tu"
+},
+"h_311167d130": {
+"loi": "cây thông",
+"kieu": "tu"
+},
+"h_6a5a143d79": {
+"loi": "quả chanh",
+"kieu": "tu"
+},
+"h_8e38ecffcc": {
+"loi": "phải ăn thật no",
+"kieu": "cau"
+},
+"h_75decbbf57": {
+"loi": "phải bơi thật nhanh",
+"kieu": "cau"
+},
+"h_99c9f92558": {
+"loi": "phải đi theo đàn",
+"kieu": "cau"
+},
+"h_c81ca1bb2d": {
+"loi": "Cáo nghe thấy liền chạy tới.",
+"kieu": "cau"
+},
+"h_5135b3fa5f": {
+"loi": "Vịt mẹ đến kịp, dẫn con nhảy xuống ao.",
+"kieu": "cau"
+},
+"h_b4f177476f": {
+"loi": "Vịt Xám lẻn ra ao mò tôm cá.",
+"kieu": "cau"
+},
+"h_39ecd022de": {
+"loi": "Vì chú quên lời mẹ, đi chơi một mình.",
+"kieu": "cau"
+},
+"h_444c7df07a": {
+"loi": "Vì chú không biết bơi.",
+"kieu": "cau"
+},
+"h_608a2448a1": {
+"loi": "Vì chú ăn quá no.",
+"kieu": "cau"
+},
+"h_64d802105c": {
+"loi": "chạy đi thật xa",
+"kieu": "cau"
+},
+"h_70b1ab9e53": {
+"loi": "đi cạnh mẹ, nghe lời mẹ dặn",
+"kieu": "cau"
+},
+"h_7a2f854975": {
+"loi": "lang",
+"kieu": "tu"
+},
+"h_7d0c0d9682": {
+"loi": "làn",
+"kieu": "tu"
+},
+"h_f042e06e84": {
+"loi": "đườn",
+"kieu": "tu"
+},
+"h_abe684f31d": {
+"loi": "trườn",
+"kieu": "tu"
+},
+"h_4a01daa4a2": {
+"loi": "thơm ngát",
+"kieu": "tu"
+},
+"h_03bc12dd0b": {
+"loi": "bông lan",
+"kieu": "tu"
+},
+"h_c95f03e0e1": {
+"loi": "cành cây",
+"kieu": "tu"
+},
+"h_74bbe43d53": {
+"loi": "lên tường.",
+"kieu": "tu"
+},
+"h_42de9690bf": {
+"loi": "mắng bạn",
+"kieu": "tu"
+},
+"h_10d626070a": {
+"loi": "sờ trán xem bạn có sốt không",
+"kieu": "cau"
+},
+"h_176f4f7eac": {
+"loi": "cho bạn ra chơi",
+"kieu": "cau"
+},
+"h_5615185401": {
+"loi": "Đàn gà chơi ngoài nắng.",
+"kieu": "cau"
+},
+"h_b68d9e30d1": {
+"loi": "Bà đang nấu cơm.",
+"kieu": "cau"
+},
+"h_82904e9879": {
+"loi": "Nghe bạn nhỏ gọi, đàn gà chạy trốn.",
+"kieu": "cau"
+},
+"h_43fa722454": {
+"loi": "Bạn nhỏ lùa đàn gà vào chỗ mát.",
+"kieu": "cau"
+},
+"h_1a066ca4a9": {
+"loi": "Vì bạn nhỏ muốn bắt gà.",
+"kieu": "cau"
+},
+"h_f649e6471c": {
+"loi": "Vì bạn nhỏ sợ đàn gà.",
+"kieu": "cau"
+},
+"h_56c3d80a47": {
+"loi": "Vì bạn nhỏ thương đàn gà đang ở ngoài nắng.",
+"kieu": "cau"
+},
+"h_d314e3f220": {
+"loi": "cho ăn, cho uống nước",
+"kieu": "cau"
+},
+"h_616919b335": {
+"loi": "ném đá đuổi đi",
+"kieu": "cau"
+},
+"h_2597cbdce1": {
+"loi": "bỏ đói cả ngày",
+"kieu": "cau"
+},
+"h_72b6ef4744": {
+"loi": "ga",
+"kieu": "tu"
+},
+"h_b0ea4a332f": {
+"loi": "gha",
+"kieu": "tu"
+},
+"h_ab4fa89c00": {
+"loi": "chê",
+"kieu": "tu"
+},
+"h_2980415eda": {
+"loi": "chơi bóng rổ",
+"kieu": "cau"
+},
+"h_0ff502fcbb": {
+"loi": "thăm bà.",
+"kieu": "tu"
+},
+"h_da03ad00a1": {
+"loi": "bị đau chân",
+"kieu": "cau"
+},
+"h_b7298c00cc": {
+"loi": "bị sốt",
+"kieu": "tu"
+},
+"h_295f2feb31": {
+"loi": "bị ho",
+"kieu": "tu"
+},
+"h_a980a939a5": {
+"loi": "chờ",
+"kieu": "tu"
+},
+"h_8a73542df7": {
+"loi": "bạc",
+"kieu": "tu"
+},
+"h_282ad2db79": {
+"loi": "mềm",
+"kieu": "tu"
+},
+"h_6b7439b401": {
+"loi": "Mi",
+"kieu": "tu"
+},
+"h_7f52d2c4cd": {
+"loi": "Tóc bà",
+"kieu": "tu"
+},
+"h_ab03ecf1bd": {
+"loi": "chạy ra sân đá bóng",
+"kieu": "cau"
+},
+"h_3e25b05fdc": {
+"loi": "ôm Mi vào lòng",
+"kieu": "cau"
+},
+"h_bb9d008aa0": {
+"loi": "bạc trắng, mềm như bông",
+"kieu": "cau"
+},
+"h_a6528f2721": {
+"loi": "rót nước, chải tóc cho bà",
+"kieu": "cau"
+},
+"h_edc50aea16": {
+"loi": "Mi rót cho bà cốc nước ấm.",
+"kieu": "cau"
+},
+"h_f17a32e0bf": {
+"loi": "Tóc bà đen óng.",
+"kieu": "cau"
+},
+"h_62011f9ee3": {
+"loi": "Mi đọc truyện cho bà nghe.",
+"kieu": "cau"
+},
+"h_bc03d24820": {
+"loi": "Bà đọc truyện cho Mi nghe.",
+"kieu": "cau"
+},
+"h_d55decf16a": {
+"loi": "bỏ không đọc nữa",
+"kieu": "cau"
+},
+"h_8e5e0c57a4": {
+"loi": "đánh vần",
+"kieu": "tu"
+},
+"h_7c4b059b6a": {
+"loi": "nhờ bà đọc",
+"kieu": "cau"
+},
+"h_f4066b0799": {
+"loi": "vì bà vui khi được Mi chăm sóc",
+"kieu": "cau"
+},
+"h_7ff4123436": {
+"loi": "vì bà vừa uống thuốc",
+"kieu": "cau"
+},
+"h_aa8f255563": {
+"loi": "vì bà đi dạo về",
+"kieu": "cau"
+},
+"h_d851c1db29": {
+"loi": "cho bà",
+"kieu": "tu"
+},
+"h_7b427ca4b5": {
+"loi": "đọc truyện",
+"kieu": "tu"
+},
+"h_23c3bc83a9": {
+"loi": "nược",
+"kieu": "tu"
+},
+"h_8f15b527ae": {
+"loi": "gậc",
+"kieu": "tu"
+},
+"h_4eb1e6111b": {
+"loi": "truyệng",
+"kieu": "tu"
+},
+"h_052e9be9e2": {
+"loi": "hoa hướng dương",
+"kieu": "cau"
+},
+"h_08272e047f": {
+"loi": "dương",
+"kieu": "tu"
+},
+"h_29f6638bba": {
+"loi": "hướng",
+"kieu": "tu"
+},
+"h_fb9d127b02": {
+"loi": "Thảo",
+"kieu": "tu"
+},
+"h_f3cd54dd3b": {
+"loi": "Khang",
+"kieu": "tu"
+},
+"h_8ddb54aa5d": {
+"loi": "gieo hạt",
+"kieu": "tu"
+},
+"h_9a3cb57d07": {
+"loi": "hái hoa đem bán",
+"kieu": "cau"
+},
+"h_ee9e86eb18": {
+"loi": "cuốc đất",
+"kieu": "tu"
+},
+"h_33fe7f973b": {
+"loi": "chụp ảnh cho cả tổ",
+"kieu": "cau"
+},
+"h_567dba6f1d": {
+"loi": "Bông hoa nở vàng rực.",
+"kieu": "cau"
+},
+"h_21730ca4ce": {
+"loi": "Em xách nước tưới cây.",
+"kieu": "cau"
+},
+"h_1f51e9774f": {
+"loi": "Cây không nảy mầm.",
+"kieu": "cau"
+},
+"h_41f80a3830": {
+"loi": "Mỗi tổ được chia một luống đất.",
+"kieu": "cau"
+},
+"h_4d90d6c389": {
+"loi": "chiếc ô",
+"kieu": "tu"
+},
+"h_c18e4901ff": {
+"loi": "ngôi sao",
+"kieu": "tu"
+},
+"h_05b686757c": {
+"loi": "mặt trời nhỏ",
+"kieu": "cau"
+},
+"h_8245155c98": {
+"loi": "gieo",
+"kieu": "tu"
+},
+"h_7a3d35f2ec": {
+"loi": "vì cô giáo mua hoa về trồng",
+"kieu": "cau"
+},
+"h_2549e7bdfa": {
+"loi": "vì cả tổ cùng nhau chăm sóc",
+"kieu": "cau"
+},
+"h_c6e6998ebc": {
+"loi": "vì trời mưa suốt",
+"kieu": "cau"
+},
+"h_07a1c4e7a9": {
+"loi": "hướng dương.",
+"kieu": "tu"
+},
+"h_c2cb692855": {
+"loi": "Tổ em",
+"kieu": "tu"
+},
+"h_0223d4cc12": {
+"loi": "dực",
+"kieu": "tu"
+},
+"h_08d2940c87": {
+"loi": "chú ếch",
+"kieu": "tu"
+},
+"h_48e4f614c1": {
+"loi": "bạn cua",
+"kieu": "tu"
+},
+"h_688e7a9303": {
+"loi": "ốc sên",
+"kieu": "tu"
+},
+"h_b3fe75a707": {
+"loi": "từng",
+"kieu": "tu"
+},
+"h_62c55e3131": {
+"loi": "đích",
+"kieu": "tu"
+},
+"h_a8c21ef7ff": {
+"loi": "Cá vàng",
+"kieu": "tu"
+},
+"h_716164c735": {
+"loi": "Ốc sên",
+"kieu": "tu"
+},
+"h_991207d09f": {
+"loi": "Trán ốc",
+"kieu": "tu"
+},
+"h_27b3f7647b": {
+"loi": "bò từng chút, không nghỉ",
+"kieu": "cau"
+},
+"h_e9870a8d57": {
+"loi": "bay lên bờ hồ",
+"kieu": "cau"
+},
+"h_6b1a549bcd": {
+"loi": "dừng lại thổi bong bóng",
+"kieu": "cau"
+},
+"h_9b3cce497e": {
+"loi": "Cá vàng bơi rất nhanh.",
+"kieu": "cau"
+},
+"h_9ca0fa2864": {
+"loi": "Ốc sên dừng lại chơi.",
+"kieu": "cau"
+},
+"h_d685b34634": {
+"loi": "Ốc sên tới đích trước.",
+"kieu": "cau"
+},
+"h_00476f421a": {
+"loi": "Cá vàng coi thường ốc đến cuối bài.",
+"kieu": "cau"
+},
+"h_a0d8356fc0": {
+"loi": "vì mải chơi, coi thường bạn",
+"kieu": "cau"
+},
+"h_7bc61ea74d": {
+"loi": "vì bơi rất chậm",
+"kieu": "cau"
+},
+"h_d8fe834bc9": {
+"loi": "vì bị đau vây",
+"kieu": "cau"
+},
+"h_883ef5882a": {
+"loi": "tới",
+"kieu": "tu"
+},
+"h_ff0d008458": {
+"loi": "thổi",
+"kieu": "tu"
+},
+"h_5ed38be51b": {
+"loi": "ham chơi",
+"kieu": "tu"
+},
+"h_fdb2971105": {
+"loi": "chê bai bạn",
+"kieu": "cau"
+},
+"h_a76bd10dcb": {
+"loi": "kiên trì, cố gắng",
+"kieu": "cau"
+},
+"h_f9dfde305a": {
+"loi": "trước.",
+"kieu": "tu"
+},
+"h_fb1b41b237": {
+"loi": "tới đích",
+"kieu": "tu"
+},
+"h_3b6c4cb37a": {
+"loi": "quoanh",
+"kieu": "tu"
+},
+"h_82fdaa03d5": {
+"loi": "bón",
+"kieu": "tu"
+},
+"h_62cd3fb7ef": {
+"loi": "lính biển",
+"kieu": "tu"
+},
+"h_199d6b647e": {
+"loi": "thợ xây",
+"kieu": "tu"
+},
+"h_73c2944ca0": {
+"loi": "thật",
+"kieu": "tu"
+},
+"h_cdab7036ce": {
+"loi": "tiếng",
+"kieu": "tu"
+},
+"h_f8da1a5258": {
+"loi": "bức",
+"kieu": "tu"
+},
+"h_bb5bc106ad": {
+"loi": "mộc",
+"kieu": "tu"
+},
+"h_93c7e39ca3": {
+"loi": "Bố Sơn",
+"kieu": "tu"
+},
+"h_1e1d0c6cdb": {
+"loi": "Trong hộp",
+"kieu": "tu"
+},
+"h_865b5f68a9": {
+"loi": "có vỏ ốc và bức thư",
+"kieu": "cau"
+},
+"h_6dc4a7817e": {
+"loi": "có quả bóng đỏ",
+"kieu": "cau"
+},
+"h_de832af1c3": {
+"loi": "ở ngoài đảo xa",
+"kieu": "cau"
+},
+"h_90b67436bd": {
+"loi": "áp vỏ ốc vào tai",
+"kieu": "cau"
+},
+"h_ce88535d35": {
+"loi": "Mỗi năm, bố về nhà một lần.",
+"kieu": "cau"
+},
+"h_4ae12ddc94": {
+"loi": "Bố gửi cho Sơn một con cá.",
+"kieu": "cau"
+},
+"h_2f50c586e1": {
+"loi": "Bức thư của bố rất dài.",
+"kieu": "cau"
+},
+"h_7fbc75b1fc": {
+"loi": "Sơn thì thầm: “Con yêu bố!”",
+"kieu": "cau"
+},
+"h_6cdf9025a3": {
+"loi": "tiếng chim hót",
+"kieu": "cau"
+},
+"h_50b16ad983": {
+"loi": "tiếng gió, tiếng sóng",
+"kieu": "cau"
+},
+"h_32785e66b6": {
+"loi": "tiếng trống trường",
+"kieu": "cau"
+},
+"h_5e79d7832c": {
+"loi": "áp",
+"kieu": "tu"
+},
+"h_b513e7ea5c": {
+"loi": "Hai bố con rất yêu thương nhau.",
+"kieu": "cau"
+},
+"h_a60aa45bc5": {
+"loi": "Sơn không nhớ bố.",
+"kieu": "cau"
+},
+"h_9f8ef3d895": {
+"loi": "Bố quên mất Sơn.",
+"kieu": "cau"
+},
+"h_3eda77c94a": {
+"loi": "cho Sơn",
+"kieu": "tu"
+},
+"h_152eae1ff7": {
+"loi": "xóng",
+"kieu": "tu"
+},
+"h_8e55523320": {
+"loi": "thưa",
+"kieu": "tu"
+},
+"h_0680142ec0": {
+"loi": "khuyết như lưỡi liềm",
+"kieu": "cau"
+},
+"h_633871c426": {
+"loi": "lung",
+"kieu": "tu"
+},
+"h_20dac39a03": {
+"loi": "cắc",
+"kieu": "tu"
+},
+"h_9d03e09a5f": {
+"loi": "Bọn trẻ",
+"kieu": "tu"
+},
+"h_1cf21ad781": {
+"loi": "Đầu lân",
+"kieu": "tu"
+},
+"h_2e43c814e1": {
+"loi": "nằm ngủ trong nhà",
+"kieu": "cau"
+},
+"h_0b1f2d301a": {
+"loi": "rước đèn khắp ngõ",
+"kieu": "cau"
+},
+"h_ae2712afa4": {
+"loi": "lắc lư theo tiếng trống",
+"kieu": "cau"
+},
+"h_98b1e9b750": {
+"loi": "Có đèn ông sao và đèn cá chép.",
+"kieu": "cau"
+},
+"h_73ecca8c03": {
+"loi": "Cả xóm phá cỗ ở trong nhà.",
+"kieu": "cau"
+},
+"h_ed057096dd": {
+"loi": "Bé Na sợ múa lân.",
+"kieu": "cau"
+},
+"h_f07e205c53": {
+"loi": "Bánh dẻo có vị ngọt.",
+"kieu": "cau"
+},
+"h_9f975c1e6a": {
+"loi": "trong lớp học",
+"kieu": "cau"
+},
+"h_a9f78f74a9": {
+"loi": "bên bờ sông",
+"kieu": "cau"
+},
+"h_e242801dd3": {
+"loi": "giữa sân, dưới trăng",
+"kieu": "cau"
+},
+"h_3f6eae2613": {
+"loi": "trải",
+"kieu": "tu"
+},
+"h_52af10f438": {
+"loi": "buồn tẻ",
+"kieu": "tu"
+},
+"h_95abec1f15": {
+"loi": "đông vui, rộn ràng",
+"kieu": "cau"
+},
+"h_e775e739ca": {
+"loi": "vắng lặng",
+"kieu": "tu"
+},
+"h_cafe5040dc": {
+"loi": "rước đèn",
+"kieu": "tu"
+},
+"h_f97e8e4ede": {
+"loi": "chăng",
+"kieu": "tu"
+},
+"h_cf72543ca5": {
+"loi": "nhãy",
+"kieu": "tu"
+},
+"h_4b720d2fb5": {
+"loi": "chiện",
+"kieu": "tu"
+},
+"h_974b5791d8": {
+"loi": "quên mang vở",
+"kieu": "cau"
+},
+"h_95d387d00d": {
+"loi": "quên mang cặp",
+"kieu": "cau"
+},
+"h_f419cc39e2": {
+"loi": "quên mang bút",
+"kieu": "cau"
+},
+"h_e91c983916": {
+"loi": "tiếc",
+"kieu": "tu"
+},
+"h_a3411da4dd": {
+"loi": "buồn",
+"kieu": "tu"
+},
+"h_0ad631fe7c": {
+"loi": "Bo",
+"kieu": "tu"
+},
+"h_7b1add4bd2": {
+"loi": "bẻ gãy bút chì",
+"kieu": "cau"
+},
+"h_b8a3993dbb": {
+"loi": "vẽ hàng cây và con đường",
+"kieu": "cau"
+},
+"h_dff7fab159": {
+"loi": "vẽ ngôi nhà",
+"kieu": "cau"
+},
+"h_143f192bd1": {
+"loi": "Hộp bút chì màu của Tí còn mới.",
+"kieu": "cau"
+},
+"h_d71ff926b0": {
+"loi": "Tí không cho Bo mượn bút.",
+"kieu": "cau"
+},
+"h_60ec5b6508": {
+"loi": "Hai bức tranh ghép thành một bức to.",
+"kieu": "cau"
+},
+"h_9c02d30f27": {
+"loi": "Cả lớp chê tranh xấu.",
+"kieu": "cau"
+},
+"h_1114ba0ff4": {
+"loi": "“Bọn mình dùng chung nhé!”",
+"kieu": "cau"
+},
+"h_e5de4936b8": {
+"loi": "“Cậu đi mua bút đi!”",
+"kieu": "cau"
+},
+"h_a019c6af04": {
+"loi": "“Tớ không cho mượn đâu!”",
+"kieu": "cau"
+},
+"h_8e19749975": {
+"loi": "dán",
+"kieu": "tu"
+},
+"h_018beddc98": {
+"loi": "đẩy",
+"kieu": "tu"
+},
+"h_a9fa9ba1fb": {
+"loi": "Giữ đồ cho riêng mình.",
+"kieu": "cau"
+},
+"h_34dcf749f3": {
+"loi": "Không nên vẽ tranh.",
+"kieu": "cau"
+},
+"h_75d67af311": {
+"loi": "Biết chia sẻ với bạn.",
+"kieu": "cau"
+},
+"h_2dd8859cad": {
+"loi": "dùng chung",
+"kieu": "tu"
+},
+"h_e0a5cc2fbd": {
+"loi": "gián",
+"kieu": "tu"
+},
+"h_bbdde61990": {
+"loi": "thăm cô giáo",
+"kieu": "cau"
+},
+"h_0c90d180b0": {
+"loi": "thăm bạn Nam",
+"kieu": "cau"
+},
+"h_950daf1a0d": {
+"loi": "thăm ông",
+"kieu": "tu"
+},
+"h_946f19f225": {
+"loi": "ruộng",
+"kieu": "tu"
+},
+"h_3a19106fc7": {
+"loi": "Nghé con",
+"kieu": "tu"
+},
+"h_650154d545": {
+"loi": "Khói bếp",
+"kieu": "tu"
+},
+"h_ebd492a032": {
+"loi": "thơm mùi cơm mới",
+"kieu": "cau"
+},
+"h_b1a3d78d22": {
+"loi": "liếm vào tay Bin",
+"kieu": "cau"
+},
+"h_bc8976c1e0": {
+"loi": "bơi dưới ao sen",
+"kieu": "cau"
+},
+"h_65a5c8cf44": {
+"loi": "dắt Bin ra đồng",
+"kieu": "cau"
+},
+"h_07baf8fc91": {
+"loi": "Nghé con có đôi mắt tròn xoe.",
+"kieu": "cau"
+},
+"h_aedd807396": {
+"loi": "Bin cho nghé ăn kẹo.",
+"kieu": "cau"
+},
+"h_53b38fc618": {
+"loi": "Chiều xuống, Bin ngồi trên lưng trâu về nhà.",
+"kieu": "cau"
+},
+"h_805d20d382": {
+"loi": "Bin không thích chú nghé.",
+"kieu": "cau"
+},
+"h_5c31577e87": {
+"loi": "vì nghé liếm vào tay làm Bin nhột",
+"kieu": "cau"
+},
+"h_eecda24d1e": {
+"loi": "vì ông kể chuyện vui",
+"kieu": "cau"
+},
+"h_d0f9d62291": {
+"loi": "vì Bin được ăn cơm",
+"kieu": "cau"
+},
+"h_5fe977dc82": {
+"loi": "Bin sợ đàn trâu.",
+"kieu": "cau"
+},
+"h_e3b0d2ab5c": {
+"loi": "Bin muốn về phố ngay.",
+"kieu": "cau"
+},
+"h_13e642342a": {
+"loi": "Bin rất vui khi về quê.",
+"kieu": "cau"
+},
+"h_b876a30414": {
+"loi": "dắt Bin",
+"kieu": "tu"
+},
+"h_56b8846bef": {
+"loi": "xem trâu.",
+"kieu": "tu"
+},
+"h_6148b48fa3": {
+"loi": "ra đồng",
+"kieu": "tu"
+},
+"h_fc605ca7d5": {
+"loi": "ghặm",
+"kieu": "tu"
+},
+"h_28a754b397": {
+"loi": "nưng",
+"kieu": "tu"
+},
+"h_0a51dee86f": {
+"loi": "ngồi yên trong tổ",
+"kieu": "cau"
+},
+"h_914bb28453": {
+"loi": "đi kiếm mồi cùng mẹ",
+"kieu": "cau"
+},
+"h_ccbe06b7f9": {
+"loi": "chơi với bướm vàng",
+"kieu": "cau"
+},
+"h_b1377bed9a": {
+"loi": "chiêm",
+"kieu": "tu"
+},
+"h_12deb29ec8": {
+"loi": "bịch",
+"kieu": "tu"
+},
+"h_565effa65c": {
+"loi": "chiếp",
+"kieu": "tu"
+},
+"h_e8761503c2": {
+"loi": "Bác rùa",
+"kieu": "tu"
+},
+"h_711246ae2a": {
+"loi": "cõng chích trèo lên tổ",
+"kieu": "cau"
+},
+"h_0facd93143": {
+"loi": "gọi bạn sóc đến",
+"kieu": "cau"
+},
+"h_e90c2fd88e": {
+"loi": "bay qua tổ chim",
+"kieu": "cau"
+},
+"h_d7f799cee3": {
+"loi": "ngủ dưới gốc cây",
+"kieu": "cau"
+},
+"h_a116396f14": {
+"loi": "Chích con rơi xuống đám cỏ.",
+"kieu": "cau"
+},
+"h_69ec024611": {
+"loi": "Bác rùa cõng chích lên cây.",
+"kieu": "cau"
+},
+"h_fa0b233483": {
+"loi": "Chích con xin lỗi mẹ.",
+"kieu": "cau"
+},
+"h_06aaf81593": {
+"loi": "Chích con đã bay rất giỏi.",
+"kieu": "cau"
+},
+"h_305245316e": {
+"loi": "vì gió thổi rất mạnh",
+"kieu": "cau"
+},
+"h_b39542f037": {
+"loi": "vì quên lời mẹ, nhảy theo bướm",
+"kieu": "cau"
+},
+"h_de406148f2": {
+"loi": "vì bạn sóc trêu chọc",
+"kieu": "cau"
+},
+"h_f9d45dad2c": {
+"loi": "cõng",
+"kieu": "tu"
+},
+"h_c236521055": {
+"loi": "Biết nghe lời mẹ dặn.",
+"kieu": "cau"
+},
+"h_28ec6d62e8": {
+"loi": "Nên đuổi theo bướm.",
+"kieu": "cau"
+},
+"h_3e3c9f968a": {
+"loi": "Không nên giúp bạn.",
+"kieu": "cau"
+},
+"h_5c4fb5f996": {
+"loi": "chờ mẹ.",
+"kieu": "tu"
+},
+"h_04256a015e": {
+"loi": "ngồi yên",
+"kieu": "tu"
+},
+"h_63c5a56a7d": {
+"loi": "Chích con",
+"kieu": "tu"
+},
+"h_b5da3ae7b3": {
+"loi": "trong tổ",
+"kieu": "tu"
+},
+"h_e058c9bd14": {
+"loi": "dàng",
+"kieu": "tu"
+},
+"h_cb964a1e67": {
+"loi": "mưa to",
+"kieu": "tu"
+},
+"h_1dfbca815f": {
+"loi": "cả",
+"kieu": "tu"
+},
+"h_824ee68a8c": {
+"loi": "hang",
+"kieu": "tu"
+},
+"h_d784704b7c": {
+"loi": "nhảy trên trang sách",
+"kieu": "cau"
+},
+"h_0ed678c107": {
+"loi": "cười thật tươi",
+"kieu": "cau"
+},
+"h_aa0932d22b": {
+"loi": "như chăn ấm",
+"kieu": "cau"
+},
+"h_88118b2990": {
+"loi": "chạy ra bờ sông",
+"kieu": "cau"
+},
+"h_e7bdaaaeb1": {
+"loi": "Bé gọi ông mặt trời dậy.",
+"kieu": "cau"
+},
+"h_7543ed050e": {
+"loi": "Mây như chiếc chăn ấm.",
+"kieu": "cau"
+},
+"h_f016cb73ba": {
+"loi": "Nắng chê bé viết chữ xấu.",
+"kieu": "cau"
+},
+"h_acfb687ef0": {
+"loi": "Mây che kín trời cả ngày.",
+"kieu": "cau"
+},
+"h_225020d9dc": {
+"loi": "dưới gầm bàn",
+"kieu": "cau"
+},
+"h_9a40ab1a44": {
+"loi": "trên trang sách",
+"kieu": "cau"
+},
+"h_22dcd97f83": {
+"loi": "trùm",
+"kieu": "tu"
+},
+"h_0b814bfdb4": {
+"loi": "lười viết chữ",
+"kieu": "cau"
+},
+"h_0403c748c4": {
+"loi": "chăm học, dậy sớm",
+"kieu": "cau"
+},
+"h_3ea3ec9b9d": {
+"loi": "thích ngủ nướng",
+"kieu": "cau"
+},
+"h_13f00bd037": {
+"loi": "trang sách.",
+"kieu": "tu"
+},
+"h_1620a6f76d": {
+"loi": "diết",
+"kieu": "tu"
+},
+"h_77043385cc": {
+"loi": "giậy",
+"kieu": "tu"
+},
+"h_87ba7bb7c7": {
+"loi": "chợ hoa",
+"kieu": "tu"
+},
+"h_5a755363ed": {
+"loi": "vườn bách thú",
+"kieu": "cau"
+},
+"h_d3665c38d6": {
+"loi": "tuổi",
+"kieu": "tu"
+},
+"h_b180487213": {
+"loi": "Voi già",
+"kieu": "tu"
+},
+"h_186e01a2dd": {
+"loi": "Chú công",
+"kieu": "tu"
+},
+"h_b89cd9b916": {
+"loi": "bơi trong hồ nước",
+"kieu": "cau"
+},
+"h_3fe95ef3b1": {
+"loi": "vẫy đôi tai to",
+"kieu": "cau"
+},
+"h_965e2da91c": {
+"loi": "xoè cái đuôi rực rỡ",
+"kieu": "cau"
+},
+"h_76e1d85ee4": {
+"loi": "đu dây thoăn thoắt",
+"kieu": "cau"
+},
+"h_278dd7dea9": {
+"loi": "Tai voi to như chiếc quạt.",
+"kieu": "cau"
+},
+"h_82c1d188e5": {
+"loi": "Hùng đã ném bánh cho khỉ.",
+"kieu": "cau"
+},
+"h_07dd25f865": {
+"loi": "Khỉ giơ tay vẫy lại Hùng.",
+"kieu": "cau"
+},
+"h_74b1e7b1b9": {
+"loi": "Lớp Hùng đi cùng cô giáo.",
+"kieu": "cau"
+},
+"h_3f464f52a9": {
+"loi": "vì thú ăn đồ lạ sẽ đau bụng",
+"kieu": "cau"
+},
+"h_d254979094": {
+"loi": "vì thú không biết ăn",
+"kieu": "cau"
+},
+"h_e7a4f28670": {
+"loi": "vì bánh rất đắt",
+"kieu": "cau"
+},
+"h_b04be23418": {
+"loi": "hay cãi lời cô",
+"kieu": "cau"
+},
+"h_7c21bf3222": {
+"loi": "sợ các con vật",
+"kieu": "cau"
+},
+"h_6fa57a933d": {
+"loi": "biết nghe lời cô",
+"kieu": "cau"
+},
+"h_309990670e": {
+"loi": "bắnh",
+"kieu": "tu"
+},
+"h_2750d45581": {
+"loi": "cừi",
+"kieu": "tu"
+},
+"h_8d406e3d12": {
+"loi": "nom",
+"kieu": "tu"
+},
+"h_c9acf4c212": {
+"loi": "hôm",
+"kieu": "tu"
+},
+"h_05cd4cd284": {
+"loi": "đầy",
+"kieu": "tu"
+},
+"h_4ffa33ade5": {
+"loi": "cây na",
+"kieu": "tu"
+},
+"h_cd3868f2b4": {
+"loi": "cây dừa",
+"kieu": "tu"
+},
+"h_c8768af3e4": {
+"loi": "Hè đến, ổi chín đầy cây.",
+"kieu": "cau"
+},
+"h_edb9aa2578": {
+"loi": "Bà đem ổi đi bán.",
+"kieu": "cau"
+},
+"h_e3db84d335": {
+"loi": "Bà chia ổi cho cả xóm.",
+"kieu": "cau"
+},
+"h_d869ed5816": {
+"loi": "Cả xóm khen ổi ngon.",
+"kieu": "cau"
+},
+"h_7e4b7d099c": {
+"loi": "chín đầy quả",
+"kieu": "cau"
+},
+"h_7e9136c63e": {
+"loi": "đi bể tìm sò",
+"kieu": "cau"
+},
+"h_e52f4ceacf": {
+"loi": "hái ổi, để đầy rổ",
+"kieu": "cau"
+},
+"h_03b586391a": {
+"loi": "khen ổi ngon",
+"kieu": "cau"
+},
+"h_0733319d98": {
+"loi": "trín",
+"kieu": "tu"
+},
+"h_89d0c2b020": {
+"loi": "dổ",
+"kieu": "tu"
+},
+"h_c6d792d609": {
+"loi": "dòn",
+"kieu": "tu"
+},
+"h_22043ac08d": {
+"loi": "chia ổi",
+"kieu": "tu"
+},
+"h_5a1a99efb0": {
+"loi": "Cháu xin bà ạ! Cháu cảm ơn bà!",
+"kieu": "cau"
+},
+"h_8bfebbe252": {
+"loi": "Sao bà cho ít thế?",
+"kieu": "cau"
+},
+"h_aaeb31c634": {
+"loi": "Cháu chả thèm!",
+"kieu": "cau"
+},
+"h_5ee0edb9e2": {
+"loi": "tim",
+"kieu": "tu"
+},
+"h_841d6a8e4b": {
+"loi": "mồi",
+"kieu": "tu"
+},
+"h_ce40c2d714": {
+"loi": "ấm",
+"kieu": "tu"
+},
+"h_7f7b2f93ad": {
+"loi": "ở cây na",
+"kieu": "cau"
+},
+"h_b645d154da": {
+"loi": "ở cây khế",
+"kieu": "cau"
+},
+"h_aaab6f3c77": {
+"loi": "ở cửa sổ",
+"kieu": "cau"
+},
+"h_4b6dcafb7b": {
+"loi": "Chim bố tha cỏ khô.",
+"kieu": "cau"
+},
+"h_e3c39c2890": {
+"loi": "Có ba chim non nở ra.",
+"kieu": "cau"
+},
+"h_36d5bf4678": {
+"loi": "Chim mẹ ở nhà giữ tổ.",
+"kieu": "cau"
+},
+"h_4b5b0d223b": {
+"loi": "Khi no, chim non ngủ say.",
+"kieu": "cau"
+},
+"h_2ab003d181": {
+"loi": "Chim bố",
+"kieu": "tu"
+},
+"h_71fffbc4d0": {
+"loi": "Chim mẹ",
+"kieu": "tu"
+},
+"h_1eaabbfaa0": {
+"loi": "Chim non",
+"kieu": "tu"
+},
+"h_f4d659a4e2": {
+"loi": "đi tìm mồi cho con",
+"kieu": "cau"
+},
+"h_9028c09537": {
+"loi": "ở nhà giữ tổ",
+"kieu": "cau"
+},
+"h_10e0772325": {
+"loi": "nằm im, ngủ say",
+"kieu": "cau"
+},
+"h_ac7f039015": {
+"loi": "tha",
+"kieu": "tu"
+},
+"h_2982e8c334": {
+"loi": "tỗ",
+"kieu": "tu"
+},
+"h_a01c7a1024": {
+"loi": "nghủ",
+"kieu": "tu"
+},
+"h_8902279152": {
+"loi": "đi tìm",
+"kieu": "tu"
+},
+"h_09fad0d6dc": {
+"loi": "cho con.",
+"kieu": "tu"
+},
+"h_c2c3e12005": {
+"loi": "Bạn ơi, chớ phá tổ chim nhé!",
+"kieu": "cau"
+},
+"h_4ffc853b6d": {
+"loi": "Để tớ phá với bạn!",
+"kieu": "cau"
+},
+"h_89781d8d87": {
+"loi": "Bạn phá nhanh đi!",
+"kieu": "cau"
+},
+"h_18c7e2e6e0": {
+"loi": "đan",
+"kieu": "tu"
+},
+"h_dacdf5ecd0": {
+"loi": "vẽ cá",
+"kieu": "tu"
+},
+"h_533827cb52": {
+"loi": "vẽ nhà",
+"kieu": "tu"
+},
+"h_f2dff98b8b": {
+"loi": "vẽ xe",
+"kieu": "tu"
+},
+"h_4fe5ffdd15": {
+"loi": "Na vẽ nhà có cửa sổ to.",
+"kieu": "cau"
+},
+"h_750db2d17f": {
+"loi": "Bi vẽ cây dừa.",
+"kieu": "cau"
+},
+"h_e5a4521b5f": {
+"loi": "Kha đưa sơn đỏ cho Bi.",
+"kieu": "cau"
+},
+"h_b0dd7cb7e8": {
+"loi": "Cô Thơ khen Bi giỏi.",
+"kieu": "cau"
+},
+"h_b14c5863de": {
+"loi": "Kha",
+"kieu": "tu"
+},
+"h_82c278e638": {
+"loi": "chạy ra sân chơi",
+"kieu": "cau"
+},
+"h_a5408046a0": {
+"loi": "vẽ cây dừa, có khỉ con",
+"kieu": "cau"
+},
+"h_68fdf89c2e": {
+"loi": "ngồi im vì chưa có sơn đỏ",
+"kieu": "cau"
+},
+"h_ef9e714cf2": {
+"loi": "vẽ nhà có cửa sổ to",
+"kieu": "cau"
+},
+"h_c3ff5fce2c": {
+"loi": "kỉ",
+"kieu": "tu"
+},
+"h_01b1f8a993": {
+"loi": "cho Kha.",
+"kieu": "tu"
+},
+"h_5adcf8b476": {
+"loi": "sơn đỏ",
+"kieu": "tu"
+},
+"h_84a812e8b2": {
+"loi": "Tớ lấy luôn bút này!",
+"kieu": "cau"
+},
+"h_ad4e7f6a39": {
+"loi": "thầy",
+"kieu": "tu"
+},
+"h_ccb6a5f565": {
+"loi": "lỗi",
+"kieu": "tu"
+},
+"h_2e1a5981cb": {
+"loi": "chảy",
+"kieu": "tu"
+},
+"h_12b8463598": {
+"loi": "bơi thi",
+"kieu": "tu"
+},
+"h_9aecc72cb6": {
+"loi": "chạy thi",
+"kieu": "tu"
+},
+"h_399b7cfb50": {
+"loi": "Thỏ chê rùa bò chậm.",
+"kieu": "cau"
+},
+"h_1609aae8f5": {
+"loi": "Rùa nằm ngủ say.",
+"kieu": "cau"
+},
+"h_df4de3edc5": {
+"loi": "Rùa cứ đi, đi mãi.",
+"kieu": "cau"
+},
+"h_8b46507c57": {
+"loi": "Thỏ về đến nơi trước rùa.",
+"kieu": "cau"
+},
+"h_05c62c51d7": {
+"loi": "Khi thỏ dậy,",
+"kieu": "cau"
+},
+"h_dc42936c25": {
+"loi": "rùa đã về đến nơi",
+"kieu": "cau"
+},
+"h_f71129baf3": {
+"loi": "cứ đi, đi mãi",
+"kieu": "cau"
+},
+"h_6c9608562c": {
+"loi": "đi mua cà",
+"kieu": "cau"
+},
+"h_98f07536e9": {
+"loi": "nằm ngủ say",
+"kieu": "cau"
+},
+"h_d83b8aae7e": {
+"loi": "vì rùa chạy nhanh hơn thỏ",
+"kieu": "cau"
+},
+"h_a974410a23": {
+"loi": "vì thỏ nhường rùa",
+"kieu": "cau"
+},
+"h_dd985e280c": {
+"loi": "vì rùa cứ đi mãi, thỏ thì ngủ",
+"kieu": "cau"
+},
+"h_16b7808d3e": {
+"loi": "rũ",
+"kieu": "tu"
+},
+"h_9ad8453b89": {
+"loi": "rủ rùa",
+"kieu": "tu"
+},
+"h_9493dfe03c": {
+"loi": "Tớ xin lỗi bạn nhé!",
+"kieu": "cau"
+},
+"h_71afa4bf60": {
+"loi": "Bạn đi chậm quá!",
+"kieu": "cau"
+},
+"h_37f23761ec": {
+"loi": "Tại bạn đấy!",
+"kieu": "cau"
+},
+"h_f269197686": {
+"loi": "tin",
+"kieu": "tu"
+},
+"h_25a4436b1f": {
+"loi": "nhìn",
+"kieu": "tu"
+},
+"h_8a89798cf0": {
+"loi": "chen",
+"kieu": "tu"
+},
+"h_f3072fed63": {
+"loi": "bến",
+"kieu": "tu"
+},
+"h_69022277e5": {
+"loi": "đồi",
+"kieu": "tu"
+},
+"h_00e6e20119": {
+"loi": "nói",
+"kieu": "tu"
+},
+"h_9500d2db64": {
+"loi": "đi bể",
+"kieu": "tu"
+},
+"h_e451071dd3": {
+"loi": "Xe đi qua đồi chè.",
+"kieu": "cau"
+},
+"h_288c638964": {
+"loi": "Bà đón Thư ở bờ đê.",
+"kieu": "cau"
+},
+"h_b5150b02c9": {
+"loi": "Thư ngồi ở thềm nghe dế gáy.",
+"kieu": "cau"
+},
+"h_cc688f2052": {
+"loi": "Bà cho Thư ăn khế, ăn mía.",
+"kieu": "cau"
+},
+"h_a788508872": {
+"loi": "đón Thư ở sân",
+"kieu": "cau"
+},
+"h_55d6064bc9": {
+"loi": "bơi ra xa",
+"kieu": "cau"
+},
+"h_b79ffe73fe": {
+"loi": "gáy ri ri",
+"kieu": "cau"
+},
+"h_5ee662c993": {
+"loi": "đi qua đồi chè, bờ đê",
+"kieu": "cau"
+},
+"h_f4c5cb6b0a": {
+"loi": "cuê",
+"kieu": "tu"
+},
+"h_52d9fb8865": {
+"loi": "gháy",
+"kieu": "tu"
+},
+"h_af651a6153": {
+"loi": "ở sân.",
+"kieu": "tu"
+},
+"h_0e6daffa8e": {
+"loi": "Cháu chào bà ạ! Cháu nhớ bà lắm!",
+"kieu": "cau"
+},
+"h_1d420cd007": {
+"loi": "Bà có quà gì cho cháu?",
+"kieu": "cau"
+},
+"h_f1db98c1e3": {
+"loi": "Cháu mệt lắm, cháu đi ngủ đây!",
+"kieu": "cau"
+},
+"h_75f1e83911": {
+"loi": "bún",
+"kieu": "tu"
+},
+"h_1923212380": {
+"loi": "bữa",
+"kieu": "tu"
+},
+"h_e6278c0fef": {
+"loi": "mũm",
+"kieu": "tu"
+},
+"h_2379b4d8df": {
+"loi": "lửa",
+"kieu": "tu"
+},
+"h_ec92b74306": {
+"loi": "um",
+"kieu": "tu"
+},
+"h_e39aa1efdb": {
+"loi": "đùa",
+"kieu": "tu"
+},
+"h_1839852591": {
+"loi": "rửa đĩa",
+"kieu": "tu"
+},
+"h_27762ba467": {
+"loi": "bế em Bo",
+"kieu": "cau"
+},
+"h_e2f16137a1": {
+"loi": "Mai so đũa, đơm cơm.",
+"kieu": "cau"
+},
+"h_ab3ffde966": {
+"loi": "Em Bo đòi ăn cá.",
+"kieu": "cau"
+},
+"h_b397da1b7d": {
+"loi": "Mẹ rửa đĩa.",
+"kieu": "cau"
+},
+"h_bcf1562cd0": {
+"loi": "Mai bế em ra sân chơi.",
+"kieu": "cau"
+},
+"h_a7edf00f54": {
+"loi": "đi mua bún",
+"kieu": "cau"
+},
+"h_ce50977431": {
+"loi": "gỡ cá cho em",
+"kieu": "cau"
+},
+"h_983af84ad6": {
+"loi": "ghỡ",
+"kieu": "tu"
+},
+"h_956e772c4c": {
+"loi": "bế em",
+"kieu": "tu"
+},
+"h_34f11e68c7": {
+"loi": "ra sân",
+"kieu": "tu"
+},
+"h_326ea6323b": {
+"loi": "Con mời ông bà, bố mẹ ăn cơm ạ!",
+"kieu": "cau"
+},
+"h_73410cbd96": {
+"loi": "Con ăn trước đây!",
+"kieu": "cau"
+},
+"h_a0ba23cbea": {
+"loi": "Sao cơm lâu thế?",
+"kieu": "cau"
+},
+"h_693ffa2247": {
+"loi": "ra bể chơi",
+"kieu": "cau"
+},
+"h_79ff24ad31": {
+"loi": "Chị Na tìm vỏ sò.",
+"kieu": "cau"
+},
+"h_1bac19bac8": {
+"loi": "Bể bé tí.",
+"kieu": "cau"
+},
+"h_20e159f2d7": {
+"loi": "Bi đùa với cua con.",
+"kieu": "cau"
+},
+"h_03840f900a": {
+"loi": "Bi chê bể.",
+"kieu": "cau"
+},
+"h_1546a3f91b": {
+"loi": "Chị Na",
+"kieu": "tu"
+},
+"h_2861010e5c": {
+"loi": "tìm vỏ sò",
+"kieu": "cau"
+},
+"h_1e3c2c8643": {
+"loi": "đùa với cua con",
+"kieu": "cau"
+},
+"h_68133f4942": {
+"loi": "kon",
+"kieu": "tu"
+},
+"h_da9d09f713": {
+"loi": "xò",
+"kieu": "tu"
+},
+"h_c46e20cd67": {
+"loi": "vỏ sò",
+"kieu": "tu"
+},
+"h_13963fdd93": {
+"loi": "cho Bi.",
+"kieu": "tu"
+},
+"h_9ac674fa1e": {
+"loi": "Vỏ sò xấu quá!",
+"kieu": "cau"
+},
+"h_37824cdefc": {
+"loi": "Em cảm ơn chị ạ!",
+"kieu": "cau"
+},
+"h_c4bd792707": {
+"loi": "Chị đi ra chỗ khác!",
+"kieu": "cau"
+},
+"h_72b528b11c": {
+"loi": "đấm",
+"kieu": "tu"
+},
+"h_ab2f370f12": {
+"loi": "với bà",
+"kieu": "tu"
+},
+"h_4d240d396b": {
+"loi": "với bố",
+"kieu": "tu"
+},
+"h_c1be183173": {
+"loi": "với cô",
+"kieu": "tu"
+},
+"h_cba6d31331": {
+"loi": "Bà bị ho.",
+"kieu": "cau"
+},
+"h_aac1146437": {
+"loi": "Na pha sữa ấm cho bà.",
+"kieu": "cau"
+},
+"h_c3fca90e6e": {
+"loi": "Mẹ ở nhà với Na.",
+"kieu": "cau"
+},
+"h_a0f9e4b50d": {
+"loi": "Bà chê Na.",
+"kieu": "cau"
+},
+"h_f2ecf53fe3": {
+"loi": "kê gối cho bà nằm",
+"kieu": "cau"
+},
+"h_4cf7418a63": {
+"loi": "đi chợ mua cá",
+"kieu": "cau"
+},
+"h_22e8a37e17": {
+"loi": "ôm Na, khen Na giỏi",
+"kieu": "cau"
+},
+"h_87e0a8814b": {
+"loi": "đi làm",
+"kieu": "tu"
+},
+"h_59207f3a89": {
+"loi": "ghối",
+"kieu": "tu"
+},
+"h_e76346a849": {
+"loi": "sửa",
+"kieu": "tu"
+},
+"h_39f29405bb": {
+"loi": "Bà ho to quá!",
+"kieu": "cau"
+},
+"h_5dfdc78c50": {
+"loi": "Bà ơi, cháu lấy nước ấm cho bà nhé!",
+"kieu": "cau"
+},
+"h_784025710a": {
+"loi": "Cháu đi chơi đây!",
+"kieu": "cau"
+},
+"h_677b5fcfd6": {
+"loi": "bốn",
+"kieu": "tu"
+},
+"h_14ddebe57a": {
+"loi": "trộn",
+"kieu": "tu"
+},
+"h_7bc808caf9": {
+"loi": "dẫn",
+"kieu": "tu"
+},
+"h_40e2bf057f": {
+"loi": "gọi bố",
+"kieu": "tu"
+},
+"h_052b2a5651": {
+"loi": "gọi dê già",
+"kieu": "cau"
+},
+"h_1a86e9cc8e": {
+"loi": "gọi mẹ",
+"kieu": "tu"
+},
+"h_b9ad72aa5b": {
+"loi": "Gà con mê chơi, đi xa mẹ.",
+"kieu": "cau"
+},
+"h_700eef94cc": {
+"loi": "Trời về tối, gà con sợ.",
+"kieu": "cau"
+},
+"h_f3a5fbfdba": {
+"loi": "Dê già chạy đi mất.",
+"kieu": "cau"
+},
+"h_d2a6d201f2": {
+"loi": "Gà con tự tìm về nhà.",
+"kieu": "cau"
+},
+"h_22af25e153": {
+"loi": "Dê già",
+"kieu": "tu"
+},
+"h_2eb5d90949": {
+"loi": "dẫn gà con về nhà",
+"kieu": "cau"
+},
+"h_f02b92c7c8": {
+"loi": "mê chơi, đi xa mẹ",
+"kieu": "cau"
+},
+"h_693ba2f387": {
+"loi": "mở cửa, ôm con",
+"kieu": "cau"
+},
+"h_5375658eac": {
+"loi": "về nhà.",
+"kieu": "tu"
+},
+"h_e78e0b2145": {
+"loi": "Con đi đây, mẹ chớ hỏi!",
+"kieu": "cau"
+},
+"h_d96de7d3a9": {
+"loi": "Mẹ ơi, con xin đi chơi ạ!",
+"kieu": "cau"
+},
+"h_63aed79151": {
+"loi": "Em không nói gì, tự đi chơi.",
+"kieu": "cau"
+},
+"h_a7930745b9": {
+"loi": "bìa",
+"kieu": "tu"
+},
+"h_927fc8563d": {
+"loi": "rèm",
+"kieu": "tu"
+},
+"h_208d04141c": {
+"loi": "chưa",
+"kieu": "tu"
+},
+"h_e037c4dc6a": {
+"loi": "đi về quê",
+"kieu": "cau"
+},
+"h_0425624b53": {
+"loi": "Hà ở nhà với bé Tí.",
+"kieu": "cau"
+},
+"h_fe64fff49d": {
+"loi": "Tí sợ, ôm chị.",
+"kieu": "cau"
+},
+"h_eea7ea43a0": {
+"loi": "Hà chê Tí.",
+"kieu": "cau"
+},
+"h_2d05c9371e": {
+"loi": "Mẹ về, Hà đưa khăn cho mẹ.",
+"kieu": "cau"
+},
+"h_52ee2e38f0": {
+"loi": "hạ rèm cửa",
+"kieu": "cau"
+},
+"h_f42ba51629": {
+"loi": "sợ quá, ôm chị",
+"kieu": "cau"
+},
+"h_69a9edae60": {
+"loi": "đi chợ về",
+"kieu": "cau"
+},
+"h_580ec0d269": {
+"loi": "hạ",
+"kieu": "tu"
+},
+"h_470bc57816": {
+"loi": "ken",
+"kieu": "tu"
+},
+"h_ac68cb3eff": {
+"loi": "khăn khô",
+"kieu": "tu"
+},
+"h_1831e04406": {
+"loi": "Lấy khăn cho mẹ lau.",
+"kieu": "cau"
+},
+"h_4d47f14558": {
+"loi": "Đòi mẹ cho quà.",
+"kieu": "cau"
+},
+"h_ff7f7a1cb8": {
+"loi": "Chạy ra sân chơi.",
+"kieu": "cau"
+},
+"h_8bc56db8e5": {
+"loi": "tuyền",
+"kieu": "tu"
+},
+"h_9c03221872": {
+"loi": "Ban ngày, Mun",
+"kieu": "cau"
+},
+"h_b5b7f54b20": {
+"loi": "Tối đến, Mun",
+"kieu": "cau"
+},
+"h_3298d867dc": {
+"loi": "Khi Na học bài, Mun",
+"kieu": "cau"
+},
+"h_346ab68316": {
+"loi": "nằm ngủ trên ghế",
+"kieu": "cau"
+},
+"h_4555992bb9": {
+"loi": "bơi dưới ao",
+"kieu": "cau"
+},
+"h_d60f300b84": {
+"loi": "nằm im dưới chân bàn",
+"kieu": "cau"
+},
+"h_6814f7b7ca": {
+"loi": "Bốn chân của Mun màu trắng.",
+"kieu": "cau"
+},
+"h_aa9478d68a": {
+"loi": "Mun bắt chuột rất tài.",
+"kieu": "cau"
+},
+"h_023104c6a9": {
+"loi": "Ban ngày, Mun chạy khắp nhà.",
+"kieu": "cau"
+},
+"h_f5275eed17": {
+"loi": "Mun quấy khi Na học bài.",
+"kieu": "cau"
+},
+"h_1774355ecb": {
+"loi": "dụi đầu vào tay Na đòi chơi",
+"kieu": "cau"
+},
+"h_cbed736544": {
+"loi": "ra góc bếp ngủ",
+"kieu": "cau"
+},
+"h_141bc480f1": {
+"loi": "chạy sang nhà bác Tư",
+"kieu": "cau"
+},
+"h_d01092f9dd": {
+"loi": "vì Mun hay cào bàn ghế",
+"kieu": "cau"
+},
+"h_6d72d80156": {
+"loi": "vì Mun không bao giờ ngủ",
+"kieu": "cau"
+},
+"h_7c89231658": {
+"loi": "vì Mun ngoan và bắt chuột giỏi",
+"kieu": "cau"
+},
+"h_d01d9f4020": {
+"loi": "trên ghế.",
+"kieu": "tu"
+},
+"h_588971e757": {
+"loi": "Chú mèo Mun",
+"kieu": "cau"
+},
+"h_896e553c81": {
+"loi": "truột",
+"kieu": "tu"
+},
+"h_ee22dbdde1": {
+"loi": "tiền",
+"kieu": "tu"
+},
+"h_de5500e5d4": {
+"loi": "bánh giò",
+"kieu": "tu"
+},
+"h_b4402e609e": {
+"loi": "bánh cuốn",
+"kieu": "tu"
+},
+"h_e2dd4755cc": {
+"loi": "lạt",
+"kieu": "tu"
+},
+"h_0c251fbaf3": {
+"loi": "gạo",
+"kieu": "tu"
+},
+"h_6ca997b548": {
+"loi": "thành",
+"kieu": "tu"
+},
+"h_11eda67f9b": {
+"loi": "Long",
+"kieu": "tu"
+},
+"h_ada2c49bce": {
+"loi": "trông nồi cá kho",
+"kieu": "cau"
+},
+"h_1197bdfc20": {
+"loi": "chẻ lạt",
+"kieu": "tu"
+},
+"h_ad2ea42e28": {
+"loi": "rửa lá dong",
+"kieu": "cau"
+},
+"h_e2943675c5": {
+"loi": "vo gạo nếp",
+"kieu": "cau"
+},
+"h_f16cc7f50d": {
+"loi": "Long xếp lá thành từng chồng.",
+"kieu": "cau"
+},
+"h_baf7f2a606": {
+"loi": "Bà gói cho Long một chiếc bánh thật to.",
+"kieu": "cau"
+},
+"h_b154fcba1a": {
+"loi": "Ông kể chuyện bên bếp lửa.",
+"kieu": "cau"
+},
+"h_f0dcfe4150": {
+"loi": "Đến trưa hôm sau, bánh vẫn chưa chín.",
+"kieu": "cau"
+},
+"h_efe982375a": {
+"loi": "quây quần bên bếp lửa nghe ông kể chuyện",
+"kieu": "cau"
+},
+"h_27c64150cb": {
+"loi": "dọn nhà cửa",
+"kieu": "cau"
+},
+"h_fadd56ec45": {
+"loi": "vo",
+"kieu": "tu"
+},
+"h_67f246e0b9": {
+"loi": "niềm vui của cả nhà khi gói bánh Tết",
+"kieu": "cau"
+},
+"h_85685cd9f5": {
+"loi": "Long đi học ngày đầu tiên",
+"kieu": "cau"
+},
+"h_7bfba3931e": {
+"loi": "cách nuôi gà ở quê",
+"kieu": "cau"
+},
+"h_b25983bcc4": {
+"loi": "cho cả nhà.",
+"kieu": "cau"
+},
+"h_232e01951a": {
+"loi": "ghạo",
+"kieu": "tu"
+},
+"h_d70972654d": {
+"loi": "chẻ",
+"kieu": "tu"
+},
+"h_5abab43a93": {
+"loi": "ngôi nhà gỗ",
+"kieu": "cau"
+},
+"h_f5264dbc86": {
+"loi": "lâu đài cát",
+"kieu": "cau"
+},
+"h_c8c6c9cb32": {
+"loi": "cây cầu đá",
+"kieu": "cau"
+},
+"h_9e9fc36c6b": {
+"loi": "tường",
+"kieu": "tu"
+},
+"h_6cace4d226": {
+"loi": "Quân",
+"kieu": "tu"
+},
+"h_548c130111": {
+"loi": "Con còng gió",
+"kieu": "cau"
+},
+"h_ae0546044f": {
+"loi": "bắt cá ngoài khơi",
+"kieu": "cau"
+},
+"h_ab5d6c9a80": {
+"loi": "chui tọt vào lâu đài",
+"kieu": "cau"
+},
+"h_1332a26f24": {
+"loi": "đắp tường lâu đài",
+"kieu": "cau"
+},
+"h_d4da9dbb5b": {
+"loi": "gắn vỏ ốc làm cửa sổ",
+"kieu": "cau"
+},
+"h_18ebbce121": {
+"loi": "Mặt trời nhô lên từ mặt nước.",
+"kieu": "cau"
+},
+"h_461d6a57e6": {
+"loi": "Sóng đẩy vỏ ốc vào bờ.",
+"kieu": "cau"
+},
+"h_6bc3a4eeef": {
+"loi": "Con còng gió bò vào túi của Quân.",
+"kieu": "cau"
+},
+"h_a41f43c508": {
+"loi": "Hai anh em buồn vì lâu đài bị đổ.",
+"kieu": "cau"
+},
+"h_a5f9063ead": {
+"loi": "vì có người mua lâu đài",
+"kieu": "cau"
+},
+"h_32e734dd39": {
+"loi": "vì sóng cuốn lâu đài đi",
+"kieu": "cau"
+},
+"h_44a1863e7f": {
+"loi": "vì có con còng gió chui vào",
+"kieu": "cau"
+},
+"h_00737627c6": {
+"loi": "chui",
+"kieu": "tu"
+},
+"h_264df42634": {
+"loi": "đắp",
+"kieu": "tu"
+},
+"h_ffc9553d01": {
+"loi": "Xóng",
+"kieu": "tu"
+},
+"h_e78f1de943": {
+"loi": "xuống giếng",
+"kieu": "tu"
+},
+"h_cdbd1683be": {
+"loi": "xuống hố cát",
+"kieu": "cau"
+},
+"h_99bd7aff24": {
+"loi": "xuống suối",
+"kieu": "tu"
+},
+"h_32a62d84fd": {
+"loi": "dần",
+"kieu": "tu"
+},
+"h_3495dcfe0d": {
+"loi": "sợi",
+"kieu": "tu"
+},
+"h_2568e6ee53": {
+"loi": "Chiếc lá",
+"kieu": "tu"
+},
+"h_72dd723b76": {
+"loi": "xây tổ trên cành cao",
+"kieu": "cau"
+},
+"h_0caf708047": {
+"loi": "thả chiếc lá cứu kiến",
+"kieu": "cau"
+},
+"h_fa5d67c254": {
+"loi": "gặm đứt sợi dây",
+"kieu": "cau"
+},
+"h_bb81166174": {
+"loi": "đưa kiến trôi vào bờ",
+"kieu": "cau"
+},
+"h_ce3dc89bfe": {
+"loi": "Kiến bám vào chiếc lá.",
+"kieu": "cau"
+},
+"h_0d155579df": {
+"loi": "Chim sẻ bị gãy cánh.",
+"kieu": "cau"
+},
+"h_45e33cd8c3": {
+"loi": "Kiến gọi cả đàn đến giúp chim sẻ.",
+"kieu": "cau"
+},
+"h_e364dea6b9": {
+"loi": "Đàn kiến không gỡ được sợi dây.",
+"kieu": "cau"
+},
+"h_01075d7ebe": {
+"loi": "vì bị vướng sợi dây ở chân",
+"kieu": "cau"
+},
+"h_e0b74cd2ac": {
+"loi": "vì chim sẻ buồn ngủ",
+"kieu": "cau"
+},
+"h_79d98a4f54": {
+"loi": "không nên chơi gần suối",
+"kieu": "cau"
+},
+"h_5910299d9a": {
+"loi": "nên nuôi chim trong lồng",
+"kieu": "cau"
+},
+"h_a058449735": {
+"loi": "bạn bè nên giúp đỡ lẫn nhau",
+"kieu": "cau"
+},
+"h_22f53c6ead": {
+"loi": "sợi dây.",
+"kieu": "tu"
+},
+"h_bd2a242da7": {
+"loi": "xẻ",
+"kieu": "tu"
+},
+"h_218675ecf1": {
+"loi": "cán",
+"kieu": "tu"
+},
+"h_30dc2f4c20": {
+"loi": "lái xe buýt",
+"kieu": "cau"
+},
+"h_5275b6bb86": {
+"loi": "bán hàng",
+"kieu": "tu"
+},
+"h_b02adcfe2e": {
+"loi": "xoa",
+"kieu": "tu"
+},
+"h_5c76da3bd9": {
+"loi": "thương",
+"kieu": "tu"
+},
+"h_ac49726897": {
+"loi": "Bác Hưng",
+"kieu": "tu"
+},
+"h_d30e0c3b6b": {
+"loi": "đỡ cụ già lên xe",
+"kieu": "cau"
+},
+"h_566e74fa93": {
+"loi": "chạy theo xe buýt",
+"kieu": "cau"
+},
+"h_bf1c44f7b5": {
+"loi": "xoa đầu Khoa, mỉm cười",
+"kieu": "cau"
+},
+"h_66b530189e": {
+"loi": "nhường ghế cho cụ",
+"kieu": "cau"
+},
+"h_7990faba0c": {
+"loi": "Bác Hưng lau kính xe trước khi lên đường.",
+"kieu": "cau"
+},
+"h_a03ac88390": {
+"loi": "Xe chưa dừng, bác đã mở cửa.",
+"kieu": "cau"
+},
+"h_39a4a433ec": {
+"loi": "Khoa mời cụ già ngồi.",
+"kieu": "cau"
+},
+"h_505bb393da": {
+"loi": "Cụ già không lên xe.",
+"kieu": "cau"
+},
+"h_8cb7d3fa78": {
+"loi": "ngồi im nhìn cụ",
+"kieu": "cau"
+},
+"h_76f1502d5a": {
+"loi": "đứng dậy mời cụ ngồi",
+"kieu": "cau"
+},
+"h_d380354ae0": {
+"loi": "xuống xe đi bộ",
+"kieu": "cau"
+},
+"h_c96812d719": {
+"loi": "lễ phép, biết nhường ghế cho người già",
+"kieu": "cau"
+},
+"h_fabc03a228": {
+"loi": "hay nói to trên xe",
+"kieu": "cau"
+},
+"h_1862b9139f": {
+"loi": "không thích đi xe buýt",
+"kieu": "cau"
+},
+"h_008836497e": {
+"loi": "cho cụ già.",
+"kieu": "cau"
+},
+"h_b8bf52d7dd": {
+"loi": "cính",
+"kieu": "tu"
+},
+"h_d23c5668f0": {
+"loi": "ghậy",
+"kieu": "tu"
+},
+"h_ecf6374bc9": {
+"loi": "cái thùng rác",
+"kieu": "cau"
+},
+"h_678d7ef0ef": {
+"loi": "chú lợn",
+"kieu": "tu"
+},
+"h_0b398fac49": {
+"loi": "vụn",
+"kieu": "tu"
+},
+"h_bdc8238476": {
+"loi": "bụng",
+"kieu": "tu"
+},
+"h_e8614d53c0": {
+"loi": "vứt",
+"kieu": "tu"
+},
+"h_082c6e265d": {
+"loi": "Bụng To",
+"kieu": "tu"
+},
+"h_e8bb7228f4": {
+"loi": "thả vỏ hộp vào thùng",
+"kieu": "cau"
+},
+"h_ded1d95e49": {
+"loi": "nhặt giấy vụn, lá khô",
+"kieu": "cau"
+},
+"h_40a79b509b": {
+"loi": "vẽ tranh lên tường",
+"kieu": "cau"
+},
+"h_ab151259af": {
+"loi": "há miệng chờ rác",
+"kieu": "cau"
+},
+"h_8bea96c1fc": {
+"loi": "Bụng To ở góc sân.",
+"kieu": "cau"
+},
+"h_644d070287": {
+"loi": "Lan vứt vỏ hộp sữa ra sân.",
+"kieu": "cau"
+},
+"h_2202dcf4e3": {
+"loi": "Các bạn cùng nhặt rác.",
+"kieu": "cau"
+},
+"h_1d0ecfc423": {
+"loi": "Sân trường vẫn đầy rác.",
+"kieu": "cau"
+},
+"h_641de59e9a": {
+"loi": "vì được ăn kẹo",
+"kieu": "cau"
+},
+"h_3402d8e582": {
+"loi": "vì được nghỉ học",
+"kieu": "cau"
+},
+"h_25b33022b4": {
+"loi": "vì các bạn bỏ rác vào thùng, sân trường sạch",
+"kieu": "cau"
+},
+"h_570b501a67": {
+"loi": "há",
+"kieu": "tu"
+},
+"h_bbed7cb6e9": {
+"loi": "vứt rác ra sân",
+"kieu": "cau"
+},
+"h_cdbc0de711": {
+"loi": "bỏ rác vào thùng, giữ sân trường sạch",
+"kieu": "cau"
+},
+"h_514ad39238": {
+"loi": "không uống sữa",
+"kieu": "cau"
+},
+"h_027566dc62": {
+"loi": "bỏ vào thùng.",
+"kieu": "cau"
+},
+"h_79ae7e8725": {
+"loi": "xữa",
+"kieu": "tu"
+},
+"h_083d57d239": {
+"loi": "nhặc",
+"kieu": "tu"
+},
+"h_15a906422c": {
+"loi": "bác Hải",
+"kieu": "tu"
+},
+"h_f3528b178e": {
+"loi": "bà ngoại",
+"kieu": "tu"
+},
+"h_590d94364f": {
+"loi": "sáu",
+"kieu": "tu"
+},
+"h_905b4cb11c": {
+"loi": "sâu",
+"kieu": "tu"
+},
+"h_0e42f61e6b": {
+"loi": "Vân",
+"kieu": "tu"
+},
+"h_a4f74d8697": {
+"loi": "Con bướm vàng",
+"kieu": "cau"
+},
+"h_33e2027cfa": {
+"loi": "bắt sâu",
+"kieu": "tu"
+},
+"h_11f52aa88f": {
+"loi": "bay quanh luống cải",
+"kieu": "cau"
+},
+"h_d2d30ee28b": {
+"loi": "tưới rau",
+"kieu": "tu"
+},
+"h_dadc74669f": {
+"loi": "Vân ra vườn vào sáng chủ nhật.",
+"kieu": "cau"
+},
+"h_88dccf83df": {
+"loi": "Bà trồng cải, hành và cà chua.",
+"kieu": "cau"
+},
+"h_5180f4e61a": {
+"loi": "Vân bắt sâu, bà tưới rau.",
+"kieu": "cau"
+},
+"h_2248e7c29a": {
+"loi": "Trưa, bà nấu canh cá.",
+"kieu": "cau"
+},
+"h_99fbcf11a0": {
+"loi": "vì Vân sợ bà buồn",
+"kieu": "cau"
+},
+"h_7463ef3ce9": {
+"loi": "vì hôm đó là Tết",
+"kieu": "cau"
+},
+"h_6060c4a058": {
+"loi": "vì canh cải bà nấu rất ngon",
+"kieu": "cau"
+},
+"h_cf6c19fc5d": {
+"loi": "Vân không thích ăn rau.",
+"kieu": "cau"
+},
+"h_b2e61ac967": {
+"loi": "Hai bà cháu vui vẻ làm vườn cùng nhau.",
+"kieu": "cau"
+},
+"h_6d33e36e39": {
+"loi": "Bà không cho Vân ra vườn.",
+"kieu": "cau"
+},
+"h_b9b148c2be": {
+"loi": "trong vườn.",
+"kieu": "tu"
+},
+"h_15ae83fecc": {
+"loi": "cang",
+"kieu": "tu"
+},
+"h_53f59fa67b": {
+"loi": "trong hang",
+"kieu": "tu"
+},
+"h_a9ff5ef4d0": {
+"loi": "trên bờ ruộng",
+"kieu": "cau"
+},
+"h_5c3fb2f51d": {
+"loi": "trên lá sen",
+"kieu": "cau"
+},
+"h_5df250a211": {
+"loi": "chén",
+"kieu": "tu"
+},
+"h_5fdf7f1634": {
+"loi": "Ốc nhồi",
+"kieu": "tu"
+},
+"h_ee88a3cde8": {
+"loi": "than thở vì không ngủ được",
+"kieu": "cau"
+},
+"h_278f459395": {
+"loi": "đậu trên búp sen",
+"kieu": "cau"
+},
+"h_c42ec1b558": {
+"loi": "bơi đến nghe",
+"kieu": "cau"
+},
+"h_1aa47fb26e": {
+"loi": "Ếch xanh ra khỏi hang khi mưa vừa tạnh.",
+"kieu": "cau"
+},
+"h_e33344e069": {
+"loi": "Cá rô bơi đi mất.",
+"kieu": "cau"
+},
+"h_0f2176aa02": {
+"loi": "Ếch xanh xin lỗi ốc nhồi.",
+"kieu": "cau"
+},
+"h_2e22133b9f": {
+"loi": "Cuối bài, ốc nhồi vẫn không ngủ được.",
+"kieu": "cau"
+},
+"h_83edb38092": {
+"loi": "vì ếch hát to quá",
+"kieu": "cau"
+},
+"h_fd6b0d4abd": {
+"loi": "vì cá rô đến chơi",
+"kieu": "cau"
+},
+"h_449d1bf2dc": {
+"loi": "hát thật to khi bạn ngủ",
+"kieu": "cau"
+},
+"h_fea16b1a97": {
+"loi": "không chơi với bạn nào",
+"kieu": "cau"
+},
+"h_02e8aac4ff": {
+"loi": "biết xin lỗi và nghĩ đến người khác",
+"kieu": "cau"
+},
+"h_c66d838a8a": {
+"loi": "Chú ếch xanh",
+"kieu": "cau"
+},
+"h_9d9725b86a": {
+"loi": "ếc",
+"kieu": "tu"
+},
+"h_e2f57ef6ff": {
+"loi": "màu hồng",
+"kieu": "tu"
+},
+"h_fe8a2b9851": {
+"loi": "màu xanh",
+"kieu": "tu"
+},
+"h_8c5817655a": {
+"loi": "đứng",
+"kieu": "tu"
+},
+"h_73ce7c3c9d": {
+"loi": "xoè ô rộng mời bạn",
+"kieu": "cau"
+},
+"h_1bc3edac42": {
+"loi": "đứng chờ, chưa ai đón",
+"kieu": "cau"
+},
+"h_5b435599a8": {
+"loi": "chạy về một mình",
+"kieu": "cau"
+},
+"h_3ea321c851": {
+"loi": "mua ô cho Nga",
+"kieu": "cau"
+},
+"h_dcca34dc23": {
+"loi": "Lúc tan học, trời đổ mưa.",
+"kieu": "cau"
+},
+"h_b4971f7bd7": {
+"loi": "Tú có ô mang theo.",
+"kieu": "cau"
+},
+"h_2bf363b52a": {
+"loi": "Hai bạn che chung ô về ngõ.",
+"kieu": "cau"
+},
+"h_4fe6313deb": {
+"loi": "Nga bỏ mặc Tú ở lại.",
+"kieu": "cau"
+},
+"h_ef64686270": {
+"loi": "đi về một mình",
+"kieu": "cau"
+},
+"h_42dd1a320c": {
+"loi": "xoè ô mời bạn đi cùng",
+"kieu": "cau"
+},
+"h_1a1f5b42cc": {
+"loi": "cho bạn chiếc áo",
+"kieu": "cau"
+},
+"h_c48a79c83e": {
+"loi": "biết giúp đỡ bạn bè",
+"kieu": "cau"
+},
+"h_4426d4568f": {
+"loi": "có chiếc ô đẹp nhất",
+"kieu": "cau"
+},
+"h_0423b4b5cf": {
+"loi": "về nhà nhanh nhất",
+"kieu": "cau"
+},
+"h_b7c0c60a3b": {
+"loi": "một chiếc ô.",
+"kieu": "cau"
+},
+"h_8c7fed322e": {
+"loi": "soè",
+"kieu": "tu"
+},
+"h_a7abd1a591": {
+"loi": "mươ",
+"kieu": "tu"
+},
+"h_1ede643955": {
+"loi": "vũng nước",
+"kieu": "tu"
+},
+"h_1cea3334e0": {
+"loi": "bãi cỏ",
+"kieu": "tu"
+},
+"h_89d1a5e087": {
+"loi": "bờ ao",
+"kieu": "tu"
+},
+"h_05338a0df3": {
+"loi": "đau",
+"kieu": "tu"
+},
+"h_cf57152f67": {
+"loi": "Chiếc xe",
+"kieu": "tu"
+},
+"h_7ff3b783fd": {
+"loi": "đổ xuống bãi cỏ",
+"kieu": "cau"
+},
+"h_1c1d12975e": {
+"loi": "đỡ Bống dậy",
+"kieu": "cau"
+},
+"h_352fbc5192": {
+"loi": "tập đi xe đạp",
+"kieu": "cau"
+},
+"h_21459d0660": {
+"loi": "Bống mới tập đi xe đạp.",
+"kieu": "cau"
+},
+"h_9a4cbb21ec": {
+"loi": "Bố mắng Bống vì ngã xe.",
+"kieu": "cau"
+},
+"h_800ae1ab53": {
+"loi": "Bố giữ yên xe cho Bống.",
+"kieu": "cau"
+},
+"h_806172b6c2": {
+"loi": "Bống không tập xe nữa.",
+"kieu": "cau"
+},
+"h_4b9d3c1dc1": {
+"loi": "Con đau quá!",
+"kieu": "cau"
+},
+"h_29739e1f6e": {
+"loi": "Con không tập nữa!",
+"kieu": "cau"
+},
+"h_499c9bb15d": {
+"loi": "Con đi được rồi!",
+"kieu": "cau"
+},
+"h_b6f2cb2343": {
+"loi": "ngã thì không tập nữa",
+"kieu": "cau"
+},
+"h_d092d32ef0": {
+"loi": "không bỏ cuộc khi gặp khó",
+"kieu": "cau"
+},
+"h_5e2ca24756": {
+"loi": "chỉ chơi trong nhà",
+"kieu": "cau"
+},
+"h_f40c871939": {
+"loi": "một vòng",
+"kieu": "tu"
+},
+"h_9e89763358": {
+"loi": "quanh sân.",
+"kieu": "tu"
+},
+"h_f6797eb496": {
+"loi": "nghã",
+"kieu": "tu"
+},
+"h_7b1a76bcbe": {
+"loi": "thã",
+"kieu": "tu"
+},
+"h_6ba5a1160a": {
+"loi": "Ông nội của Minh năm nay đã ngoài bảy mươi tuổi. Tóc ông bạc trắng nhưng đôi mắt vẫn sáng và hiền hậu. Ông rất khéo tay. Một buổi chiều, ông ngồi dưới gốc ổi, vót tre làm cho Minh một chiếc chong chóng. Chong chóng có bốn cánh màu đỏ tươi. Gió thổi, chong chóng quay tít. Minh chạy khắp sân, cười vang. Mấy hôm sau, trời trở lạnh, ông bị cảm. Bố mẹ đi làm vắng, chỉ có Minh ở nhà với ông. Ông nằm trên giường, ho mãi không thôi. Minh lo lắm. Em lấy khăn ấm đắp lên trán ông. Em rót một cốc nước ấm, hai tay mời ông uống. Tối đến, Minh ngồi bên giường, đọc truyện cho ông nghe. Vài ngày sau, ông đã khỏi ốm, lại ra vườn tưới cây. Ông xoa đầu Minh, nói: – Cháu ông ngoan quá! Có cháu chăm sóc, ông khoẻ lại nhanh lắm. Minh ôm lấy ông. Em thầm nghĩ: \"Ông thương mình nhiều, mình cũng thương ông nhiều lắm!\" Từ hôm đó, Minh càng quấn quýt bên ông hơn. Nguyễn Hải Yến",
+"kieu": "bai"
+},
+"h_67a30c0aac": {
+"loi": "Năm nay, em lên lớp Hai. Hôm khai giảng, bố tặng em một chiếc cặp sách mới tinh. Chiếc cặp hình chữ nhật, có màu xanh nước biển. Mặt trước cặp in hình một chú cá heo đang nhảy lên khỏi sóng. Hai chiếc quai đeo được lót đệm êm ái. Khoá kéo màu bạc, mỗi lần kéo lại kêu \"rột roẹt\" nghe rất vui tai. Bên trong, cặp có hai ngăn lớn và một ngăn nhỏ. Ngăn lớn, em để sách vở. Ngăn nhỏ, em đựng hộp bút và thước kẻ. Nhờ có cặp, sách vở của em luôn phẳng phiu, không bị quăn mép hay ướt khi trời mưa. Em rất quý chiếc cặp vì đó là món quà bố tặng. Đi học về, em lau sạch cặp rồi treo lên móc. Em không bao giờ vẽ bậy lên cặp. Em mong chiếc cặp sẽ cùng em đến trường thật lâu. (Theo Vũ Ngọc Diệp)",
+"kieu": "bai"
+},
+"h_a25b341c9a": {
+"loi": "Mèo Gấu quay đầu nhìn tờ giấy trên nền nhà. Bây giờ chú mới nhận ra đó là một bức tranh. Một tay giữ Tí Hon, tay kia chú khều bức tranh lại gần. Khi nhìn rõ những gì được vẽ trong đó, chú ngẩn người ra. – Nhóc, ngươi vẽ đấy à? – Mèo Gấu nheo mắt nhìn chú chuột nhắt. – Dạ. – Tí Hon lí nhí, trái tim nhỏ bé trong ngực nó đập thình thịch. Mèo Gấu lại ngoẹo cổ ngắm bức tranh. Những nét vẽ thật linh động, ngộ nghĩnh. Con mèo trong tranh đích thị là chú rồi – với bộ lông trắng và bốn chiếc vớ đen tuyền. Mèo Gấu nhìn Tí Hon một lúc rồi từ từ nhấc những chiếc vuốt ra khỏi chú chuột. Nhưng Tí Hon không có ý định bỏ chạy. Nó thấy mèo Gấu không đáng sợ chút nào. – Vì đâu ngươi tập tễnh thế? – Mèo Gấu hỏi. Tí Hon kể cho mèo Gấu nghe về cái chân đau. Mèo Gấu lắng nghe, ánh mắt dịu lại. Một mối cảm tình nhúm lên trong lòng chú chuột nhắt. Từ hôm ấy, mèo Gấu và Tí Hon trở thành đôi bạn thân. (Theo Nguyễn Nhật Ánh)",
+"kieu": "bai"
+},
+"h_a3a3150af9": {
+"loi": "Ông mặt trời chưa dậy. Mẹ đã dậy nấu cơm. Bếp lửa hồng tí tách. Gian nhà ấm, thơm thơm.. Mẹ đưa em đến lớp. Qua con đường hàng me. Tay mẹ ấm thật ấm. Như nắng sớm mùa hè.. Chiều về mẹ giặt áo. Tưới rau ngoài vườn xanh. Em nhặt rau giúp mẹ. Mẹ cười, mắt long lanh.. Mẹ như vầng trăng sáng. Soi giấc em mỗi đêm. Em yêu mẹ nhiều lắm. Ôm mẹ ngủ êm đềm. Trần Bảo Ngọc",
+"kieu": "bai"
+},
+"h_ec6697fa12": {
+"loi": "Minh Anh là học sinh lớp 2A. Để làm việc gì cũng đúng giờ, bạn đã nhờ mẹ giúp viết thời gian biểu và dán ở góc học tập. 6 giờ – 6 giờ 30: Thức dậy, tập thể dục, đánh răng, rửa mặt. 6 giờ 30 trừ 7 giờ: Ăn sáng, mặc quần áo, đi học. 7 giờ – 11 giờ: Học ở trường. 11 giờ – 14 giờ: Ăn trưa, ngủ trưa ở trường. 14 giờ – 16 giờ 30: Học ở trường. 17 giờ – 18 giờ: Chơi đá cầu, tưới cây giúp bà. 18 giờ – 19 giờ: Tắm, ăn tối cùng gia đình. 19 giờ – 20 giờ: Xem lại bài, chuẩn bị sách vở cho ngày mai. 20 giờ 30: Đánh răng, đi ngủ. Nhờ có thời gian biểu, Minh Anh không bao giờ đi học muộn mà vẫn có thời gian để vui chơi. (Theo Đặng Minh Thư)",
+"kieu": "bai"
+},
+"h_97b896a956": {
+"loi": "Ếch Cốm sống trong một cái hang nhỏ bên đầm sen. Ếch chỉ thích chơi mà không thích học. Sáng nào các bạn gọi: \"Ếch ơi, đi học!\", Ếch cũng đáp: \"Tớ chẳng thèm học! Học đủ rồi!\". Một hôm, học xong bài về biển, Nhái Bén đội chiếc vỏ ốc biển thật to đến hang Ếch Cốm. Nhái giả giọng ồm ồm: – Ta là Đại vương Ốc biển đây! Hãy học thuộc lời ta: \"Biển là một khu rừng có rất nhiều gỗ quý. Nước biển ngọt như đường.\". Ếch Cốm sợ quá, vội học thuộc lòng. Hôm sau, Ếch đứng giữa bờ đầm, vênh mặt đọc to: \"Biển là một khu rừng chỗ trống \". Hàng xóm kéo đến xem, ai cũng ôm bụng cười. Thầy giáo Cóc tới. Thầy nhấc chiếc vỏ ốc nằm gần đó lên, Nhái Bén lộ ra. Nhái gãi đầu thưa: – Con chỉ muốn trêu bạn. Nhưng nếu bạn ấy chịu đi học thì đâu có bị lừa như vậy ạ? Thầy Cóc quay sang hỏi Ếch Cốm: – Bây giờ con có muốn đi học không? – Có ạ! Có ạ! Nói rồi, Ếch Cốm nắm tay Nhái Bén chạy tới lớp. (Theo Trần Hoài Dương)",
+"kieu": "bai"
+},
+"h_a654c7c9d2": {
+"loi": "Bin và Na là đôi bạn thân ở cùng xóm. Chiều chủ nhật, trời trong xanh, hai bạn rủ nhau ra bãi cỏ ven đê thả diều. Chiếc diều của Bin có hình con bướm, đôi cánh xanh biếc, cái đuôi dài thướt tha. Gió thổi lồng lộng. Bin cầm dây, chạy thật nhanh. Chiếc diều vút lên cao, nhỏ dần giữa những đám mây trắng. Na vỗ tay reo: \"Diều bay cao quá!\". Bỗng sợi dây vướng vào bụi tre. Chiếc diều mắc lại, lơ lửng trên ngọn cây. Bin buồn thiu, mắt đỏ hoe. Na liền chạy một mạch về nhà, nhờ anh Tú mang chiếc sào dài ra. Anh Tú nhẹ nhàng gỡ chiếc diều xuống. Na còn lấy băng dính dán lại chỗ cánh diều bị rách. Bin cảm động nói: \"Cảm ơn Na nhé! Cậu là người bạn tốt nhất của tớ.\" Na cười tươi: \"Bạn bè thì phải giúp đỡ nhau mà!\". Hai bạn lại cùng nhau thả diều. Chiếc diều con bướm bay lên, chao lượn giữa bầu trời xanh. Tiếng cười của đôi bạn vang khắp bãi cỏ. Lê Minh Châu",
+"kieu": "bai"
+},
+"h_619beb61e7": {
+"loi": "Năm nay, Bống đã lên lớp Hai. Trường học ở ngay đầu ngõ, cách nhà Bống không xa. Bố mẹ đã mua cho em một chiếc cặp mới màu xanh. Tối hôm trước, Bống tự xem thời khoá biểu rồi xếp sách vở vào cặp. Em còn gọt sẵn bút chì và đặt chiếc cặp ngay ngắn trên bàn. Sáng hôm sau, chuông đồng hồ vừa reo, Bống đã thức dậy. Em tự đánh răng, rửa mặt rồi gấp chăn gọn gàng. Ăn sáng xong, Bống nói với mẹ: – Hôm nay, mẹ cho con tự đi học nhé! Mẹ mỉm cười, gật đầu. Bống đeo cặp lên vai, chào mẹ rồi bước đi. Trên đường, em đi sát lề, không la cà. Mẹ đứng ở cổng nhìn theo cho đến khi Bống vào tới sân trường. Đến lớp, Bống khoe với cô giáo: – Thưa cô, hôm nay con tự đi học đấy ạ! Cô xoa đầu Bống, khen em đã lớn. Bống vui lắm, má đỏ hồng. Em tự nhủ: \"Mình lớn rồi, mình sẽ tự làm thêm nhiều việc nữa.\". (Theo Hoàng Thu Trang)",
+"kieu": "bai"
+},
+"h_2dd1372738": {
+"loi": "Chiếc cặp xinh xinh. Em đeo trên vai. Bước chân thoăn thoắt. Tới trường sớm mai.. Cô giáo dịu dàng. Đứng chờ cửa lớp. Bạn bè hớn hở. Chào nhau rộn ràng.. Bút chì nắn nót. Em viết từng dòng. Thước kẻ thẳng tắp. Trang vở trắng bong.. Giờ ra chơi đến. Sân trường đông vui. Bạn nhảy, bạn chạy. Rộn rã tiếng cười.. Mỗi ngày đến lớp. Học bao điều hay. Em yêu trường lắm. Yêu từng hàng cây. Phạm Thu Hà",
+"kieu": "bai"
+},
+"h_b8bc34af82": {
+"loi": "Nhảy lò cò là một trò chơi dân gian rất vui. Trò chơi giúp đôi chân em thêm khoẻ và giúp các bạn thêm gắn bó. Số người chơi: từ 2 người trở lên. Đồ dùng: một viên phấn và một viên sỏi dẹt. Cách chơi: – Bước 1: Dùng phấn vẽ lên sân một hình gồm 8 ô, đánh số từ 1 đến 8. – Bước 2: Đứng ngoài vạch, ném viên sỏi vào ô số 1. – Bước 3: Nhảy lò cò bằng một chân qua các ô, không giẫm vào ô có sỏi. – Bước 4: Nhảy về, cúi xuống nhặt sỏi rồi ném tiếp vào ô số 2. Lưu ý: Nếu ném sỏi ra ngoài ô hoặc chân chạm vạch thì mất lượt. Ai đi hết 8 ô trước là người thắng cuộc. (Theo Đỗ Thanh Bình)",
+"kieu": "bai"
+},
+"h_b7b54f59f1": {
+"loi": "Cô Út đưa Bi đi chợ nổi Cái Răng ở Cần Thơ. Trời còn tờ mờ sáng, hàng trăm chiếc ghe đã tụ về trên sông. Bi ngạc nhiên thấy ghe nào cũng dựng một cây sào cao. Trên ngọn sào treo khi thì trái khóm, khi thì trái bầu. Cô Út bảo: – Ghe bán gì thì treo thứ đó. Người mua đứng từ xa cũng biết con à. Một chiếc xuồng nhỏ bơi sát lại. Bà cụ trên xuồng bán cho hai cô cháu hai tô bún nóng hổi. Bi vừa ăn vừa nghe tiếng sóng vỗ ì oạp vào mạn ghe. Mặt trời lên, cả khúc sông rực rỡ màu trái cây. Bi nghĩ bụng: “Mình sẽ kể cho các bạn ở lớp nghe về cái chợ biết bơi này.”",
+"kieu": "bai"
+},
+"h_b43294be20": {
+"loi": "Đêm giao thừa, cả phố rộn ràng tiếng cười. Từ ban công, Nhím nhìn thấy một cô lao công đang quét rác dưới đường. Tiếng chổi tre xào xạc, xào xạc trong gió lạnh. Nhím chạy vào hỏi mẹ: – Sao cô ấy không về nhà ăn Tết hả mẹ? – Cô ở lại quét cho phố sạch, để sáng mai mọi người đi chơi xuân đấy con. Nhím nghĩ một lát rồi lấy chiếc bánh chưng nhỏ, cùng mẹ xuống đường. Cô lao công ngẩng lên, đôi mắt sáng dưới vành nón. Cô xoa đầu Nhím, giọng run run: – Cô cảm ơn con. Đây là món quà Tết ấm nhất của cô. Sáng mùng Một, phố sạch bong. Nhím đi thật khẽ, không vứt một chiếc vỏ kẹo nào.",
+"kieu": "bai"
+},
+"h_966e494667": {
+"loi": "Hè này, An được bố cho lên thăm cột cờ Lũng Cú ở vùng núi cao phía Bắc. Đường lên quanh co như dải lụa vắt ngang lưng núi. Hai bên đường, hoa dại nở tím biếc. Hai bố con leo gần bốn trăm bậc đá. Đến giữa chừng, chân An mỏi nhừ. An định ngồi lại, nhưng ngước lên thấy lá cờ đỏ thắm bay phần phật, An lại bước tiếp. Lên đến nơi, gió thổi lồng lộng. Phía dưới là những mái nhà của bản làng bé như bao diêm. Bố chỉ lá cờ rồi nói: – Lá cờ này rộng năm mươi tư mét vuông, bằng số dân tộc anh em trên đất nước ta đấy con. An đặt tay lên ngực, đứng nghiêm, nhìn lá cờ thật lâu.",
+"kieu": "bai"
+},
+"h_cdedd408f2": {
+"loi": "Chiều chiều, trên đê làng Hạ, bọn trẻ lại ùa ra thả diều. Diều của Tuấn hình con bướm, diều của Lan hình ngôi sao, mua tận ngoài phố. Tâm chẳng có tiền mua diều. Cậu xin ông mấy nan tre, lấy giấy báo cũ dán thành cánh. Đuôi diều làm bằng dải vải vụn của mẹ. Mấy bạn nhìn thấy, cười khúc khích: – Diều gì mà xám xịt thế! Tâm đỏ mặt nhưng vẫn cầm dây chạy ngược gió. Cánh diều giấy báo chao một cái rồi bay vút lên, cao hơn tất cả. Cả bọn há hốc miệng nhìn theo. Tuấn chạy lại, gãi đầu: – Tớ xin lỗi vì đã cười cậu. Cậu dạy tớ làm diều nhé! Tâm gật đầu cười. Hôm sau, trên đê có thêm ba cánh diều giấy báo.",
+"kieu": "bai"
+},
+"h_158615a515": {
+"loi": "Ở Buôn Đôn có chú voi con tên là Pang. Pang thích nhất là được tắm sông. Chú hút nước đầy vòi rồi phun lên như một cơn mưa nhỏ, làm bọn trẻ trong buôn cười nắc nẻ. Một hôm, bé H’Mai đánh rơi chiếc gùi xuống sông. Nước cuốn chiếc gùi trôi xa dần. H’Mai oà khóc vì đó là chiếc gùi bà đan cho. Pang vội lội ra giữa dòng. Nước ngập đến bụng, chú vẫn vươn dài chiếc vòi, quắp lấy quai gùi rồi đưa vào bờ. Chiếc gùi ướt sũng nhưng không hề rách. H’Mai ôm lấy vòi Pang, thì thầm lời cảm ơn. Từ đó, sáng nào em cũng mang cho Pang một nải chuối chín.",
+"kieu": "bai"
+},
+"h_e42652f925": {
+"loi": "Con tàu trắng đưa Minh và ông ngoại ra vịnh Hạ Long. Mặt nước xanh như ngọc. Hàng nghìn hòn đảo đá nhô lên, mỗi hòn một dáng. Ông đố Minh: – Cháu nhìn kìa, hòn kia giống con gì? – Giống hai con gà đang chọi nhau ông ạ! – Minh reo lên. Ông gật gù bảo đó chính là hòn Trống Mái. Rồi tàu dừng lại cho mọi người vào thăm một hang đá. Trong hang mát lạnh, những cột đá lấp lánh dưới ánh đèn như cung điện trong truyện cổ tích. Trên đường về, Minh thấy một chiếc túi ni lông nổi trên mặt nước. Chú lái tàu liền lấy vợt vớt lên. Minh nói: – Cháu cũng muốn giữ cho vịnh sạch như chú ạ!",
+"kieu": "bai"
+},
+"h_f27daecc01": {
+"loi": "Đầu xóm Đông có một xưởng mộc nhỏ. Từ sáng sớm, em đã nghe tiếng cưa xoèn xoẹt, tiếng bào sồn sột. Đó là xưởng của bác Lâm. Bác Lâm có đôi bàn tay to, thô ráp nhưng rất khéo. Dưới tay bác, khúc gỗ xù xì biến thành chiếc bàn nhẵn bóng, chiếc ghế xinh xinh. Mùi gỗ mới thơm dịu cả sân. Hôm qua, bác gom những mẩu gỗ thừa, đẽo cho bọn trẻ mỗi đứa một con quay. Con quay của em xoay tít như chong chóng. Em hỏi bác: – Sao bác không bỏ gỗ vụn đi ạ? Bác cười: – Gỗ nào cũng có ích, chỉ cần mình chịu khó nghĩ thôi cháu ạ.",
+"kieu": "bai"
+},
+"h_87bacedf48": {
+"loi": "Nha Trang, ngày 10 tháng 4. Chú Hải kính mến! Cháu là Bống đây ạ. Hôm qua, cháu xem ti vi thấy đảo của chú có nhiều cây bàng vuông. Quả của nó giống hệt cái đèn lồng, lạ quá chú ạ! Ở nhà, bà vẫn khoẻ. Bà trồng thêm một giàn mướp trước sân. Còn cháu đã biết bơi rồi. Bố dạy cháu bơi ở bãi biển gần nhà. Lúc đầu cháu uống nước mặn chát, giờ cháu bơi được mười mét rồi. Cháu gửi tặng chú bức tranh vẽ con tàu và lá cờ đỏ. Chú dán lên tường để đỡ nhớ nhà nhé! Cháu chúc chú khoẻ mạnh, canh giữ biển trời thật tốt. Cháu của chú. Bống",
+"kieu": "bai"
+},
+"h_d5cc1e9984": {
+"loi": "Quê ngoại Thuỷ có nghề làm nón lá. Hè này, Thuỷ về quê, ngày nào cũng ngồi xem bà khâu nón. Trước hết, bà phơi lá cho trắng. Sau đó, bà vuốt từng chiếc lá trên lưỡi cày nóng cho thật phẳng. Tiếp theo, bà xếp lá lên khung tre hình chóp. Cuối cùng, bà dùng kim khâu từng mũi đều tăm tắp. Thuỷ xin bà cho khâu thử. Cô bé bị kim đâm vào tay mấy lần, mũi khâu ngoằn ngoèo như con giun. Bà không chê mà nắm tay Thuỷ, chỉ từng mũi một. Ngày Thuỷ về phố, bà tặng em chiếc nón nhỏ. Bên trong nón có một mũi khâu ngoằn ngoèo. Thuỷ nhận ra ngay mũi khâu của mình.",
+"kieu": "bai"
+},
+"h_0eac328f95": {
+"loi": "Sáng ra biển vẫy tay. Gọi mặt trời thức dậy. Sóng chạy vào mách nhỏ. Hôm nay cá đầy khoang. Thuyền ba về cập bến. Mang theo mùi gió khơi. Mẹ đứng chờ bên bãi. Nón nghiêng, má đỏ tươi. Còng gió đào hang cát. Rồi trốn mất đi đâu. Em xây lâu đài nhỏ. Sóng xoá lại từ đầu. Tối nằm nghe biển hát. Lời ru của ngàn xưa. Em mơ thành thuỷ thủ. Lái tàu qua nắng mưa.",
+"kieu": "bai"
+},
+"h_8435b3631d": {
+"loi": "Vy từ quê lên thành phố học lớp Hai. Sáng khai trường, Vy mặc áo trắng, tay cầm lá cờ nhỏ. Sân trường mới rộng quá, chẳng có ai Vy quen. Vy đứng một mình bên cột cờ. Một bạn gái tóc ngắn chạy đến: “Bạn mới à? Tớ tên là Ngân. Mình học cùng lớp 2C đấy!” Ngân kéo Vy vào hàng, chỉ cho Vy phòng học, thư viện và vườn hoa. Tiếng trống khai trường vang lên. Hàng trăm quả bóng bay đủ màu bay vút lên trời. Vy và Ngân nắm tay nhau, reo lên thích thú. Vy thấy ngôi trường mới bỗng thân quen lạ.",
+"kieu": "bai"
+},
+"h_57fa4d073a": {
+"loi": "Đầu năm học, cô Lan bảo cả lớp làm một góc sách. Bác bảo vệ cho lớp chiếc kệ gỗ cũ. Các bạn lau sạch rồi sơn màu xanh. Mỗi bạn mang đến một, hai quyển sách. Minh góp quyển truyện về loài khủng long. Hạnh góp quyển thơ có tranh vẽ hoa lá. Cô Lan tặng lớp quyển sách về các hành tinh. Lớp em bầu Tuấn làm thủ thư. Tuấn ghi tên sách vào sổ, ai mượn cũng phải kí tên. Giờ ra chơi, góc sách luôn đông vui. Đọc xong, bạn nào cũng nhớ cất sách về đúng chỗ.",
+"kieu": "bai"
+},
+"h_409713420e": {
+"loi": "Trong hộp bút của Bo có một cục tẩy trắng, tròn trịa. Bút chì hay viết sai, cục tẩy lại xoá giúp. Mỗi lần như vậy, cục tẩy nhỏ đi một chút. Một hôm, bút chì buồn rầu nói: “Vì tớ mà cậu ngày càng bé lại. Tớ xin lỗi cậu!” Cục tẩy mỉm cười: “Không sao đâu. Tớ sinh ra để giúp cậu sửa lỗi mà.”. Bút chì cảm động lắm. Từ hôm ấy, bút chì cố gắng viết thật cẩn thận để ít phải xoá. Vở của Bo ngày càng sạch đẹp. Cuối tháng, cô giáo tặng Bo một bông hoa điểm tốt.",
+"kieu": "bai"
+},
+"h_b6b8db32f8": {
+"loi": "Lớp em có cô giáo dạy nhạc mới. Cô tên là Mai. Cô có mái tóc dài và giọng hát trong veo. Buổi đầu tiên, cô mang đến một cây đàn nhỏ. Cô hỏi: “Bạn nào muốn hát cùng cô?” Cả lớp im lặng, chẳng ai dám giơ tay. Cô liền đàn bài “Gà con” thật vui. Quân ngồi bàn đầu gõ nhịp theo, rồi cả lớp cùng hát vang. Duy hát sai một câu, đỏ bừng mặt. Cô Mai nhẹ nhàng nói: “Em hát to như thế là giỏi lắm. Mình cùng hát lại nhé!” Duy hát lại, lần này đúng cả bài. Từ đó, ai cũng mong đến giờ học nhạc.",
+"kieu": "bai"
+},
+"h_b80a887012": {
+"loi": "Giờ thể dục, thầy Dũng cho lớp chơi kéo co. Tổ Một và tổ Hai thi với nhau. Mỗi tổ có tám bạn nắm chắc sợi dây thừng. Giữa dây buộc một chiếc khăn đỏ. Thầy thổi còi. “Hai, ba, kéo!” Các bạn bên ngoài hò reo cổ vũ. Lúc đầu, tổ Hai mạnh hơn, chiếc khăn nhích dần về phía tổ Hai. Bạn Khoa tổ Một hô to: “Cùng kéo một lúc nào!” Cả tổ kéo đều tay theo nhịp hô. Chiếc khăn từ từ trở lại rồi vượt sang phía tổ Một. Tổ Một thắng. Các bạn tổ Hai chạy sang bắt tay chúc mừng. Ai cũng đẫm mồ hôi mà cười thật vui.",
+"kieu": "bai"
+},
+"h_8b0a0b0a57": {
+"loi": "Thảo là học sinh lớp 2A. Để không quên việc, Thảo viết thời gian biểu và dán ở góc học tập. Buổi sáng: 6 giờ, thức dậy, tập thể dục, đánh răng, rửa mặt. 6 giờ 30 phút, ăn sáng. 7 giờ, đến trường. Buổi trưa: 11 giờ, ăn trưa ở trường rồi nghỉ trưa. Buổi chiều: 1 giờ 30 phút, học bài ở lớp. 5 giờ, về nhà, tưới cây và chơi với em. Buổi tối: 7 giờ, ăn tối cùng cả nhà. 8 giờ, đọc sách, soạn cặp. 9 giờ, đi ngủ. Nhờ thời gian biểu, Thảo làm việc gì cũng đúng giờ. Mẹ khen Thảo đã lớn hơn nhiều rồi.",
+"kieu": "bai"
+},
+"h_e1b31eef66": {
+"loi": "Nam hay dậy muộn. Sáng nào mẹ cũng phải gọi ba, bốn lần. Có hôm Nam đến lớp khi các bạn đã ngồi vào chỗ, em xấu hổ lắm. Sinh nhật Nam, bố tặng em một chiếc đồng hồ báo thức hình chú ếch xanh. Bố bảo: “Từ mai, chú ếch sẽ gọi con dậy nhé!”. Sáng hôm sau, chú ếch kêu “ộp ộp”. Nam bật dậy, gấp chăn, đánh răng, rửa mặt rồi ăn sáng. Em đến lớp sớm, còn kịp giúp bạn trực nhật lau bảng. Tối về, Nam khoe với mẹ: “Hôm nay con không đi muộn!” Mẹ xoa đầu Nam, cười thật tươi.",
+"kieu": "bai"
+},
+"h_be30612d24": {
+"loi": "Giữa sân trường em có một cây bàng rất to. Các anh chị lớp Năm bảo cây bàng nhiều tuổi hơn cả cô giáo em. Thân cây xù xì, ba bạn nối tay nhau mới ôm hết. Tán lá xoè rộng như một chiếc ô khổng lồ. Giờ ra chơi, chúng em ngồi dưới gốc cây đọc truyện, chơi ô ăn quan. Mấy chú chim sẻ nhảy nhót trên cành, hót ríu rít. Một hôm, bạn Tí định khắc tên mình lên thân cây. Bạn Hoa vội can: “Đừng làm thế, cây đau đấy!” Tí nghe lời, cất chiếc que đi. Từ đó, ngày nào Tí cũng tưới nước cho cây.",
+"kieu": "bai"
+},
+"h_a999e55e2c": {
+"loi": "Phấn trắng nằm trong hộp. Ngày ngày theo cô giáo. Viết chữ o tròn trịa. Vẽ chú gà ngộ nghĩnh. Bảng đen đứng trên tường. Mặt lúc nào cũng nhẵn. Nâng niu từng nét chữ. Cho cả lớp nhìn rõ. Hết giờ, bạn trực nhật. Cầm khăn lau nhè nhẹ. Bảng sạch bong, vui quá. Cười đón bài học mới. Phấn mỗi ngày một ngắn. Cho em thêm nhiều chữ. Em nâng viên phấn nhỏ. Thầm nói lời cảm ơn.",
+"kieu": "bai"
+},
+"h_bc4e971acf": {
+"loi": "Sáng Chủ nhật, mẹ bị mệt, bố lại đi công tác xa. Bi nói nhỏ với em Bông: “Anh em mình làm bữa sáng cho mẹ nhé!”. Bi cắm nồi cháo ăn liền như mẹ đã dạy. Bông xếp bát, thìa lên bàn, lau thật khô từng chiếc. Cháo chín, Bi cẩn thận múc ra bát. Bông rắc lên trên ít hành xanh. Mùi cháo thơm bay khắp nhà. Hai anh em bưng bát cháo vào phòng. Mẹ mở mắt, ngạc nhiên lắm. Mẹ ăn hết bát cháo rồi ôm cả hai vào lòng: “Cháo ngon nhất trên đời. Mẹ thấy khoẻ hẳn ra rồi!”",
+"kieu": "bai"
+},
+"h_d066052002": {
+"loi": "Rùa con sống trong hồ nhỏ. Nghe chim hải âu kể về biển, rùa ao ước được đến đó một lần. Một sáng đẹp trời, rùa lên đường. Thỏ gặp rùa, bật cười: – Cậu chậm thế, đi đến bao giờ mới tới? Rùa đáp: – Mỗi ngày tớ đi một đoạn, rồi cũng sẽ tới! Rùa bò qua cánh đồng, qua đồi cát nóng. Có lúc mệt, rùa rụt cổ vào mai ngủ một giấc rồi lại đi tiếp. Gặp mưa, rùa coi như được tắm mát. Đến ngày thứ bốn mươi, rùa nghe thấy tiếng rì rào. Trước mắt rùa là một màu xanh mênh mông, sóng trắng xoá vỗ vào bờ. Rùa reo lên: – Biển! Mình đến nơi rồi! Hải âu sà xuống, đậu trên mai rùa, vui mừng chào bạn.",
+"kieu": "bai"
+},
+"h_7e99eff43a": {
+"loi": "Đang mùa hè, đàn kiến rủ nhau đi tìm thức ăn. Kiến Lửa tìm thấy một mẩu bánh mì to gấp mười lần mình. Chú kéo mãi mà mẩu bánh chẳng nhúc nhích. Kiến Lửa chạy về tổ gọi các bạn. Cả đàn kéo đến, con đẩy, con kéo, con khiêng. “Hai ba nào! Hai ba nào!” Mẩu bánh từ từ di chuyển. Về đến cửa tổ thì mẩu bánh lại to quá, không lọt qua được. Kiến Già bảo: – Ta chia nhỏ ra, mỗi bạn mang một miếng vào! Thế là cả đàn xúm lại, chẳng mấy chốc mẩu bánh đã nằm gọn trong kho. Tối hôm ấy, đàn kiến mở tiệc. Kiến Lửa giơ vụn bánh lên cao: – Một mình tớ thì chịu. Cả đàn mình thì việc gì cũng xong!",
+"kieu": "bai"
+},
+"h_3963075b48": {
+"loi": "Nhím con có bộ lông đầy gai nhọn. Mỗi lần chơi đuổi bắt, các bạn đều sợ bị gai đâm nên không dám lại gần. Nhím buồn, ngồi một mình dưới gốc sim. Hôm ấy, gió thổi mạnh. Những quả sim chín rụng đầy bãi cỏ, lăn cả xuống hốc sâu. Thỏ con và sóc nâu nhặt mãi mà chỉ được vài quả. Nhím con chợt nảy ra một ý. Nhím cuộn tròn người, lăn một vòng trên bãi cỏ. Khi đứng dậy, trên lưng nhím ghim đầy những quả sim tím. Thỏ con vỗ tay: – Chiếc áo gai của cậu tuyệt quá! Các bạn cùng gỡ sim, chia nhau ăn, miệng ai cũng tím lịm. Từ đó, thỏ và sóc nghĩ ra trò chơi trốn tìm để nhím con được chơi cùng.",
+"kieu": "bai"
+},
+"h_7c25f063c5": {
+"loi": "Dòng sông quê em chảy qua cánh đồng rồi uốn quanh làng. Buổi sáng, mặt sông phẳng lặng, in bóng những hàng tre. Đàn vịt trắng bơi thành hàng, kêu cạp cạp vui tai. Trưa hè, lũ trẻ chúng em ra bến sông cùng người lớn tập bơi. Tiếng cười, tiếng té nước vang cả một khúc sông. Chiều xuống, bác Tư chèo thuyền thả lưới. Mẻ lưới kéo lên, cá tôm nhảy lách tách. Mẹ mua mớ tôm tươi về nấu canh. Đêm trăng, dòng sông sáng lấp lánh như dải lụa. Bà kể ngày xưa sông đã giúp dân làng tưới bao nhiêu ruộng lúa. Em thầm hứa sẽ không vứt rác xuống sông, để sông mãi trong xanh.",
+"kieu": "bai"
+},
+"h_523d996a15": {
+"loi": "Bố mua cho Khôi một chiếc xe đạp cũ. Xe đã bạc màu, chuông không kêu, yên bị rách. Khôi nhìn xe mà mặt buồn thiu. Bố xắn tay áo, nháy mắt: – Hai bố con mình chữa bệnh cho xe nhé! Chủ nhật, bố tra dầu, vặn lại từng con ốc. Khôi lấy giẻ lau sạch bụi rồi cùng bố sơn xe thành màu xanh da trời. Mẹ may cho chiếc yên một cái áo mới. Em Na dán lên tay lái một ngôi sao vàng. Xong việc, Khôi bấm chuông: “Kính coong!” Tiếng chuông trong veo làm cả nhà bật cười. Hôm sau, các bạn xuýt xoa: – Xe mới của cậu đẹp thế! Khôi lắc đầu, khoe: – Xe cũ đấy. Cả nhà tớ làm cho nó đẹp lên!",
+"kieu": "bai"
+},
+"h_96d6251a2a": {
+"loi": "Tối rằm, cún con nhìn xuống ao, thấy một chiếc bánh tròn vàng óng đang nổi trên mặt nước. – Bánh của ai rơi xuống ao thế này! – Cún con kêu lên. Cún thò chân khều, chiếc bánh liền vỡ thành trăm mảnh. Cún hoảng hốt chạy đi tìm mèo mướp: – Cậu ơi, tớ làm vỡ bánh mất rồi! Mèo mướp ra bờ ao. Mặt nước đã lặng, chiếc bánh lại tròn như cũ. Mèo phì cười, chỉ lên trời: – Đó là bóng trăng đấy! Cún con ngẩng lên. Ông trăng tròn vành vạnh đang mỉm cười sau rặng cau. Cún ngượng quá, vẫy đuôi cười theo. Mèo chạy vào nhà lấy ra một chiếc bánh thật. Hai bạn ngồi bên bờ ao, vừa ăn bánh vừa ngắm trăng.",
+"kieu": "bai"
+},
+"h_1cc81c76b2": {
+"loi": "Trong xóm nhỏ có một chú gà trống tên là Tía. Sáng nào Tía cũng nhảy lên đống rơm, vươn cổ gáy vang. Tía tin rằng nhờ tiếng gáy của mình mà mặt trời mới thức dậy. Một hôm, Tía bị đau họng, không gáy được. Chú lo lắm: “Hôm nay chắc trời sẽ tối mãi!” Nhưng lát sau, mặt trời vẫn hồng tươi nhô lên sau luỹ tre. Tía buồn bã cúi đầu. Bác trâu đi qua, ôn tồn nói: – Mặt trời tự biết mọc cháu ạ. Nhưng cả xóm cần tiếng gáy của cháu để dậy đi làm. Sáng nay ai cũng dậy muộn đấy! Tía ngẩng đầu lên, mắt sáng rỡ. Hôm sau khỏi bệnh, chú lại cất tiếng gáy vang khắp xóm.",
+"kieu": "bai"
+},
+"h_4beaa7bee4": {
+"loi": "Đêm xuống, một giọt sương nhỏ đậu trên cánh bông hoa cúc. Hoa thì thầm: – Cảm ơn bạn đã đến. Cả ngày nắng, tớ khát quá! Giọt sương lấp lánh cười: – Tớ chỉ bé tí thôi, nhưng tớ sẽ ở đây với bạn suốt đêm. Giọt sương kể cho hoa nghe chuyện những vì sao. Hoa toả hương thơm ngát ru giọt sương ngủ. Gió đi ngang qua cũng bước thật khẽ. Sáng ra, mặt trời chiếu những tia nắng ấm. Giọt sương nhẹ dần, nhẹ dần rồi bay lên cao. – Bạn đi đâu thế? – Hoa cúc hỏi. – Tớ bay lên trời làm mây. Đêm mai, tớ lại về với bạn! Hoa cúc vươn mình, vẫy những cánh vàng tươi chào bạn.",
+"kieu": "bai"
+},
+"h_ef3d5f4b5f": {
+"loi": "Giờ ra chơi, Nam thấy một chiếc rễ bàng nhô lên khỏi mặt đất. Nam định lấy hòn đá đập cho rễ bẹp xuống để khỏi vấp chân. Bác bảo vệ vội ngăn lại: – Đừng cháu! Rễ là miệng của cây đấy. Rễ hút nước nuôi cây, còn giữ cho cây không bị đổ khi có bão. Nam ngước nhìn tán bàng xanh um. Dưới bóng mát, các bạn đang nhảy dây, đá cầu. Nam đặt hòn đá xuống, hỏi: – Bác ơi, cháu lấy đất đắp lên rễ được không ạ? Bác gật đầu cười. Hai bác cháu xúc đất phủ kín chiếc rễ. Nam còn rủ các bạn xếp gạch thành một vòng tròn quanh gốc cây. Từ đó, không ai vấp phải rễ nữa, còn cây bàng thì càng ngày càng xanh tốt.",
+"kieu": "bai"
+},
+"h_e4f0df4a2d": {
+"loi": "Mưa xuân nhè nhẹ. Như sợi tơ mềm. Đậu trên mái tóc. Lấm tấm hạt kim. Chồi non bé xíu. Thức dậy ngó nghiêng. Chú chim chích nhỏ. Rũ cánh hót liền. Bà ra vườn cải. Gọi: “Cháu của bà! Mưa về cho lộc. Cho cây ra hoa.”. Em đưa bàn tay. Hứng mưa bé tí. Hạt mưa tinh nghịch. Tan ngay trong tay. Mưa đi khắp ngõ. Tưới mát từng nhà. Để mùa xuân đến. Mang theo bao hoa.",
+"kieu": "bai"
+}
+}
