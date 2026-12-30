@@ -231,7 +231,7 @@ function veDs() {
     if (x.k === 'on') { if (!k) h += `<div class="on"><img class="ic" src="../icon/de.png" alt=""> ${esc(x.t)}</div>`; return; }
     if (k && !khongDau(x.ten).includes(k)) return;
     const de = x.k === 'de', da = !!xong[x.lid];
-    h += `<a class="dong mo${de ? ' de' : ''}${da ? ' xong' : ''}${mn ? '' : ' co-so'}" href="../${x.s}/?kk=${TK}"><span class="so">${de ? 'Đ' : x.so}</span>${mn ? `<img class="anh" src="anh/${x.s}.webp" alt="" loading="lazy">` : ''}<span class="ten"><b>${esc(x.ten)}</b><small>${mn ? x.n + ' lượt chơi' : (x.n || (de ? 22 : 18)) + ' câu · 40 phút'}</small></span>${da ? `<span class="da">✓ ${mn ? 'Đã chơi' : 'Đã nộp'}</span>` : `<span class="nut chinh">${mn ? 'Chơi' : 'Làm bài'}</span>`}</a>`;
+    h += `<a class="dong mo${de ? ' de' : ''}${da ? ' xong' : ''}${mn ? '' : ' co-so'}" href="../${x.s}/?kk=${TK}"><span class="so">${de ? 'Đ' : x.so}</span>${mn ? `<img class="anh" src="anh/${x.s}.webp" alt="" loading="lazy">` : ''}<span class="ten"><b>${esc(x.ten)}</b><small>${mn ? x.n + ' lượt chơi' : (x.n || (de ? 22 : 18)) + ' câu · ' + (x.phut || 40) + ' phút'}</small></span>${da ? `<span class="da">✓ ${mn ? 'Đã chơi' : 'Đã nộp'}</span>` : `<span class="nut chinh">${mn ? 'Chơi' : 'Làm bài'}</span>`}</a>`;
   });
   $('#ds').innerHTML = h || '<p class="cho">Không có phiếu phù hợp.</p>';
 }
