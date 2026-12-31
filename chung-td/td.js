@@ -770,7 +770,7 @@ app.addEventListener('click',e=>{
 /* ================= BÁO CÁO KẾT QUẢ: Google Sheet của giáo viên + tải file Excel ================= */
 /* GIÁO VIÊN CHỈ CẦN SỬA 1 DÒNG: dán đường link Web App (Apps Script) vào giữa hai dấu nháy.
    Để trống '' thì bài không gửi đi đâu, học sinh vẫn tải được file Excel để nộp. */
-const REPORT_URL = ({})[DE.k]||'';
+const REPORT_URL = ({"1": "https://script.google.com/macros/s/AKfycby-lGPk9AdlUaZRJjKeC9WMczMxikv5rl_wu7m80irKMO0l0mub0f8rlKUEk0p2E5Fs/exec", "2": "https://script.google.com/macros/s/AKfycbykjGDJyb_arzp-d2AWQKeb6F4HcezzKyrq8iq_qIvkBNkGCsgwFvdtC0h-p9jCZ8CE/exec", "3": "https://script.google.com/macros/s/AKfycbw4p3vkDD1dF7ZStM-d0BHW8wMdhHk5lxaqncRNk-QZRPwEwNjJQE_gWbd01E0Vu53lfg/exec", "4": "https://script.google.com/macros/s/AKfycbwX2nEdLt_YECD_u3RC6i7OBuZhYZ2ZbOfVXdjI82fyzwxyWpmZcVEqfA81nkzEpjufSQ/exec", "5": "https://script.google.com/macros/s/AKfycbyToEZJZzzgjjn8FxhojfVVgQ1fMfEXeWDT96UbGuPeNrUs-1-Mb_gPbebZoo5v0YWx/exec"})[DE.k]||'';
 const LESSON_ID = DE.id;
 
 /* ================= HỘP THƯ ĐI (gửi khi nộp, 16/11/2026): giữ kết quả trên máy đến khi file báo cáo trả lời đã nhận ================= */
