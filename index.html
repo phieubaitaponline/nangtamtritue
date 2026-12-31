@@ -219,7 +219,7 @@ a.mon.sap{text-decoration:none;color:inherit}
 </head>
 <body>
 <section class="cua" id="cua"><div>
-  <section class="the-gv"><img class="anh-gv" src="avatar.jpg" alt="Logo Trung tâm Nâng Tầm Trí Tuệ"><div class="tt-gv"><b>TRUNG TÂM NÂNG TẦM TRÍ TUỆ</b><span>0969 572 466 · 0865 039 698</span><span>Số 8 Đường Cảnh Sát, Lương Châu &amp; Sân bóng Dược Hạ – Sóc Sơn, Hà Nội</span></div></section>
+  <section class="the-gv"><img class="anh-gv" src="avatar.jpg" alt="Logo Trung tâm Nâng Tầm Trí Tuệ"><div class="tt-gv"><b>TRUNG TÂM NÂNG TẦM TRÍ TUỆ</b><span>0969 562 466 · 0865 039 698</span><span>Số 8 Đường Cảnh Sát, Lương Châu &amp; Sân bóng Dược Hạ – Sóc Sơn, Hà Nội</span></div></section>
   <form class="dang-nhap" id="fDn"><img src="icon/khoa.png" alt="" style="width:60px;height:60px"><h2>Phiếu bài tập Online</h2>
     <p>Thầy cô nhập mật khẩu của trung tâm để lấy link phiếu và xem kết quả.</p>
     <input id="mk" type="password" autocomplete="current-password" placeholder="Mật khẩu" aria-label="Mật khẩu">
@@ -239,7 +239,7 @@ a.mon.sap{text-decoration:none;color:inherit}
   <button class="dx" id="dangXuat">Đăng xuất</button>
 </div></header>
 <main id="noiDung"></main>
-<div class="chan">Phiếu bài tập Online · Trung tâm Nâng Tầm Trí Tuệ · 0969 572 466 – 0865 039 698</div>
+<div class="chan">Phiếu bài tập Online · Trung tâm Nâng Tầm Trí Tuệ · 0969 562 466 – 0865 039 698</div>
 </div>
 <script>
 'use strict';
@@ -363,7 +363,7 @@ const nhom = ds => { const mn = ds.filter(m => m.lop === 0);
 function veTrangChu() {
   const td = MON.filter(m => m.bo === 'tuduy'), mo = MON.filter(m => m.mo && m.bo !== 'tuduy'), sap = MON.filter(m => !m.mo);
   $('#noiDung').innerHTML = `<section class="the-gv"><img class="anh-gv" src="avatar.jpg" alt="Trung tâm Nâng Tầm Trí Tuệ">
-    <div class="tt-gv"><b>TRUNG TÂM NÂNG TẦM TRÍ TUỆ</b><span>0969 572 466 · 0865 039 698</span><span>Số 8 Đường Cảnh Sát, Lương Châu &amp; Sân bóng Dược Hạ – Sóc Sơn, Hà Nội</span></div>
+    <div class="tt-gv"><b>TRUNG TÂM NÂNG TẦM TRÍ TUỆ</b><span>0969 562 466 · 0865 039 698</span><span>Số 8 Đường Cảnh Sát, Lương Châu &amp; Sân bóng Dược Hạ – Sóc Sơn, Hà Nội</span></div>
     <p class="ghi-gv">Chọn bộ phiếu, đặt thời hạn rồi chép link cả khoá hoặc link từng phiếu để gửi học sinh. Điểm tự về mục Kết quả.</p></section>
     <h2 class="cap"><img class="ic" src="icon/sach.png" alt=""> Bộ phiếu của trung tâm <span>${mo.length} bộ</span></h2>
     ${nhom(mo)}

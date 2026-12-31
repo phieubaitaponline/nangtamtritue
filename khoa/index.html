@@ -196,7 +196,7 @@ a.dong:hover{background:#FBF9FD}
 </head>
 <body>
 <main id="noiDung"><div class="cho">Đang mở danh sách phiếu…</div></main>
-<div class="chan">Phiếu bài tập Online · Trung tâm Nâng Tầm Trí Tuệ · 0969 572 466 – 0865 039 698</div>
+<div class="chan">Phiếu bài tập Online · Trung tâm Nâng Tầm Trí Tuệ · 0969 562 466 – 0865 039 698</div>
 <script>
 'use strict';
 /* Trang của link cả khoá: ?k=<mã bộ>.<phút hết hạn, cơ số 36>.<chữ ký trên "KHOA:<mã bộ>|<phút>">. Từng phiếu tự kiểm lại chữ ký và thời hạn. */
@@ -206,7 +206,7 @@ const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&a
 const khongDau = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
 const b64 = s => { s = s.replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '='; return Uint8Array.from(atob(s), c => c.charCodeAt(0)); };
 const gio = t => { const d = new Date(t); return `${p2(d.getHours())}:${p2(d.getMinutes())} ngày ${p2(d.getDate())}/${p2(d.getMonth() + 1)}/${d.getFullYear()}`; };
-const THE = `<section class="the-gv"><img class="anh-gv" src="../avatar.jpg" alt="Logo Trung tâm Nâng Tầm Trí Tuệ"><div class="tt-gv"><b>TRUNG TÂM NÂNG TẦM TRÍ TUỆ</b><span>0969 572 466 · 0865 039 698</span><span>Số 8 Đường Cảnh Sát, Lương Châu &amp; Sân bóng Dược Hạ – Sóc Sơn, Hà Nội</span></div></section>`;
+const THE = `<section class="the-gv"><img class="anh-gv" src="../avatar.jpg" alt="Logo Trung tâm Nâng Tầm Trí Tuệ"><div class="tt-gv"><b>TRUNG TÂM NÂNG TẦM TRÍ TUỆ</b><span>0969 562 466 · 0865 039 698</span><span>Số 8 Đường Cảnh Sát, Lương Châu &amp; Sân bóng Dược Hạ – Sóc Sơn, Hà Nội</span></div></section>`;
 let lech = 0; const bay = () => Date.now() + lech;
 function chan(t, l) { $('#noiDung').innerHTML = `<div class="chan-lk"><div style="font-size:40px">🔒</div><h1>${t}</h1><p>${l}</p><p style="color:var(--phu)">Em xin thầy cô link mới để làm bài.</p></div>`; }
 const daNop = () => { try { return JSON.parse(localStorage.getItem('nttt_xong') || '{}'); } catch (e) { return {}; } };
